@@ -57,7 +57,7 @@ def link(paragrafo, texto: str, url: str):
     paragrafo._p.append(h)
 
 
-TOKENS = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))")
+TOKENS = re.compile(r"(\*\*(?:[^*]|\*[^*]+\*)+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))")
 
 
 def texto_formatado(paragrafo, texto: str):
@@ -65,7 +65,12 @@ def texto_formatado(paragrafo, texto: str):
         if not parte:
             continue
         if parte.startswith("**") and parte.endswith("**"):
-            paragrafo.add_run(parte[2:-2]).bold = True
+            # negrito, podendo conter *itálico* dentro
+            for i, trecho in enumerate(re.split(r"\*([^*]+)\*", parte[2:-2])):
+                if trecho:
+                    run = paragrafo.add_run(trecho)
+                    run.bold = True
+                    run.italic = i % 2 == 1
         elif parte.startswith("[") and "](" in parte:
             rotulo, url = re.match(r"\[([^\]]+)\]\(([^)]+)\)", parte).groups()
             link(paragrafo, rotulo, url)
@@ -94,12 +99,9 @@ def converter(md: str) -> Document:
             continue
         if l.strip() == "---":
             separador(doc)
-        elif l.startswith("### "):
-            doc.add_heading(l[4:], level=3)
-        elif l.startswith("## "):
-            doc.add_heading(l[3:], level=2)
-        elif l.startswith("# "):
-            doc.add_heading(l[2:], level=1)
+        elif l.startswith("#"):
+            nivel = len(l) - len(l.lstrip("#"))
+            texto_formatado(doc.add_heading("", level=min(nivel, 3)), l[nivel:].strip())
         elif l.startswith("> "):
             p = doc.add_paragraph(style="Quote")
             texto_formatado(p, l[2:])
