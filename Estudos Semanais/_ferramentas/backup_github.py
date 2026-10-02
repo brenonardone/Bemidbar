@@ -3,13 +3,15 @@
 Copia as pastas da Área de Trabalho para dentro do repositório local, faz commit e envia (push).
 Só cria commit quando algo mudou. Não apaga nada da Área de Trabalho.
 
-Não copia: livros/ (textos grandes, podem ser baixados de novo) e __pycache__.
+Não copia: livros/ em minúsculas (textos de domínio público, podem ser baixados de novo) e __pycache__.
+A pasta "Livros" (com L maiúsculo, os livros do autor) é copiada normalmente.
 
 Uso:
     python backup_github.py            faz o backup
     python backup_github.py --simular  só mostra o que mudaria, sem commit/push
 """
 import datetime
+import fnmatch
 import shutil
 import subprocess
 import sys
@@ -21,7 +23,12 @@ PASTAS = {  # origem na Área de Trabalho -> destino dentro do repositório
     DESKTOP / "Estudos Semanais": REPO / "Estudos Semanais",
     DESKTOP / "O Comum Extraordinário": REPO / "O Comum Extraordinario",
 }
-IGNORAR = shutil.ignore_patterns("livros", "__pycache__", "*.pyc", "*.log", "~$*")
+PADROES_IGNORADOS = ("livros", "__pycache__", "*.pyc", "*.log", "~$*")
+
+
+def IGNORAR(_pasta, nomes):
+    # fnmatchcase: diferencia maiúsculas, para "livros" (pesquisa) não pegar "Livros" (livros do autor)
+    return {n for n in nomes if any(fnmatch.fnmatchcase(n, p) for p in PADROES_IGNORADOS)}
 LOG = Path(__file__).with_name("backup_github.log")
 
 
