@@ -22,6 +22,13 @@ FONTES = {
     "barnes": "Albert Barnes — Notes on the Bible (1834)",
     "jfb": "Jamieson, Fausset e Brown — Commentary (1871)",
     "clarke": "Adam Clarke — Commentary (1831)",
+    "vws": "Marvin Vincent — Word Studies in the New Testament (1887)",
+    "egt": "Expositor's Greek Testament (1897-1910)",
+    "cambridge": "Cambridge Bible for Schools and Colleges (1880-1920)",
+    "ellicott": "Ellicott's Commentary for English Readers (1878)",
+    "pulpit": "The Pulpit Commentary (1880-1919)",
+    "bengel": "J. A. Bengel — Gnomon of the New Testament (1742)",
+    "meyer": "H. A. W. Meyer — Critical and Exegetical Commentary (1832-)",
 }
 
 LIVROS = {
