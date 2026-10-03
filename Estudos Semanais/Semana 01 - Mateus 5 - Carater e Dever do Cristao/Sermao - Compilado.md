@@ -81,6 +81,24 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 
 **Síntese:** sem reconhecer que é mendigo, ninguém busca alimento e vida em Jesus; e sem isso nenhuma das outras nasce.
 
+### Reflexões de cada uma
+
+**Os que choram (v. 4), *penthountes*.** *Penthos* é a palavra mais forte para luto, a de quem chora um morto: é ver o próprio pecado como algo que mata. Contramão: "felizes os que se divertem e não pensam nisso". Promessa: *paraklēthēsontai*, da raiz de *Paráclito* (Jo 14:16): quem chora o pecado recebe o Consolador. Cristo chorou sobre Jerusalém (Lc 19:41). *Frase: quem nunca chorou o próprio pecado ainda não o viu como Deus vê.*
+
+**Os mansos (v. 5), *praeis*.** Força sob controle: quem pode reagir e entrega a causa a Deus. Citação do Sl 37:11 ("entrega o teu caminho ao Senhor", Sl 37:5). Contramão: "a terra é dos que se impõem"; Jesus diz que ela é herdada. Cristo: "manso e humilde de coração" (Mt 11:29); "manso, montado num jumento" (Mt 21:5). *Frase: o manso não perde a briga; ele a entrega a quem julga com justiça.*
+
+**Fome e sede de justiça (v. 6).** Fome de necessitado, sede de deserto (Sl 42:1-2). "Justiça" no acusativo: desejo da justiça inteira, segundo vários comentaristas. Contramão: fome de sucesso, prazer, aprovação. Promessa: *chortasthēsontai*, o verbo da multiplicação dos pães (Mt 14:20). Cristo: "a minha comida é fazer a vontade" (Jo 4:34); "eu sou o pão da vida" (Jo 6:35). *Frase: o que você deseja com mais intensidade mostra quem você é.*
+
+**Os misericordiosos (v. 7), *eleēmones*.** Sentir a dor do outro e agir (Lc 10:33-37). Contramão: "cada um com seus problemas". O servo perdoado que não perdoa (Mt 18:23-35). Cristo "moveu-se de íntima compaixão" (Mt 9:36). *Frase: o mendigo que recebeu pão não fecha a mão para outro mendigo.*
+
+**Os limpos de coração (v. 8), *katharoi*.** Limpo, sem mistura: um coração inteiro, com uma lealdade só (Sl 24:3-4; 51:10). O oposto é o "ânimo dobre" (Tg 4:8). Contramão: viver de aparência, inclusive religiosa (Mt 23:25-28). Promessa: "verão a Deus" (Hb 12:14; 1Jo 3:2-3). *Frase: Deus não se mostra a um coração dividido.*
+
+**Os pacificadores (v. 9), *eirēnopoioi*.** Os que fazem a paz, não os que fogem do conflito; *shalom* é relação restaurada. Contramão: o mundo divide em lados. Promessa: "filhos de Deus", porque se parecem com o Pai. Cristo fez a paz "pelo sangue da sua cruz" (Cl 1:20); "ele é a nossa paz" (Ef 2:14); deu-nos o ministério da reconciliação (2Co 5:18-20). *Frase: quem foi reconciliado com Deus vira embaixador da reconciliação.*
+
+**Os perseguidos (vv. 10-12).** Consequência das sete anteriores; o critério é "por causa da justiça" e "por minha causa" (1Pe 4:15-16). A promessa repete a do v. 3: "deles é o reino", e as oito ficam emolduradas pelo reino. Reação: "regozijai-vos" (v. 12; At 5:41). Cristo viveu as oito e na cruz recebeu o contrário do que prometem, para que nós recebêssemos as promessas. *Frase: se a sua fé nunca incomodou ninguém, talvez ainda não tenha saído de dentro de você.*
+
+**Fecho:** não são oito tipos de cristão, é um único retrato, o de Cristo. E a esse povo Ele diz: "Vós sois o sal da terra."
+
 **Ponte para o tema principal:** a esse povo, formado assim, Jesus diz: **"Vós sois"** o sal da terra e a luz do mundo. A contramão das bem-aventuranças é exatamente o que torna o discípulo sal.
 
 ---
