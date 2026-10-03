@@ -8,6 +8,22 @@
 
 ---
 
+## 0. Abertura: duas perguntas
+
+> *"Eu quero começar com duas perguntas. Não para vocês responderem agora; para levarem para casa.*
+> *Primeira: **você vai perder o sabor?***
+> *Segunda: **você vai ficar debaixo da cama?***
+> *Essas duas perguntas não são minhas. São as duas únicas advertências que Jesus faz quando diz quem nós somos. Ele diz 'vós sois o sal da terra', e logo avisa: o sal pode perder o sabor. Ele diz 'vós sois a luz do mundo', e logo avisa: a luz pode ser escondida.*
+> *Mas para entender por que alguém perde o sabor ou se esconde, precisamos voltar ao começo do sermão. Porque antes de Jesus dizer o que somos, Ele disse quem são os felizes."* → entra em **makarios**.
+
+**Precisão:** "perder o sabor" é Mt 5:13. "Debaixo da cama" não está em Mateus (Mt 5:15 diz "alqueire"); está nos paralelos: "debaixo do alqueire ou debaixo da cama" (Mc 4:21; Lc 8:16). Citar Marcos/Lucas.
+
+**Por que funciona:** aponta desde o início para o tema "Vós sois"; mostra o risco antes da explicação; permite fechar o sermão com as mesmas perguntas, agora respondidas.
+
+**Detalhe opcional:** o alqueire (*modios*) era um cesto de medir grãos (uns 8 a 9 litros); cobrir a candeia tirava o ar e apagava a chama: esconder a luz é matá-la. A cama era o divã de reclinar à mesa; lâmpada debaixo dele, além de inútil, era perigosa. Jesus descreve um absurdo de propósito.
+
+---
+
 ## 1. Abertura: a palavra *makarios*
 
 ### O que a palavra era antes de Jesus
@@ -176,6 +192,14 @@ Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
 
 ---
 
+## 5. Conclusão e apelo
+
+Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? vai ficar debaixo da cama?** Quem se reconhece mendigo e vive as bem-aventuranças não perde o sabor nem se esconde, porque o sabor e a luz não vêm dele; vêm de Cristo nele.
+
+*(a desenvolver)*
+
+---
+
 ## Anotações do pregador
 
 *(as anotações enviadas durante o estudo entram aqui, na ordem em que chegarem, e depois são encaixadas nas seções acima)*
@@ -183,3 +207,4 @@ Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
 1. As bem-aventuranças descrevem o caráter dos discípulos; as metáforas do sal e da luz, a influência que eles exercem no mundo. → *usada como tese do sermão, no topo.*
 2. Como ser o sal da terra: o mundo está na contramão das bem-aventuranças; o cristão é o sal da terra, sem ele tudo se corrompe; o sal tem duas funções, preservar e temperar. → *seção 4.1.*
 3. Começar com makarios e "pobres de espírito" como entrada a todas as bem-aventuranças; ela gera as outras: quem não se reconhece mendigo espiritual, que precisa buscar alimento e vida em Jesus, não se torna manso, puro de coração, misericordioso... → *seções 2 e 3.*
+4. Começar com uma pergunta: "vai perder o sabor? vai ficar debaixo da cama?" → *seção 0 (abertura) e seção 5 (fechamento com as mesmas perguntas).*
