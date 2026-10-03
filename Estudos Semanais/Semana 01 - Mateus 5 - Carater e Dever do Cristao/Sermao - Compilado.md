@@ -119,6 +119,20 @@ Sem geladeira, carne e peixe estragavam em poucos dias; esfregava-se sal para se
 4. **O sal preserva porque é diferente da carne.** Sal que perde o sabor (*mōranthē*, "ficar insípido, tolo") é o cristão que ficou igual ao ambiente. O que o torna diferente é o caráter das bem-aventuranças.
 5. **Na prática:** a conversa que não desce o nível porque você está ali; a decisão desonesta que não passa; Daniel, em quem "não acharam culpa" (Dn 6:4); a casa que não se desfaz porque alguém ora por ela.
 
+##### Aprofundamento: como podemos preservar a terra
+
+O sal preserva por **contato, diferença e permanência**. Cinco frentes:
+
+1. **Pela intercessão (ficando na brecha).** Abraão por Sodoma (Gn 18:23-32); Moisés "se pôs na brecha" (Sl 106:23; Êx 32:11-14); "busquei um homem que se pusesse na brecha... mas a ninguém achei" (Ez 22:30); "procurai a paz da cidade e orai por ela" (Jr 29:7); orar pelas autoridades (1Tm 2:1-2). *A cidade, a empresa e a família são preservadas também pelo que acontece de joelhos.*
+2. **Pela integridade (sendo diferente por dentro).** Daniel, em quem "não acharam culpa" (Dn 6:4); José diante da mulher de Potifar (Gn 39:9); o fermento corrompe a massa, o sal impede que apodreça (1Co 5:6). *A mentira que você não conta e o atalho que você não toma são sal.*
+3. **Pela presença (estando onde a corrupção está).** José: "para conservação da vida, Deus me enviou adiante de vós" (Gn 45:5; 50:20); Ester, "para tal tempo como este" (Et 4:14); Neemias na corte persa; Jo 17:15. *O trabalho, a escola e a vizinhança são o lugar onde Deus colocou o sal.*
+4. **Pela verdade (dizendo o que precisa ser dito).** Noé, "pregador da justiça" (2Pe 2:5); a verdade em amor (Ef 4:15; 1Pe 3:15-16); guardar o bom depósito para a próxima geração (2Tm 1:14; Jd 3).
+5. **Pela família (passando adiante).** Dt 6:6-7; o alerta de Jz 2:10, "outra geração que não conhecia o Senhor".
+
+**Cuidado:** o sal preserva por contato, não por imposição. A igreja não preserva a terra tentando controlá-la à força, mas sendo diferente, presente, fiel e intercessora. Quando o sal tenta virar dono da carne, deixa de ser sal.
+
+**Frase:** *Deus procurou um homem na brecha e não achou. Que, desta vez, ele encontre você.*
+
 *Opcional:* a **aliança de sal** (Nm 18:19; 2Cr 13:5; Lv 2:13), símbolo do que não se desfaz. O cristão preserva porque pertence a uma aliança que não apodrece.
 
 **Transição:** *preservar é impedir que o mundo piore; temperar é fazer a vida ter o sabor de Deus.*
