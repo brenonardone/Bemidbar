@@ -273,7 +273,56 @@ O contexto imediato é a chave. Jesus termina as bem-aventuranças falando de pe
 
 ### 4.2 Luz do mundo (vv. 14-16)
 
-*(a desenvolver)*
+#### Ponte do sal para a luz: o coração que se alegra na perseguição
+
+*Fonte: vídeo enviado pelo pregador (youtube.com/watch?v=9IiiUGFl2RA). A linguagem ("unwasted life", "Supreme value of Jesus Christ") sugere que o pregador é **John Piper**, mas isso ainda não foi confirmado. A seguir, um resumo fiel em português; as citações são tradução livre.*
+
+**A pergunta do vídeo:** Mt 5:16 diz que os homens verão as boas obras e glorificarão o Pai. Mas muita gente vê boas obras e não glorifica a Deus. Por quê? O que falta?
+
+**A resposta: ler o v. 16 voltando ao v. 12.** Lida de uma vez, a sequência dos vv. 11-16 fica assim: perseguidos, alegrai-vos, sal, luz, boas obras, glória ao Pai. Nessa linha de raciocínio, **o sal e a luz não são só as obras, mas o modo como o coração está funcionando enquanto as obras são feitas**: "regozijai-vos e exultai, porque é grande o vosso galardão nos céus" (v. 12).
+
+**Os pontos principais:**
+
+1. **Sacrifício revela um tesouro diferente.** "Não impressiona ser um bom cumpridor de regras. O que impressiona as pessoas é sacrifício, porque o sacrifício por amor mostra que você tem um tesouro diferente do mundo."
+2. **Por que ninguém pergunta.** 1Pe 3:15 manda estar pronto para responder a quem pedir a razão da nossa esperança. Se ninguém pergunta, talvez seja porque "você parece esperar nas mesmas coisas em que eles esperam". Uma vida que é cópia carbono dos valores do mundo não desperta pergunta.
+3. **Alegria quando se está "apanhando".** A alegria aparece apanhando da doença, do emprego, de quem não nos entende, num casamento difícil, de filhos que se afastam de Jesus, de uma igreja que já não confia em nós. E ainda assim, olhando para o galardão, que é o próprio Jesus, e para "a alegria que lhe estava proposta" (Hb 12:2), o crente não murmura, não critica, não se vinga: **ele se alegra.**
+4. **Isso é luz e sal.** O mundo já viu gente feliz na prosperidade; qualquer um se alegra quando prospera. O que ele nunca viu é alguém se alegrar em Deus enquanto é esmagado, e ainda ter recursos sobrando para derramar amor nos outros. "Esse é o milagre que eu chamo de sal e o milagre que eu chamo de luz."
+5. **A conclusão de quem observa:** "Tudo ao redor dessa pessoa me faria sair: deste casamento, desta igreja, deste negócio, desta situação. E ela continua ali, fiel, mansa, bondosa, longânima, paciente e alegre, mesmo com as lágrimas descendo. **Deus deve ser real para essa pessoa.**"
+6. **Fecho:** uma vida que não é desperdiçada é feita das boas obras ("há dez mil delas") que brotam de um coração cercado de dificuldades, mas que descansa no valor supremo de Jesus Cristo, o seu grande galardão.
+
+**Avaliação de fidelidade:**
+- ✔ A leitura é bem amparada pelo contexto. Ela confirma o que já estava no compilado: a perseguição dos vv. 10-12 vem colada ao sal (v. 13), e a passagem de "eles" para "vós" une os perseguidos ao sal e à luz.
+- ✔ Explica bem por que a luz leva à glória **do Pai** e não ao crente: o que se vê é um tesouro que não é deste mundo.
+- ⚠ **Equilíbrio necessário:** o v. 16 fala expressamente de **boas obras** (*kala erga*), que precisam ser vistas. O ponto do vídeo não é "coração em vez de obras", mas **obras feitas com esse coração**. Convém deixar isso claro no púlpito.
+- ⚠ Na transcrição automática, "butcher" é um erro: o pregador disse *bushel*, que é o **alqueire**.
+
+**Textos de apoio que reforçam o argumento:**
+
+> **1Pe 3:14-15**
+>
+> **Português (ARA):** "Mas, ainda que venhais a sofrer por causa da justiça, bem-aventurados sois. Não vos amedronteis, portanto, com as suas ameaças, nem fiqueis alarmados; antes, santificai a Cristo, como Senhor, em vosso coração, estando sempre preparados para responder a todo aquele que vos pedir razão da esperança que há em vós."
+>
+> **Inglês (ESV):** "But even if you should suffer for righteousness' sake, you will be blessed. Have no fear of them, nor be troubled, but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *All' ei kai paschoite dia dikaiosynēn, makarioi. Ton de phobon autōn mē phobēthēte mēde tarachthēte, kyrion de ton Christon hagiasate en tais kardiais hymōn, hetoimoi aei pros apologian panti tō aitounti hymas logon peri tēs en hymin elpidos.*
+
+- **Achado:** o versículo que o vídeo cita (1Pe 3:15) vem logo depois de um **eco direto de Mt 5:10**: "sofrer por causa da justiça (*dia dikaiosynēn*)... bem-aventurados (*makarioi*)". Pedro junta exatamente as três coisas do sermão: perseguição, *makarios* e uma esperança visível que provoca perguntas.
+- **Hb 10:34:** "aceitastes com alegria o espólio dos vossos bens, tendo ciência de possuirdes vós mesmos patrimônio superior e durável". É o "tesouro em outro lugar" que aparece na prática.
+- **Mt 6:19-21**, no mesmo sermão: "onde está o teu tesouro, aí estará também o teu coração".
+- **Hb 12:2:** "pelo gozo que lhe estava proposto, suportou a cruz". Cristo é o modelo de quem sofre olhando para a alegria adiante.
+
+**Frase para pregar:** "O mundo já viu gente feliz na prosperidade. O que ele nunca viu é alguém alegre em Deus enquanto apanha da vida. Quando vê, pergunta: *qual é a razão dessa esperança?* Isso é sal. Isso é luz."
+
+**Ligação com as duas perguntas da abertura:**
+- **Perder o sabor** é reagir à pressão como o mundo reage: murmurar, vingar-se, ir embora.
+- **Ficar debaixo da cama** é proteger o próprio conforto e não deixar que ninguém veja a esperança.
+- O crente bem-aventurado fica **debaixo do peso** (*hypomenō*), e não debaixo da cama, e ali se alegra.
+
+#### Desenvolvimento dos vv. 14-16
+
+*(restante a desenvolver: cidade no monte, candeia no velador, boas obras, glória ao Pai)*
 
 ---
 
@@ -294,3 +343,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 3. Começar com makarios e "pobres de espírito" como entrada a todas as bem-aventuranças; ela gera as outras: quem não se reconhece mendigo espiritual, que precisa buscar alimento e vida em Jesus, não se torna manso, puro de coração, misericordioso... → *seções 2 e 3.*
 4. Começar com uma pergunta: "vai perder o sabor? vai ficar debaixo da cama?" → *seção 0 (abertura) e seção 5 (fechamento com as mesmas perguntas).*
 5. O cristão perde o sabor nas perseguições. Textos de apoio: Sermão do Monte, parábola do semeador, Tiago (*makarios* os que suportam as provações). → *seção 4.1, "Como o sal perde o sabor".*
+6. Vídeo (provavelmente John Piper): a luz e o sal são o coração que se alegra na perseguição enquanto faz o bem (leitura do v. 16 voltando ao v. 12); o sacrifício revela um tesouro diferente; 1Pe 3:15, "por que ninguém pergunta a razão da sua esperança?". → *seção 4.2, "Ponte do sal para a luz".*
