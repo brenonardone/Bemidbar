@@ -52,8 +52,8 @@ Pobres na dimensão interior, diante de Deus: quem não tem nada a apresentar e 
 - "Deles" com ênfase: deles, e não dos que se acham ricos.
 - Paradoxo: **o mendigo é declarado dono.**
 
-### Por que vem primeiro
-É a porta de todas as outras. Ninguém chora pelo pecado sem antes se ver pobre; ninguém tem fome de justiça se acha que já está cheio.
+### Por que vem primeiro: a raiz que gera as outras
+É a **porta de entrada** de todas as bem-aventuranças, e é ela que **gera as outras**. Se uma pessoa não reconhece que é um mendigo espiritual, que precisa buscar alimento e vida em Jesus, ela não se torna mansa, pura de coração, misericordiosa... Sem isso, as outras virtudes não nascem; no máximo viram imitação.
 
 ### Ilustração: o fariseu e o publicano (Lc 18:9-14)
 - O fariseu apresenta seu currículo: "não sou como os outros, jejuo, dou o dízimo".
@@ -69,9 +69,19 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 
 ---
 
-## 3. Bem-aventuranças 2 a 8 (passagem rápida)
+## 3. Bem-aventuranças 2 a 8 (passagem rápida): todas nascem da primeira
 
-*(a desenvolver)*
+- **Os que choram (v. 4):** só quem se vê mendigo chora pelo que é.
+- **Os mansos (v. 5):** quem sabe que não merece nada para de brigar por seus direitos.
+- **Fome e sede de justiça (v. 6):** mendigo tem fome; quem se acha cheio não busca alimento.
+- **Os misericordiosos (v. 7):** quem recebeu esmola de Deus não nega esmola ao outro.
+- **Os limpos de coração (v. 8):** o mendigo depende de uma única mão; não tem lealdades divididas.
+- **Os pacificadores (v. 9):** quem foi reconciliado sem merecer passa a reconciliar.
+- **Os perseguidos (vv. 10-12):** um caráter assim vai na contramão do mundo, e o mundo reage.
+
+**Síntese:** sem reconhecer que é mendigo, ninguém busca alimento e vida em Jesus; e sem isso nenhuma das outras nasce.
+
+**Ponte para o tema principal:** a esse povo, formado assim, Jesus diz: **"Vós sois"** o sal da terra e a luz do mundo. A contramão das bem-aventuranças é exatamente o que torna o discípulo sal.
 
 ---
 
@@ -111,3 +121,4 @@ Sem geladeira, carne e peixe estragavam em poucos dias; esfregava-se sal para se
 
 1. As bem-aventuranças descrevem o caráter dos discípulos; as metáforas do sal e da luz, a influência que eles exercem no mundo. → *usada como tese do sermão, no topo.*
 2. Como ser o sal da terra: o mundo está na contramão das bem-aventuranças; o cristão é o sal da terra, sem ele tudo se corrompe; o sal tem duas funções, preservar e temperar. → *seção 4.1.*
+3. Começar com makarios e "pobres de espírito" como entrada a todas as bem-aventuranças; ela gera as outras: quem não se reconhece mendigo espiritual, que precisa buscar alimento e vida em Jesus, não se torna manso, puro de coração, misericordioso... → *seções 2 e 3.*
