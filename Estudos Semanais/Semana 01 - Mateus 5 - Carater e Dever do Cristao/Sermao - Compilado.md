@@ -2,6 +2,8 @@
 
 **Roteiro:** abrir com *makarios* → passar rapidamente por cada bem-aventurança → chegar ao tema principal, **"VÓS SOIS"** (sal da terra e luz do mundo, vv. 13-16).
 
+**Tese do sermão:** as bem-aventuranças descrevem o **caráter** dos discípulos; as metáforas do sal e da luz descrevem a **influência** que eles exercem no mundo. Primeiro o que somos, depois o efeito do que somos.
+
 **Situação:** em andamento. Estudado até a 1ª bem-aventurança.
 
 ---
@@ -82,3 +84,5 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 ## Anotações do pregador
 
 *(as anotações enviadas durante o estudo entram aqui, na ordem em que chegarem, e depois são encaixadas nas seções acima)*
+
+1. As bem-aventuranças descrevem o caráter dos discípulos; as metáforas do sal e da luz, a influência que eles exercem no mundo. → *usada como tese do sermão, no topo.*
