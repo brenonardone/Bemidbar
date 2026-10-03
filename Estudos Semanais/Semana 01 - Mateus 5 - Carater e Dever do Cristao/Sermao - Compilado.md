@@ -77,6 +77,30 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 
 ## 4. Tema principal: "VÓS SOIS" (vv. 13-16)
 
+### 4.1 Como ser o sal da terra (v. 13)
+
+**Abertura.** O mundo está na contramão das bem-aventuranças. O cristão é o sal da terra: sem ele, tudo se corrompe. O sal tem duas funções: **preservar** e **temperar**.
+
+#### Primeira função: PRESERVAR
+
+Sem geladeira, carne e peixe estragavam em poucos dias; esfregava-se sal para segurar a deterioração. O sal não deixa a carne boa; **impede que ela piore**.
+
+1. **Jesus pressupõe um mundo que apodrece.** Ninguém salga o que não se decompõe. O mundo não é neutro (Gn 6:11-12; Rm 8:21).
+2. **O sal só preserva se tocar a carne.** Sal no saleiro não conserva nada. Jesus pediu que fôssemos guardados do mal, não tirados do mundo (Jo 17:15). Isolamento não é santidade.
+3. **O sal age em silêncio e é notado pela ausência.** Sodoma: "não a destruirei por amor dos dez" (Gn 18:32). Jeremias 5:1: um justo e Deus perdoaria a cidade. A presença do justo segura o juízo.
+4. **O sal preserva porque é diferente da carne.** Sal que perde o sabor (*mōranthē*, "ficar insípido, tolo") é o cristão que ficou igual ao ambiente. O que o torna diferente é o caráter das bem-aventuranças.
+5. **Na prática:** a conversa que não desce o nível porque você está ali; a decisão desonesta que não passa; Daniel, em quem "não acharam culpa" (Dn 6:4); a casa que não se desfaz porque alguém ora por ela.
+
+*Opcional:* a **aliança de sal** (Nm 18:19; 2Cr 13:5; Lv 2:13), símbolo do que não se desfaz. O cristão preserva porque pertence a uma aliança que não apodrece.
+
+**Transição:** *preservar é impedir que o mundo piore; temperar é fazer a vida ter o sabor de Deus.*
+
+#### Segunda função: TEMPERAR
+
+*(a desenvolver)*
+
+### 4.2 Luz do mundo (vv. 14-16)
+
 *(a desenvolver)*
 
 ---
@@ -86,3 +110,4 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 *(as anotações enviadas durante o estudo entram aqui, na ordem em que chegarem, e depois são encaixadas nas seções acima)*
 
 1. As bem-aventuranças descrevem o caráter dos discípulos; as metáforas do sal e da luz, a influência que eles exercem no mundo. → *usada como tese do sermão, no topo.*
+2. Como ser o sal da terra: o mundo está na contramão das bem-aventuranças; o cristão é o sal da terra, sem ele tudo se corrompe; o sal tem duas funções, preservar e temperar. → *seção 4.1.*
