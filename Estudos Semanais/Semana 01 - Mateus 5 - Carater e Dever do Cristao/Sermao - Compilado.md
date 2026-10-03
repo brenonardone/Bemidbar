@@ -125,7 +125,22 @@ Sem geladeira, carne e peixe estragavam em poucos dias; esfregava-se sal para se
 
 #### Segunda função: TEMPERAR
 
-*(a desenvolver)*
+Preservar é o que **não acontece** porque você está ali; temperar é o que **acontece** porque você está ali.
+
+1. **Sem sal, a comida é insípida.** "Comer-se-á sem sal o que é insípido?" (Jó 6:6). O mundo sem Deus funciona, mas não tem gosto. O cristão mostra que a vida com Deus tem sabor: "provai e vede que o Senhor é bom" (Sl 34:8).
+2. **O sal não faz a comida ter gosto de sal.** Realça o sabor que o alimento já tem. O cristão não faz cópias de si mesmo; faz aparecer a vida que Deus quer dar. Sal demais estraga o prato: quem só confronta vira amargo, não temperado.
+3. **Temperar começa pela boca.** "A vossa palavra seja sempre agradável, temperada com sal" (Cl 4:6); palavra que edifica e transmite graça (Ef 4:29); graça e verdade juntas, como Cristo (Jo 1:14).
+4. **O sal é para os relacionamentos.** "Tende sal em vós mesmos e paz uns com os outros" (Mc 9:50).
+5. **Ilustração (não está no texto):** comida salgada dá sede. Uma vida temperada por Deus deixa os outros com sede dEle: alegria na dificuldade, esperança na crise, bondade sem interesse. Quem convive pergunta "de onde vem isso?" (1Pe 3:15).
+
+| | Preservar | Temperar |
+|---|---|---|
+| O que faz | segura o mal | acrescenta o bem |
+| Como age | em silêncio, pela presença | de forma perceptível, pelo sabor |
+| Quando se nota | quando falta | quando está |
+| Texto-chave | Gn 18:32 | Cl 4:6; Mc 9:50 |
+
+**Fecho do sal:** as duas funções dependem de o sal continuar sendo sal (v. 13). O que faz o cristão diferente é o caráter das bem-aventuranças.
 
 ### 4.2 Luz do mundo (vv. 14-16)
 
