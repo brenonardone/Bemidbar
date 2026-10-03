@@ -360,6 +360,51 @@ O contexto imediato é a chave. Jesus termina as bem-aventuranças falando de pe
 
 *(restante a desenvolver: cidade no monte, candeia no velador, boas obras, glória ao Pai)*
 
+### 4.3 Como ser sal e luz hoje, na prática
+
+**Princípio:** o sal age por dentro, pelo contato e pela presença; a luz age por fora, pela visibilidade e pelas obras. Em cada lugar onde Deus nos colocou, as duas coisas acontecem juntas.
+
+#### 1. Em casa (o primeiro velador: "alumia a todos os que estão na casa")
+- **Sal:** ser o primeiro a pedir perdão. Não deixar o sol se pôr sobre a ira (Ef 4:26). Guardar a língua quando todos estão cansados.
+- **Luz:** orar e abrir a Bíblia com a família, mesmo que sejam cinco minutos. Os filhos percebem se a fé do pai e da mãe é de domingo ou de todo dia.
+- **Pergunta:** quem mora comigo diria que eu sou mais manso hoje do que há um ano?
+
+#### 2. No trabalho
+- **Sal:** não entrar na fofoca, no "jeitinho", na nota fiscal ajustada, no ponto batido pelo colega. Uma pessoa honesta muda o padrão do setor inteiro.
+- **Luz:** trabalhar "como para o Senhor" (Cl 3:23): ser pontual, caprichoso, bom de serviço. A excelência sem arrogância faz as pessoas perguntarem.
+- **Pergunta:** se meu chefe e meus colegas descrevessem meu caráter, mencionariam Cristo?
+
+#### 3. Na escola e na faculdade
+- **Sal:** não colar, não humilhar, defender quem é zoado.
+- **Luz:** ser bom aluno e amigo leal. Responder com mansidão quando a fé for ridicularizada (1Pe 3:15-16).
+
+#### 4. Nas redes sociais (a praça pública de hoje)
+- **Sal:** não compartilhar mentira, boato ou indireta. Não alimentar briga. Antes de postar, perguntar: isso preserva ou apodrece?
+- **Luz:** postar o que edifica, sem fazer da fé uma vitrine. A luz brilha pelas obras, não pela autopromoção (Mt 6:1).
+- **Cuidado:** o "debaixo da cama" moderno pode ser o contrário também. Há quem seja valente na internet e escondido na vida real.
+
+#### 5. Na vizinhança e na cidade
+- **Sal:** conhecer o nome dos vizinhos, interceder pelo bairro e pela cidade (Jr 29:7).
+- **Luz:** abrir a mesa, levar comida a quem está doente, visitar quem está de luto, servir em algum projeto. A hospitalidade foi uma das maiores luzes da igreja primitiva.
+
+#### 6. Na igreja
+- **Sal:** "Tende sal em vós mesmos e paz uns com os outros" (Mc 9:50). Não ser motivo de divisão, reclamação ou desânimo.
+- **Luz:** servir em algum ministério, acolher quem chega, ensinar os mais novos. "Nisto conhecerão todos que sois meus discípulos: se tiverdes amor uns aos outros" (Jo 13:35).
+
+#### 7. No sofrimento (a luz mais forte)
+- **Sal:** não murmurar, não se vingar, não ir embora na primeira pressão.
+- **Luz:** alegrar-se em Deus com lágrimas nos olhos. É aqui que as pessoas perguntam "qual a razão da sua esperança?" (ver a ponte do sal para a luz, em 4.2).
+
+#### O segredo de tudo: a raiz
+Nada disso é técnica. Sal e luz são **fruto** do caráter das bem-aventuranças. Quem se reconhece mendigo e se alimenta de Cristo salga e ilumina **sem perceber**. Por isso a prática começa no secreto: oração, Palavra, arrependimento, comunhão (Mt 6:6; Jo 15:5).
+
+#### Desafio da semana (para entregar à igreja)
+1. **Um ato de sal:** recusar uma conversa ou uma prática que corrompe, e substituí-la por uma palavra temperada.
+2. **Um ato de luz:** fazer uma boa obra concreta e visível a alguém que não é da igreja, sem esperar retorno.
+3. **Uma oração:** pelo nome de três pessoas do seu trabalho, da sua escola ou da sua rua.
+
+**Frase para pregar:** "Sal no saleiro e luz debaixo da cama têm algo em comum: estão seguros, confortáveis e inúteis."
+
 ---
 
 ## 5. Conclusão e apelo
@@ -382,3 +427,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 6. Vídeo (provavelmente John Piper): a luz e o sal são o coração que se alegra na perseguição enquanto faz o bem (leitura do v. 16 voltando ao v. 12); o sacrifício revela um tesouro diferente; 1Pe 3:15, "por que ninguém pergunta a razão da sua esperança?". → *seção 4.2, "Ponte do sal para a luz".*
 7. O que é ser sal da terra: 10 pontos. → *seção 4.1, síntese antes de "Como o sal perde o sabor".*
 8. O que é ser luz do mundo: 10 pontos. → *seção 4.2, síntese depois da ponte do sal para a luz.*
+9. Como ser sal e luz hoje, na prática. → *seção 4.3 (por lugar: casa, trabalho, escola, redes, vizinhança, igreja, sofrimento), mais o desafio da semana.*
