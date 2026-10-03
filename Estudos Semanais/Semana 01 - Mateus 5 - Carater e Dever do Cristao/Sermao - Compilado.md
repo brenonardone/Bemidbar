@@ -335,6 +335,27 @@ O contexto imediato é a chave. Jesus termina as bem-aventuranças falando de pe
 - **Ficar debaixo da cama** é proteger o próprio conforto e não deixar que ninguém veja a esperança.
 - O crente bem-aventurado fica **debaixo do peso** (*hypomenō*), e não debaixo da cama, e ali se alegra.
 
+#### O que é ser luz do mundo: 10 pontos (síntese para o púlpito)
+
+1. **É luz refletida.** Cristo é a luz do mundo, e nós somos luz *nele*. A lua não tem luz própria; brilha porque está voltada para o sol. *(Jo 8:12; Jo 1:9. A imagem da lua é ilustração.)*
+2. **É identidade, não esforço.** "Outrora éreis trevas, porém, agora, sois luz no Senhor." O "vós sois" do v. 14 é o mesmo do sal. *(Mt 5:14; Ef 5:8)*
+3. **É ser visível.** "Não se pode esconder a cidade edificada sobre um monte." A fé verdadeira não fica escondida. *(Mt 5:14b; Fp 2:15. Possível alusão à Jerusalém de Is 2:2, mas é só uma possibilidade.)*
+4. **É estar no velador, não debaixo do alqueire nem da cama.** A luz existe para "alumiar a todos os que se encontram na casa", e começa dentro de casa. *(Mt 5:15; Mc 4:21)*
+5. **É expor as trevas.** A luz não negocia com o escuro: revela, reprova e chama ao arrependimento. *(Ef 5:11-13; Jo 3:19-21)*
+6. **É mostrar o caminho.** A luz guia quem está perdido. Israel foi chamado a ser "luz para os gentios", e Paulo aplica isso à missão da igreja. *(Is 49:6; At 13:47; Sl 119:105)*
+7. **É brilhar por boas obras.** "Para que vejam as vossas boas obras." A palavra é *kala erga*: *kalos* é o bem que também é belo, atraente. *(Mt 5:16; Ef 2:10; Tt 2:14)*
+8. **É brilhar para a glória do Pai.** A luz não chama a atenção para a lâmpada. Quem vê glorifica "o vosso Pai que está nos céus", e não o crente. *(Mt 5:16; 1Pe 2:12)*
+9. **É brilhar no escuro, sem murmurar.** "Fazei tudo sem murmurações... no meio de uma geração pervertida, na qual resplandeceis como luzeiros." Quanto mais escura a noite, mais visível a luz. Isso liga com o vídeo e com 1Pe 3:15. *(Fp 2:14-15; Is 60:1-2)*
+10. **É uma luz que cresce até o dia perfeito.** "A vereda dos justos é como a luz da aurora, que vai brilhando mais e mais até ser dia perfeito." No fim, "os justos resplandecerão como o sol no reino de seu Pai". *(Pv 4:18; Mt 13:43; Dn 12:3)*
+
+**Fecho:**
+- Os pontos 1 e 2 dizem **de onde** vem a luz: de Cristo.
+- Os pontos 3 e 4 dizem **onde** ela fica: no alto e à vista.
+- Os pontos 5 a 8 dizem **o que** ela faz: expõe, guia, mostra obras belas e glorifica o Pai.
+- Os pontos 9 e 10 dizem **até quando** ela brilha: na noite escura e até o dia perfeito.
+
+**Sal × luz numa frase:** o sal age **por dentro e em silêncio**, preservando e temperando; a luz age **por fora e à vista**, revelando e guiando. Um é contato, o outro é visibilidade, e as duas coisas nascem do mesmo caráter das bem-aventuranças.
+
 #### Desenvolvimento dos vv. 14-16
 
 *(restante a desenvolver: cidade no monte, candeia no velador, boas obras, glória ao Pai)*
@@ -360,3 +381,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 5. O cristão perde o sabor nas perseguições. Textos de apoio: Sermão do Monte, parábola do semeador, Tiago (*makarios* os que suportam as provações). → *seção 4.1, "Como o sal perde o sabor".*
 6. Vídeo (provavelmente John Piper): a luz e o sal são o coração que se alegra na perseguição enquanto faz o bem (leitura do v. 16 voltando ao v. 12); o sacrifício revela um tesouro diferente; 1Pe 3:15, "por que ninguém pergunta a razão da sua esperança?". → *seção 4.2, "Ponte do sal para a luz".*
 7. O que é ser sal da terra: 10 pontos. → *seção 4.1, síntese antes de "Como o sal perde o sabor".*
+8. O que é ser luz do mundo: 10 pontos. → *seção 4.2, síntese depois da ponte do sal para a luz.*
