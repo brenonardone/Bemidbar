@@ -147,6 +147,20 @@ Preservar é o que **não acontece** porque você está ali; temperar é o que *
 4. **O sal é para os relacionamentos.** "Tende sal em vós mesmos e paz uns com os outros" (Mc 9:50).
 5. **Ilustração (não está no texto):** comida salgada dá sede. Uma vida temperada por Deus deixa os outros com sede dEle: alegria na dificuldade, esperança na crise, bondade sem interesse. Quem convive pergunta "de onde vem isso?" (1Pe 3:15).
 
+##### Aprofundamento: como podemos temperar a terra
+
+Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
+
+1. **Pela alegria (uma vida que tem sabor).** Paulo e Silas cantando à meia-noite na prisão, "e os outros presos os escutavam" (At 16:25); "alegrai-vos sempre no Senhor", escrito da prisão (Fp 4:4); Ne 8:10. *Um cristão amargo e reclamão não tempera nada.*
+2. **Pela esperança (bom ânimo na crise).** No naufrágio, quando "se desvaneceu toda a esperança", Paulo, prisioneiro, diz: "tende bom ânimo, pois eu confio em Deus" (At 27:20-25); "razão da esperança" (1Pe 3:15). *Quem tem esperança vira referência sem precisar pregar.*
+3. **Pela palavra (graça que edifica).** "Palavras suaves são favo de mel" (Pv 16:24); "a palavra dita a seu tempo" (Pv 25:11); "a resposta branda desvia o furor" (Pv 15:1); o teste de Ef 4:29.
+4. **Pelo amor visível (a vida que adorna o evangelho).** "Nisto todos conhecerão" (Jo 13:35); "caindo na graça de todo o povo" (At 2:46-47); Dorcas e as túnicas mostradas pelas viúvas (At 9:36-39); "ornem a doutrina" (Tt 2:10). *O mundo não lê primeiro a doutrina; ele prova o amor.*
+5. **Pela mesa (hospitalidade).** Jesus com publicanos e pecadores (Lc 15:1-2); Zaqueu: "hoje houve salvação nesta casa" (Lc 19:5-10); Rm 12:13; Hb 13:2. *O evangelho muitas vezes entra pela porta da mesa antes de entrar pelo ouvido.*
+
+**Cuidados:** temperar não é adaptar a mensagem para agradar (Gl 1:10); sal demais estraga, graça e verdade andam juntas (Jo 1:14); alegria fabricada não engana por muito tempo, o sabor vem do caráter das bem-aventuranças.
+
+**Frase:** *os presos ouviram Paulo cantar à meia-noite. Quem está ouvindo você cantar na sua meia-noite?*
+
 | | Preservar | Temperar |
 |---|---|---|
 | O que faz | segura o mal | acrescenta o bem |
