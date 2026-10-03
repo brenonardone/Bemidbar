@@ -186,6 +186,21 @@ Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
 
 **Fecho do sal:** as duas funções dependem de o sal continuar sendo sal (v. 13). O que faz o cristão diferente é o caráter das bem-aventuranças.
 
+#### O que é ser sal da terra: 10 pontos (síntese para o púlpito)
+
+1. **É identidade antes de tarefa.** Jesus diz "vós **sois**", e não "sede" nem "tentai ser". *Hymeis este*: o pronome é enfático, "vós, e somente vós". O sal vem do caráter das bem-aventuranças, não do esforço. *(Mt 5:13; 2Co 5:17)*
+2. **É ser diferente.** O sal só funciona porque não é igual à comida. O mundo vai na contramão das bem-aventuranças, e o cristão vai na contramão do mundo. *(Rm 12:2)*
+3. **É estar em contato.** Sal no saleiro não salga ninguém. Jesus não pede que sejamos tirados do mundo, mas guardados do mal dentro dele. *(Jo 17:15-18)*
+4. **É preservar.** O sal retém a corrupção: pela intercessão, pela integridade, pela presença. Por dez justos, Sodoma seria poupada. *(Gn 18:32)*
+5. **É temperar.** O sal dá sabor à vida, à conversa, à mesa. "A vossa palavra seja sempre agradável, temperada com sal." O sal também desperta sede; essa ilustração não está no texto, mas é boa: uma vida salgada faz o outro ter sede de Cristo. *(Cl 4:6; Jó 6:6)*
+6. **É pouco fazendo muito.** Uma pitada salga a panela inteira. Doze homens viraram o mundo de cabeça para baixo. *(Mt 13:33; At 17:6)*
+7. **É desaparecer no que salga.** Ninguém elogia o sal; elogia a comida. A glória vai para o Pai, não para o sal. *(Mt 5:16; Jo 3:30)*
+8. **É ter sal em si e paz com os irmãos.** O sabor começa dentro, e a comunidade salgada não vive em guerra. *(Mc 9:50)*
+9. **É fidelidade de aliança.** No Antigo Testamento, a "aliança de sal" significa aliança permanente e inviolável. Ser sal é ser fiel até o fim. *(Nm 18:19; 2Cr 13:5; Lv 2:13)*
+10. **É manter o sabor debaixo de pressão.** Na perseguição, o sal se dilui ou se prova verdadeiro. Quem tem raiz permanece debaixo do peso (*hypomenō*) e se alegra, e é isso que faz o mundo perguntar pela razão da nossa esperança. *(Mt 5:10-13; Mt 13:20-21; Tg 1:12; 1Pe 3:14-15)*
+
+**Fecho:** os pontos 1 a 3 dizem **quem** o sal é, os pontos 4 a 8 dizem **o que** o sal faz, e os pontos 9 e 10 dizem **quanto tempo** o sal permanece.
+
 #### Como o sal perde o sabor: a perseguição
 
 **Ideia central:** o cristão perde o sabor na perseguição. A pressão de fora leva a diluir a fé, misturá-la com o mundo e se calar para não sofrer. O sal que se mistura até não se distinguir mais da terra deixa de ser sal.
@@ -344,3 +359,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 4. Começar com uma pergunta: "vai perder o sabor? vai ficar debaixo da cama?" → *seção 0 (abertura) e seção 5 (fechamento com as mesmas perguntas).*
 5. O cristão perde o sabor nas perseguições. Textos de apoio: Sermão do Monte, parábola do semeador, Tiago (*makarios* os que suportam as provações). → *seção 4.1, "Como o sal perde o sabor".*
 6. Vídeo (provavelmente John Piper): a luz e o sal são o coração que se alegra na perseguição enquanto faz o bem (leitura do v. 16 voltando ao v. 12); o sacrifício revela um tesouro diferente; 1Pe 3:15, "por que ninguém pergunta a razão da sua esperança?". → *seção 4.2, "Ponte do sal para a luz".*
+7. O que é ser sal da terra: 10 pontos. → *seção 4.1, síntese antes de "Como o sal perde o sabor".*
