@@ -186,6 +186,91 @@ Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
 
 **Fecho do sal:** as duas funções dependem de o sal continuar sendo sal (v. 13). O que faz o cristão diferente é o caráter das bem-aventuranças.
 
+#### Como o sal perde o sabor: a perseguição
+
+**Ideia central:** o cristão perde o sabor na perseguição. A pressão de fora leva a diluir a fé, misturá-la com o mundo e se calar para não sofrer. O sal que se mistura até não se distinguir mais da terra deixa de ser sal.
+
+##### 1. O próprio Sermão do Monte: a perseguição vem logo antes do sal (vv. 10-13)
+
+O contexto imediato é a chave. Jesus termina as bem-aventuranças falando de perseguição e, **sem pausa**, diz: "Vós sois o sal". O sal está ameaçado justamente pela pressão descrita nos versos anteriores.
+
+> **Mt 5:10-13**
+>
+> **Português (ARA):** "Bem-aventurados os perseguidos por causa da justiça, porque deles é o reino dos céus. Bem-aventurados sois quando, por minha causa, vos injuriarem, e vos perseguirem, e, mentindo, disserem todo mal contra vós. Regozijai-vos e exultai, porque é grande o vosso galardão nos céus; pois assim perseguiram aos profetas que viveram antes de vós. Vós sois o sal da terra; ora, se o sal vier a ser insípido, como lhe restaurar o sabor?"
+>
+> **Inglês (ESV):** "Blessed are those who are persecuted for righteousness' sake, for theirs is the kingdom of heaven. Blessed are you when others revile you and persecute you and utter all kinds of evil against you falsely on my account. Rejoice and be glad, for your reward is great in heaven, for so they persecuted the prophets who were before you. You are the salt of the earth, but if salt has lost its taste, how shall its saltiness be restored?"
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Makarioi hoi dediōgmenoi heneken dikaiosynēs, hoti autōn estin hē basileia tōn ouranōn. Makarioi este hotan oneidisōsin hymas kai diōxōsin kai eipōsin pan ponēron kath' hymōn pseudomenoi heneken emou. Chairete kai agalliasthe, hoti ho misthos hymōn polys en tois ouranois; houtōs gar ediōxan tous prophētas tous pro hymōn. Hymeis este to halas tēs gēs; ean de to halas mōranthē, en tini halisthēsetai?*
+
+- **Do "eles" para o "vós":** no v. 10 a bem-aventurança ainda está na 3ª pessoa ("bem-aventurados os perseguidos"). No v. 11 passa para a 2ª pessoa ("bem-aventurados **sois**"), e o v. 13 continua nela: "**vós** sois o sal". Os perseguidos e o sal são as mesmas pessoas.
+- ***Mōranthē*** ("vier a ser insípido") vem de *mōrainō*, da mesma raiz de *mōros*, "tolo, louco". O sal que perde o sabor fica "bobo": um sal sem sentido. Lucas usa o mesmo verbo (Lc 14:34-35) logo depois de falar do custo de ser discípulo, que é carregar a cruz e calcular o preço (Lc 14:26-33).
+- **A mesma pressão que torna bem-aventurado pode tornar insípido.** O v. 12 manda o perseguido se alegrar; o v. 13 adverte quem foge da perseguição se diluindo. A perseguição pode coroar ou corromper, conforme a reação de quem a sofre.
+- **Os profetas** (v. 12) são o exemplo de quem não perdeu o sabor: foram perseguidos justamente porque continuaram salgados.
+
+##### 2. A parábola do semeador: o solo rochoso
+
+> **Mt 13:20-21**
+>
+> **Português (ARA):** "O que foi semeado em solo rochoso, esse é o que ouve a palavra e a recebe logo, com alegria; mas não tem raiz em si mesmo, sendo, antes, de pouca duração; em lhe chegando a angústia ou a perseguição por causa da palavra, logo se escandaliza."
+>
+> **Inglês (ESV):** "As for what was sown on rocky ground, this is the one who hears the word and immediately receives it with joy, yet he has no root in himself, but endures for a while, and when tribulation or persecution arises on account of the word, immediately he falls away."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Ho de epi ta petrōdē spareis, houtos estin ho ton logon akouōn kai euthys meta charas lambanōn auton; ouk echei de rhizan en heautō alla proskairos estin, genomenēs de thlipseōs ē diōgmou dia ton logon euthys skandalizetai.*
+
+- **"Não tem raiz em si mesmo":** a falha não está na semente nem no sol, e sim na raiz. O sol que mata a planta sem raiz é o mesmo que faz crescer a planta enraizada. A perseguição revela a raiz; não a cria.
+- ***Thlipsis*** (angústia, aperto, pressão) e ***diōgmos*** (perseguição): o mesmo vocabulário de Mt 5:10-11 (*dediōgmenoi*, *diōxōsin*).
+- ***Proskairos***, "de pouca duração", "só por um tempo": a alegria inicial não basta.
+- ***Skandalizetai***, "tropeça", "cai": abandona a fé.
+- **Lucas** diz o mesmo com outra palavra: "na hora da **provação** (*peirasmos*), se desviam" (Lc 8:13). É a mesma palavra que Tiago usa (ver abaixo).
+- **Ligação com a 1ª bem-aventurança:** a raiz é o reconhecimento de ser mendigo diante de Deus. Quem nunca se viu pobre de espírito recebe a palavra "com alegria", mas sem raiz.
+- **Ligação com as duas perguntas da abertura:** em Marcos e em Lucas, a parábola do semeador vem **imediatamente antes** da candeia "debaixo da cama" (Mc 4:21; Lc 8:16). O mesmo contexto liga a semente que morre ao calor e a luz escondida.
+- **O espinheiro (Mt 13:22):** "os cuidados do mundo e a fascinação das riquezas sufocam a palavra". Há duas maneiras de perder o sabor: pela **pressão** (o sol, a perseguição) e pelo **conforto** (os espinhos, as riquezas). A cama da segunda pergunta é exatamente o lugar do conforto. *(Esta ponte é aplicação homilética, não afirmação do texto.)*
+
+##### 3. Tiago: *makarios* os que suportam a provação
+
+> **Tg 1:12**
+>
+> **Português (ARA):** "Bem-aventurado o homem que suporta, com perseverança, a provação; porque, depois de ter sido aprovado, receberá a coroa da vida, a qual o Senhor prometeu aos que o amam."
+>
+> **Inglês (ESV):** "Blessed is the man who remains steadfast under trial, for when he has stood the test he will receive the crown of life, which God has promised to those who love him."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Makarios anēr hos hypomenei peirasmon, hoti dokimos genomenos lēmpsetai ton stephanon tēs zōēs hon epēngeilato tois agapōsin auton.*
+
+> **Tg 5:11**
+>
+> **Português (ARA):** "Eis que temos por felizes os que perseveraram firmes. Tendes ouvido da paciência de Jó e vistes que fim o Senhor lhe deu; porque o Senhor é cheio de terna misericórdia e compassivo."
+>
+> **Inglês (ESV):** "Behold, we consider those blessed who remained steadfast. You have heard of the steadfastness of Job, and you have seen the purpose of the Lord, how the Lord is compassionate and merciful."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Idou makarizomen tous hypomeinantas; tēn hypomonēn Iōb ēkousate, kai to telos kyriou eidete, hoti polysplanchnos estin ho kyrios kai oiktirmōn.*
+
+- **Volta ao início do sermão:** Tiago usa a palavra *makarios*, e em Tg 5:11 usa o verbo correspondente, *makarizomen* ("temos por bem-aventurados"). O sermão começa e termina na mesma palavra.
+- ***Hypomenō / hypomonē***, literalmente "permanecer debaixo": ficar debaixo do peso sem fugir. A provação coloca o crente debaixo de um peso. Ele pode ficar debaixo da carga, firme, ou ir para debaixo da cama, escondido. *(Jogo de palavras para o púlpito, não etimologia.)*
+- ***Dokimos***, "aprovado": é a palavra usada para o metal provado no fogo. A provação não tira o sabor de quem tem raiz; ela mostra que o sal é verdadeiro.
+- **"Makarios anēr"** repete o início do Salmo 1 na Septuaginta (*'ashrê ha'ish*, "bem-aventurado o homem"). O homem do Salmo 1 é uma **árvore plantada junto às águas, com raízes**, o oposto do solo rochoso. *(Conexão temática. Não se deve afirmar que Tiago cita o Salmo 1.)*
+- **Tg 1:2-4:** "tende por motivo de toda alegria o passardes por várias provações... a provação da vossa fé produz perseverança". É o mesmo "regozijai-vos" de Mt 5:12.
+- **Também cabe aqui 1Pe 4:14:** "Se, pelo nome de Cristo, sois injuriados, bem-aventurados sois (*makarioi*)".
+
+##### Síntese para o púlpito
+
+| Texto | Pressão | Quem perde o sabor | Quem permanece |
+|---|---|---|---|
+| Mt 5:10-13 | perseguição, injúria | o sal que se dilui (*mōranthē*) | o que se alegra como os profetas |
+| Mt 13:20-22 | sol, angústia, cuidados, riquezas | quem não tem raiz; quem é sufocado | quem tem raiz |
+| Tg 1:12; 5:11 | provação | quem foge do peso | quem "permanece debaixo" (*hypomenō*) e é aprovado |
+
+**Frase para pregar:** "A perseguição não cria o crente insípido; ela revela o que não tinha raiz. O mesmo sol que seca a planta rasa faz crescer a que tem raiz. O mesmo fogo que consome a palha aprova o ouro."
+
+**Cuidado com a ilustração química:** o cloreto de sódio puro não perde o sabor. O sal da Palestina, tirado das margens do Mar Morto, vinha misturado a outros minerais; com a umidade, o sal propriamente dito se dissolvia e sobrava um resíduo sem gosto. É um bom gancho: o sal perde o sabor **por mistura e exposição**, não por deixar de ser sal de repente. Mesmo assim, apresente isso como contexto histórico provável, e não como ponto central.
+
 ### 4.2 Luz do mundo (vv. 14-16)
 
 *(a desenvolver)*
@@ -208,3 +293,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 2. Como ser o sal da terra: o mundo está na contramão das bem-aventuranças; o cristão é o sal da terra, sem ele tudo se corrompe; o sal tem duas funções, preservar e temperar. → *seção 4.1.*
 3. Começar com makarios e "pobres de espírito" como entrada a todas as bem-aventuranças; ela gera as outras: quem não se reconhece mendigo espiritual, que precisa buscar alimento e vida em Jesus, não se torna manso, puro de coração, misericordioso... → *seções 2 e 3.*
 4. Começar com uma pergunta: "vai perder o sabor? vai ficar debaixo da cama?" → *seção 0 (abertura) e seção 5 (fechamento com as mesmas perguntas).*
+5. O cristão perde o sabor nas perseguições. Textos de apoio: Sermão do Monte, parábola do semeador, Tiago (*makarios* os que suportam as provações). → *seção 4.1, "Como o sal perde o sabor".*
