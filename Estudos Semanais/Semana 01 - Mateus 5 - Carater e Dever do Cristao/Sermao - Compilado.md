@@ -498,7 +498,64 @@ O contexto imediato é a chave. Jesus termina as bem-aventuranças falando de pe
 
 #### Desenvolvimento dos vv. 14-16
 
-*(restante a desenvolver: cidade no monte, candeia no velador, boas obras, glória ao Pai)*
+##### Reflexão do pregador (texto base, levemente organizado)
+
+> **Vós sois a luz do mundo.** A luz é o que resplandece, o que traz clareza, o que afasta as trevas e a escuridão.
+>
+> Mas Jesus faz um alerta, uma exortação: a luz acesa não pode ficar num lugar onde não cumpre a sua função. Ninguém acende uma lâmpada, uma lamparina, e a coloca debaixo do alqueire ou debaixo da cama, e sim no velador, onde ilumina todo o ambiente.
+>
+> Os discípulos de Jesus não podem estar debaixo da cama. Os discípulos que são sal e luz têm que estar **no mundo**, mas não para se contaminar com o mundo: para **resplandecer a luz de Deus num mundo de trevas**.
+
+##### O texto
+
+> **Mt 5:14-16**
+>
+> **Português (ARA):** "Vós sois a luz do mundo. Não se pode esconder a cidade edificada sobre um monte; nem se acende uma candeia para colocá-la debaixo do alqueire, mas no velador, e alumia a todos os que se encontram na casa. Assim brilhe também a vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem a vosso Pai que está nos céus."
+>
+> **Inglês (ESV):** "You are the light of the world. A city set on a hill cannot be hidden. Nor do people light a lamp and put it under a basket, but on a stand, and it gives light to all in the house. In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Hymeis este to phōs tou kosmou. Ou dynatai polis krybēnai epanō orous keimenē; oude kaiousin lychnon kai tithēasin auton hypo ton modion all' epi tēn lychnian, kai lampei pasin tois en tē oikia. Houtōs lampsatō to phōs hymōn emprosthen tōn anthrōpōn, hopōs idōsin hymōn ta kala erga kai doxasōsin ton patera hymōn ton en tois ouranois.*
+
+##### O que a luz faz: as três funções da sua reflexão
+1. **Resplandece** (*lampei*, "brilha"). A luz não precisa fazer barulho, só brilhar. "A luz resplandece nas trevas, e as trevas não prevaleceram contra ela" (Jo 1:5).
+2. **Traz clareza.** Ela mostra o caminho e revela as coisas como são: "Lâmpada para os meus pés é a tua palavra" (Sl 119:105). "Tudo que se manifesta é luz" (Ef 5:13).
+3. **Afasta as trevas.** As trevas não têm força contra a luz. Basta acender uma lamparina num quarto escuro: a escuridão não "luta", simplesmente recua.
+
+##### Detalhes do texto
+- **"Acende" (*kaiousin*): a luz é acesa por outro.** A lamparina não se acende sozinha. Quem acende é Deus: "Deus, que disse: Das trevas resplandecerá a luz, ele mesmo resplandeceu em nosso coração" (2Co 4:6). É a mesma voz de **Gênesis 1:3**: "Haja luz". A primeira palavra da criação e a primeira palavra da nova criação são **luz**. *(Ponte com o seu estudo de Gênesis 1.)*
+- **A candeia (*lychnos*)** era uma lamparina pequena de barro, com azeite e pavio. Era uma luz frágil e simples, mas suficiente para iluminar a casa inteira de um cômodo da família pobre da Galileia. **Não é preciso ser um holofote; basta estar no lugar certo.**
+- **O alqueire (*modios*)** era o cesto ou vaso de medir grãos, com cerca de 8,7 litros. Posto sobre a lamparina, **abafava** a chama, que se apagava por falta de ar. A luz escondida não fica guardada: **apaga**.
+- **A cama** (Mc 4:21; Lc 8:16, *klinē*) era o leito ou divã onde se reclinava. Debaixo dela, a luz fica inútil e ainda arrisca **incendiar** a casa. Fé escondida no conforto ou não serve ou causa estrago.
+- **O velador (*lychnia*)** era o suporte alto, ou um nicho na parede, de onde a luz alcançava "**todos** os que estão na casa". O lugar da luz é **em cima e à vista**.
+- **"Assim brilhe" (*houtōs lampsatō*):** é um imperativo, "**deixai** brilhar". Jesus não manda **produzir** luz, porque nós já somos luz (v. 14). Ele manda **não impedir** que ela brilhe: tire o alqueire, saia de debaixo da cama.
+
+##### No mundo, mas não do mundo
+A sua frase, "estar no mundo, mas não para se contaminar com o mundo", é exatamente a oração de Jesus em Jo 17:
+- "**Não peço que os tires do mundo**, e sim que os guardes do mal" (Jo 17:15): **no** mundo.
+- "Eles **não são do mundo**, como também eu não sou" (Jo 17:16): não **do** mundo.
+- "Assim como tu me enviaste **ao mundo**, também eu os enviei ao mundo" (Jo 17:18): **para** o mundo.
+
+Ao lado disso:
+- "Guardar-se **incontaminado** do mundo" (Tg 1:27).
+- "Que sociedade pode haver entre a justiça e a iniquidade? Ou que comunhão, da **luz com as trevas**?" (2Co 6:14).
+- "Para que vos torneis irrepreensíveis e sinceros... no meio de uma geração pervertida e corrupta, **na qual resplandeceis como luzeiros no mundo**" (Fp 2:15).
+
+**Os dois erros opostos:**
+
+| Erro | Imagem | Resultado |
+|---|---|---|
+| **Isolar-se** do mundo | luz debaixo da cama ou do alqueire | apaga ou fica inútil |
+| **Misturar-se** com o mundo | sal que se dilui | perde o sabor e é pisado |
+| **O caminho de Jesus** | no velador; sal na comida | **no** mundo, não **do** mundo, **para** o mundo |
+
+##### Frase para pregar
+"Deus não acendeu você para ficar debaixo da cama. Quem acende a luz também escolhe o velador: a sua casa, o seu trabalho, a sua rua. A escuridão não precisa de um holofote; precisa de uma lamparina que não se esconda."
+
+#### Cidade no monte, boas obras e glória ao Pai
+
+*(a desenvolver)*
 
 ### 4.3 Como ser sal e luz hoje, na prática
 
@@ -570,3 +627,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 9. Como ser sal e luz hoje, na prática. → *seção 4.3 (por lugar: casa, trabalho, escola, redes, vizinhança, igreja, sofrimento), mais o desafio da semana.*
 10. Reflexão: "vós sois" é presente, "já é"; antes de ser sal e luz, ser esvaziado, ensinado e discipulado pela Palavra; milagres, sinais e curas não fazem discípulos; Paulo em Corinto (demonstração do Espírito e de poder); judeus pedem sinais (Jonas), gregos buscam sabedoria; Cristo crucificado é a sabedoria de Deus, mistério oculto, imagem do Deus invisível. → *seção 4.0, com ajustes de precisão (1Co 1:22 é de Paulo; o sinal de Jonas; "grande peixe").*
 11. Se o sal se tornar insípido, acontecem três coisas: perde a função, é lançado fora, é pisado pelos homens; o discípulo preserva da corrupção moral (Gn 6); a igreja de pé, ouvindo e seguindo a Palavra (Ap 1:3; Jo 17:17). → *seção 4.1, "três consequências" (ajustes: Gn 6:8 Noé; Ap 1:3 "e guardam").*
+12. Vós sois a luz do mundo: a luz resplandece, traz clareza e afasta as trevas; o alerta de não pô-la debaixo do alqueire nem da cama, mas no velador; os discípulos no mundo, sem se contaminar, resplandecendo a luz de Deus. → *seção 4.2, "Desenvolvimento dos vv. 14-16".*
