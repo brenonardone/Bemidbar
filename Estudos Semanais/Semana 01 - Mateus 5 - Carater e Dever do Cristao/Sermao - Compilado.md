@@ -121,6 +121,74 @@ Quem se vê mendigo, **chora** pelo seu pecado → 2ª bem-aventurança (v. 4).
 
 ## 4. Tema principal: "VÓS SOIS" (vv. 13-16)
 
+### 4.0 Antes de ser sal e luz: esvaziados, ensinados e discipulados pela Palavra
+
+#### Reflexão do pregador (texto base, levemente organizado)
+
+> **"Vós sois"** é verbo no presente. Não diz "sereis", diz "já sois": vós **sois** o sal da terra e a luz do mundo.
+>
+> Mas, antes que possamos ser sal e luz, precisamos ser **esvaziados, ensinados e discipulados** por Jesus, pela sua Palavra. Milagres não transformam alguém em discípulo. Sinais não transformam em discípulo. Cura não transforma em discípulo. A única coisa que pode converter uma criatura e transformá-la em discípulo é a **palavra de Jesus**.
+>
+> Quando Paulo chega à decantada Corinto, cidade de grande filosofia humana, ele deixa claro que não foi com palavras persuasivas nem com sabedoria humana, mas com **demonstração do Espírito e de poder**. Só podemos ser o sal da terra e a luz do mundo se formos **iluminados pelo Espírito** para compreender as palavras de Jesus.
+>
+> Os judeus buscavam sinais, e a eles Jesus disse que nenhum sinal lhes seria dado senão o do profeta Jonas: assim como Jonas esteve três dias e três noites no ventre do grande peixe, assim o Filho do Homem estaria três dias e três noites no coração da terra. Os gregos buscavam sabedoria. Refletiam sobre tudo e corriam atrás do próprio rabo, dando crédito a linguagens bonitas, difíceis e persuasivas, e a títulos humanos. Paulo resume: **os judeus pedem sinais, os gregos buscam sabedoria, mas nós pregamos a Cristo crucificado.** Ele é o mistério, a sabedoria de Deus oculta desde os séculos. Ele é a plena revelação de Deus, **a imagem do Deus invisível**. A verdadeira sabedoria está em Cristo crucificado.
+
+#### Ajustes de precisão
+- **Quem disse o quê.** A frase "os judeus pedem sinais e os gregos buscam sabedoria" é de **Paulo** (1Co 1:22), não de Jesus. De Jesus é a resposta sobre o sinal de Jonas (Mt 12:38-40; 16:4; Lc 11:29-30). No púlpito: "*Jesus* disse que nenhum sinal seria dado senão o de Jonas; e *Paulo* resumiu: os judeus pedem sinais, os gregos buscam sabedoria."
+- **O sinal de Jonas.** O texto não diz "nenhum sinal além do que já está escrito". Diz "nenhum sinal lhe será dado, **senão o do profeta Jonas**". O sinal é a **morte e a ressurreição** de Cristo. Isso fortalece o seu argumento: o único sinal oferecido é a cruz e o túmulo vazio, ou seja, Cristo crucificado.
+- **"Baleia".** O hebraico de Jonas diz *dag gadol*, "grande peixe" (Jn 1:17), e o grego de Mt 12:40 diz *kētos*, "monstro marinho". Dizer "baleia" é popular e não erra o ponto, mas "grande peixe" é mais preciso.
+- **Demonstração do Espírito e de poder (1Co 2:4)** não contradiz "milagres não fazem discípulos". Em Corinto, o poder era o próprio Espírito agindo **pela pregação da cruz**: "a palavra da cruz... para nós, que somos salvos, é **poder de Deus**" (1Co 1:18). O poder está na Palavra aplicada pelo Espírito, não no espetáculo.
+- **Os gregos "correndo atrás do rabo".** Para o púlpito funciona, e há um texto que diz isso com elegância: os atenienses "de nenhuma outra coisa se ocupavam senão de dizer ou ouvir as últimas novidades" (At 17:21).
+
+#### Textos de apoio
+
+**1. A Palavra faz discípulos**
+
+> **Jo 8:31-32**
+>
+> **Português (ARA):** "Disse, pois, Jesus aos judeus que haviam crido nele: Se vós permanecerdes na minha palavra, sois verdadeiramente meus discípulos; e conhecereis a verdade, e a verdade vos libertará."
+>
+> **Inglês (ESV):** "So Jesus said to the Jews who had believed him, 'If you abide in my word, you are truly my disciples, and you will know the truth, and the truth will set you free.'"
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Elegen oun ho Iēsous pros tous pepisteukotas autō Ioudaious: ean hymeis meinēte en tō logō tō emō, alēthōs mathētai mou este, kai gnōsesthe tēn alētheian, kai hē alētheia eleutherōsei hymas.*
+
+- **Achado:** a construção é a mesma de Mt 5:13. *Hymeis... este*, "vós... **sois**": o "vós" enfático com o verbo no presente. Quem permanece na Palavra **é** discípulo, assim como **é** sal e **é** luz.
+- **O próprio Sermão do Monte confirma isso:** "aproximaram-se dele os seus **discípulos**; e ele passou a **ensiná-los**" (Mt 5:1-2). Jesus forma o sal e a luz **ensinando**. E o sermão termina com a mesma ideia: quem **ouve estas palavras e as pratica** constrói sobre a rocha (Mt 7:24).
+- **Sinais sem Palavra não produzem discípulos.** Muitos creram vendo os sinais, "mas o próprio Jesus não se confiava a eles" (Jo 2:23-24). "Vós me procurais... porque comestes dos pães" (Jo 6:26). "Embora tivesse feito tantos sinais na sua presença, não creram nele" (Jo 12:37). Dez leprosos foram curados e só um voltou (Lc 17:17). "Se não ouvem a Moisés e aos Profetas, tampouco se deixarão persuadir, ainda que ressuscite alguém dentre os mortos" (Lc 16:31).
+- **A Palavra sim:** "A fé vem pela pregação, e a pregação, pela palavra de Cristo" (Rm 10:17). "As palavras que eu vos tenho dito são espírito e são vida" (Jo 6:63). "Senhor, para quem iremos? Tu tens as palavras da vida eterna" (Jo 6:68). "Santifica-os na verdade; a tua palavra é a verdade" (Jo 17:17).
+- **Equilíbrio:** em João, os sinais **apontam** para a Palavra: "estes, porém, foram **registrados** para que creiais" (Jo 20:31). O sinal só faz discípulo quando vira Palavra crida.
+
+**2. Cristo crucificado, sabedoria de Deus**
+
+> **1Co 1:22-24**
+>
+> **Português (ARA):** "Porque tanto os judeus pedem sinais, como os gregos buscam sabedoria; mas nós pregamos a Cristo crucificado, escândalo para os judeus, loucura para os gentios; mas para os que foram chamados, tanto judeus como gregos, pregamos a Cristo, poder de Deus e sabedoria de Deus."
+>
+> **Inglês (ESV):** "For Jews demand signs and Greeks seek wisdom, but we preach Christ crucified, a stumbling block to Jews and folly to Gentiles, but to those who are called, both Jews and Greeks, Christ the power of God and the wisdom of God."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Epeidē kai Ioudaioi sēmeia aitousin kai Hellēnes sophian zētousin, hēmeis de kēryssomen Christon estaurōmenon, Ioudaiois men skandalon, ethnesin de mōrian, autois de tois klētois, Ioudaiois te kai Hellēsin, Christon theou dynamin kai theou sophian.*
+
+- **Achado que liga ao sal:** "loucura" é *mōria*, da mesma raiz de *mōranthē*, o sal que se torna **insípido** (Mt 5:13). Em 1Co 1:20 Paulo usa **o mesmo verbo** de Mt 5:13: "Porventura, não tornou Deus **louca** (*emōranen*) a sabedoria do mundo?" O mundo chama a cruz de "loucura"; Deus chama de "louca" a sabedoria do mundo. **O sal perde o sabor quando troca a "loucura" da cruz pela sabedoria do mundo.**
+- **Os mesmos dois desvios hoje:** a igreja que corre atrás de **sinais** (espetáculo, experiência, show) e a igreja que corre atrás de **sabedoria** (discurso bonito, títulos, autoajuda). A resposta continua a mesma: Cristo crucificado.
+- **Paulo em Corinto:** "decidi nada saber entre vós, senão a Jesus Cristo e este crucificado... A minha palavra e a minha pregação não consistiram em linguagem persuasiva de sabedoria, mas em demonstração do Espírito e de poder, para que a vossa fé não se apoiasse em sabedoria humana, e sim no poder de Deus" (1Co 2:2-5).
+- **Iluminação pelo Espírito:** "o homem natural não aceita as coisas do Espírito de Deus... porque elas se discernem espiritualmente" (1Co 2:14). Jesus "abriu-lhes o entendimento para compreenderem as Escrituras" (Lc 24:45). Paulo ora pedindo "espírito de sabedoria e de revelação... iluminados os olhos do vosso coração" (Ef 1:17-18).
+- **Cristo, o mistério e a imagem:** "falamos a sabedoria de Deus em mistério, outrora oculta" (1Co 2:7). "O mistério que estivera oculto dos séculos... Cristo em vós, a esperança da glória" (Cl 1:26-27). "Ele é a imagem do Deus invisível" (Cl 1:15). "Em quem todos os tesouros da sabedoria e do conhecimento estão ocultos" (Cl 2:3). "Cristo, o qual se nos tornou da parte de Deus sabedoria" (1Co 1:30). *(Estes textos de Colossenses são a base de "A Majestade de Cristo".)*
+
+#### Ligação com a 1ª bem-aventurança
+**"Esvaziados"** é exatamente o *ptōchos tō pneumati*, o pobre de espírito. A ordem do sermão é esta:
+1. Esvaziado: o mendigo diante de Deus.
+2. Ensinado: a Palavra de Jesus.
+3. Iluminado: o Espírito abre o entendimento.
+4. **Então** "vós sois" sal e luz.
+
+O sal não se fabrica. É fruto de quem **permanece na Palavra**.
+
+**Frase para pregar:** "Sinais impressionam, sabedoria encanta, mas só a palavra de Cristo crucificado transforma um curioso em discípulo, e um discípulo em sal e luz."
+
 ### 4.1 Como ser o sal da terra (v. 13)
 
 **Abertura.** O mundo está na contramão das bem-aventuranças. O cristão é o sal da terra: sem ele, tudo se corrompe. O sal tem duas funções: **preservar** e **temperar**.
@@ -428,3 +496,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 7. O que é ser sal da terra: 10 pontos. → *seção 4.1, síntese antes de "Como o sal perde o sabor".*
 8. O que é ser luz do mundo: 10 pontos. → *seção 4.2, síntese depois da ponte do sal para a luz.*
 9. Como ser sal e luz hoje, na prática. → *seção 4.3 (por lugar: casa, trabalho, escola, redes, vizinhança, igreja, sofrimento), mais o desafio da semana.*
+10. Reflexão: "vós sois" é presente, "já é"; antes de ser sal e luz, ser esvaziado, ensinado e discipulado pela Palavra; milagres, sinais e curas não fazem discípulos; Paulo em Corinto (demonstração do Espírito e de poder); judeus pedem sinais (Jonas), gregos buscam sabedoria; Cristo crucificado é a sabedoria de Deus, mistério oculto, imagem do Deus invisível. → *seção 4.0, com ajustes de precisão (1Co 1:22 é de Paulo; o sinal de Jonas; "grande peixe").*
