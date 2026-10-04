@@ -269,6 +269,78 @@ Temperar é dar ao mundo o gosto de Deus. Cinco frentes:
 
 **Fecho:** os pontos 1 a 3 dizem **quem** o sal é, os pontos 4 a 8 dizem **o que** o sal faz, e os pontos 9 e 10 dizem **quanto tempo** o sal permanece.
 
+#### "Se o sal vier a ser insípido": três consequências (v. 13b)
+
+##### Reflexão do pregador (texto base, levemente organizado)
+
+> Se o sal se tornar insípido, acontecem três coisas: **perde a sua função, é lançado fora e é pisado pelos homens.** Perde a função, para nada mais serve, porque a utilidade do sal é preservar e temperar.
+>
+> Assim, o discípulo de Jesus deve caminhar por esta terra preservando-a da corrupção moral que vem desde os dias de Adão. Gênesis 6 mostra que a corrupção havia se alastrado por toda a terra. O discípulo de Jesus é aquele que carrega a verdade, as palavras de Jesus. Não dá para andar por este mundo sem ser discípulo de Jesus. Para salgar e preservar este mundo, a igreja tem que estar **de pé, como discípula fiel**, ouvindo e seguindo as palavras dele. O Apocalipse diz: "bem-aventurados os que leem e ouvem as palavras deste livro". E Jesus disse: "a tua palavra é a verdade".
+>
+> Então o sal não pode perder o seu efeito nem a sua função. Vós sois o sal da terra. Mas, se o sal se tornar insípido, sem gosto, **sem poder**, sem a função de preservar e temperar, para nada mais presta, a não ser para ser lançado fora e pisado pelos homens.
+
+##### O texto
+
+> **Mt 5:13b**
+>
+> **Português (ARA):** "...ora, se o sal vier a ser insípido, como lhe restaurar o sabor? Para nada mais presta senão para, lançado fora, ser pisado pelos homens."
+>
+> **Inglês (ESV):** "...but if salt has lost its taste, how shall its saltiness be restored? It is no longer good for anything except to be thrown out and trampled under people's feet."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *ean de to halas mōranthē, en tini halisthēsetai? eis ouden ischyei eti ei mē blēthen exō katapateisthai hypo tōn anthrōpōn.*
+
+##### As três consequências no grego
+1. **Perde a função: *eis ouden ischyei eti*, "para nada mais tem força".** O verbo *ischyō* quer dizer "ter força, ter poder, valer". A sua expressão "**sem o poder**" acerta em cheio: o sal insípido não é só sem gosto, é **sem força**. Ele continua com aparência de sal, mas não age mais.
+2. **É lançado fora: *blēthen exō*.** Sai da cozinha, da mesa, do lugar onde deveria servir. Para o púlpito, a palavra a usar é "descartado".
+3. **É pisado pelos homens: *katapateisthai hypo tōn anthrōpōn*.** *Kata-pateō* é "pisar por cima", com desprezo. O sal insípido era jogado na rua e virava chão. *(Que esse resíduo era usado em caminhos e terraços é um costume possível, citado por alguns comentaristas; não precisa ser afirmado.)*
+
+##### Ironia do contexto (vv. 11 e 13)
+- No v. 11, o discípulo fiel é **injuriado e perseguido pelos homens** por causa de Cristo, e é **bem-aventurado**.
+- No v. 13, o discípulo que se diluiu para fugir disso é **pisado pelos homens** do mesmo jeito, só que **sem bem-aventurança nenhuma**.
+- **Frase:** "Quem foge de ser perseguido por causa de Cristo acaba pisado por ser inútil. Os homens vão pisar de qualquer jeito. A pergunta é se será por fidelidade ou por insipidez."
+
+##### Gênesis 6: a corrupção que se alastrou
+
+> **Gn 6:11-12**
+>
+> **Português (ARA):** "A terra estava corrompida à vista de Deus e cheia de violência. Viu Deus a terra, e eis que estava corrompida; porque todo ser vivente havia corrompido o seu caminho na terra."
+>
+> **Inglês (ESV):** "Now the earth was corrupt in God's sight, and the earth was filled with violence. And God saw the earth, and behold, it was corrupt, for all flesh had corrupted their way on the earth."
+>
+> **Hebraico:** וַתִּשָּׁחֵת הָאָרֶץ לִפְנֵי הָאֱלֹהִים וַתִּמָּלֵא הָאָרֶץ חָמָס׃ וַיַּרְא אֱלֹהִים אֶת־הָאָרֶץ וְהִנֵּה נִשְׁחָתָה כִּי־הִשְׁחִית כָּל־בָּשָׂר אֶת־דַּרְכּוֹ עַל־הָאָרֶץ׃
+> *Vatishachet ha'arets lifnei ha'Elohim vatimale ha'arets chamas. Vayar Elohim et-ha'arets vehinneh nishchatah ki-hishchit kol-basar et-darko al-ha'arets.*
+>
+> **Grego (LXX):** *Ephtharē de hē gē enantion tou theou kai eplēsthē hē gē adikias. Kai eiden kyrios ho theos tēn gēn, kai ēn katephtharmenē, hoti katephtheiren pasa sarx tēn hodon autou epi tēs gēs.*
+
+- **Ajuste de precisão:** Gn 6 não diz que Deus "não se agradou de ninguém". O v. 8 diz: "**Noé, porém, achou graça diante do SENHOR**". Corrigir isso **ajuda** o sermão: Noé foi o "sal" da sua geração, o único que não se corrompeu, e é chamado "pregador da justiça" (2Pe 2:5). Sugestão para o púlpito: "a corrupção se alastrou por toda a terra; Deus olhou e só achou um homem que não tinha perdido o sabor: Noé."
+- ***Shachat*** ("corromper") aparece **três vezes** em Gn 6:11-12. No v. 13, Deus diz "eu os **destruirei**" com o **mesmo verbo** (*mashchitam*). A corrupção que não é contida termina em destruição, e é **isso** que o sal preserva.
+- **"A terra"**: *ha'arets* em hebraico, *gē* em grego. É a mesma palavra de "sal da **terra**" (*tou halas tēs gēs*). A terra corrompida de Gn 6 é a terra que os discípulos são chamados a salgar.
+- A corrupção "desde os dias de Adão": Rm 5:12, "por um só homem entrou o pecado no mundo".
+
+##### Ouvir e guardar: Apocalipse e João
+
+> **Ap 1:3**
+>
+> **Português (ARA):** "Bem-aventurados aqueles que leem e aqueles que ouvem as palavras da profecia e guardam as coisas nela escritas, pois o tempo está próximo."
+>
+> **Inglês (ESV):** "Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear, and who keep what is written in it, for the time is near."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Makarios ho anaginōskōn kai hoi akouontes tous logous tēs prophēteias kai tērountes ta en autē gegrammena, ho gar kairos engys.*
+
+- **Mais um *makarios*:** o Apocalipse começa com uma bem-aventurança, assim como o Sermão do Monte. Ao todo, o livro tem **sete** bem-aventuranças (1:3; 14:13; 16:15; 19:9; 20:6; 22:7; 22:14).
+- **Ajuste de precisão:** o versículo não diz só "leem e ouvem"; diz também "**e guardam**" (*tērountes*). Isso confirma o que você disse, "ouvindo e **seguindo**": o sal fiel ouve e pratica (Mt 7:24).
+- **"A tua palavra é a verdade"** (Jo 17:17) é uma oração de Jesus ao Pai, pedindo: "**Santifica-os** na verdade". A Palavra é o que mantém o sal salgado.
+
+##### Um cuidado teológico
+O "lançado fora" não deve virar debate sobre perda da salvação no meio do sermão. Pregue como **advertência**: a profissão de fé sem fruto e sem sabor é inútil e será rejeitada (cf. Jo 15:6; Lc 14:34-35). O texto mostra **a seriedade do chamado**, não a fragilidade da graça.
+
+##### Frase para pregar
+"Sal sem sabor ainda parece sal, mas já não tem força. Igreja sem Palavra ainda parece igreja, mas já não preserva nada. Para nada mais presta, senão para ser pisada pelos homens."
+
 #### Como o sal perde o sabor: a perseguição
 
 **Ideia central:** o cristão perde o sabor na perseguição. A pressão de fora leva a diluir a fé, misturá-la com o mundo e se calar para não sofrer. O sal que se mistura até não se distinguir mais da terra deixa de ser sal.
@@ -497,3 +569,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 8. O que é ser luz do mundo: 10 pontos. → *seção 4.2, síntese depois da ponte do sal para a luz.*
 9. Como ser sal e luz hoje, na prática. → *seção 4.3 (por lugar: casa, trabalho, escola, redes, vizinhança, igreja, sofrimento), mais o desafio da semana.*
 10. Reflexão: "vós sois" é presente, "já é"; antes de ser sal e luz, ser esvaziado, ensinado e discipulado pela Palavra; milagres, sinais e curas não fazem discípulos; Paulo em Corinto (demonstração do Espírito e de poder); judeus pedem sinais (Jonas), gregos buscam sabedoria; Cristo crucificado é a sabedoria de Deus, mistério oculto, imagem do Deus invisível. → *seção 4.0, com ajustes de precisão (1Co 1:22 é de Paulo; o sinal de Jonas; "grande peixe").*
+11. Se o sal se tornar insípido, acontecem três coisas: perde a função, é lançado fora, é pisado pelos homens; o discípulo preserva da corrupção moral (Gn 6); a igreja de pé, ouvindo e seguindo a Palavra (Ap 1:3; Jo 17:17). → *seção 4.1, "três consequências" (ajustes: Gn 6:8 Noé; Ap 1:3 "e guardam").*
