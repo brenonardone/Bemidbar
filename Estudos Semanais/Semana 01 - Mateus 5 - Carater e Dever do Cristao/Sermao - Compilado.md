@@ -608,7 +608,78 @@ Nada disso é técnica. Sal e luz são **fruto** do caráter das bem-aventuranç
 
 Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? vai ficar debaixo da cama?** Quem se reconhece mendigo e vive as bem-aventuranças não perde o sabor nem se esconde, porque o sabor e a luz não vêm dele; vêm de Cristo nele.
 
-*(a desenvolver)*
+### 5.1 Síntese: só o discípulo é sal e luz, e mesmo ele corre perigo
+
+#### Reflexão do pregador (texto base, levemente organizado)
+
+> Só pode ser sal da terra e luz do mundo quem é **discípulo de Jesus**. E para ser discípulo, primeiro, é preciso ser **pobre de espírito**: conhecer a própria fragilidade e a grande necessidade que tem, e buscar o Mestre com afinco e perseverança, cada dia mais. É saber que nunca está satisfeito, que nunca alcançou a plenitude necessária para estar aos pés de Jesus. Tem que ser **constante, firme e inabalável**.
+>
+> Só o discípulo de Jesus, que se esvazia e é pobre de espírito, carrega as virtudes que Jesus começou a descrever no Sermão do Monte, nas bem-aventuranças: os pobres de espírito, os que choram, os mansos, os que têm fome e sede de justiça, os limpos de coração, os pacificadores. Só estes podem ser discípulos de Jesus e, assim, ser sal da terra e luz do mundo.
+>
+> Mas mesmo estes correm um grande perigo. Com o passar do tempo, com as perseguições, as tribulações e as lutas diárias, podem começar a perder o sabor, a função, a atividade e a utilidade para o Senhor. Na parábola dos talentos há o servo **bom e fiel** e há o servo **negligente**, que é lançado nas trevas exteriores. Podemos muito bem ser discípulos de Jesus e não estar tendo a devida atividade no mundo, que é **preservar, temperar e iluminar**.
+
+#### Ajustes de precisão
+- **"Parábola dos dez talentos".** Em Mateus 25:14-30 são **três servos**, que recebem cinco, dois e um talento. Dois são chamados "**bom e fiel**" e o terceiro, "**mau e negligente**". O número dez aparece no fim ("dai-o ao que tem **dez** talentos", v. 28). A parábola parecida de Lucas (19:11-27) é a das **dez minas**. No púlpito, diga "a parábola dos talentos".
+- **A lista das bem-aventuranças** ficou sem os **misericordiosos** e os **perseguidos**. Os perseguidos são justamente os que estão ligados ao sal (vv. 10-13), por isso vale citar.
+- **"Virtudes" ou "dons"?** As bem-aventuranças descrevem **caráter**, as marcas do discípulo, e não dons espirituais no sentido de 1Co 12. "Virtudes" ou "marcas" é mais preciso.
+- **"Nunca está satisfeito".** A 4ª bem-aventurança promete "**serão fartos**". Para não parecer contradição, uma sugestão: "satisfeito **em** Cristo, mas nunca satisfeito **consigo mesmo**; farto dele e, por isso mesmo, sempre com fome de mais dele". É o que Paulo diz: "não que eu o tenha já recebido ou tenha já obtido a perfeição; mas prossigo" (Fp 3:12-14).
+
+#### Achados na parábola dos talentos
+
+> **Mt 25:25-26, 30**
+>
+> **Português (ARA):** "...sendo assim, receoso, escondi na terra o teu talento; aqui tens o que é teu. Respondeu-lhe, porém, o senhor: Servo mau e negligente... E o servo inútil, lançai-o para fora, nas trevas. Ali haverá choro e ranger de dentes."
+>
+> **Inglês (ESV):** "...so I was afraid, and I went and hid your talent in the ground. Here, you have what is yours. But his master answered him, 'You wicked and slothful servant!...' And cast the worthless servant into the outer darkness. In that place there will be weeping and gnashing of teeth."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *kai phobētheis apelthōn ekrypsa to talanton sou en tē gē; ide echeis to son. ... Ponēre doule kai oknēre ... kai ton achreion doulon ekbalete eis to skotos to exōteron; ekei estai ho klauthmos kai ho brygmos tōn odontōn.*
+
+Quatro ligações verbais com Mateus 5:13-16, no mesmo evangelho:
+
+| Mt 25 (servo negligente) | Mt 5:13-16 (sal e luz) |
+|---|---|
+| "**escondi** (*ekrypsa*) o teu talento" | "não se pode **esconder** (*krybēnai*) a cidade" (v. 14): o mesmo verbo, *kryptō* |
+| "escondi **na terra** (*en tē gē*)" | "sal **da terra** (*tēs gēs*)": a mesma palavra |
+| "servo **inútil** (*achreios*)" | "para **nada mais presta** (*eis ouden ischyei*)" (v. 13) |
+| "**lançai-o** fora (*ekbalete*)... nas **trevas**" | "**lançado fora** (*blēthen exō*)" (v. 13); a **luz** contra as trevas (v. 14) |
+
+- **Frase para pregar:** "O servo negligente fez com o talento o que Jesus disse para não fazer com a luz: **escondeu**, e escondeu **na terra**. Quem esconde a luz termina nas trevas; quem enterra o sal termina pisado."
+- **O medo ("receoso") foi a raiz da negligência** (v. 25). É a mesma pressão da perseguição: o medo leva a esconder a luz e a diluir o sal. Por isso 1Pe 3:14 diz: "**não vos amedronteis**".
+
+#### "Firmes, inabaláveis e sempre abundantes" (a sua frase já está na Bíblia)
+
+> **1Co 15:58**
+>
+> **Português (ARA):** "Portanto, meus amados irmãos, sede firmes, inabaláveis e sempre abundantes na obra do Senhor, sabendo que, no Senhor, o vosso trabalho não é vão."
+>
+> **Inglês (ESV):** "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain."
+>
+> **Hebraico:** — (não se aplica)
+>
+> **Grego:** *Hōste, adelphoi mou agapētoi, hedraioi ginesthe, ametakinētoi, perisseuontes en tō ergō tou kyriou pantote, eidotes hoti ho kopos hymōn ouk estin kenos en kyriō.*
+
+- O versículo junta as duas metades da sua reflexão:
+  - **Firmeza** (*hedraioi*, "assentados", e *ametakinētoi*, "que não se deixam mover"): é o contrário do sal que se dilui.
+  - **Atividade** ("sempre abundantes na obra"): é o contrário do servo negligente.
+- E promete: "o vosso trabalho **não é vão**" (*kenos*, "vazio"). O pobre de espírito se esvazia de si, e por isso o seu trabalho **não** fica vazio.
+
+#### Discípulos reais que podem perder a atividade
+A sua afirmação, "podemos ser discípulos e não estar tendo a devida atividade", tem apoio nas cartas de Jesus às igrejas:
+- **Éfeso:** "abandonaste o teu primeiro amor... Lembra-te, pois, de onde caíste, arrepende-te e volta à prática das primeiras obras; e, se não, venho a ti e moverei do seu lugar **o teu candeeiro**" (Ap 2:4-5). *Candeeiro* é *lychnia*, **a mesma palavra do "velador" de Mt 5:15**. Jesus avisa uma igreja verdadeira de que pode tirar a luz do velador.
+- **Sardes:** "tens nome de que vives e estás morto. Sê vigilante e consolida o resto" (Ap 3:1-2).
+- **Laodiceia:** "não és frio nem quente... estou a ponto de vomitar-te da minha boca" (Ap 3:15-16). É o equivalente do sal insípido.
+
+#### Um cuidado teológico
+O servo negligente vai para as "trevas exteriores", o que é linguagem de **juízo final**. Use a parábola como **advertência séria** ("não sejamos como ele") e não como afirmação de que um verdadeiro filho de Deus perde a salvação por fase de fraqueza. O tom bíblico é o de Ap 2:5: **lembra-te, arrepende-te, volta**. É um chamado à restauração, não ao desespero.
+
+#### Frase-síntese
+"Pobre de espírito para **ser** discípulo; firme e inabalável para **continuar** sal; abundante na obra para **não esconder** a luz."
+
+### 5.2 Apelo
+
+*(a desenvolver: voltar às duas perguntas, "vai perder o sabor? vai ficar debaixo da cama?", e convidar ao arrependimento e à volta às primeiras obras)*
 
 ---
 
@@ -628,3 +699,4 @@ Voltar às duas perguntas da abertura, agora respondidas: **vai perder o sabor? 
 10. Reflexão: "vós sois" é presente, "já é"; antes de ser sal e luz, ser esvaziado, ensinado e discipulado pela Palavra; milagres, sinais e curas não fazem discípulos; Paulo em Corinto (demonstração do Espírito e de poder); judeus pedem sinais (Jonas), gregos buscam sabedoria; Cristo crucificado é a sabedoria de Deus, mistério oculto, imagem do Deus invisível. → *seção 4.0, com ajustes de precisão (1Co 1:22 é de Paulo; o sinal de Jonas; "grande peixe").*
 11. Se o sal se tornar insípido, acontecem três coisas: perde a função, é lançado fora, é pisado pelos homens; o discípulo preserva da corrupção moral (Gn 6); a igreja de pé, ouvindo e seguindo a Palavra (Ap 1:3; Jo 17:17). → *seção 4.1, "três consequências" (ajustes: Gn 6:8 Noé; Ap 1:3 "e guardam").*
 12. Vós sois a luz do mundo: a luz resplandece, traz clareza e afasta as trevas; o alerta de não pô-la debaixo do alqueire nem da cama, mas no velador; os discípulos no mundo, sem se contaminar, resplandecendo a luz de Deus. → *seção 4.2, "Desenvolvimento dos vv. 14-16".*
+13. Só o discípulo é sal e luz; para ser discípulo é preciso ser pobre de espírito, buscar com perseverança, ser constante, firme e inabalável; carregar as virtudes das bem-aventuranças; o perigo de perder o sabor com o tempo e as lutas; a parábola dos talentos (servo bom e fiel × servo negligente). → *seção 5.1 (ajustes: são três servos, "dez" está no v. 28 e em Lc 19; incluir misericordiosos e perseguidos).*
