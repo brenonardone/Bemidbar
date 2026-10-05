@@ -102,6 +102,10 @@
 **5. Podemos ser discípulos e estar sem atividade**
 - Éfeso: "moverei do seu lugar o teu **candeeiro**" (Ap 2:5). É *lychnia*, o mesmo **velador** de Mt 5:15.
 
+**6. Aprofundamento opcional** (ver `Reflexao - Perigo.md`)
+- **Ló**, "o justo", foi descendo até Sodoma, e os genros acharam que ele "gracejava" (Gn 19:14). A mulher dele virou **coluna de sal** (Gn 19:26), um sal que não salga nada.
+- **Davi** caiu ao "levantar-se do seu **leito**" na hora da guerra (2Sm 11:1-2). **Pedro** negou junto a uma fogueira e foi restaurado junto a outra (Jo 18:18; 21:9).
+
 *(Cuidado: pregar como advertência e chamado à volta, não como perda de salvação.)*
 
 ---
