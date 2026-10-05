@@ -53,6 +53,31 @@ Além de preservar e temperar, as Escrituras mostram o sal fazendo outras coisas
 - O poder não estava no sal, e sim na **palavra do Senhor**: "assim diz o SENHOR". É a mesma lição da seção 4.0: o sal é instrumento, e quem cura é a Palavra.
 - Repare na frase "a cidade é boa, mas a fonte é má": é o retrato de muita sociedade bonita por fora e envenenada na fonte.
 
+> **2Rs 2:19-22: Eliseu cura as águas de Jericó**
+>
+> **Português (ARA):** "¹⁹Os homens da cidade disseram a Eliseu: Eis que é bom o sítio desta cidade, como vê o meu senhor, porém as águas são más, e a terra é estéril. ²⁰Ele disse: Trazei-me um prato novo e ponde nele sal. E lho trouxeram. ²¹Então, saiu ele ao manancial das águas e deitou sal nele; e disse: Assim diz o SENHOR: Tornei saudáveis estas águas; já não procederá daí morte nem esterilidade. ²²Ficaram, pois, saudáveis aquelas águas, até ao dia de hoje, segundo a palavra que Eliseu tinha dito."
+>
+> **Inglês (ESV):** "¹⁹Now the men of the city said to Elisha, 'Behold, the situation of this city is pleasant, as my lord sees, but the water is bad, and the land is unfruitful.' ²⁰He said, 'Bring me a new bowl, and put salt in it.' So they brought it to him. ²¹Then he went to the spring of water and threw salt in it and said, 'Thus says the LORD, I have healed this water; from now on neither death nor miscarriage shall come from it.' ²²So the water has been healed to this day, according to the word that Elisha spoke."
+>
+> **Hebraico:**
+> וַיֹּאמְרוּ אַנְשֵׁי הָעִיר אֶל־אֱלִישָׁע הִנֵּה־נָא מוֹשַׁב הָעִיר טוֹב כַּאֲשֶׁר אֲדֹנִי רֹאֶה וְהַמַּיִם רָעִים וְהָאָרֶץ מְשַׁכָּלֶת׃ וַיֹּאמֶר קְחוּ־לִי צְלֹחִית חֲדָשָׁה וְשִׂימוּ שָׁם מֶלַח וַיִּקְחוּ אֵלָיו׃ וַיֵּצֵא אֶל־מוֹצָא הַמַּיִם וַיַּשְׁלֶךְ־שָׁם מֶלַח וַיֹּאמֶר כֹּה־אָמַר יְהוָה רִפִּאתִי לַמַּיִם הָאֵלֶּה לֹא־יִהְיֶה מִשָּׁם עוֹד מָוֶת וּמְשַׁכָּלֶת׃ וַיֵּרָפוּ הַמַּיִם עַד הַיּוֹם הַזֶּה כִּדְבַר אֱלִישָׁע אֲשֶׁר דִּבֵּר׃
+>
+> *¹⁹Vayomru anshei ha'ir el-Elisha: hinneh-na moshav ha'ir tov ka'asher adoni ro'eh, vehamayim ra'im veha'arets meshakkalet. ²⁰Vayomer: qechu-li tselochit chadashah vesimu sham melach. Vayiqchu elav. ²¹Vayetse el-motsa hamayim vayashlech-sham melach vayomer: koh-amar YHWH, rippiti lamayim ha'elleh; lo-yihyeh misham od mavet umeshakkalet. ²²Vayeirafu hamayim ad hayom hazeh kidvar Elisha asher dibber.*
+>
+> **Grego (LXX, 4 Reinos 2:19-22):** *¹⁹Kai eipon hoi andres tēs poleōs pros Elisaie: Idou hē katoikēsis tēs poleōs agathē, kathōs ho kyrios blepei, kai ta hydata ponēra kai hē gē ateknoumenē. ²⁰Kai eipen Elisaie: Labete moi hydriskēn kainēn kai thete ekei halas. Kai elabon pros auton. ²¹Kai exēlthen Elisaie eis tēn diexodon tōn hydatōn kai erripsen ekei halas kai eipen: Tade legei kyrios: Iamai ta hydata tauta, ouk estai eti ekeithen thanatos kai ateknoumenē. ²²Kai iathēsan ta hydata heōs tēs hēmeras tautēs kata to rhēma Elisaie, ho elalēsen.*
+
+**Notas sobre o texto:**
+- **Contexto:** é o **segundo** milagre de Eliseu, logo depois de Elias ser levado (2Rs 2:11) e de Eliseu dividir o Jordão com o manto (2:14). A cidade é **Jericó**, que Josué havia amaldiçoado (Js 6:26; 1Rs 16:34). Ligar a cura das águas ao fim dessa maldição é leitura possível de alguns comentaristas, não afirmação do texto.
+- ***Melach*** (hebraico) e ***halas*** (grego): é a mesma palavra de "**sal** da terra" em Mt 5:13 (*to halas tēs gēs*).
+- ***Motsa hamayim***, "a saída das águas": o **manancial**, a fonte. O sal foi lançado na **origem**, não no copo.
+- ***Tselochit chadashah***, "um prato **novo**": um recipiente sem uso, sem contaminação. *(Aplicação: Deus usa "vaso para honra, santificado e útil ao seu possuidor", 2Tm 2:21. É ilustração, não o ponto do texto.)*
+- ***Rippiti***, "**sarei**", "curei": vem de *rafa*, a mesma raiz de ***YHWH Rofeka***, "**Eu sou o SENHOR que te sara**" (Êx 15:26). Isso foi dito em **Mara**, onde Deus também curou águas amargas (Êx 15:23-25). As duas curas de águas mostram o mesmo Deus que sara.
+- ***Meshakkalet***, "estéril", "que faz abortar": a terra perdia o fruto antes do tempo. O sal da Palavra devolve **vida e fruto**.
+- **"Assim diz o SENHOR... segundo a palavra"** (v. 21-22): o poder não estava no sal nem no profeta, e sim na **Palavra do Senhor**. O sal foi instrumento.
+- **"Até ao dia de hoje":** ainda hoje, em Jericó, existe uma fonte que a tradição chama de **"Fonte de Eliseu"** (Ain es-Sultan). É dado histórico e tradicional, que pode ser citado como curiosidade.
+
+> **Frase para pregar:** "A cidade era bonita, mas a fonte era má. Eliseu não salgou cada copo; salgou a fonte, e disse: assim diz o Senhor. O cristão é o sal que Deus lança nas fontes, e quem cura é a Palavra."
+
 **b) Acompanhar a adoração (Lv 2:13).** "Com todas as tuas ofertas oferecerás **sal**." O sal entrava no altar. A vida salgada também é **oferta** a Deus (Rm 12:1).
 
 **c) Purificar pelo fogo (Mc 9:49-50).** "Cada um será salgado com **fogo**... Tende sal em vós mesmos e paz uns com os outros." As provações salgam o crente. *(O versículo é difícil, e a aplicação deve ser modesta.)*
