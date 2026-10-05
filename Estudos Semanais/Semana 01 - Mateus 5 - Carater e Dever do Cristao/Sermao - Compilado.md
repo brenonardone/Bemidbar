@@ -702,3 +702,4 @@ O servo negligente vai para as "trevas exteriores", o que é linguagem de **juí
 13. Só o discípulo é sal e luz; para ser discípulo é preciso ser pobre de espírito, buscar com perseverança, ser constante, firme e inabalável; carregar as virtudes das bem-aventuranças; o perigo de perder o sabor com o tempo e as lutas; a parábola dos talentos (servo bom e fiel × servo negligente). → *seção 5.1 (ajustes: são três servos, "dez" está no v. 28 e em Lc 19; incluir misericordiosos e perseguidos).*
 14. Pedido: esboços homiléticos de Mt 5:13-16. → *arquivo separado: `Esbocos Homileticos - Mt 5.13-16.md` (5 esboços; o nº 2 é a estrutura do sermão de quarta).*
 15. Escolheu o Esboço 1 (identidade, função, perigo e propósito). → *roteiro final montado em `Sermao - Roteiro Final (Esboco 1).md`.*
+16. Refletir sobre o tema Identidade. → *arquivo `Reflexao - Identidade.md`; resumo inserido no ponto I do roteiro final.*

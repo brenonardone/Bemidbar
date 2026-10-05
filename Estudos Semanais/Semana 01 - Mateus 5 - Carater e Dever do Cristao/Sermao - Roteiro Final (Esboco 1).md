@@ -40,6 +40,10 @@
 **3. É graça antes de tarefa**
 - A lamparina não se acende sozinha: "acende-se" (*kaiousin*). Quem acende é Deus (2Co 4:6), a mesma voz do "Haja luz" de Gn 1:3.
 
+**4. Aprofundamento opcional** (ver `Reflexao - Identidade.md`)
+- Mt 3:17 → 4:3 → 5:13: a identidade é declarada pelo Pai, atacada pelo diabo ("**se és**") e transmitida aos discípulos ("**vós sois**").
+- Êx 19:6 diz "**sereis**"; 1Pe 2:9 diz "**sois**". **Não será: já é.**
+
 > **Frase:** "Sinais impressionam, sabedoria encanta, mas só a palavra de Cristo crucificado transforma um curioso em discípulo, e um discípulo em sal e luz."
 
 ---
