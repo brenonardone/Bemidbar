@@ -68,6 +68,10 @@
 **4. No mundo, não do mundo, para o mundo** (Jo 17:15-18)
 - "Os discípulos que são sal e luz têm que estar no mundo, mas não para se contaminar com o mundo: para resplandecer a luz de Deus num mundo de trevas."
 
+**5. Aprofundamento opcional** (ver `Reflexao - Funcao.md`)
+- Eliseu lançou sal **na fonte** e disse "**assim diz o SENHOR**: tornei saudáveis estas águas" (2Rs 2:21). Salgue as fontes; o poder é da Palavra.
+- João Batista era "a **lâmpada** que **ardia** e alumiava" (Jo 5:35), com as mesmas palavras de Mt 5:15. Não existe luz que não custe azeite.
+
 > **Aplicação rápida, em uma frase cada:** em casa (o primeiro velador), no trabalho, na escola, nas redes, na vizinhança, na igreja.
 
 ---

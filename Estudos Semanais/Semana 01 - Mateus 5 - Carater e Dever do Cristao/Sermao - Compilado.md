@@ -703,3 +703,4 @@ O servo negligente vai para as "trevas exteriores", o que é linguagem de **juí
 14. Pedido: esboços homiléticos de Mt 5:13-16. → *arquivo separado: `Esbocos Homileticos - Mt 5.13-16.md` (5 esboços; o nº 2 é a estrutura do sermão de quarta).*
 15. Escolheu o Esboço 1 (identidade, função, perigo e propósito). → *roteiro final montado em `Sermao - Roteiro Final (Esboco 1).md`.*
 16. Refletir sobre o tema Identidade. → *arquivo `Reflexao - Identidade.md`; resumo inserido no ponto I do roteiro final.*
+17. Refletir sobre o tema Função. → *arquivo `Reflexao - Funcao.md`; resumo inserido no ponto II do roteiro final.*
