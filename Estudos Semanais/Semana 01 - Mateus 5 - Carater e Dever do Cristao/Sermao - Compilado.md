@@ -705,3 +705,4 @@ O servo negligente vai para as "trevas exteriores", o que é linguagem de **juí
 16. Refletir sobre o tema Identidade. → *arquivo `Reflexao - Identidade.md`; resumo inserido no ponto I do roteiro final.*
 17. Refletir sobre o tema Função. → *arquivo `Reflexao - Funcao.md`; resumo inserido no ponto II do roteiro final.*
 18. Refletir sobre o tema Perigo. → *arquivo `Reflexao - Perigo.md`; resumo inserido no ponto III do roteiro final.*
+19. Refletir sobre o tema Propósito. → *arquivo `Reflexao - Proposito.md`; resumo inserido no ponto IV do roteiro final.*

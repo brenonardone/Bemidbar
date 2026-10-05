@@ -121,7 +121,12 @@
 
 **3. "E glorifiquem a vosso Pai que está nos céus"**
 - Ninguém elogia o sal; elogia a comida. A luz não chama a atenção para a lâmpada.
+- É a **primeira vez** em Mateus que Jesus chama Deus de "**vosso Pai**": o alvo não é plateia, é família.
 - *Makarios* volta no fim: "Bem-aventurado o homem que suporta a provação" (Tg 1:12).
+
+**4. Aprofundamento opcional** (ver `Reflexao - Proposito.md`)
+- Ap 21:10, 23: a cidade sobre um "grande e elevado **monte**", onde "o **Cordeiro é a sua lâmpada**" (*lychnos*). Não precisará de sol nem de lua.
+- O propósito final do sal e da luz é desaparecer na glória de Deus.
 
 ---
 
