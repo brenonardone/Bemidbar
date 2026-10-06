@@ -1,270 +1,241 @@
 <title>Vós Sois</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-  /* Layout: uma folha de púlpito em coluna única; títulos condensados com régua preta no topo, corpo serifado; a única cor é a chama da candeia. */
+  /* Esboço de púlpito: fundo branco fixo, Arial, pontos e subpontos em níveis. */
   :root{
-    --paper:#FBFAF7;
-    --ink:#16140F;
-    --ink-2:#5E5950;
-    --rule:#D9D4CA;
-    --rule-strong:#16140F;
-    --flame:#B5641B;
-    --wash:#F2EEE6;
-    --f-cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
-    --f-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --bg:#FFFFFF;
+    --fg:#000000;
+    --muted:#555555;
+    --line:#CCCCCC;
     --base:17px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --paper:#151411; --ink:#EEE9DF; --ink-2:#A39C8F; --rule:#34312B; --rule-strong:#EEE9DF; --flame:#E39A4E; --wash:#1E1C18;
-      color-scheme:dark;
-    }
-  }
-  :root[data-theme="dark"]{
-    --paper:#151411; --ink:#EEE9DF; --ink-2:#A39C8F; --rule:#34312B; --rule-strong:#EEE9DF; --flame:#E39A4E; --wash:#1E1C18;
-    color-scheme:dark;
+    color-scheme:light;
   }
   *{box-sizing:border-box}
   body{
-    background:var(--paper); color:var(--ink);
-    font:400 var(--base)/1.6 var(--f-serif);
-    padding-inline:18px; padding-block:28px 72px;
+    background:var(--bg); color:var(--fg);
+    font:400 var(--base)/1.5 Arial, Helvetica, sans-serif;
+    padding-inline:18px; padding-block:20px 60px;
   }
-  body.grande{ --base:21px; }
-  main{ max-width:680px; margin:0 auto; display:flex; flex-direction:column; gap:40px; }
-
-  .bar{
-    display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
-    font:600 12px/1 var(--f-cond); text-transform:uppercase; letter-spacing:.16em; color:var(--ink-2);
-    border-bottom:1px solid var(--rule); padding-bottom:12px;
-  }
-  .bar button{
-    font:600 12px/1 var(--f-cond); letter-spacing:.12em; text-transform:uppercase;
-    background:transparent; color:var(--ink); border:1px solid var(--rule); padding:8px 12px; cursor:pointer;
-  }
-  .bar button:focus-visible{ outline:2px solid var(--flame); outline-offset:2px; }
-
-  header.cover{ display:flex; flex-direction:column; gap:14px; }
-  .kicker{ font:700 13px/1 var(--f-cond); text-transform:uppercase; letter-spacing:.24em; color:var(--ink-2); margin:0; }
-  h1{
-    font:700 clamp(54px,14vw,96px)/.92 var(--f-cond); text-transform:uppercase; letter-spacing:.01em; margin:0;
-  }
-  h1 .flame{ color:var(--flame); }
-  .ref{ font:600 16px/1.2 var(--f-cond); text-transform:uppercase; letter-spacing:.12em; margin:0; }
-  .thick{ height:4px; width:72px; background:var(--rule-strong); }
-
-  .questions{ display:flex; flex-direction:column; gap:6px; margin:0; padding:18px 20px; background:var(--wash); border-left:3px solid var(--flame); }
-  .questions p{ margin:0; font-style:italic; font-size:1.12em; }
-  .questions .lbl{ font:600 12px/1 var(--f-cond); font-style:normal; text-transform:uppercase; letter-spacing:.16em; color:var(--ink-2); margin-bottom:6px; }
-
-  section{ display:flex; flex-direction:column; gap:14px; }
-  h2{
-    font:700 22px/1.15 var(--f-cond); text-transform:uppercase; letter-spacing:.04em;
-    border-top:3px solid var(--rule-strong); padding-top:12px; margin:0;
-    display:flex; gap:12px; align-items:baseline; text-wrap:balance;
-  }
-  h2 .mark{ font-size:1.5em; line-height:.8; color:var(--flame); min-width:1ch; }
-  h3{ font:700 15px/1.3 var(--f-cond); text-transform:uppercase; letter-spacing:.08em; margin:8px 0 0; color:var(--ink-2); }
-  p{ margin:0; }
-  ul{ margin:0; padding-left:1.1em; display:flex; flex-direction:column; gap:6px; }
-  li::marker{ color:var(--flame); }
-  .verse{ font-style:italic; }
-  cite{ font:600 .78em/1 var(--f-cond); font-style:normal; letter-spacing:.06em; color:var(--ink-2); white-space:nowrap; }
-
-  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:14px; }
-  .grid > div{ min-width:0; padding-top:10px; border-top:1px solid var(--rule); }
-  .grid .t{ font:700 13px/1.2 var(--f-cond); text-transform:uppercase; letter-spacing:.1em; color:var(--ink-2); margin-bottom:6px; }
-
-  .table{ overflow-x:auto; }
-  table{ border-collapse:collapse; width:100%; font-size:.94em; }
-  th,td{ text-align:left; padding:8px 10px 8px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
-  th{ font:700 12px/1.2 var(--f-cond); text-transform:uppercase; letter-spacing:.12em; color:var(--ink-2); }
-
-  .hinge{ text-align:center; padding:22px 0; border-block:1px solid var(--rule); display:flex; flex-direction:column; gap:10px; }
-  .hinge .big{ font:700 clamp(30px,8vw,44px)/1 var(--f-cond); text-transform:uppercase; letter-spacing:.06em; }
-  .hinge .four{ display:flex; justify-content:center; flex-wrap:wrap; gap:8px 18px; font:600 15px/1 var(--f-cond); text-transform:uppercase; letter-spacing:.14em; color:var(--ink-2); }
-  .hinge .four span b{ color:var(--flame); margin-right:4px; }
-
-  .warn{ display:flex; flex-direction:column; gap:4px; counter-reset:w; list-style:none; padding:0; }
-  .warn li{ display:grid; grid-template-columns:2.4em 1fr; gap:8px; }
-  .warn li span{ font:700 15px/1.6 var(--f-cond); color:var(--flame); letter-spacing:.06em; }
-
-  .apply{ display:grid; gap:18px; }
-  .apply > div{ display:grid; grid-template-columns:2em 1fr; gap:10px; }
-  .apply .k{ font:700 26px/1 var(--f-cond); color:var(--flame); }
-  .apply .h{ font:700 15px/1.3 var(--f-cond); text-transform:uppercase; letter-spacing:.08em; margin-bottom:4px; }
-
-  .close{ background:var(--wash); padding:22px 20px; display:flex; flex-direction:column; gap:12px; }
-  .close blockquote{ margin:0; font-style:italic; font-size:1.08em; border-left:3px solid var(--rule-strong); padding-left:14px; }
-  footer{ font:600 12px/1.4 var(--f-cond); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-2); text-align:center; border-top:1px solid var(--rule); padding-top:14px; }
+  body.grande{ --base:22px; }
+  main{ max-width:720px; margin:0 auto; }
+  .top{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; border-bottom:2px solid var(--fg); padding-bottom:10px; margin-bottom:18px; }
+  .top h1{ font-size:1.6em; margin:0; }
+  .top p{ margin:2px 0 0; color:var(--muted); }
+  button{ font:700 14px Arial, sans-serif; background:var(--bg); color:var(--fg); border:1px solid var(--fg); padding:8px 12px; cursor:pointer; }
+  button:focus-visible{ outline:2px solid var(--fg); outline-offset:2px; }
+  h2{ font-size:1.15em; margin:26px 0 8px; padding-top:10px; border-top:1px solid var(--line); text-transform:uppercase; }
+  ol, ul{ margin:0; padding-left:1.6em; }
+  li{ margin:4px 0; }
+  ol.up{ list-style:upper-alpha; }
+  ol.roman{ list-style:upper-roman; }
+  ol.num{ list-style:decimal; }
+  ul{ list-style:disc; }
+  ul ul{ list-style:circle; }
+  .ref{ color:var(--muted); font-size:.9em; }
+  .q{ font-style:italic; }
+  b{ font-weight:700; }
 </style>
 
 <main>
-  <div class="bar">
-    <span>Quarta-feira · Sermão</span>
+  <div class="top">
+    <div>
+      <h1>VÓS SOIS</h1>
+      <p>Mateus 5:1-16 · O sal da terra e a luz do mundo</p>
+    </div>
     <button type="button" id="tam" aria-pressed="false">Letra maior</button>
   </div>
 
-  <header class="cover">
-    <p class="kicker">Caráter e influência do discípulo</p>
-    <h1>Vós <span class="flame">sois</span></h1>
-    <p class="ref">Mateus 5:1-16 · O sal e a luz</p>
-    <div class="thick" aria-hidden="true"></div>
-  </header>
+  <h2>Introdução: duas perguntas</h2>
+  <ul>
+    <li><b>Você vai perder o sabor?</b></li>
+    <li><b>Você vai ficar debaixo da cama?</b></li>
+  </ul>
 
-  <div class="questions">
-    <p class="lbl">Abertura: duas perguntas</p>
-    <p>Você vai perder o sabor?</p>
-    <p>Você vai ficar debaixo da cama?</p>
-  </div>
-
-  <section>
-    <h2><span class="mark">I</span> Makarios: a felicidade que vem de Deus</h2>
-    <div class="table">
-      <table>
-        <thead><tr><th>Texto</th><th>Quem é bem-aventurado</th></tr></thead>
-        <tbody>
-          <tr><td><cite>Sl 1:1</cite></td><td>o homem com raiz</td></tr>
-          <tr><td><cite>Mt 5:3</cite></td><td>os pobres de espírito</td></tr>
-          <tr><td><cite>Tg 1:12</cite></td><td>o que suporta a provação</td></tr>
-          <tr><td><cite>Ap 1:3</cite></td><td>os que leem, ouvem e guardam</td></tr>
-          <tr><td><cite>Ap 22:14</cite></td><td>os que lavam as suas vestiduras</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="grid">
-      <div>
-        <p class="t">Makarios para os gregos</p>
-        <ul><li>os deuses do Olimpo</li><li>os homens de poder</li><li>os ricos</li></ul>
-      </div>
-      <div>
-        <p class="t">Makarios para Jesus</p>
-        <ul>
-          <li>pescadores <cite>Mt 4:18-22</cite></li>
-          <li>leprosos <cite>Mt 8:2-3</cite></li>
-          <li>publicanos <cite>Mt 9:9-10</cite></li>
-          <li>pobres <cite>Mt 11:5</cite></li>
-          <li>prostitutas <cite>Mt 21:31</cite></li>
-        </ul>
-      </div>
-    </div>
-    <p>O mundo chama de feliz quem está no alto. Jesus chama de feliz quem se reconhece embaixo. É a sabedoria de Deus contra a sabedoria do mundo <cite>1Co 1:18–2:5</cite>.</p>
-  </section>
-
-  <section>
-    <h2><span class="mark">II</span> A porta: os pobres de espírito</h2>
-    <p><strong>Ptōchos</strong> é o mendigo, que nada tem e estende a mão.</p>
-    <h3>Fariseu × publicano <cite>Lc 18:9-14</cite></h3>
-    <p>Um se apresenta rico, o outro mendigo: <span class="verse">“Ó Deus, sê propício a mim, pecador!”</span></p>
-    <h3>Romanos 7:23-24</h3>
-    <p><span class="verse">“Desventurado homem que sou!”</span> Quem se reconhece miserável é bem-aventurado. Quem não se reconhece perde o sabor <cite>Ap 3:17</cite>.</p>
-    <p>A primeira bem-aventurança é a raiz que gera as outras.</p>
-  </section>
-
-  <div class="hinge">
-    <span class="big">Vós sois</span>
-    <div class="four"><span><b>A</b>Identidade</span><span><b>B</b>Função</span><span><b>C</b>Perigo</span><span><b>D</b>Propósito</span></div>
-  </div>
-
-  <div class="grid">
-    <div>
-      <p class="t">Sal da terra</p>
+  <h2>I. Makarios: a felicidade que vem de Deus</h2>
+  <ol class="up">
+    <li><b>Makarios na Bíblia</b>
+      <ol class="num">
+        <li>Salmo 1:1: o homem com raiz</li>
+        <li>Mateus 5:3: os pobres de espírito</li>
+        <li>Tiago 1:12: o que suporta a provação</li>
+        <li>Apocalipse 1:3: os que leem, ouvem e guardam</li>
+        <li>Apocalipse 22:14: os que lavam as vestiduras</li>
+      </ol>
+    </li>
+    <li><b>Makarios para os gregos</b>
+      <ol class="num">
+        <li>Os deuses do Olimpo</li>
+        <li>Os homens de poder</li>
+        <li>Os ricos</li>
+      </ol>
+    </li>
+    <li><b>Makarios para Jesus</b>
+      <ol class="num">
+        <li>Pescadores <span class="ref">(Mt 4:18-22)</span></li>
+        <li>Leprosos <span class="ref">(Mt 8:2-3)</span></li>
+        <li>Publicanos <span class="ref">(Mt 9:9-10)</span></li>
+        <li>Pobres <span class="ref">(Mt 11:5)</span></li>
+        <li>Prostitutas <span class="ref">(Mt 21:31)</span></li>
+      </ol>
+    </li>
+    <li><b>Conclusão do ponto</b>
       <ul>
-        <li><strong>Preservar</strong>: impedir a corrupção</li>
-        <li><strong>Temperar</strong>: dar sabor</li>
-        <li><strong>Conservar</strong>: manter a fidelidade, a aliança de sal</li>
+        <li>O mundo chama de feliz quem está no alto; Jesus chama de feliz quem se reconhece embaixo.</li>
+        <li>A sabedoria de Deus contra a sabedoria do mundo <span class="ref">(1Co 1:18 a 2:5)</span>.</li>
       </ul>
-    </div>
-    <div>
-      <p class="t">Luz do mundo</p>
+    </li>
+  </ol>
+
+  <h2>II. A porta: os pobres de espírito</h2>
+  <ol class="up">
+    <li><b>Ptōchos</b>: o mendigo, que nada tem e estende a mão.</li>
+    <li><b>Fariseu × publicano</b> <span class="ref">(Lc 18:9-14)</span>
       <ul>
-        <li><strong>Iluminar</strong></li>
-        <li><span class="verse">“Luzeiros no mundo”</span> <cite>Fp 2:15</cite></li>
-        <li><span class="verse">“A lâmpada que ardia e alumiava”</span> <cite>Jo 5:35</cite></li>
+        <li>Um se apresenta rico, o outro mendigo.</li>
+        <li class="q">"Ó Deus, sê propício a mim, pecador!"</li>
       </ul>
-    </div>
-  </div>
+    </li>
+    <li><b>Romanos 7:23-24</b>
+      <ul>
+        <li class="q">"Desventurado homem que sou!"</li>
+        <li>Quem se reconhece miserável é bem-aventurado; quem não se reconhece perde o sabor <span class="ref">(Ap 3:17)</span>.</li>
+      </ul>
+    </li>
+    <li>A 1ª bem-aventurança é <b>a raiz que gera as outras</b>.</li>
+  </ol>
 
-  <section>
-    <h2><span class="mark">A</span> Identidade: “vós sois”, não “sereis”</h2>
-    <ul>
-      <li>Chamado eficaz <cite>Rm 8:30; 1Co 1:26</cite></li>
-      <li>Nova criatura <cite>2Co 5:17</cite></li>
-      <li>Paulo no caminho de Damasco: o homem iluminado tornou-se luz <cite>At 9:3-6; 26:18</cite></li>
-      <li>Despojastes-vos do velho homem e revestistes-vos do novo <cite>Cl 3:9-10; Ef 4:22-24</cite>. Já é novo; agora viva como novo.</li>
-      <li>Éreis trevas e estranhos <cite>Ef 2:12, 19</cite>; agora sois luz no Senhor <cite>Ef 5:8</cite>: sal da terra e luz do mundo.</li>
-    </ul>
-  </section>
+  <h2>III. Vós sois: o sal e a luz</h2>
+  <ol class="up">
+    <li><b>Sal da terra</b>
+      <ol class="num">
+        <li>Preservar: impedir a corrupção</li>
+        <li>Temperar: dar sabor</li>
+        <li>Conservar: manter a fidelidade (a aliança de sal)</li>
+      </ol>
+    </li>
+    <li><b>Luz do mundo</b>
+      <ol class="num">
+        <li>Iluminar</li>
+        <li>"Luzeiros no mundo" <span class="ref">(Fp 2:15)</span></li>
+        <li>"A lâmpada que ardia e alumiava" <span class="ref">(Jo 5:35)</span></li>
+      </ol>
+    </li>
+    <li><b>Quatro pontos:</b> identidade, função, perigo e propósito.</li>
+  </ol>
 
-  <section>
-    <h2><span class="mark">B</span> Função: preservar, temperar, iluminar</h2>
-    <h3>Sal: preservar</h3>
-    <ul>
-      <li>Impedir a podridão, a corrupção e o bicho.</li>
-      <li><span class="verse">“Tem cuidado de ti mesmo e da doutrina”</span> <cite>1Tm 4:16</cite></li>
-      <li><span class="verse">“Atendei por vós e por todo o rebanho”</span> <cite>At 20:28</cite>. Lobos de fora, perversos de dentro <cite>At 20:29-30</cite>.</li>
-      <li>Águas más e terra estéril <cite>2Rs 2:19-22</cite>: sal lançado na fonte, <span class="verse">“assim diz o Senhor… não procederá daí morte nem esterilidade”</span>.</li>
-    </ul>
-    <h3>Sal: temperar</h3>
-    <ul>
-      <li>Dar sabor, tornar aceitável e palatável, melhorar.</li>
-      <li><span class="verse">“A vossa palavra seja sempre agradável, temperada com sal”</span> <cite>Cl 4:6</cite></li>
-      <li><span class="verse">“À tua oferta de manjares não deixarás faltar o sal da aliança”</span> <cite>Lv 2:13</cite></li>
-    </ul>
-    <h3>Luz: iluminar</h3>
-    <ul>
-      <li>Resplandecer, trazer clareza, afastar as trevas.</li>
-      <li>No velador: <span class="verse">“alumia a todos os que estão na casa”</span> <cite>Mt 5:15</cite></li>
-    </ul>
-  </section>
+  <h2>A. Identidade: "vós sois", não "sereis"</h2>
+  <ol class="num">
+    <li>Chamado eficaz <span class="ref">(Rm 8:30; 1Co 1:26)</span></li>
+    <li>Nova criatura <span class="ref">(2Co 5:17)</span></li>
+    <li>Paulo no caminho de Damasco <span class="ref">(At 9:3-6)</span>
+      <ul><li>O homem iluminado tornou-se luz <span class="ref">(At 26:18)</span>.</li></ul>
+    </li>
+    <li>Despojar e revestir <span class="ref">(Cl 3:9-10; Ef 4:22-24)</span>
+      <ul>
+        <li>Despojastes-vos do velho homem e revestistes-vos do novo.</li>
+        <li>Já é novo; agora viva como novo.</li>
+      </ul>
+    </li>
+    <li>Éreis trevas e estranhos <span class="ref">(Ef 2:12, 19)</span>
+      <ul><li>Agora sois luz no Senhor <span class="ref">(Ef 5:8)</span>: sal da terra e luz do mundo.</li></ul>
+    </li>
+  </ol>
 
-  <section>
-    <h2><span class="mark">C</span> Perigo: insípido ou escondido</h2>
-    <p>Tornar-se insípido, ou ficar debaixo do alqueire ou da cama.</p>
-    <ol class="warn">
-      <li><span>I</span>Não prestar para nada: sem força</li>
-      <li><span>II</span>Ser lançado fora</li>
-      <li><span>III</span>Ser pisado pelos homens</li>
-      <li><span>IV</span>Esconder a luz debaixo do alqueire ou da cama: ela se apaga</li>
-    </ol>
-    <p>Quem foge da perseguição <cite>v. 11</cite> acaba pisado por ser inútil <cite>v. 13</cite>.</p>
-  </section>
+  <h2>B. Função: preservar, temperar, iluminar</h2>
+  <ol class="num">
+    <li><b>Sal: preservar</b>
+      <ul>
+        <li>Impedir a podridão, a corrupção e o bicho.</li>
+        <li>"Tem cuidado de ti mesmo e da doutrina" <span class="ref">(1Tm 4:16)</span>.</li>
+        <li>"Atendei por vós e por todo o rebanho" <span class="ref">(At 20:28)</span>.
+          <ul><li>Lobos de fora, perversos de dentro <span class="ref">(At 20:29-30)</span>.</li></ul>
+        </li>
+        <li>Águas más e terra estéril <span class="ref">(2Rs 2:19-22)</span>.
+          <ul>
+            <li>Sal lançado na fonte: "Assim diz o Senhor".</li>
+            <li>"Não procederá daí morte nem esterilidade."</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><b>Sal: temperar</b>
+      <ul>
+        <li>Dar sabor, tornar aceitável e palatável, melhorar.</li>
+        <li>"A vossa palavra seja sempre agradável, temperada com sal" <span class="ref">(Cl 4:6)</span>.</li>
+        <li>"À tua oferta de manjares não deixarás faltar o sal da aliança" <span class="ref">(Lv 2:13)</span>.</li>
+      </ul>
+    </li>
+    <li><b>Luz: iluminar</b>
+      <ul>
+        <li>Resplandecer, trazer clareza, afastar as trevas.</li>
+        <li>No velador: "alumia a todos os que estão na casa" <span class="ref">(Mt 5:15)</span>.</li>
+      </ul>
+    </li>
+  </ol>
 
-  <section>
-    <h2><span class="mark">D</span> Propósito: glorificar o Pai</h2>
-    <ul>
-      <li>Resplandecer a luz.</li>
-      <li>Boas obras diante dos homens.</li>
-      <li><span class="verse">“E glorifiquem a vosso Pai que está nos céus”</span> <cite>Mt 5:16</cite></li>
-    </ul>
-    <div class="grid">
-      <div><p class="t">Ter relevância</p><p>Fidelidade que se vê.</p></div>
-      <div><p class="t">Ser fiel</p><p><span class="verse">“Sê fiel até à morte”</span> <cite>Ap 2:10</cite></p></div>
-      <div><p class="t">Bendizer o nome</p><p>O nome de Jesus <cite>1Pe 4:16</cite></p></div>
-      <div><p class="t">Testemunha fiel</p><p>Como Cristo, <span class="verse">“a fiel testemunha”</span> <cite>Ap 1:5</cite></p></div>
-    </div>
-  </section>
+  <h2>C. Perigo: insípido ou escondido</h2>
+  <p>Tornar-se insípido, ou ficar debaixo do alqueire ou da cama.</p>
+  <ol class="roman">
+    <li>Não prestar para nada: sem força</li>
+    <li>Ser lançado fora</li>
+    <li>Ser pisado pelos homens</li>
+    <li>Esconder a luz debaixo do alqueire ou da cama: ela se apaga</li>
+  </ol>
+  <ul><li>Quem foge da perseguição <span class="ref">(v. 11)</span> acaba pisado por ser inútil <span class="ref">(v. 13)</span>.</li></ul>
 
-  <section>
-    <h2>Aplicações</h2>
-    <div class="apply">
-      <div><span class="k">A</span><div><p class="h">Lembre-se de quem você é</p><p>Você não é o que faz, o que tem, o que dizem de você nem o que foi. É o que Cristo diz: “vós sois”. Escreva o que você era e o que é em Cristo <cite>Ef 2:1-10</cite>.</p></div></div>
-      <div><span class="k">B</span><div><p class="h">Salgue as fontes</p><p>Cuide de si, da doutrina e da sua casa. Onde estão as águas más ao seu redor: família, trabalho, amizades? Leve a Palavra até lá. Antes de falar, pergunte se a sua palavra está temperada.</p></div></div>
-      <div><span class="k">C</span><div><p class="h">Faça o teste do sabor</p><p>A Palavra ainda me dá fome? A oração virou rotina? O conforto virou cama? Alguém ainda me pergunta pela minha esperança <cite>1Pe 3:15</cite>? Se perdeu o sabor: lembra-te, arrepende-te, volta <cite>Ap 2:5</cite>.</p></div></div>
-      <div><span class="k">D</span><div><p class="h">Seja testemunha fiel onde Deus te colocou</p><p>Faça uma boa obra visível a alguém de fora da igreja, sem esperar nada em troca. Ore pelo nome de três pessoas. Faça tudo para a glória de Deus <cite>1Co 10:31</cite>.</p></div></div>
-    </div>
-  </section>
+  <h2>D. Propósito: glorificar o Pai</h2>
+  <ol class="num">
+    <li>Resplandecer a luz.</li>
+    <li>Boas obras diante dos homens.</li>
+    <li>"E glorifiquem a vosso Pai que está nos céus" <span class="ref">(Mt 5:16)</span>.
+      <ul>
+        <li><b>Ter relevância:</b> fidelidade que se vê.</li>
+        <li><b>Ser fiel:</b> "Sê fiel até à morte" <span class="ref">(Ap 2:10)</span>.</li>
+        <li><b>Bendizer o nome de Jesus</b> <span class="ref">(1Pe 4:16)</span>.</li>
+        <li><b>Testemunha fiel:</b> como Cristo, "a fiel testemunha" <span class="ref">(Ap 1:5)</span>.</li>
+      </ul>
+    </li>
+  </ol>
 
-  <div class="close">
-    <p class="kicker">Conclusão: as duas perguntas, respondidas</p>
-    <p><strong>Vai perder o sabor?</strong> Não, se tiver raiz.</p>
-    <p><strong>Vai ficar debaixo da cama?</strong> Não, se souber quem te acendeu.</p>
-    <blockquote>“Sede firmes, inabaláveis e sempre abundantes na obra do Senhor, sabendo que, no Senhor, o vosso trabalho não é vão.” <cite>1Co 15:58</cite></blockquote>
-  </div>
+  <h2>Aplicações</h2>
+  <ol class="up">
+    <li><b>Identidade: lembre-se de quem você é</b>
+      <ul>
+        <li>Você não é o que faz, o que tem, o que dizem de você nem o que foi.</li>
+        <li>Você é o que Cristo diz: "vós sois".</li>
+        <li>Escreva o que você era e o que é em Cristo <span class="ref">(Ef 2:1-10)</span>.</li>
+      </ul>
+    </li>
+    <li><b>Função: salgue as fontes</b>
+      <ul>
+        <li>Cuide de si, da doutrina e da sua casa.</li>
+        <li>Onde estão as águas más ao seu redor? Família, trabalho, amizades: leve a Palavra até lá.</li>
+        <li>Antes de falar, pergunte se a sua palavra está temperada.</li>
+      </ul>
+    </li>
+    <li><b>Perigo: faça o teste do sabor</b>
+      <ol class="num">
+        <li>A Palavra ainda me dá fome?</li>
+        <li>A oração virou rotina?</li>
+        <li>O conforto virou cama?</li>
+        <li>Alguém ainda me pergunta pela minha esperança? <span class="ref">(1Pe 3:15)</span></li>
+      </ol>
+      <ul><li>Se perdeu o sabor: lembra-te, arrepende-te, volta <span class="ref">(Ap 2:5)</span>.</li></ul>
+    </li>
+    <li><b>Propósito: seja testemunha fiel onde Deus te colocou</b>
+      <ul>
+        <li>Faça uma boa obra visível a alguém de fora da igreja, sem esperar nada em troca.</li>
+        <li>Ore pelo nome de três pessoas.</li>
+        <li>Faça tudo para a glória de Deus <span class="ref">(1Co 10:31)</span>.</li>
+      </ul>
+    </li>
+  </ol>
 
-  <footer>Vós sois o sal da terra · Vós sois a luz do mundo</footer>
+  <h2>Conclusão: as duas perguntas, respondidas</h2>
+  <ol class="num">
+    <li><b>Vai perder o sabor?</b> Não, se tiver raiz.</li>
+    <li><b>Vai ficar debaixo da cama?</b> Não, se souber quem te acendeu.</li>
+  </ol>
+  <p class="q">"Sede firmes, inabaláveis e sempre abundantes na obra do Senhor, sabendo que, no Senhor, o vosso trabalho não é vão." <span class="ref">(1Co 15:58)</span></p>
 </main>
 
 <script>
