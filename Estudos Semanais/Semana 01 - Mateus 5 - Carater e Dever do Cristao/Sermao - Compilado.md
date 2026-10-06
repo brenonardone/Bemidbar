@@ -707,3 +707,4 @@ O servo negligente vai para as "trevas exteriores", o que é linguagem de **juí
 18. Refletir sobre o tema Perigo. → *arquivo `Reflexao - Perigo.md`; resumo inserido no ponto III do roteiro final.*
 19. Refletir sobre o tema Propósito. → *arquivo `Reflexao - Proposito.md`; resumo inserido no ponto IV do roteiro final.*
 20. Pedido: a passagem de Eliseu lançando sal nas águas. → *2Rs 2:19-22 completo (PT/EN/HB/GR) com notas, em `Reflexao - Funcao.md`, seção 3a.*
+21. Estrutura homilética do caderno (4 fotos): makarios (Tg 1:12; Sl 1; Mt 5:3; Ap 1:3; 22:14), Jesus × gregos, ptōchos, fariseu × publicano, Rm 7:23; sal (preservar, temperar, conservar; 2Rs 2:19-22); luz (Fp 2:15; Jo 5:35); A identidade, B função (1Tm 4:16; At 20:28; Cl 4; Lv 2:13), C perigo, D propósito. → *`Estrutura Homiletica do Pregador.md` (estrutura oficial), fotos em `Caderno do pregador/`.*
