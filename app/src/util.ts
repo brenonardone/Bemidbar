@@ -48,7 +48,13 @@ export function ocorrencias(texto: string, termos: string[]): Array<[number, num
   for (const t of termos) {
     for (let i = n.indexOf(t); i >= 0; i = n.indexOf(t, i + t.length)) {
       if (i > 0 && LETRA.test(n[i - 1])) continue;
-      out.push([mapa[i], mapa[i + t.length - 1] + 1]);
+      let fim = i + t.length;
+      if (fim < n.length && LETRA.test(n[fim])) {
+        const plural = /^(es|s)(?![\p{L}\p{N}])/u.exec(n.slice(fim, fim + 3));
+        if (!plural) continue;
+        fim += plural[0].length;
+      }
+      out.push([mapa[i], mapa[fim - 1] + 1]);
     }
   }
   return out.sort((a, b) => a[0] - b[0]);

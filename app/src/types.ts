@@ -10,12 +10,8 @@ export interface Estudo {
   id: string;
   titulo: string;
   caminho: string;
-  colecao: string;
   serie: string;
   tipo: string;
-  criado: string;
-  atualizado: string;
-  palavras: number;
   refs: RefData[];
   html: string;
   texto: string;
@@ -30,7 +26,6 @@ export interface Bloco {
 export interface Capitulo {
   titulo: string;
   blocos: Bloco[];
-  palavras: number;
 }
 
 export interface Livro {
@@ -38,18 +33,10 @@ export interface Livro {
   titulo: string;
   arquivo: string;
   capitulos: Capitulo[];
-  palavras: number;
-  refs: RefData[];
-}
-
-export interface Atividade {
-  d: string;
-  n: number;
 }
 
 export interface Dados {
   gerado: string;
   estudos: Estudo[];
   livros: Livro[];
-  atividade: Atividade[];
 }
