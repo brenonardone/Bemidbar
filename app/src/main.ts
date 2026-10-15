@@ -153,16 +153,35 @@ function vEstudo(id: string): void {
   const refs = refsUnicas(e.refs);
   app.innerHTML = `
     <a href="#estudos" class="voltar">← Estudos</a>
-    <article class="leitor">
-      <header class="leitor-cab card">
-        <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
-        <h1>${escapeHtml(e.titulo)}</h1>
-        ${refs.length ? `<div class="chips">${refs.map(botaoRef).join("")}</div>` : ""}
-      </header>
-      <div class="card prose" id="texto">${e.html}</div>
-    </article>`;
+    <header class="leitor-cab card">
+      <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
+      <h1>${escapeHtml(e.titulo)}</h1>
+      ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
+    </header>
+    <div class="livro-grade">
+      <nav class="card indice indice-estudo" aria-label="Partes do estudo"><h3 class="rotulo">Partes do estudo</h3><ol></ol></nav>
+      <article class="card prose" id="texto">${e.html}</article>
+    </div>`;
   ligarRefs();
-  const primeiro = realcar($("#texto")!);
+  const texto = $("#texto")!;
+  texto.querySelector("h1")?.remove();
+  const lista = app.querySelector(".indice-estudo ol")!;
+  const titulos = [...texto.querySelectorAll("h2")];
+  titulos.forEach((h, i) => {
+    h.id = `parte-${i + 1}`;
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = `#estudo-${e.id}`;
+    a.textContent = h.textContent ?? "";
+    a.addEventListener("click", (ev) => {
+      ev.preventDefault();
+      h.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    li.append(a);
+    lista.append(li);
+  });
+  if (!titulos.length) app.querySelector(".indice-estudo")!.remove();
+  const primeiro = realcar(texto);
   if (primeiro) primeiro.scrollIntoView({ block: "center" });
   else window.scrollTo(0, 0);
 }
@@ -206,6 +225,13 @@ function vLivro(l: Livro, cap: number): void {
 
 /* ---------- busca ---------- */
 
+/** Nome da parte do estudo ("4. Exposição fiel") onde está a posição dada. */
+function parteDe(texto: string, pos: number): string {
+  let achou = "";
+  for (const m of texto.slice(0, pos).matchAll(/^(\d{1,2})\.\s+([^\n]{3,60})$/gm)) achou = `${m[1]}. ${m[2]}`;
+  return achou;
+}
+
 type ResL = { l: Livro; c: number; i: number; html: string; p: number };
 
 function vBusca(q: string): void {
@@ -236,7 +262,13 @@ function vBusca(q: string): void {
           html: `<span class="chips">${achadas.map((r) => chip(refTexto(r), "ref")).join("")}</span><span class="res-trecho">${trecho(e.texto, termosRef)}</span>`,
         });
     } else if (termos.length && temTodos(`${e.titulo}\n${e.texto}`)) {
-      rE.push({ e, p: pontos(`${e.titulo}\n${e.texto}`), html: `<span class="res-trecho">${trecho(e.texto, realce(e.texto))}</span>` });
+      const occ = ocorrencias(e.texto, realce(e.texto));
+      const parte = occ.length ? parteDe(e.texto, occ[0][0]) : "";
+      rE.push({
+        e,
+        p: pontos(`${e.titulo}\n${e.texto}`),
+        html: `${parte ? `<span class="parte">${escapeHtml(parte)}</span>` : ""}<span class="res-trecho">${trecho(e.texto, realce(e.texto))}</span>`,
+      });
     }
   }
   for (const l of dados.livros)
