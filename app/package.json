@@ -1,0 +1,17 @@
+{
+  "name": "bemidbar-estudos",
+  "private": true,
+  "type": "module",
+  "description": "Painel de estudos bíblicos e livros em escrita — gera um único dist/index.html",
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "fflate": "^0.8.2",
+    "marked": "^14.1.4",
+    "typescript": "^5.7.0"
+  }
+}
