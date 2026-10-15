@@ -177,6 +177,7 @@ async function main(): Promise<void> {
   const css = readFileSync(path.join(APP, "src/styles.css"), "utf8");
   const json = JSON.stringify(dados).replace(/</g, "\\u003c");
   const html = `<title>Bemidbar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Estudos bíblicos, sermões e livros em escrita">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

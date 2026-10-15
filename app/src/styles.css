@@ -50,6 +50,8 @@ body {
   mask-image: radial-gradient(ellipse 58% 52% at 50% 46%, #000 25%, transparent 78%);
 }
 
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--papel); }
+
 /* topo de vidro desfocado */
 .topo {
   position: sticky;
@@ -62,7 +64,7 @@ body {
   box-shadow: 0 10px 30px -24px rgba(150, 18, 38, 0.6);
 }
 .topo-in {
-  max-width: 1240px; margin: 0 auto; padding-inline: 18px; padding-block: 12px 0;
+  max-width: 1240px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); padding-block: 12px 0;
   display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
 }
 .marca { display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--tinta); }
@@ -104,7 +106,7 @@ body {
 
 main#app {
   position: relative; z-index: 1;
-  max-width: 1240px; margin: 0 auto; padding-inline: 18px; padding-block: 26px 80px;
+  max-width: 1240px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); padding-block: 26px 80px;
   display: flex; flex-direction: column; gap: 18px;
 }
 
