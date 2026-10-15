@@ -166,22 +166,53 @@ function vEstudo(id: string): void {
   const texto = $("#texto")!;
   texto.querySelector("h1")?.remove();
   const lista = app.querySelector(".indice-estudo ol")!;
-  const titulos = [...texto.querySelectorAll("h2")];
-  titulos.forEach((h, i) => {
-    h.id = `parte-${i + 1}`;
+  // agrupa cada parte (h2 + o que vem até o próximo h2) numa <section>
+  const partes: HTMLElement[] = [];
+  for (const h of [...texto.querySelectorAll(":scope > h2")]) {
+    const sec = document.createElement("section");
+    sec.className = "parte-estudo";
+    h.before(sec);
+    let n: ChildNode | null = h;
+    while (n && !(n !== h && n.nodeName === "H2")) {
+      const prox: ChildNode | null = n.nextSibling;
+      sec.append(n);
+      n = prox;
+    }
+    partes.push(sec);
+  }
+  const botoes: HTMLButtonElement[] = [];
+  const mostrar = (i: number, rolar = true) => {
+    partes.forEach((p, k) => (p.hidden = i >= 0 && k !== i));
+    texto.classList.toggle("tudo", i < 0);
+    botoes.forEach((b, k) => b.classList.toggle("atual", k === i || (i < 0 && k === partes.length)));
+    botoes[i < 0 ? partes.length : i]?.scrollIntoView({ block: "nearest", inline: "center" });
+    if (rolar) texto.scrollIntoView({ block: "start" });
+  };
+  const rotulos = [...partes.map((p) => p.querySelector("h2")?.textContent ?? ""), "Ver tudo"];
+  rotulos.forEach((t, i) => {
     const li = document.createElement("li");
-    const a = document.createElement("a");
-    a.href = `#estudo-${e.id}`;
-    a.textContent = h.textContent ?? "";
-    a.addEventListener("click", (ev) => {
-      ev.preventDefault();
-      h.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-    li.append(a);
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = t;
+    b.addEventListener("click", () => mostrar(i === partes.length ? -1 : i));
+    botoes.push(b);
+    li.append(b);
     lista.append(li);
   });
-  if (!titulos.length) app.querySelector(".indice-estudo")!.remove();
+  partes.forEach((p, i) => {
+    if (i < partes.length - 1) {
+      const prox = document.createElement("button");
+      prox.type = "button";
+      prox.className = "proxima";
+      prox.textContent = `${rotulos[i + 1]} →`;
+      prox.addEventListener("click", () => mostrar(i + 1));
+      p.append(prox);
+    }
+  });
+  if (!partes.length) app.querySelector(".indice-estudo")!.remove();
   const primeiro = realcar(texto);
+  if (primeiro && partes.length) mostrar(Math.max(0, partes.findIndex((p) => p.contains(primeiro))), false);
+  else if (partes.length) mostrar(0, false);
   if (primeiro) primeiro.scrollIntoView({ block: "center" });
   else window.scrollTo(0, 0);
 }
