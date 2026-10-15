@@ -14,8 +14,6 @@ const estado = {
   filtro: { tipo: "", livro: "" },
 };
 
-const EXEMPLOS = ["Efésios", "Mt 5:13", "2 Reis 2", "sal da terra", "makarios", "Espírito Santo"];
-
 /* ---------- componentes ---------- */
 
 const secao = (titulo: string, extra = "") =>
@@ -98,7 +96,6 @@ function vInicio(): void {
       <p class="hero-he" lang="he" dir="rtl">בְּמִדְבַּר</p>
       <h1>Bemidbar</h1>
       <p class="hero-sub">Pesquise um livro da Bíblia, um tema ou uma passagem.</p>
-      <div class="chips exemplos">${EXEMPLOS.map((x) => `<button type="button" class="chip ref" data-busca="${escapeHtml(x)}">${escapeHtml(x)}</button>`).join("")}</div>
     </header>
     ${secao("Livros em escrita")}
     <div class="resultados">${dados.livros

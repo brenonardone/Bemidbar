@@ -229,8 +229,6 @@ mark { background: rgba(255, 59, 82, 0.22); color: inherit; border-radius: 3px; 
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
-.exemplos { margin-top: 16px; }
-.exemplos .chip { font-size: 12px; padding: 8px 12px; }
 .vazio-card { padding: 26px 24px; display: flex; flex-direction: column; gap: 6px; color: var(--tinta-2); }
 .vazio-card p { margin: 0; }
 .livro-card .res-trecho { font-size: 14px; }
