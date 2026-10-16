@@ -69,12 +69,15 @@ function abas(rota: string): void {
   const itens: Array<[string, string]> = [
     ["inicio", "Início"],
     ["estudos", "Estudos"],
-    ...dados.livros.map((l): [string, string] => [`livro-${l.id}`, l.titulo]),
+    ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
     .map(([h, t]) => {
       const ativo =
-        !estado.busca && (rota === h || rota.startsWith(`${h}-`) || (h === "estudos" && rota.startsWith("estudo-")));
+        !estado.busca &&
+        (rota === h ||
+          (h === "estudos" && rota.startsWith("estudo-")) ||
+          (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
     .join("");
@@ -97,11 +100,18 @@ function vInicio(): void {
       <h1>Bemidbar</h1>
       <p class="hero-sub">Pesquise um livro da Bíblia, um tema ou uma passagem.</p>
     </header>
-    ${secao("Livros em escrita")}
-    <div class="resultados">${dados.livros
+    ${secao("Manuscritos")}
+    ${cartoesLivros()}
+    ${secao("Estudos")}
+    ${dados.estudos.length ? `<div class="resultados">${dados.estudos.map((e) => cartaoEstudo(e)).join("")}</div>` : vazioEstudos}`;
+  ligarRefs();
+}
+
+function cartoesLivros(): string {
+  return `<div class="resultados">${dados.livros
       .map(
         (l) => `<a class="card res livro-card" href="#livro-${l.id}">
-          <span class="rotulo">Livro</span>
+          <span class="rotulo">Manuscrito</span>
           <strong>${escapeHtml(l.titulo)}</strong>
           <span class="res-trecho">${l.capitulos
             .filter((c) => /^cap[ií]tulo/i.test(c.titulo))
@@ -109,10 +119,11 @@ function vInicio(): void {
             .join(" · ")}</span>
         </a>`,
       )
-      .join("")}</div>
-    ${secao("Estudos")}
-    ${dados.estudos.length ? `<div class="resultados">${dados.estudos.map((e) => cartaoEstudo(e)).join("")}</div>` : vazioEstudos}`;
-  ligarRefs();
+      .join("")}</div>`;
+}
+
+function vManuscritos(): void {
+  app.innerHTML = `${secao("Manuscritos")}${cartoesLivros()}`;
 }
 
 function vEstudos(): void {
@@ -220,8 +231,9 @@ function vEstudo(id: string): void {
 function vLivro(l: Livro, cap: number): void {
   const c = l.capitulos[cap] ?? l.capitulos[0];
   app.innerHTML = `
+    <a href="#manuscritos" class="voltar">← Manuscritos</a>
     <header class="hero hero-livro">
-      <span class="rotulo">Livro em escrita</span>
+      <span class="rotulo">Manuscrito</span>
       <h1>${escapeHtml(l.titulo)}</h1>
     </header>
     <div class="livro-grade">
@@ -386,6 +398,7 @@ function render(): void {
   abas(rota);
   if (estado.busca.trim()) return vBusca(estado.busca.trim());
   if (rota === "estudos") return vEstudos();
+  if (rota === "manuscritos") return vManuscritos();
   if (rota.startsWith("estudo-")) return vEstudo(rota.slice(7));
   for (const l of dados.livros) {
     if (rota === `livro-${l.id}`) return vLivro(l, 0);
