@@ -87,7 +87,10 @@ function abas(rota: string): void {
     })
     .join("");
   const ativa = document.querySelector<HTMLElement>("#abas .ativa");
-  if (ativa) ativa.parentElement!.scrollLeft = ativa.offsetLeft - 12;
+  if (ativa) {
+    const barra = ativa.parentElement!;
+    barra.scrollLeft += ativa.getBoundingClientRect().left - barra.getBoundingClientRect().left - 12;
+  }
 }
 
 /** Realça a frase buscada; se ela não aparecer, realça as palavras soltas. */
