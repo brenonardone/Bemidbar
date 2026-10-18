@@ -423,10 +423,10 @@
 14. Eu tenho "colo" para as pessoas aflitas, ou só doutrina e polêmica?
 15. Eu lidero pelo amor ou pela imposição? Penso, como Luís XIV, que "a igreja sou eu"?
 16. Há alguma frieza, falta de sinceridade, orgulho, preguiça ou negligência na oração que esteja entristecendo o Espírito no meu ministério?
-18. Eu tenho o hábito de orar ou o espírito de oração? Quanto tempo passo sem erguer o coração a Deus?
-19. As minhas orações públicas são vivas ou "oficiais, formais e frias"?
-20. Eu seria da "família Graça-Escassa": correto por fora, mas sem a vida da graça?
-17. Que "palavra impensada", como a de Moisés, poderia marcar os últimos anos do meu ministério?
+17. Eu tenho o hábito de orar ou o espírito de oração? Quanto tempo passo sem erguer o coração a Deus?
+18. As minhas orações públicas são vivas ou "oficiais, formais e frias"?
+19. Eu seria da "família Graça-Escassa": correto por fora, mas sem a vida da graça?
+20. Que "palavra impensada", como a de Moisés, poderia marcar os últimos anos do meu ministério?
 
 ## 9. Aplicações
 
@@ -444,6 +444,6 @@
 12. **Antes de aconselhar, ouça:** discirna se a pessoa precisa de consolo ou de repreensão.
 13. **Lidere servindo:** consulte os irmãos, ceda no que não é essencial e seja firme no que é.
 14. **Examine-se diante de Deus:** peça que ele mostre o que entristece o Espírito em você (Sl 139:23-24).
-16. **Cultive o espírito de oração:** ao longo do dia, faça orações curtas entre uma tarefa e outra, sem esperar o momento formal.
-17. **Prepare o coração para a oração pública:** ore em secreto antes de orar diante da igreja.
-15. **Sirva com tremor:** quanto mais fruto, mais humildade. "Importa que Ele cresça, e eu diminua."
+15. **Cultive o espírito de oração:** ao longo do dia, faça orações curtas entre uma tarefa e outra, sem esperar o momento formal.
+16. **Prepare o coração para a oração pública:** ore em secreto antes de orar diante da igreja.
+17. **Sirva com tremor:** quanto mais fruto, mais humildade. "Importa que Ele cresça, e eu diminua."
