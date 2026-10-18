@@ -341,7 +341,7 @@ function vGlossario(): void {
       ]
         .map(([v, t]) => `<button type="button" data-idioma="${v}" class="${g.idioma === v ? "ativo" : ""}" aria-pressed="${g.idioma === v}">${t} <b>${n(v)}</b></button>`)
         .join("")}</div>
-      <label><span>Filtrar palavra ou sentido</span><input id="f-termo" type="search" autocomplete="off" placeholder="ex.: graça, logos, chesed" value="${escapeHtml(g.filtro)}"></label>
+      <label><span>Filtrar palavra ou sentido</span><input id="f-termo" type="search" autocomplete="off" placeholder="ex.: graça, logos, segullah" value="${escapeHtml(g.filtro)}"></label>
     </div>
     <div id="lista-termos"></div>`;
   const desenhar = () => {
