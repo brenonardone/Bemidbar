@@ -10,13 +10,14 @@ import { build } from "esbuild";
 import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
 import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
-import type { Bloco, Capitulo, Dados, Estudo, Livro, Termo } from "../src/types.ts";
+import type { Bloco, Capitulo, Dados, Estudo, Leitura, Livro, Termo } from "../src/types.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
 const RAIZ = path.resolve(APP, "..");
 const PASTA_ESTUDOS = path.join(APP, "estudos");
 const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_GLOSSARIO = path.join(APP, "glossario");
+const PASTA_LEITURAS = path.join(APP, "leituras");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
   A_Majestade_de_Cristo: "A Majestade de Cristo",
@@ -179,6 +180,40 @@ function lerGlossario(estudos: Estudo[]): Termo[] {
   return [...porChave.values()].sort((a, b) => ordem(a.termo).localeCompare(ordem(b.termo), "pt"));
 }
 
+/** Estudos de livros: uma pasta por livro ("Título - Autor"), um .md por parte (visão geral, capítulos). */
+function lerLeituras(): Leitura[] {
+  let pastas: string[] = [];
+  try {
+    pastas = readdirSync(PASTA_LEITURAS).filter((n) => statSync(path.join(PASTA_LEITURAS, n)).isDirectory());
+  } catch {
+    return [];
+  }
+  return pastas
+    .map((pasta) => {
+      const corte = pasta.lastIndexOf(" - ");
+      const partes = arquivosMd(path.join(PASTA_LEITURAS, pasta))
+        .sort((a, b) => a.localeCompare(b, "pt", { numeric: true }))
+        .map((arq) => {
+          const md = readFileSync(arq, "utf8");
+          const texto = textoPlano(md);
+          return {
+            titulo: /^#\s+(.+)$/m.exec(md)?.[1].trim() ?? path.basename(arq, ".md"),
+            html: marked.parse(md, { async: false, gfm: true, breaks: true }),
+            texto,
+            refs: extrairRefs(texto),
+          };
+        });
+      return {
+        id: slug(pasta).slice(-60),
+        titulo: corte > 0 ? pasta.slice(0, corte) : pasta,
+        autor: corte > 0 ? pasta.slice(corte + 3) : "",
+        partes,
+      };
+    })
+    .filter((l) => l.partes.length)
+    .sort((a, b) => a.titulo.localeCompare(b.titulo, "pt"));
+}
+
 const decodificar = (s: string) =>
   s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
 
@@ -228,6 +263,7 @@ async function main(): Promise<void> {
     estudos: lerEstudos(),
     esbocos: [],
     glossario: [],
+    leituras: lerLeituras(),
     livros: lerLivros(),
   };
   dados.esbocos = lerEsbocos(dados.estudos);
@@ -266,7 +302,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.livros.length} livros`,
   );
 }
 

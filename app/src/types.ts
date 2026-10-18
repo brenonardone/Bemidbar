@@ -53,10 +53,26 @@ export interface Termo {
   usos: Uso[];
 }
 
+export interface ParteLeitura {
+  titulo: string;
+  html: string;
+  texto: string;
+  refs: RefData[];
+}
+
+/** Estudo de um livro (de outro autor), feito aos poucos, capítulo por capítulo. */
+export interface Leitura {
+  id: string;
+  titulo: string;
+  autor: string;
+  partes: ParteLeitura[];
+}
+
 export interface Dados {
   gerado: string;
   estudos: Estudo[];
   esbocos: Estudo[];
   glossario: Termo[];
+  leituras: Leitura[];
   livros: Livro[];
 }

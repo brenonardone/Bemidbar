@@ -1,4 +1,4 @@
-import type { Dados, Estudo, Livro, RefData, Termo } from "./types.ts";
+import type { Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
@@ -72,6 +72,7 @@ function abas(rota: string): void {
     ["inicio", "Início"],
     ["estudos", "Estudos"],
     ["esbocos", "Esboços Homiléticos"],
+    ["leituras", "Estudos de Livros"],
     ["glossario", "Glossário"],
     ["manuscritos", "Manuscritos"],
   ];
@@ -82,6 +83,7 @@ function abas(rota: string): void {
         (rota === h ||
           (h === "estudos" && rota.startsWith("estudo-")) ||
           (h === "esbocos" && rota.startsWith("esboco-")) ||
+          (h === "leituras" && rota.startsWith("leitura-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
@@ -377,6 +379,57 @@ function vGlossario(): void {
   window.scrollTo(0, 0);
 }
 
+const vazioLeituras = `<div class="card vazio-card">
+  <p><b>Nenhum livro ainda.</b></p>
+  <p>Mande as fotos das páginas à medida que for lendo. Cada livro ganha uma visão geral e um estudo por capítulo, que vão aparecendo aqui.</p>
+</div>`;
+
+function vLeituras(): void {
+  app.innerHTML = `${secao("Estudos de Livros")}${
+    dados.leituras.length
+      ? `<div class="resultados">${dados.leituras
+          .map(
+            (l) => `<a class="card res livro-card" href="#leitura-${l.id}">
+              <span class="rotulo">${escapeHtml(l.autor || "Livro")}</span>
+              <strong>${escapeHtml(l.titulo)}</strong>
+              <span class="res-trecho">${l.partes.map((p) => escapeHtml(p.titulo)).join(" · ")}</span>
+            </a>`,
+          )
+          .join("")}</div>`
+      : vazioLeituras
+  }`;
+}
+
+function vLeitura(l: Leitura, n: number): void {
+  const p = l.partes[n] ?? l.partes[0];
+  n = l.partes.indexOf(p);
+  app.innerHTML = `
+    <a href="#leituras" class="voltar">← Estudos de Livros</a>
+    <header class="hero hero-livro">
+      <span class="rotulo">${escapeHtml(l.autor || "Livro")}</span>
+      <h1>${escapeHtml(l.titulo)}</h1>
+    </header>
+    <div class="livro-grade">
+      <nav class="card indice" aria-label="Partes do livro">
+        <h3 class="rotulo">Partes</h3>
+        <ol>${l.partes
+          .map((x, i) => `<li><a href="#leitura-${l.id}-p${i}"${i === n ? ' class="atual" aria-current="true"' : ""}>${escapeHtml(x.titulo)}</a></li>`)
+          .join("")}</ol>
+      </nav>
+      <article class="card prose livro-texto" id="texto">
+        ${p.html}
+        <nav class="paginacao">
+          ${n > 0 ? `<a href="#leitura-${l.id}-p${n - 1}">← ${escapeHtml(l.partes[n - 1].titulo)}</a>` : "<span></span>"}
+          ${n < l.partes.length - 1 ? `<a href="#leitura-${l.id}-p${n + 1}">${escapeHtml(l.partes[n + 1].titulo)} →</a>` : ""}
+        </nav>
+      </article>
+    </div>`;
+  ligarRefs();
+  const primeiro = realcar($("#texto")!);
+  if (primeiro) primeiro.scrollIntoView({ block: "center" });
+  else window.scrollTo(0, 0);
+}
+
 /* ---------- busca ---------- */
 
 /** Nome da parte do estudo ("4. Exposição fiel") onde está a posição dada. */
@@ -404,6 +457,15 @@ function vBusca(q: string): void {
 
   const rE: Array<{ e: Estudo; html: string; p: number }> = [];
   const rS: Array<{ e: Estudo; html: string; p: number }> = [];
+  const rLe: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
+  for (const l of dados.leituras)
+    l.partes.forEach((pt, n) => {
+      if (ref) {
+        if (pt.refs.some((r) => refCasa(ref, r))) rLe.push({ l, n, p: 1, html: `<span class="res-trecho">${trecho(pt.texto, termosRef)}</span>` });
+      } else if (termos.length && temTodos(`${pt.titulo}\n${pt.texto}`))
+        rLe.push({ l, n, p: pontos(pt.texto), html: `<span class="res-trecho">${trecho(pt.texto, realce(pt.texto))}</span>` });
+    });
+  rLe.sort((a, b) => b.p - a.p);
   const rG = ref || !termos.length ? [] : dados.glossario.filter((t) => temTodos(textoTermo(t)));
   const rL: ResL[] = [];
   const secoes: Array<{ l: Livro; c: number }> = [];
@@ -450,7 +512,7 @@ function vBusca(q: string): void {
   const destaque = ref ? [] : comFrase ? [frase] : termos;
   const destaqueAlt = comFrase ? termos : [];
 
-  const nada = !rE.length && !rS.length && !rG.length && !rL.length && !secoes.length;
+  const nada = !rE.length && !rS.length && !rG.length && !rLe.length && !rL.length && !secoes.length;
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
     ${
@@ -473,6 +535,17 @@ function vBusca(q: string): void {
               (r) => `<a class="card res" href="#estudo-${r.e.id}" data-destaque="1">
                 <span class="rotulo">${escapeHtml([r.e.tipo, r.e.serie].filter(Boolean).join(" · "))}</span>
                 <strong>${escapeHtml(r.e.titulo)}</strong>${r.html}</a>`,
+            )
+            .join("")}</div>`
+        : ""
+    }
+    ${
+      rLe.length
+        ? `<h3 class="grupo">Estudos de livros</h3><div class="resultados">${rLe
+            .map(
+              (r) => `<a class="card res" href="#leitura-${r.l.id}-p${r.n}" data-destaque="1">
+                <span class="rotulo">${escapeHtml([r.l.titulo, r.l.autor].filter(Boolean).join(" · "))}</span>
+                <strong>${escapeHtml(r.l.partes[r.n].titulo)}</strong>${r.html}</a>`,
             )
             .join("")}</div>`
         : ""
@@ -534,6 +607,12 @@ function render(): void {
   if (rota === "estudos") return vEstudos();
   if (rota === "esbocos") return vEsbocos();
   if (rota === "glossario") return vGlossario();
+  if (rota === "leituras") return vLeituras();
+  for (const l of dados.leituras) {
+    if (rota === `leitura-${l.id}`) return vLeitura(l, 0);
+    const m = new RegExp(`^leitura-${l.id}-p(\\d+)$`).exec(rota);
+    if (m) return vLeitura(l, Number(m[1]));
+  }
   if (rota.startsWith("esboco-")) return vEsboco(rota.slice(7));
   if (rota === "manuscritos") return vManuscritos();
   if (rota.startsWith("estudo-")) return vEstudo(rota.slice(7));
