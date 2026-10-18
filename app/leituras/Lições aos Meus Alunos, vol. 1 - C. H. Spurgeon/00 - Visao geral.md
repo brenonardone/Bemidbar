@@ -10,7 +10,7 @@
 | **Editora** | PES (Publicações Evangélicas Selecionadas) |
 | **Original** | *Lectures to My Students*, preleções dadas aos alunos do Colégio de Pastores de Spurgeon, em Londres |
 | **Gênero** | teologia pastoral e homilética, em forma de preleções |
-| **Estado da leitura** | em andamento: capítulo 1, até a p. 11 |
+| **Estado da leitura** | capítulo 1 lido (faltam as fotos das pp. 24-25 e 32-33) |
 
 *O ano desta edição em português ainda não foi conferido. Mande a foto da página com a ficha técnica para completar.*
 
