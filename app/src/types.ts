@@ -17,6 +17,8 @@ export interface Estudo {
   texto: string;
   /** Em esboços tirados de um estudo: o id do estudo de origem. */
   estudo?: string;
+  /** Em esboços tirados de um estudo de livro: o link da parte de origem. */
+  origem?: { href: string; titulo: string };
 }
 
 export interface Bloco {

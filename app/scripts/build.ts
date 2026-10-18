@@ -91,7 +91,7 @@ function lerEstudos(): Estudo[] {
 const campo = (md: string, nome: string) => new RegExp(`^\\*\\*${nome}:\\*\\*\\s*(.+)$`, "m").exec(md)?.[1].trim();
 
 /** Esboços: os arquivos de app/esbocos/ e a parte "Divisão homilética" de cada estudo. */
-function lerEsbocos(estudos: Estudo[]): Estudo[] {
+function lerEsbocos(estudos: Estudo[], leituras: LeituraComMd[]): Estudo[] {
   const lista: Estudo[] = [];
   for (const arq of arquivosMd(PASTA_ESBOCOS)) {
     const rel = path.relative(PASTA_ESBOCOS, arq);
@@ -128,6 +128,25 @@ function lerEsbocos(estudos: Estudo[]): Estudo[] {
       estudo: e.id,
     });
   }
+  // a "Divisão homilética" dos estudos de livros (app/leituras/)
+  for (const l of leituras)
+    l.partes.forEach((p, n) => {
+      const m = /^##\s+\d+\.\s*Divis[ãa]o homil[ée]tica[^\n]*\n([\s\S]*?)(?=^##\s|(?![\s\S]))/im.exec(p.md);
+      if (!m) return;
+      const corpo = m[1].replace(/\n-{3,}\s*$/, "").trim();
+      const texto = textoPlano(corpo);
+      lista.push({
+        id: `${l.id}-p${n}-esboco`,
+        titulo: campo(corpo, "Título") ?? p.titulo,
+        caminho: "",
+        serie: l.titulo,
+        tipo: "Temático",
+        refs: extrairRefs(texto),
+        html: marked.parse(corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""), { async: false, gfm: true, breaks: true }),
+        texto,
+        origem: { href: `#leitura-${l.id}-p${n}`, titulo: `${l.titulo}, ${p.titulo}` },
+      });
+    });
   return lista.sort((a, b) => a.serie.localeCompare(b.serie, "pt") || a.titulo.localeCompare(b.titulo, "pt"));
 }
 
@@ -181,7 +200,9 @@ function lerGlossario(estudos: Estudo[]): Termo[] {
 }
 
 /** Estudos de livros: uma pasta por livro ("Título - Autor"), um .md por parte (visão geral, capítulos). */
-function lerLeituras(): Leitura[] {
+type LeituraComMd = Omit<Leitura, "partes"> & { partes: Array<Leitura["partes"][number] & { md: string }> };
+
+function lerLeituras(): LeituraComMd[] {
   let pastas: string[] = [];
   try {
     pastas = readdirSync(PASTA_LEITURAS).filter((n) => statSync(path.join(PASTA_LEITURAS, n)).isDirectory());
@@ -197,6 +218,7 @@ function lerLeituras(): Leitura[] {
           const md = readFileSync(arq, "utf8");
           const texto = textoPlano(md);
           return {
+            md,
             titulo: /^#\s+(.+)$/m.exec(md)?.[1].trim() ?? path.basename(arq, ".md"),
             html: marked.parse(md, { async: false, gfm: true, breaks: true }),
             texto,
@@ -263,10 +285,12 @@ async function main(): Promise<void> {
     estudos: lerEstudos(),
     esbocos: [],
     glossario: [],
-    leituras: lerLeituras(),
+    leituras: [],
     livros: lerLivros(),
   };
-  dados.esbocos = lerEsbocos(dados.estudos);
+  const leituras = lerLeituras();
+  dados.esbocos = lerEsbocos(dados.estudos, leituras);
+  dados.leituras = leituras.map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.glossario = lerGlossario(dados.estudos);
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],

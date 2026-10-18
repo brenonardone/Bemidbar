@@ -1,6 +1,6 @@
-# Capítulo 1: O Espírito Santo em relação ao nosso ministério
+# Capítulo 1 · Fichamento: anotações de leitura
 
-*Capítulo lido por completo: pp. 7-36.*
+*Anotações página por página (pp. 7-36), com resumo, citações, termos e textos bíblicos. O estudo organizado do capítulo está na parte anterior.*
 
 ## 1. Resumo
 

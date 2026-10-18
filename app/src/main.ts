@@ -191,6 +191,7 @@ function vEsboco(id: string): void {
       <span class="rotulo">${escapeHtml(["Esboço", e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
       <h1>${escapeHtml(e.titulo)}</h1>
       ${origem ? `<a class="do-estudo" href="#estudo-${origem.id}">Do estudo: ${escapeHtml(origem.titulo)} →</a>` : ""}
+      ${e.origem ? `<a class="do-estudo" href="${e.origem.href}">Do estudo do livro: ${escapeHtml(e.origem.titulo)} →</a>` : ""}
     </header>
     <article class="card prose esboco" id="texto">${e.html}</article>`;
   const texto = $("#texto")!;
