@@ -41,3 +41,11 @@
 | Hebreus 10 | Hc 2:4 | אֱמוּנָה | *emunah* | fé, fidelidade, firmeza | da raiz *aman* (de onde vem "amém"): firmeza que confia |
 | Efésios 1 | Sl 110:1 | יָמִין | *yamin* | mão direita | o lugar de honra e de poder (Ef 1:20) |
 | Efésios 1 | Sl 110:1 | הֲדֹם | *hadom* | estrado | "por estrado dos teus pés": a vitória completa (Ef 1:22) |
+| Tiago 3 | Pv 18:21 | לָשׁוֹן | *lashon* | língua | "a morte e a vida estão no poder da língua" (literalmente, "na mão da língua") |
+| Tiago 3 | Pv 10:19 | פֶּשַׁע | *pesha* | transgressão, rebeldia | "no muito falar não falta transgressão" |
+| Tiago 3 | Sl 39:1 | מַחְסוֹם | *machsom* | mordaça, focinheira | "porei mordaça à minha boca"; cf. o freio de Tg 3:2-3 |
+| Tiago 3 | Sl 140:3 | עַכְשׁוּב | *akhshuv* | víbora, serpente venenosa | "veneno de víbora está debaixo dos seus lábios" (cf. Tg 3:8; Rm 3:13) |
+| Tiago 3 | Gn 1:26 | צֶלֶם | *tselem* | imagem | "à nossa imagem"; base da dignidade de todo ser humano (Tg 3:9) |
+| Tiago 3 | Gn 1:26 | דְּמוּת | *demut* | semelhança | "conforme a nossa semelhança"; na Septuaginta, *homoiōsis*, a palavra de Tg 3:9 |
+| Tiago 3 | Is 32:17 | צְדָקָה | *tsedaqah* | justiça | "o efeito da justiça será paz" (cf. Tg 3:18) |
+| Tiago 3 | Is 32:17 | שָׁלוֹם | *shalom* | paz, inteireza, bem-estar | mais que ausência de conflito: a vida inteira em ordem diante de Deus |
