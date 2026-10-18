@@ -132,7 +132,7 @@ function vEstudos(): void {
     return;
   }
   const f = estado.filtro;
-  const tipos = [...new Set(dados.estudos.map((e) => e.tipo))].sort((a, b) => a.localeCompare(b, "pt"));
+  const tipos = ["Textual", "Temático"];
   const livros = [...new Set(dados.estudos.flatMap((e) => e.refs.map((r) => r.l)))].sort(
     (a, b) => (ORDEM_LIVRO[a] ?? 99) - (ORDEM_LIVRO[b] ?? 99),
   );

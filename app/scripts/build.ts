@@ -9,7 +9,7 @@ import path from "node:path";
 import { build } from "esbuild";
 import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
-import { extrairRefs } from "../src/refs.ts";
+import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
 import type { Bloco, Capitulo, Dados, Estudo, Livro } from "../src/types.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
@@ -38,15 +38,11 @@ function arquivosMd(dir: string): string[] {
   });
 }
 
-function tipoDe(nome: string): string {
-  const n = slug(nome);
-  if (/ilustrac/.test(n)) return "Ilustrações";
-  if (/reflexao/.test(n)) return "Reflexão";
-  if (/compilado|completo/.test(n)) return "Compilado";
-  if (/sermao|roteiro/.test(n)) return "Sermão";
-  if (/esboc|estrutura/.test(n)) return "Esboço";
-  if (/introduc|notas/.test(n)) return "Introdução";
-  return "Estudo";
+const LIVROS_BIBLIA = new Set(Object.values(NOME_LIVRO).map(slug));
+
+/** Textual: pasta com nome de livro da Bíblia (ex.: "1 Pedro/"). Temático: qualquer outra (ex.: "Temas/"). */
+function tipoDe(pasta: string): string {
+  return LIVROS_BIBLIA.has(slug(pasta.split(path.sep)[0])) ? "Textual" : "Temático";
 }
 
 function textoPlano(md: string): string {
@@ -80,7 +76,7 @@ function lerEstudos(): Estudo[] {
       titulo,
       caminho: path.join("app/estudos", rel),
       serie: pasta === "." ? "" : pasta,
-      tipo: tipoDe(nome),
+      tipo: tipoDe(pasta),
       refs: extrairRefs(texto),
       html: marked.parse(md, { async: false, gfm: true }),
       texto,

@@ -15,7 +15,7 @@ Ferramenta de consulta: **pesquise um livro da Bíblia, um tema ou uma passagem*
 ## Como inserir um estudo
 1. Salve o estudo como `.md` em `app/estudos/`. Subpastas viram séries.
    - A primeira linha `# Título` vira o título.
-   - O tipo sai do nome do arquivo: `Sermao`, `Esboco`, `Reflexao`, `Ilustracoes`, `Introducao`, `Compilado`; os demais ficam como "Estudo".
+   - O tipo sai da pasta: numa pasta com nome de livro da Bíblia (`1 Pedro/`, `Atos/`…) o estudo é **Textual**; em qualquer outra (`Temas/`) é **Temático**.
    - As referências bíblicas ("Mt 5:13", "Efésios 1:3-14"…) são reconhecidas sozinhas.
 2. Rode o build:
    ```
