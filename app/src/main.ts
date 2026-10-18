@@ -1,4 +1,4 @@
-import type { Dados, Estudo, Livro, RefData } from "./types.ts";
+import type { Dados, Estudo, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
@@ -13,6 +13,7 @@ const estado = {
   alvo: "",
   filtro: { tipo: "", livro: "" },
   filtroEsb: { tipo: "", livro: "" },
+  glossario: { idioma: "", filtro: "" },
 };
 
 /* ---------- componentes ---------- */
@@ -71,6 +72,7 @@ function abas(rota: string): void {
     ["inicio", "Início"],
     ["estudos", "Estudos"],
     ["esbocos", "Esboços Homiléticos"],
+    ["glossario", "Glossário"],
     ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
@@ -84,6 +86,8 @@ function abas(rota: string): void {
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
     .join("");
+  const ativa = document.querySelector<HTMLElement>("#abas .ativa");
+  if (ativa) ativa.parentElement!.scrollLeft = ativa.offsetLeft - 12;
 }
 
 /** Realça a frase buscada; se ela não aparecer, realça as palavras soltas. */
@@ -299,6 +303,77 @@ function vLivro(l: Livro, cap: number): void {
   else window.scrollTo(0, 0);
 }
 
+const tirarTags = (h: string) => h.replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&#39;/g, "'");
+const textoTermo = (t: Termo) => `${t.termo} ${t.original} ${t.usos.map((u) => `${tirarTags(u.sentido)} ${tirarTags(u.obs)} ${u.ref}`).join(" ")}`;
+
+function cartaoTermo(t: Termo): string {
+  const sentidos = [...new Set(t.usos.map((u) => u.sentido).filter(Boolean))];
+  return `<article class="card termo" id="t-${t.id}">
+    <header>
+      <span class="t-termo">${escapeHtml(t.termo)}</span>
+      ${t.original ? `<span class="t-orig" lang="he" dir="rtl">${escapeHtml(t.original)}</span>` : ""}
+      <span class="rotulo">${t.idioma}</span>
+    </header>
+    <p class="t-sentido">${sentidos.join(" · ")}</p>
+    <ul class="usos">${t.usos
+      .map(
+        (u) => `<li>${u.estudo ? `<a href="#estudo-${u.estudo}">${escapeHtml(u.ref)}</a>` : `<span>${escapeHtml(u.ref)}</span>`}${
+          u.obs ? ` <span class="t-obs">${u.obs}</span>` : ""
+        }</li>`,
+      )
+      .join("")}</ul>
+  </article>`;
+}
+
+function vGlossario(): void {
+  const g = estado.glossario;
+  const n = (i: string) => dados.glossario.filter((t) => !i || t.idioma === i).length;
+  app.innerHTML = `
+    ${secao("Glossário", "grego e hebraico")}
+    <div class="card filtros">
+      <div class="segmento" role="group" aria-label="Idioma">${[
+        ["", "Todos"],
+        ["Grego", "Grego"],
+        ["Hebraico", "Hebraico"],
+      ]
+        .map(([v, t]) => `<button type="button" data-idioma="${v}" class="${g.idioma === v ? "ativo" : ""}" aria-pressed="${g.idioma === v}">${t} <b>${n(v)}</b></button>`)
+        .join("")}</div>
+      <label><span>Filtrar palavra ou sentido</span><input id="f-termo" type="search" autocomplete="off" placeholder="ex.: graça, logos, chesed" value="${escapeHtml(g.filtro)}"></label>
+    </div>
+    <div id="lista-termos"></div>`;
+  const desenhar = () => {
+    const termos = termosDe(g.filtro);
+    const lista = dados.glossario.filter(
+      (t) => (!g.idioma || t.idioma === g.idioma) && (!g.filtro.trim() || termos.every((q) => norm(textoTermo(t)).includes(q))),
+    );
+    let letra = "";
+    let html = "";
+    for (const t of lista) {
+      const l = norm(t.termo.replace(/^[^\p{L}]+/u, "")).charAt(0).toUpperCase();
+      if (l !== letra) {
+        if (letra) html += "</div>";
+        html += `<h3 class="grupo letra">${escapeHtml(l)}</h3><div class="termos">`;
+        letra = l;
+      }
+      html += cartaoTermo(t);
+    }
+    if (letra) html += "</div>";
+    $("#lista-termos")!.innerHTML = lista.length ? html : `<div class="card vazio-card"><p>Nenhuma palavra encontrada.</p></div>`;
+  };
+  app.querySelectorAll<HTMLButtonElement>("[data-idioma]").forEach((b) =>
+    b.addEventListener("click", () => {
+      g.idioma = b.dataset.idioma!;
+      vGlossario();
+    }),
+  );
+  ($("#f-termo") as HTMLInputElement).addEventListener("input", (ev) => {
+    g.filtro = (ev.target as HTMLInputElement).value;
+    desenhar();
+  });
+  desenhar();
+  window.scrollTo(0, 0);
+}
+
 /* ---------- busca ---------- */
 
 /** Nome da parte do estudo ("4. Exposição fiel") onde está a posição dada. */
@@ -326,6 +401,7 @@ function vBusca(q: string): void {
 
   const rE: Array<{ e: Estudo; html: string; p: number }> = [];
   const rS: Array<{ e: Estudo; html: string; p: number }> = [];
+  const rG = ref || !termos.length ? [] : dados.glossario.filter((t) => temTodos(textoTermo(t)));
   const rL: ResL[] = [];
   const secoes: Array<{ l: Livro; c: number }> = [];
 
@@ -371,7 +447,7 @@ function vBusca(q: string): void {
   const destaque = ref ? [] : comFrase ? [frase] : termos;
   const destaqueAlt = comFrase ? termos : [];
 
-  const nada = !rE.length && !rS.length && !rL.length && !secoes.length;
+  const nada = !rE.length && !rS.length && !rG.length && !rL.length && !secoes.length;
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
     ${
@@ -398,6 +474,7 @@ function vBusca(q: string): void {
             .join("")}</div>`
         : ""
     }
+    ${rG.length ? `<h3 class="grupo">Glossário</h3><div class="termos">${rG.slice(0, 12).map(cartaoTermo).join("")}</div>` : ""}
     ${
       rS.length
         ? `<h3 class="grupo">Esboços homiléticos</h3><div class="resultados">${rS
@@ -453,6 +530,7 @@ function render(): void {
   if (estado.busca.trim()) return vBusca(estado.busca.trim());
   if (rota === "estudos") return vEstudos();
   if (rota === "esbocos") return vEsbocos();
+  if (rota === "glossario") return vGlossario();
   if (rota.startsWith("esboco-")) return vEsboco(rota.slice(7));
   if (rota === "manuscritos") return vManuscritos();
   if (rota.startsWith("estudo-")) return vEstudo(rota.slice(7));

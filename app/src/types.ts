@@ -37,9 +37,26 @@ export interface Livro {
   capitulos: Capitulo[];
 }
 
+export interface Uso {
+  /** id do estudo onde a palavra é comentada */
+  estudo?: string;
+  ref: string;
+  sentido: string;
+  obs: string;
+}
+
+export interface Termo {
+  id: string;
+  idioma: "Grego" | "Hebraico";
+  termo: string;
+  original: string;
+  usos: Uso[];
+}
+
 export interface Dados {
   gerado: string;
   estudos: Estudo[];
   esbocos: Estudo[];
+  glossario: Termo[];
   livros: Livro[];
 }

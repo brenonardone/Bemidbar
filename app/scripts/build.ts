@@ -10,12 +10,13 @@ import { build } from "esbuild";
 import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
 import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
-import type { Bloco, Capitulo, Dados, Estudo, Livro } from "../src/types.ts";
+import type { Bloco, Capitulo, Dados, Estudo, Livro, Termo } from "../src/types.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
 const RAIZ = path.resolve(APP, "..");
 const PASTA_ESTUDOS = path.join(APP, "estudos");
 const PASTA_ESBOCOS = path.join(APP, "esbocos");
+const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
   A_Majestade_de_Cristo: "A Majestade de Cristo",
@@ -129,6 +130,55 @@ function lerEsbocos(estudos: Estudo[]): Estudo[] {
   return lista.sort((a, b) => a.serie.localeCompare(b.serie, "pt") || a.titulo.localeCompare(b.titulo, "pt"));
 }
 
+const semMd = (s: string) => s.replace(/[*_`]+/g, "").trim();
+const emLinha = (s: string) => marked.parseInline(s.trim(), { async: false }) as string;
+
+/**
+ * Glossário: as tabelas "Palavras-chave no grego/hebraico" dos estudos e as tabelas de app/glossario/.
+ * Colunas reconhecidas: Estudo, Verso, Referência, Palavra, Transliteração, Sentido, Observação.
+ */
+function lerGlossario(estudos: Estudo[]): Termo[] {
+  const porChave = new Map<string, Termo>();
+  const fontes = [
+    ...estudos.map((e) => ({ arq: path.join(RAIZ, e.caminho), estudo: e as Estudo | undefined })),
+    ...arquivosMd(PASTA_GLOSSARIO).map((arq) => ({ arq, estudo: undefined })),
+  ];
+  for (const { arq, estudo } of fontes) {
+    const linhas = readFileSync(arq, "utf8").split("\n");
+    let idioma: Termo["idioma"] | undefined;
+    for (let i = 0; i < linhas.length; i++) {
+      const l = linhas[i];
+      if (/^\*\*Palavras-chave no grego/i.test(l)) idioma = "Grego";
+      else if (/^\*\*Palavras-chave no hebraico/i.test(l)) idioma = "Hebraico";
+      else if (/^#{1,3}\s/.test(l)) idioma = undefined;
+      if (!idioma || !l.startsWith("|") || !/\|\s*Palavra\s*\|/.test(l)) continue;
+      const cab = l.split("|").slice(1, -1).map((c) => slug(c));
+      const col = (nome: string) => cab.findIndex((c) => c.startsWith(nome));
+      const [cE, cV, cR, cP, cT, cS, cO] = ["estudo", "verso", "referencia", "palavra", "transliteracao", "sentido", "observacao"].map(col);
+      for (i += 2; i < linhas.length && linhas[i].startsWith("|"); i++) {
+        const cel = linhas[i].split("|").slice(1, -1);
+        const v = (k: number) => (k >= 0 ? (cel[k] ?? "").trim() : "");
+        const palavra = v(cP);
+        const termo = semMd(cT >= 0 ? v(cT) : palavra);
+        if (!termo) continue;
+        const original = cT >= 0 ? semMd(palavra) : "";
+        let e = estudo;
+        if (!e && v(cE)) e = estudos.find((x) => slug(x.titulo).startsWith(slug(v(cE))));
+        const base = e ? /^(.+?\s\d+)\b/.exec(e.titulo)?.[1] ?? e.titulo : v(cE);
+        const ref = v(cR) ? `${v(cR)}${base ? ` · em ${base}` : ""}` : v(cV) ? `${base}:${v(cV)}` : base;
+        const chave = `${idioma}:${slug(termo)}`;
+        let t = porChave.get(chave);
+        if (!t) porChave.set(chave, (t = { id: slug(`${idioma}-${termo}`), idioma, termo, original, usos: [] }));
+        if (!t.original && original) t.original = original;
+        t.usos.push({ estudo: e?.id, ref, sentido: emLinha(v(cS)), obs: emLinha(v(cO)) });
+      }
+      i--;
+    }
+  }
+  const ordem = (s: string) => slug(s.replace(/^[^\p{L}]+/u, ""));
+  return [...porChave.values()].sort((a, b) => ordem(a.termo).localeCompare(ordem(b.termo), "pt"));
+}
+
 const decodificar = (s: string) =>
   s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
 
@@ -177,9 +227,11 @@ async function main(): Promise<void> {
     gerado: new Date().toISOString().slice(0, 10),
     estudos: lerEstudos(),
     esbocos: [],
+    glossario: [],
     livros: lerLivros(),
   };
   dados.esbocos = lerEsbocos(dados.estudos);
+  dados.glossario = lerGlossario(dados.estudos);
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
     bundle: true,
@@ -214,7 +266,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.livros.length} livros`,
   );
 }
 
