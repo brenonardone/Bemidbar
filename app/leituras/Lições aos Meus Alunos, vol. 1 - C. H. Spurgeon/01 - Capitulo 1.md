@@ -1,6 +1,6 @@
 # Capítulo 1: O Espírito Santo em relação ao nosso ministério
 
-*Capítulo lido: pp. 7-36. **Faltam as fotos das pp. 24-25 e 32-33**: o 6º meio e parte dos obstáculos que entristecem o Espírito estão incompletos.*
+*Capítulo lido por completo: pp. 7-36.*
 
 ## 1. Resumo
 
@@ -84,9 +84,18 @@
 - **Visar ao efeito certo (p. 22):** nunca no sentido ruim, dos "artífices de clímax", "manipuladores de lenços" e "sopradores de palavrório bombástico". Para quem faz do púlpito um palco de teatro, "seria muito melhor se não tivesse nascido". O efeito certo é inspirar os crentes, aproximá-los do Senhor, fortalecer os vacilantes e levar os pecadores ao arrependimento e à fé em Cristo.
 - **O arcebispo (p. 23):** Spurgeon cita um arcebispo que, depois de setenta anos de honras na igreja e no estado, disse que teria mais consolo em saber que uma única alma fora convertida pela sua pregação do que em todos os cargos que recebeu.
 - **Só o Espírito converte (p. 23):** os milagres da graça são "os selos do nosso ministério", e só o Espírito os dá. "Vocês não podem nem fazer um inseto, muito menos criar um novo coração e um espírito reto" (Sl 51:10). Tentar levar os crentes a uma vida mais elevada sem o Espírito produz "segurança carnal". Por isso, "com forte clamor e lágrimas, ponham nEle a sua esperança, dia a dia".
-- **Robert Hall (p. 23):** a falta de reconhecimento do poder do Espírito está na raiz de muitos ministérios vãos. Spurgeon cita Robert Hall: os pregadores mais frutíferos, como Brainerd, Baxter e Schwartz, foram os mais notáveis pela simples dependência do auxílio do Espírito; os que negaram ou negligenciaram essa doutrina fracassaram.
+- **Robert Hall (p. 23):** a falta de reconhecimento do poder do Espírito está na raiz de muitos ministérios vãos. Spurgeon cita Robert Hall: os pregadores mais frutíferos, como Brainerd, Baxter e Schwartz, foram os mais notáveis pela simples dependência do auxílio do Espírito; os que negaram ou negligenciaram essa doutrina fracassaram. Foi como se Deus os deixasse trabalhar num campo onde ordenou que não chovesse; sem esperança de converter pecadores, passaram a seduzir os fiéis, o que é coerente, porque "a propagação da heresia não requer a assistência divina" (p. 24).
 
-**6º meio (pp. 24-25).** *Estas páginas não foram fotografadas. Mande as fotos para completar.*
+**6º meio: o Espírito de súplicas (pp. 24-25).**
+- O Espírito "faz intercessão pelos santos de acordo com a vontade de Deus" (Rm 8:26-27; Zc 12:10). Grande parte da vida do ministro consiste em orar no Espírito (Ef 6:18; Jd 20), e quem não pensa assim "deveria abandonar o ministério".
+- **O espírito de oração (p. 24):** não podemos estar sempre de joelhos fisicamente, "mas a alma jamais deve abandonar a postura da devoção". "O hábito de orar é bom, porém o espírito de oração é melhor." O retiro periódico é bom, mas o alvo é a comunhão contínua com Deus (1Ts 5:17).
+- **Como o bebê que chora pela mãe (p. 24):** alguns podem dizer que raramente passam um quarto de hora sem falar com Deus, não por dever, mas por instinto, "um hábito da nova natureza", pelo qual não merecem mais crédito do que o bebê que chora em busca da mãe.
+- Para isso, é preciso que "o óleo secreto seja derramado no fogo sagrado da devoção dos nossos corações".
+- **A oração pública (pp. 24-25):** sem o Espírito, as orações públicas serão "oficiais, formais e frias". Spurgeon diz que não julga os que usam liturgia, mas quem está acostumado à oração espontânea não pode orar bem em público, ano após ano, sem o Espírito. "As orações mortas serão ofensivas ao Espírito de Deus" e ao povo.
+- **Descer ao Egito (p. 25):** "certos fracotes" dizem: "Tenhamos liturgia!". Em vez de buscar o auxílio divino, "descem ao Egito em busca de socorro" (Is 31:1) e vão "orar seguindo um livro". Spurgeon prefere, quando não consegue orar, ficar gemendo pela aridez da alma até que o Senhor o visite.
+- **As águas profundas (p. 25):** cheios do Espírito, os pregadores lançarão fora os grilhões formais e serão levados pela corrente sagrada até as águas profundas (cf. Ez 47:5).
+- **A oração no púlpito (p. 25):** "a minha mais grandiosa hora secreta de oração muitas vezes ocorre em público". Spurgeon conta que, ao abrir os olhos no fim de uma oração diante de milhares, tinha "uma espécie de choque" ao ver que ainda estava na terra. Esses momentos não estão sob o nosso comando, nem se alcançam com técnica.
+- O Espírito "ajuda as nossas fraquezas na oração" (Rm 8:26).
 
 **7º meio: o Espírito de santidade (p. 26).**
 - Uma parte essencial do ministério é **servir de exemplo**. A congregação observa o que o pastor diz no púlpito e o que faz em casa e na sociedade.
@@ -120,14 +129,24 @@
 - **O que entristece o Espírito (p. 31):** tudo o que desqualifica um cristão comum para a comunhão com Deus, e mais alguns obstáculos especiais dos ministros:
   1. **Falta de sensibilidade:** a frieza que nasce da desobediência às ternas influências do Espírito. Quem é "como o cavalo e a mula, sem entendimento" (Sl 32:9) sentirá o chicote, mas não o consolo.
   2. **Falta de veracidade:** quando um grande músico percebe que as cordas desafinam, ele para. O Espírito não será cúmplice de quem prega doutrinas em que não crê, só porque a igreja espera isso.
-  3. *(pp. 32-33 não fotografadas.)*
-- **O que acontece com o pregador abandonado pelo Espírito (p. 34):**
+     Que dizer de quem renuncia ao seu credo e prega o que a mente covarde realmente sustenta? Esses homens "são decaídos de fato" e, se entrarem nas fileiras, devem ser expulsos ao som da *Rogue's March*, a "marcha do velhaco" (p. 32). "Se nós sentimos aversão por eles, quanto mais o Espírito da verdade deve detestá-los!"
+  3. **Escassez de graça (p. 32):** Spurgeon descreve a "família Graça-Escassa", que tem membros no ministério. Eles não são insinceros nem imorais, nem têm mau gênio, mas falta-lhes algo, "e essa carência arruína tudo": falta-lhes a graça. Não há neles "o aroma de Cristo" (2Co 2:15); o coração nunca se inflama, e a alma não vive. Não podemos esperar que o Espírito abençoe um ministério que não é revestido da graça.
+  4. **Orgulho (p. 32):** "Outro mal que expulsa o Espírito divino é o orgulho." O Espírito nota quem é pequeno aos próprios olhos. Quem precisa viver nos lugares altos achará frios e áridos os picos das montanhas. "O Senhor habita com os humildes, mas de longe conhece o soberbo" (Sl 138:6; Is 57:15).
+  5. **Preguiça (pp. 32-33):** não se pode imaginar o Espírito esperando à porta do mandrião para suprir as falhas da indolência. "A ociosidade na causa do Redentor é um mal para o qual não se pode inventar desculpa." O Espírito é igualmente contrário aos que agem levianamente na obra do Senhor.
+  6. **Negligência na oração particular (p. 33):** produz o mesmo resultado infeliz.
+  - Spurgeon não alonga a lista: "as suas próprias consciências, irmãos, lhes dirão o que entristece o Santo de Israel".
+- **O que acontece se o Espírito se retirar? Duas suposições (p. 33).**
+  - **Primeira suposição: nunca fomos verdadeiros servos de Deus.** Podemos ter sido apenas usados temporariamente por ele, como Balaão, "e até a jumenta cavalgada por ele" (Nm 22:28). Podemos continuar pregando sem suspeitar que estamos destituídos do Espírito, e todo o ministério pode acabar de um golpe:
+    - derrubados como **Nadabe e Abiú**, que ofereceram fogo estranho (Lv 10:1-2);
+    - removidos nos anos de maturidade como **Hofni e Fineias** (1Sm 2:12-17; 4:11);
+    - Spurgeon fala de zelo sustentado por bebidas fortes, fariseísmo com corrupção secreta, ortodoxia que esconde infidelidade e "alguma outra forma de fogo estranho apresentado no altar", até que o Senhor elimine os ofensores com um golpe repentino.
+- **O que acontece com o pregador abandonado pelo Espírito (pp. 33-34):** "É uma pena, mas vi alguns que, como Saul, foram abandonados pelo Espírito Santo." O Espírito veio sobre Saul, mas ele não foi fiel à influência divina; o Espírito o deixou, "e um espírito mau tomou o seu lugar" (1Sm 10:10; 16:14).
   - torna-se cínico, critica todos e lança calúnias contra quem é melhor do que ele. Saul esteve entre os profetas, mas se sentia mais à vontade entre os perseguidores;
   - recorre aos encantos da filosofia e a "heresias mortas", e os filisteus o encontrarão entre os mortos: "Não o noticieis em Gate [...] Como caíram os valentes no meio da peleja!" (2Sm 1:20, 25);
   - torna-se como os **filhos de Ceva** (At 19:13-16): pregava contra o pecado e foi derrotado pelos próprios vícios. "Os demônios da bebedice prevaleceram sobre o próprio indivíduo que denunciava o cálice." "Se o Espírito Santo estiver ausente, de todas as posições a nossa é a mais perigosa";
   - torna-se como **Balaão**, profeta, "o homem de olhos abertos" (Nm 24:3-4), que depois tramou a queda de Israel (Nm 31:16; Ap 2:14);
   - pode ser apóstolo e terminar como **Judas**, "filho da perdição" (Jo 17:12).
-- **Mesmo sendo filhos de Deus (pp. 34-36):**
+- **Segunda suposição: mesmo sendo filhos de Deus (pp. 34-36):**
   - **O profeta iludido de 1Rs 13:** desobedeceu à ordem que Deus lhe dera especialmente e foi morto por um leão no caminho. Não perdeu a alma, mas o seu ministério terminou ali.
   - **Sansão:** o Espírito veio sobre ele nos campos de Dã (Jz 13:25), mas no regaço de Dalila perdeu a força e na masmorra perdeu os olhos. Terminou com bravura, "mas quem de nós deseja tentar tal destino?"
   - **Moisés, o caso mais triste:** o Espírito pode se retirar "em penoso grau", estragando o fim da carreira. Não perdemos a alma nem a coroa, mas podemos ficar "sob uma nuvem em nossos últimos dias por termos falado uma vez imprudentemente com os nossos lábios" (Nm 20:10-12; Sl 106:32-33). O pecado de Moisés não foi grosseiro como o de Davi, nem chocante como o de Pedro, nem tolo como o de Arão; parecia pequeno, mas era o pecado do homem mais favorecido por Deus, líder do povo e representante do Rei. Ele viu a terra do alto do Pisga (Dt 34:1-4), mas não entrou nela, "por ter falado uma vez impensadamente".
@@ -183,6 +202,12 @@
 | 19 | "[...] um intenso desejo de que Deus seja glorificado mediante a verdade que estão proclamando." |
 | 21 | "Pequenino peixe, a ilimitada vastidão marinha te basta." |
 | 21 | "Por acaso a refeição perderá o seu valor nutritivo porque o prato é barato?" |
+| 24 | "O hábito de orar é bom, porém o espírito de oração é melhor." |
+| 24 | "Não podemos estar sempre de joelhos fisicamente, mas a alma jamais deve abandonar a postura da devoção." |
+| 25 | "As orações mortas serão ofensivas ao Espírito de Deus." |
+| 25 | "A minha mais grandiosa hora secreta de oração muitas vezes ocorre em público." |
+| 32 | "Outro mal que expulsa o Espírito divino é o orgulho." |
+| 32 | "A ociosidade na causa do Redentor é um mal para o qual não se pode inventar desculpa." |
 | 22 | "O objeto que temos em mira é fazer a espada do Espírito traspassar o coração dos homens." |
 | 23 | "Vocês não podem nem fazer um inseto, muito menos criar um novo coração e um espírito reto." |
 | 23 | "Com forte clamor e lágrimas, ponham nEle a sua esperança, dia a dia." |
@@ -223,6 +248,10 @@
 - **"Senhor Oráculo":** alusão a *O Mercador de Veneza*, de Shakespeare: "Eu sou o Senhor Oráculo, e quando abro a boca, que nenhum cão ladre".
 - **Governo congregacional:** sistema batista em que a igreja local, reunida, toma as decisões. Spurgeon o chama de "neotestamentário".
 - **"L'État c'est moi":** "O Estado sou eu", frase atribuída a Luís XIV, rei da França.
+- **Liturgia:** orações escritas e fixas, como as do *Livro de Oração Comum* anglicano. Spurgeon não condena quem as usa, mas critica quem recorre a elas para fugir da dependência do Espírito.
+- **Rogue's March ("marcha do velhaco"):** música tocada no exército britânico quando um soldado era expulso com desonra.
+- **Família Graça-Escassa:** personagem coletivo criado por Spurgeon no estilo de Bunyan (que tem personagens como "Pequena-Fé"): ministros corretos por fora, mas sem vida de graça.
+- **Fogo estranho:** o fogo não autorizado que Nadabe e Abiú ofereceram (Lv 10:1). Imagem do culto feito com meios humanos, não ordenados por Deus.
 - **"Pombo Sagrado":** o Espírito Santo, pela imagem da pomba (Mt 3:16).
 - **Perecer como ministro:** Spurgeon distingue a perda da salvação (que ele nega para o verdadeiro crente) da perda da utilidade no ministério.
 
@@ -268,6 +297,18 @@
 | 2Co 4:7 | o tesouro em vasos de barro |
 | Jz 16:20 | Sansão, sem saber que o Senhor se retirara dele |
 | Ef 6:17; Hb 4:12 | a espada do Espírito que traspassa |
+| Rm 8:26-27; Zc 12:10 | o Espírito de graça e de súplicas, que intercede |
+| Ef 6:18; Jd 20 | orar no Espírito |
+| 1Ts 5:17 | orar sem cessar |
+| Is 31:1 | descer ao Egito em busca de socorro |
+| Ez 47:5 | as águas profundas |
+| 2Co 2:15 | o bom perfume de Cristo |
+| Sl 138:6; Is 57:15 | Deus habita com o humilde e conhece de longe o soberbo |
+| Pv 6:6-11; Rm 12:11 | contra a preguiça na obra do Senhor |
+| Nm 22:28 | a jumenta de Balaão |
+| Lv 10:1-2 | Nadabe e Abiú e o fogo estranho |
+| 1Sm 2:12-17; 4:11 | Hofni e Fineias |
+| 1Sm 10:10; 16:14 | o Espírito veio sobre Saul e depois se retirou |
 | Sl 51:10 | um coração novo e um espírito reto |
 | Ct 1:6 | guardar as vinhas alheias e não a própria |
 | Fp 2:15 | irrepreensíveis e sinceros, filhos de Deus inculpáveis |
@@ -354,6 +395,11 @@
 - **O inglês no pântano:** "Acho que é provável que você nunca vá sair daí". O pastor que deixa a ovelha afundar.
 - **Seis homens livres:** melhor liderar seis pelo amor do que vinte nações pela força.
 - **O rio Tâmisa e o geólogo:** cada curva tem uma razão. O Espírito é soberano, mas não caprichoso.
+- **O bebê que chora pela mãe:** orar a cada quarto de hora não como dever, mas como instinto da nova natureza.
+- **"Tenhamos liturgia!":** descer ao Egito em vez de esperar no Espírito.
+- **O choque de voltar à terra:** Spurgeon abre os olhos no fim da oração e se espanta de ainda estar entre os homens.
+- **A família Graça-Escassa:** nada de errado à vista, mas falta a graça, e isso arruína tudo.
+- **A jumenta de Balaão:** Deus pode usar até quem não é dele, mas isso não prova que o pregador é servo de Deus.
 - **A pomba e a carniça:** a pomba procura águas calmas, não campos de batalha nem carniça.
 - **O músico e as cordas falsas:** ele para de tocar quando a corda desafina.
 - **Os filhos de Ceva:** o pregador que denunciava o cálice e caiu na bebida.
@@ -376,7 +422,10 @@
 13. A minha família pode imitar o que eu prego, ou eu guardo as vinhas dos outros e não a minha?
 14. Eu tenho "colo" para as pessoas aflitas, ou só doutrina e polêmica?
 15. Eu lidero pelo amor ou pela imposição? Penso, como Luís XIV, que "a igreja sou eu"?
-16. Há alguma frieza, falta de sinceridade ou pecado que esteja entristecendo o Espírito no meu ministério?
+16. Há alguma frieza, falta de sinceridade, orgulho, preguiça ou negligência na oração que esteja entristecendo o Espírito no meu ministério?
+18. Eu tenho o hábito de orar ou o espírito de oração? Quanto tempo passo sem erguer o coração a Deus?
+19. As minhas orações públicas são vivas ou "oficiais, formais e frias"?
+20. Eu seria da "família Graça-Escassa": correto por fora, mas sem a vida da graça?
 17. Que "palavra impensada", como a de Moisés, poderia marcar os últimos anos do meu ministério?
 
 ## 9. Aplicações
@@ -395,4 +444,6 @@
 12. **Antes de aconselhar, ouça:** discirna se a pessoa precisa de consolo ou de repreensão.
 13. **Lidere servindo:** consulte os irmãos, ceda no que não é essencial e seja firme no que é.
 14. **Examine-se diante de Deus:** peça que ele mostre o que entristece o Espírito em você (Sl 139:23-24).
+16. **Cultive o espírito de oração:** ao longo do dia, faça orações curtas entre uma tarefa e outra, sem esperar o momento formal.
+17. **Prepare o coração para a oração pública:** ore em secreto antes de orar diante da igreja.
 15. **Sirva com tremor:** quanto mais fruto, mais humildade. "Importa que Ele cresça, e eu diminua."
