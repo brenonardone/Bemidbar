@@ -15,6 +15,8 @@ export interface Estudo {
   refs: RefData[];
   html: string;
   texto: string;
+  /** Em esboços tirados de um estudo: o id do estudo de origem. */
+  estudo?: string;
 }
 
 export interface Bloco {
@@ -38,5 +40,6 @@ export interface Livro {
 export interface Dados {
   gerado: string;
   estudos: Estudo[];
+  esbocos: Estudo[];
   livros: Livro[];
 }

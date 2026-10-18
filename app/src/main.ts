@@ -12,6 +12,7 @@ const estado = {
   destaqueAlt: [] as string[],
   alvo: "",
   filtro: { tipo: "", livro: "" },
+  filtroEsb: { tipo: "", livro: "" },
 };
 
 /* ---------- componentes ---------- */
@@ -32,9 +33,9 @@ function refsUnicas(rs: RefData[]): RefData[] {
   );
 }
 
-function cartaoEstudo(e: Estudo, corpo = ""): string {
+function cartaoEstudo(e: Estudo, corpo = "", rota = "estudo"): string {
   const refs = refsUnicas(e.refs);
-  return `<a class="card res" href="#estudo-${e.id}">
+  return `<a class="card res" href="#${rota}-${e.id}">
     <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
     <strong>${escapeHtml(e.titulo)}</strong>
     ${corpo || (refs.length ? `<span class="chips">${refs.slice(0, 6).map((r) => chip(refTexto(r), "ref")).join("")}${refs.length > 6 ? chip(`+${refs.length - 6}`) : ""}</span>` : "")}
@@ -69,6 +70,7 @@ function abas(rota: string): void {
   const itens: Array<[string, string]> = [
     ["inicio", "Início"],
     ["estudos", "Estudos"],
+    ["esbocos", "Esboços Homiléticos"],
     ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
@@ -77,6 +79,7 @@ function abas(rota: string): void {
         !estado.busca &&
         (rota === h ||
           (h === "estudos" && rota.startsWith("estudo-")) ||
+          (h === "esbocos" && rota.startsWith("esboco-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
@@ -126,21 +129,19 @@ function vManuscritos(): void {
   app.innerHTML = `${secao("Manuscritos")}${cartoesLivros()}`;
 }
 
-function vEstudos(): void {
-  if (!dados.estudos.length) {
-    app.innerHTML = `${secao("Estudos")}${vazioEstudos}`;
+/** Lista com filtros de tipo e de livro da Bíblia (usada em Estudos e em Esboços). */
+function vLista(titulo: string, itens: Estudo[], f: { tipo: string; livro: string }, rota: string, vazio: string, refazer: () => void): void {
+  if (!itens.length) {
+    app.innerHTML = `${secao(titulo)}${vazio}`;
     return;
   }
-  const f = estado.filtro;
   const tipos = ["Textual", "Temático"];
-  const livros = [...new Set(dados.estudos.flatMap((e) => e.refs.map((r) => r.l)))].sort(
+  const livros = [...new Set(itens.flatMap((e) => e.refs.map((r) => r.l)))].sort(
     (a, b) => (ORDEM_LIVRO[a] ?? 99) - (ORDEM_LIVRO[b] ?? 99),
   );
-  const lista = dados.estudos.filter(
-    (e) => (!f.tipo || e.tipo === f.tipo) && (!f.livro || e.refs.some((r) => r.l === f.livro)),
-  );
+  const lista = itens.filter((e) => (!f.tipo || e.tipo === f.tipo) && (!f.livro || e.refs.some((r) => r.l === f.livro)));
   app.innerHTML = `
-    ${secao("Estudos")}
+    ${secao(titulo)}
     <div class="card filtros">
       <label><span>Tipo</span><select id="f-tipo"><option value="">Todos</option>${tipos
         .map((t) => `<option${t === f.tipo ? " selected" : ""}>${escapeHtml(t)}</option>`)
@@ -149,13 +150,45 @@ function vEstudos(): void {
         .map((l) => `<option value="${l}"${l === f.livro ? " selected" : ""}>${escapeHtml(NOME_LIVRO[l] ?? l)}</option>`)
         .join("")}</select></label>
     </div>
-    ${lista.length ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e)).join("")}</div>` : `<div class="card vazio-card"><p>Nenhum estudo com esses filtros.</p></div>`}`;
+    ${lista.length ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e, "", rota)).join("")}</div>` : `<div class="card vazio-card"><p>Nada com esses filtros.</p></div>`}`;
   for (const k of ["tipo", "livro"] as const) {
     ($(`#f-${k}`) as HTMLSelectElement).addEventListener("change", (ev) => {
-      estado.filtro[k] = (ev.target as HTMLSelectElement).value;
-      vEstudos();
+      f[k] = (ev.target as HTMLSelectElement).value;
+      refazer();
     });
   }
+}
+
+function vEstudos(): void {
+  vLista("Estudos", dados.estudos, estado.filtro, "estudo", vazioEstudos, vEstudos);
+}
+
+const vazioEsbocos = `<div class="card vazio-card">
+  <p><b>Nenhum esboço ainda.</b></p>
+  <p>Os esboços homiléticos vão aparecer aqui à medida que forem adicionados.</p>
+</div>`;
+
+function vEsbocos(): void {
+  vLista("Esboços Homiléticos", dados.esbocos, estado.filtroEsb, "esboco", vazioEsbocos, vEsbocos);
+}
+
+function vEsboco(id: string): void {
+  const e = dados.esbocos.find((x) => x.id === id);
+  if (!e) return vEsbocos();
+  const origem = e.estudo ? dados.estudos.find((x) => x.id === e.estudo) : undefined;
+  app.innerHTML = `
+    <a href="#esbocos" class="voltar">← Esboços Homiléticos</a>
+    <header class="leitor-cab card">
+      <span class="rotulo">${escapeHtml(["Esboço", e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
+      <h1>${escapeHtml(e.titulo)}</h1>
+      ${origem ? `<a class="do-estudo" href="#estudo-${origem.id}">Do estudo: ${escapeHtml(origem.titulo)} →</a>` : ""}
+    </header>
+    <article class="card prose esboco" id="texto">${e.html}</article>`;
+  const texto = $("#texto")!;
+  texto.querySelector("h1")?.remove();
+  const primeiro = realcar(texto);
+  if (primeiro) primeiro.scrollIntoView({ block: "center" });
+  else window.scrollTo(0, 0);
 }
 
 function vEstudo(id: string): void {
@@ -292,9 +325,18 @@ function vBusca(q: string): void {
   const pontos = (txt: string) => (comFrase ? ocorrencias(txt, [frase]).length * 20 : 0) + ocorrencias(txt, termos).length;
 
   const rE: Array<{ e: Estudo; html: string; p: number }> = [];
+  const rS: Array<{ e: Estudo; html: string; p: number }> = [];
   const rL: ResL[] = [];
   const secoes: Array<{ l: Livro; c: number }> = [];
 
+  for (const e of dados.esbocos) {
+    if (ref) {
+      const achadas = refsUnicas(e.refs.filter((r) => refCasa(ref, r)));
+      if (achadas.length) rS.push({ e, p: achadas.length, html: `<span class="chips">${achadas.map((r) => chip(refTexto(r), "ref")).join("")}</span>` });
+    } else if (termos.length && temTodos(`${e.titulo}\n${e.texto}`)) {
+      rS.push({ e, p: pontos(`${e.titulo}\n${e.texto}`), html: `<span class="res-trecho">${trecho(e.texto, realce(e.texto))}</span>` });
+    }
+  }
   for (const e of dados.estudos) {
     if (ref) {
       const achadas = refsUnicas(e.refs.filter((r) => refCasa(ref, r)));
@@ -324,11 +366,12 @@ function vBusca(q: string): void {
       });
     });
   rE.sort((a, b) => b.p - a.p);
+  rS.sort((a, b) => b.p - a.p);
   rL.sort((a, b) => b.p - a.p);
   const destaque = ref ? [] : comFrase ? [frase] : termos;
   const destaqueAlt = comFrase ? termos : [];
 
-  const nada = !rE.length && !rL.length && !secoes.length;
+  const nada = !rE.length && !rS.length && !rL.length && !secoes.length;
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
     ${
@@ -350,6 +393,17 @@ function vBusca(q: string): void {
             .map(
               (r) => `<a class="card res" href="#estudo-${r.e.id}" data-destaque="1">
                 <span class="rotulo">${escapeHtml([r.e.tipo, r.e.serie].filter(Boolean).join(" · "))}</span>
+                <strong>${escapeHtml(r.e.titulo)}</strong>${r.html}</a>`,
+            )
+            .join("")}</div>`
+        : ""
+    }
+    ${
+      rS.length
+        ? `<h3 class="grupo">Esboços homiléticos</h3><div class="resultados">${rS
+            .map(
+              (r) => `<a class="card res" href="#esboco-${r.e.id}" data-destaque="1">
+                <span class="rotulo">${escapeHtml(["Esboço", r.e.tipo, r.e.serie].filter(Boolean).join(" · "))}</span>
                 <strong>${escapeHtml(r.e.titulo)}</strong>${r.html}</a>`,
             )
             .join("")}</div>`
@@ -398,6 +452,8 @@ function render(): void {
   abas(rota);
   if (estado.busca.trim()) return vBusca(estado.busca.trim());
   if (rota === "estudos") return vEstudos();
+  if (rota === "esbocos") return vEsbocos();
+  if (rota.startsWith("esboco-")) return vEsboco(rota.slice(7));
   if (rota === "manuscritos") return vManuscritos();
   if (rota.startsWith("estudo-")) return vEstudo(rota.slice(7));
   for (const l of dados.livros) {

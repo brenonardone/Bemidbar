@@ -15,6 +15,7 @@ import type { Bloco, Capitulo, Dados, Estudo, Livro } from "../src/types.ts";
 const APP = path.resolve(import.meta.dirname, "..");
 const RAIZ = path.resolve(APP, "..");
 const PASTA_ESTUDOS = path.join(APP, "estudos");
+const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
   A_Majestade_de_Cristo: "A Majestade de Cristo",
@@ -78,11 +79,54 @@ function lerEstudos(): Estudo[] {
       serie: pasta === "." ? "" : pasta,
       tipo: tipoDe(pasta),
       refs: extrairRefs(texto),
-      html: marked.parse(md, { async: false, gfm: true }),
+      html: marked.parse(md, { async: false, gfm: true, breaks: true }),
       texto,
     });
   }
   return lista.sort((a, b) => a.caminho.localeCompare(b.caminho, "pt"));
+}
+
+const campo = (md: string, nome: string) => new RegExp(`^\\*\\*${nome}:\\*\\*\\s*(.+)$`, "m").exec(md)?.[1].trim();
+
+/** Esboços: os arquivos de app/esbocos/ e a parte "Divisão homilética" de cada estudo. */
+function lerEsbocos(estudos: Estudo[]): Estudo[] {
+  const lista: Estudo[] = [];
+  for (const arq of arquivosMd(PASTA_ESBOCOS)) {
+    const rel = path.relative(PASTA_ESBOCOS, arq);
+    const md = readFileSync(arq, "utf8");
+    const texto = textoPlano(md);
+    const pasta = path.dirname(rel);
+    lista.push({
+      id: slug(rel.replace(/\.md$/i, "")).slice(-80),
+      titulo: /^#\s+(.+)$/m.exec(md)?.[1].trim() ?? path.basename(arq, ".md"),
+      caminho: path.join("app/esbocos", rel),
+      serie: pasta === "." ? "" : pasta,
+      tipo: tipoDe(pasta),
+      refs: extrairRefs(texto),
+      html: marked.parse(md, { async: false, gfm: true, breaks: true }),
+      texto,
+    });
+  }
+  for (const e of estudos) {
+    const md = readFileSync(path.join(RAIZ, e.caminho), "utf8");
+    const m = /^##\s+\d+\.\s*Divis[ãa]o homil[ée]tica[^\n]*\n([\s\S]*?)(?=^##\s|(?![\s\S]))/im.exec(md);
+    if (!m) continue;
+    const corpo = m[1].replace(/\n-{3,}\s*$/, "").trim();
+    const titulo = campo(corpo, "Título");
+    const texto = textoPlano(corpo);
+    lista.push({
+      id: `${e.id}-esboco`,
+      titulo: titulo ?? e.titulo,
+      caminho: e.caminho,
+      serie: e.serie,
+      tipo: e.tipo,
+      refs: extrairRefs(texto),
+      html: marked.parse(corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""), { async: false, gfm: true, breaks: true }),
+      texto,
+      estudo: e.id,
+    });
+  }
+  return lista.sort((a, b) => a.serie.localeCompare(b.serie, "pt") || a.titulo.localeCompare(b.titulo, "pt"));
 }
 
 const decodificar = (s: string) =>
@@ -132,8 +176,10 @@ async function main(): Promise<void> {
   const dados: Dados = {
     gerado: new Date().toISOString().slice(0, 10),
     estudos: lerEstudos(),
+    esbocos: [],
     livros: lerLivros(),
   };
+  dados.esbocos = lerEsbocos(dados.estudos);
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
     bundle: true,
@@ -168,7 +214,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.livros.length} livros`,
   );
 }
 

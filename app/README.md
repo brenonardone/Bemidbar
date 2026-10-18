@@ -10,6 +10,7 @@ Ferramenta de consulta: **pesquise um livro da Bíblia, um tema ou uma passagem*
   - clicar num resultado abre o texto já com o trecho marcado.
 - **Início:** exemplos de busca, os livros em escrita e os estudos.
 - **Estudos:** lista com filtro por tipo e por livro da Bíblia.
+- **Esboços Homiléticos:** a "Divisão homilética" de cada estudo entra sozinha; esboços avulsos vão em `app/esbocos/` (mesma regra de pastas: livro da Bíblia = Textual, `Temas/` = Temático).
 - **Uma aba para cada livro** (`livros/*.docx`): índice das seções e o texto para leitura.
 
 ## Como inserir um estudo
