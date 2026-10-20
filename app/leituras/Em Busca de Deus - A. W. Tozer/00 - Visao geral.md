@@ -10,8 +10,8 @@
 | **Editora** | *(a conferir: o logotipo ficou cortado na foto da capa)* |
 | **Original** | *The Pursuit of God* (1948) |
 | **Gênero** | devocional e teologia espiritual |
-| **Versão bíblica usada no livro** | ARC (Almeida Revista e Corrigida), pelo que aparece nas citações |
-| **Estado da leitura** | capítulo 1 concluído (faltam as fotos das pp. 27-28) |
+| **Versões bíblicas usadas no livro** | ARC (Almeida Revista e Corrigida) no cap. 1; NVI (Nova Versão Internacional) no cap. 2, pelo que aparece nas citações |
+| **Estado da leitura** | capítulos 1 e 2 concluídos (faltam as fotos das pp. 27-28) |
 
 *Para completar a ficha, mande a foto da página de créditos (editora, tradutor e ano).*
 
@@ -47,7 +47,7 @@
 
 *(Em construção. Será refinada à medida que a leitura avançar.)*
 
-Pelo capítulo 1: **Deus é uma pessoa que pode ser conhecida de modo íntimo e crescente. O novo nascimento não é o fim, mas o começo de uma busca de Deus que dura a vida inteira. O cristão não deve se contentar com pouco nem buscar "Deus e" outra coisa, mas fazer de Deus a sua porção.**
+Pelo capítulo 1: **Deus é uma pessoa que pode ser conhecida de modo íntimo e crescente. O novo nascimento não é o fim, mas o começo de uma busca de Deus que dura a vida inteira. O cristão não deve se contentar com pouco nem buscar "Deus e" outra coisa, mas fazer de Deus a sua porção, tirando do trono do coração as "coisas" que tomaram o lugar dele (cap. 2).**
 
 ## 4. Estrutura do livro
 
