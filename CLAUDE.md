@@ -12,7 +12,8 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
 - Livros próprios (`livros/*.docx`): estilo literário; referências bíblicas só nos apêndices/glossários.
 
 ## Painel (`app/`)
-- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Manuscritos.
+- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, O Comum Extraordinário, Manuscritos.
+- **O Comum Extraordinário:** sermões pregados no canal, lidos de `O Comum Extraordinario/Sermão NN - .../sermao-reescrito.md` (a versão reescrita); o link do YouTube vem de `analise.md` da mesma pasta.
 - **Estudos bíblicos** em `app/estudos/<Livro da Bíblia>/NN - Livro C.md` (Textual) ou `app/estudos/Temas/` (Temático), na estrutura de 12 partes de `app/modelo-estudo.md`. A parte 7 (Divisão homilética) entra sozinha na aba Esboços; a tabela "Palavras-chave no grego/hebraico" da Exegese entra sozinha no Glossário.
 - Termos hebraicos de citações do AT nos estudos do NT: acrescentar em `app/glossario/`.
 

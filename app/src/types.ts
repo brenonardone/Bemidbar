@@ -19,6 +19,8 @@ export interface Estudo {
   estudo?: string;
   /** Em esboços tirados de um estudo de livro: o link da parte de origem. */
   origem?: { href: string; titulo: string };
+  /** Em sermões: link do vídeo da pregação. */
+  video?: string;
 }
 
 export interface Bloco {
@@ -76,5 +78,6 @@ export interface Dados {
   esbocos: Estudo[];
   glossario: Termo[];
   leituras: Leitura[];
+  sermoes: Estudo[];
   livros: Livro[];
 }

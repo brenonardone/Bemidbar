@@ -18,6 +18,7 @@ const PASTA_ESTUDOS = path.join(APP, "estudos");
 const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
+const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
   A_Majestade_de_Cristo: "A Majestade de Cristo",
@@ -236,6 +237,45 @@ function lerLeituras(): LeituraComMd[] {
     .sort((a, b) => a.titulo.localeCompare(b.titulo, "pt"));
 }
 
+/** Sermões pregados (canal O Comum Extraordinário): a versão reescrita de cada pasta "Sermão NN - ...". */
+function lerSermoes(): Estudo[] {
+  let pastas: string[] = [];
+  try {
+    pastas = readdirSync(PASTA_SERMOES).filter((n) => /^serm/i.test(slug(n)) && statSync(path.join(PASTA_SERMOES, n)).isDirectory());
+  } catch {
+    return [];
+  }
+  return pastas
+    .sort((a, b) => a.localeCompare(b, "pt", { numeric: true }))
+    .flatMap((pasta) => {
+      const arq = path.join(PASTA_SERMOES, pasta, "sermao-reescrito.md");
+      let md = "";
+      try {
+        md = readFileSync(arq, "utf8");
+      } catch {
+        return [];
+      }
+      let analise = "";
+      try {
+        analise = readFileSync(path.join(PASTA_SERMOES, pasta, "analise.md"), "utf8");
+      } catch {}
+      const texto = textoPlano(md);
+      return [
+        {
+          id: slug(pasta).slice(-60),
+          titulo: /^#\s+(.+)$/m.exec(md)?.[1].trim() ?? pasta,
+          caminho: path.join("O Comum Extraordinario", pasta, "sermao-reescrito.md"),
+          serie: pasta.replace(/\s*-\s*.*$/, ""),
+          tipo: "Sermão",
+          refs: extrairRefs(texto),
+          html: marked.parse(md, { async: false, gfm: true, breaks: true }),
+          texto,
+          video: /\((https?:\/\/(?:www\.)?youtu[^)\s]+)\)/.exec(analise)?.[1],
+        },
+      ];
+    });
+}
+
 const decodificar = (s: string) =>
   s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
 
@@ -286,6 +326,7 @@ async function main(): Promise<void> {
     esbocos: [],
     glossario: [],
     leituras: [],
+    sermoes: lerSermoes(),
     livros: lerLivros(),
   };
   const leituras = lerLeituras();
@@ -326,7 +367,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
   );
 }
 

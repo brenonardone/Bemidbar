@@ -74,6 +74,7 @@ function abas(rota: string): void {
     ["esbocos", "Esboços Homiléticos"],
     ["leituras", "Estudos de Livros"],
     ["glossario", "Glossário"],
+    ["sermoes", "O Comum Extraordinário"],
     ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
@@ -84,6 +85,7 @@ function abas(rota: string): void {
           (h === "estudos" && rota.startsWith("estudo-")) ||
           (h === "esbocos" && rota.startsWith("esboco-")) ||
           (h === "leituras" && rota.startsWith("leitura-")) ||
+          (h === "sermoes" && rota.startsWith("sermao-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
@@ -204,16 +206,49 @@ function vEsboco(id: string): void {
 function vEstudo(id: string): void {
   const e = dados.estudos.find((x) => x.id === id);
   if (!e) return vEstudos();
+  vLeitor(e, "#estudos", "Estudos", "Partes do estudo");
+}
+
+const vazioSermoes = `<div class="card vazio-card">
+  <p><b>Nenhum sermão ainda.</b></p>
+  <p>Os sermões pregados no canal O Comum Extraordinário vão aparecer aqui, na versão reescrita.</p>
+</div>`;
+
+function vSermoes(): void {
+  app.innerHTML = `${secao("O Comum Extraordinário", "sermões pregados")}${
+    dados.sermoes.length
+      ? `<div class="resultados">${dados.sermoes
+          .map((e) => {
+            const texto = /\*\*Texto:\*\*\s*([^—<]+)/.exec(e.html.replace(/<\/?strong>/g, "**"))?.[1].trim();
+            return `<a class="card res" href="#sermao-${e.id}">
+              <span class="rotulo">${escapeHtml([e.serie, texto].filter(Boolean).join(" · "))}</span>
+              <strong>${escapeHtml(e.titulo)}</strong>
+            </a>`;
+          })
+          .join("")}</div>`
+      : vazioSermoes
+  }`;
+}
+
+function vSermao(id: string): void {
+  const e = dados.sermoes.find((x) => x.id === id);
+  if (!e) return vSermoes();
+  vLeitor(e, "#sermoes", "O Comum Extraordinário", "Partes do sermão");
+}
+
+/** Leitor com índice de partes (cada h2 vira uma parte), usado em estudos e sermões. */
+function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string): void {
   const refs = refsUnicas(e.refs);
   app.innerHTML = `
-    <a href="#estudos" class="voltar">← Estudos</a>
+    <a href="${voltar}" class="voltar">← ${escapeHtml(voltarTxt)}</a>
     <header class="leitor-cab card">
       <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
       <h1>${escapeHtml(e.titulo)}</h1>
+      ${e.video ? `<a class="do-estudo" href="${escapeHtml(e.video)}" target="_blank" rel="noopener">▶ Assistir à pregação no YouTube</a>` : ""}
       ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
     </header>
     <div class="livro-grade">
-      <nav class="card indice indice-estudo" aria-label="Partes do estudo"><h3 class="rotulo">Partes do estudo</h3><ol></ol></nav>
+      <nav class="card indice indice-estudo" aria-label="${escapeHtml(partesTxt)}"><h3 class="rotulo">${escapeHtml(partesTxt)}</h3><ol></ol></nav>
       <article class="card prose" id="texto">${e.html}</article>
     </div>`;
   ligarRefs();
@@ -458,6 +493,14 @@ function vBusca(q: string): void {
 
   const rE: Array<{ e: Estudo; html: string; p: number }> = [];
   const rS: Array<{ e: Estudo; html: string; p: number }> = [];
+  const rSe: Array<{ e: Estudo; html: string; p: number }> = [];
+  for (const e of dados.sermoes) {
+    if (ref) {
+      if (e.refs.some((r) => refCasa(ref, r))) rSe.push({ e, p: 1, html: `<span class="res-trecho">${trecho(e.texto, termosRef)}</span>` });
+    } else if (termos.length && temTodos(`${e.titulo}\n${e.texto}`))
+      rSe.push({ e, p: pontos(e.texto), html: `<span class="res-trecho">${trecho(e.texto, realce(e.texto))}</span>` });
+  }
+  rSe.sort((a, b) => b.p - a.p);
   const rLe: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
   for (const l of dados.leituras)
     l.partes.forEach((pt, n) => {
@@ -513,7 +556,7 @@ function vBusca(q: string): void {
   const destaque = ref ? [] : comFrase ? [frase] : termos;
   const destaqueAlt = comFrase ? termos : [];
 
-  const nada = !rE.length && !rS.length && !rG.length && !rLe.length && !rL.length && !secoes.length;
+  const nada = !rE.length && !rS.length && !rG.length && !rLe.length && !rSe.length && !rL.length && !secoes.length;
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
     ${
@@ -535,6 +578,17 @@ function vBusca(q: string): void {
             .map(
               (r) => `<a class="card res" href="#estudo-${r.e.id}" data-destaque="1">
                 <span class="rotulo">${escapeHtml([r.e.tipo, r.e.serie].filter(Boolean).join(" · "))}</span>
+                <strong>${escapeHtml(r.e.titulo)}</strong>${r.html}</a>`,
+            )
+            .join("")}</div>`
+        : ""
+    }
+    ${
+      rSe.length
+        ? `<h3 class="grupo">Sermões pregados</h3><div class="resultados">${rSe
+            .map(
+              (r) => `<a class="card res" href="#sermao-${r.e.id}" data-destaque="1">
+                <span class="rotulo">${escapeHtml(["O Comum Extraordinário", r.e.serie].join(" · "))}</span>
                 <strong>${escapeHtml(r.e.titulo)}</strong>${r.html}</a>`,
             )
             .join("")}</div>`
@@ -609,6 +663,8 @@ function render(): void {
   if (rota === "esbocos") return vEsbocos();
   if (rota === "glossario") return vGlossario();
   if (rota === "leituras") return vLeituras();
+  if (rota === "sermoes") return vSermoes();
+  if (rota.startsWith("sermao-")) return vSermao(rota.slice(7));
   for (const l of dados.leituras) {
     if (rota === `leitura-${l.id}`) return vLeitura(l, 0);
     const m = new RegExp(`^leitura-${l.id}-p(\\d+)$`).exec(rota);

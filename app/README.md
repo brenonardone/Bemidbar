@@ -11,6 +11,7 @@ Ferramenta de consulta: **pesquise um livro da Bíblia, um tema ou uma passagem*
 - **Início:** exemplos de busca, os livros em escrita e os estudos.
 - **Estudos:** lista com filtro por tipo e por livro da Bíblia.
 - **Estudos de Livros:** livros de outros autores estudados aos poucos, a partir das fotos das páginas. Cada livro é uma pasta em `app/leituras/` ("Título - Autor"), com uma visão geral e um arquivo por capítulo (ver `modelo-leitura.md`). Só o estudo fica no repositório, nunca o texto do livro nem as fotos.
+- **O Comum Extraordinário:** os sermões pregados no canal, na versão reescrita (`O Comum Extraordinario/Sermão NN - .../sermao-reescrito.md`), com o link do vídeo tirado da `analise.md`.
 - **Glossário:** palavras em grego e hebraico, tiradas das tabelas "Palavras-chave no grego/hebraico" da Exegese de cada estudo, mais as tabelas de `app/glossario/`.
 - **Esboços Homiléticos:** a "Divisão homilética" de cada estudo entra sozinha; esboços avulsos vão em `app/esbocos/` (mesma regra de pastas: livro da Bíblia = Textual, `Temas/` = Temático).
 - **Uma aba para cada livro** (`livros/*.docx`): índice das seções e o texto para leitura.
