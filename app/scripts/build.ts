@@ -185,7 +185,7 @@ function lerGlossario(estudos: Estudo[]): Termo[] {
         const original = cT >= 0 ? semMd(palavra) : "";
         let e = estudo;
         if (!e && v(cE)) e = estudos.find((x) => slug(x.titulo).startsWith(slug(v(cE))));
-        const base = e ? /^(.+?\s\d+)\b/.exec(e.titulo)?.[1] ?? e.titulo : v(cE);
+        const base = e ? /^(.+?\s\d+)\b/.exec(e.titulo)?.[1] ?? e.titulo.split(":")[0] : v(cE);
         const ref = v(cR) ? `${v(cR)}${base ? ` · em ${base}` : ""}` : v(cV) ? `${base}:${v(cV)}` : base;
         const chave = `${idioma}:${slug(termo)}`;
         let t = porChave.get(chave);
