@@ -14,7 +14,7 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
 ## Painel (`app/`)
 - Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, O Comum Extraordinário, Manuscritos.
 - **O Comum Extraordinário:** sermões pregados no canal, lidos de `O Comum Extraordinario/Sermão NN - .../sermao-reescrito.md` (a versão reescrita); o link do YouTube vem de `analise.md` da mesma pasta.
-- **Estudos bíblicos** em `app/estudos/<Livro da Bíblia>/NN - Livro C.md` (Textual) ou `app/estudos/Temas/` (Temático), na estrutura de 12 partes de `app/modelo-estudo.md`. A parte 7 (Divisão homilética) entra sozinha na aba Esboços; a tabela "Palavras-chave no grego/hebraico" da Exegese entra sozinha no Glossário.
+- **Estudos bíblicos** em `app/estudos/<Livro da Bíblia>/NN - Livro C.md` (Textual) ou `app/estudos/Temas/` (Temático), na estrutura de 13 partes de `app/modelo-estudo.md` (a parte 12, "O caminho para a cruz", mostra como o texto aponta para a cruz, antes das considerações finais). Cada estudo tem o botão "Exportar PDF". A parte 7 (Divisão homilética) entra sozinha na aba Esboços; a tabela "Palavras-chave no grego/hebraico" da Exegese entra sozinha no Glossário.
 - Termos hebraicos de citações do AT nos estudos do NT: acrescentar em `app/glossario/`.
 
 ## Estudos de Livros (padrão aprovado: manter sempre)
@@ -22,6 +22,6 @@ Quando o usuário estiver lendo um livro e mandar fotos das páginas:
 1. Pasta `app/leituras/Título - Autor/`.
 2. `00 - Visao geral.md`: ficha (capa, editora, sumário com páginas), sobre o autor, tese central, estrutura, avaliação teológica, considerações finais (ao terminar o livro). Atualizar o "Estado da leitura".
 3. Enquanto as fotos chegam: `NNb - Capitulo N - Fichamento.md`, página por página — resumo com páginas, ideias centrais, citações-chave com página, **trechos marcados pelo usuário (marca-texto)**, conceitos e termos, base bíblica, avaliação, para o púlpito, perguntas, aplicações. Avisar páginas que faltaram.
-4. Quando o capítulo terminar: `NNa - Capitulo N - Estudo.md`, na estrutura de 12 partes (informações básicas, considerações iniciais, panorama e contexto, exposição fiel, análise, hermenêutica com cuidados de leitura e leitura cristocêntrica, divisão homilética, perguntas provocativas, ilustrações, comentários famosos de outros autores sobre o tema, aplicações, considerações finais com frase-síntese e oração).
+4. Quando o capítulo terminar: `NNa - Capitulo N - Estudo.md`, na estrutura de 13 partes (informações básicas, considerações iniciais, panorama e contexto, exposição fiel, análise, hermenêutica com cuidados de leitura e leitura cristocêntrica, divisão homilética, perguntas provocativas, ilustrações, comentários famosos de outros autores sobre o tema, aplicações, o caminho para a cruz, considerações finais com frase-síntese e oração).
 5. Ligar com o material do usuário (estudos, sermões, *A Majestade de Cristo*, *Enchei-vos do Espírito*).
 6. Direitos autorais: só o estudo vai para o repositório, com citações curtas e página. Nunca salvar as fotos nem o texto do livro.

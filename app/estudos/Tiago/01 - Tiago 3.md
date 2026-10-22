@@ -438,7 +438,41 @@ Três perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** uma língua que ninguém consegue domar (v. 8), uma fonte que deita água doce e amarga (v. 11) e uma sabedoria terrena, cheia de inveja e de sentimento faccioso (vv. 14-16). Tiago deixa claro que o problema não é a boca, é o coração. Quem muda a fonte?
+
+**O caminho até a cruz:**
+1. **O homem perfeito.** "Se alguém não tropeça no falar, é perfeito varão" (v. 2). Só um homem cumpriu isso: "nem dolo algum se achou em sua boca" (1Pe 2:22; Is 53:9).
+2. **A boca calada.** Diante dos acusadores, "ele não abriu a boca" (Is 53:7). A língua que poderia incendiar o mundo inteiro se calou para ser condenada no nosso lugar.
+3. **A palavra da cruz.** Quando abriu a boca na cruz, foi para abençoar: "Pai, perdoa-lhes" (Lc 23:34). Onde a nossa língua amaldiçoa os homens feitos à semelhança de Deus (v. 9), a dele intercedeu por eles.
+4. **A sabedoria do alto.** A sabedoria "pura, pacífica, indulgente" (v. 17) tem rosto: Cristo crucificado, "poder de Deus e sabedoria de Deus" (1Co 1:23-24).
+5. **A fonte nova.** Pela cruz, Deus dá coração novo e o Espírito, cujo fruto inclui o domínio próprio (Gl 5:22-23). A fonte é trocada, e a água muda.
+
+**Texto-chave da cruz: Isaías 53:7**
+
+> **ARA:** "Ele foi oprimido e humilhado, mas não abriu a boca; como cordeiro foi levado ao matadouro; e, como ovelha muda perante os seus tosquiadores, ele não abriu a boca."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "He was oppressed, and he was afflicted, yet he opened not his mouth; like a lamb that is led to the slaughter, and like a sheep that before its shearers is silent, so he opened not his mouth."
+
+**Hebraico:** נִגַּשׂ וְהוּא נַעֲנֶה וְלֹא יִפְתַּח־פִּיו כַּשֶּׂה לַטֶּבַח יוּבָל, *niggas vehu na'aneh velo yiftach-piv, kasseh lattevach yuval*, "foi oprimido e ele se humilhou, e não abriu a sua boca; como cordeiro ao matadouro foi levado".
+
+**Grego:** Septuaginta: *kai autos dia to kekakōsthai ouk anoigei to stoma; hōs probaton epi sphagēn ēchthē* (citado em At 8:32).
+</details>
+
+**Da cruz para a vida:** a língua que ninguém doma é perdoada pela boca que se calou na cruz e transformada pelo Espírito que ela nos conquistou. O crente aprende a falar a partir do Calvário: pedir perdão, abençoar quem amaldiçoa e semear a paz (v. 18).
+
+**Cuidado:** não reduza Tiago 3 a uma aula de autocontrole verbal. Tiago diz que nenhum homem consegue domar a língua (v. 8); a solução não é esforço, mas uma sabedoria que "vem do alto". Pregue o esforço, sim, mas como fruto da graça.
+
+**Para o púlpito:**
+> "A boca que se calou diante dos acusadores e abençoou na cruz é a única que pode curar a nossa língua."
+
+---
+## 13. Considerações finais
 
 Tiago 3 começa com um aviso a quem quer ensinar e termina com uma promessa a quem promove a paz. No meio, há um freio, um leme, uma floresta em chamas, uma fera indomável, uma fonte, uma árvore e uma colheita. Todas essas imagens dizem a mesma coisa: a língua revela o coração, e o coração precisa de uma sabedoria que não nasce aqui embaixo.
 

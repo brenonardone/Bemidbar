@@ -427,7 +427,41 @@ Três perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** um homem justo, acusado só por ser fiel a Deus, condenado por uma lei que não podia ser revogada, lançado na cova, com uma pedra e um selo sobre ela. A pergunta que o capítulo deixa é: quem fecha a boca do leão de uma vez por todas?
+
+**O caminho até a cruz:**
+1. **A lei que não se revoga.** Dario quis salvar Daniel e não pôde: a lei dos medos e persas não voltava atrás (vv. 14-15). É um retrato da lei de Deus contra o pecador: santa, justa e irrevogável. Alguém tinha de ir para a cova.
+2. **O Justo condenado.** Jesus, como Daniel, foi acusado sem culpa (Mt 26:59-60), e um governante que "desejava soltá-lo" o entregou (Lc 23:20-24). Mas Daniel foi para a cova por ser fiel; Jesus foi para a cruz pelos infiéis.
+3. **A pedra e o selo.** O túmulo de Jesus também foi fechado com pedra e selado (Mt 27:66). Daniel foi livrado **da** morte; Jesus entrou **na** morte e a desfez por dentro.
+4. **O romper do dia.** "Pela manhã, ao romper do dia" (v. 19), o rei correu à cova; "no primeiro dia da semana, ao raiar do dia" (Lc 24:1), as mulheres correram ao túmulo. O Deus vivo (v. 26) ressuscitou o seu Filho.
+5. **O leão que ruge.** O inimigo continua andando "como leão que ruge" (1Pe 5:8), mas a cruz já lhe tirou o poder de matar os que estão em Cristo.
+
+**Texto-chave da cruz: Hebreus 2:14-15**
+
+> **ARA:** "Visto, pois, que os filhos têm participação comum de carne e sangue, destes também ele, igualmente, participou, para que, por sua morte, destruísse aquele que tem o poder da morte, a saber, o diabo, e livrasse todos que, pelo pavor da morte, estavam sujeitos à escravidão por toda a vida."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil, and deliver all those who through fear of death were subject to lifelong slavery."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *hina dia tou thanatou katargēsē ton to kratos echonta tou thanatou, tout' estin ton diabolon, kai apallaxē toutous, hosoi phobō thanatou dia pantos tou zēn enochoi ēsan douleias* (*katargeō*, "tornar inoperante, desarmar").
+</details>
+
+**Da cruz para a vida:** porque Cristo desceu à cova por nós, o crente pode abrir as janelas sem medo. A coragem de Daniel nasceu da confiança; a nossa nasce da cruz e do túmulo vazio. Nenhuma lei, decreto ou leão pode separar de Deus quem está em Cristo (Rm 8:35-39).
+
+**Cuidado:** não transforme Daniel em "figura de Cristo" em cada detalhe (os 120 sátrapas, a comida, a música). Os paralelos que o próprio Novo Testamento autoriza são o justo acusado, a pedra selada, a manhã e o leão vencido. Pregue também a diferença: Daniel foi poupado; Cristo não foi poupado (Rm 8:32).
+
+**Para o púlpito:**
+> "Daniel saiu da cova porque Deus fechou a boca dos leões. Nós sairemos da sepultura porque Cristo entrou nela, e ela não conseguiu segurá-lo."
+
+---
+## 13. Considerações finais
 
 Daniel 6 começa com um homem que os inimigos não conseguem acusar e termina com um rei que manda o mundo inteiro temer o Deus desse homem. No meio, há um decreto, uma janela aberta, uma cova, uma pedra selada, uma noite sem sono e uma manhã de alegria.
 

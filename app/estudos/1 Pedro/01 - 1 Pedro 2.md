@@ -505,7 +505,41 @@ Pedro não inventou essa combinação: Paulo junta Is 28:16 e Is 8:14 em Rm 9:33
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** um povo de peregrinos, rejeitado e caluniado, chamado a ser casa espiritual, sacerdócio santo e povo de propriedade exclusiva de Deus. Como pedras soltas se tornam templo? Como servos maltratados suportam a injustiça sem revidar?
+
+**O caminho até a cruz:**
+1. **A pedra rejeitada.** Jesus é a pedra "rejeitada pelos homens" (v. 4) e "rejeitada pelos construtores" (v. 7; Sl 118:22). A rejeição máxima foi a cruz.
+2. **A pedra preciosa.** O que os homens jogaram fora, Deus pôs como pedra angular (v. 6; Is 28:16). A ressurreição é o "sim" de Deus à pedra que o mundo recusou.
+3. **O Servo sofredor.** Pedro cita Isaías 53 quase verso por verso (vv. 22-25): sem pecado, sem dolo, sem revide, entregando-se ao Juiz justo.
+4. **O madeiro.** "Carregando ele mesmo em seu corpo, sobre o madeiro, os nossos pecados" (v. 24). O Exemplo só pode ser seguido porque antes foi Substituto.
+5. **O Pastor.** As ovelhas desgarradas voltam ao Pastor e Bispo das almas (v. 25). A cruz não só perdoa; ela reúne o rebanho e edifica a casa.
+
+**Texto-chave da cruz: 1 Pedro 2:24**
+
+> **ARA:** "carregando ele mesmo em seu corpo, sobre o madeiro, os nossos pecados, para que nós, mortos para os pecados, vivamos para a justiça; por suas chagas, fostes sarados."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "He himself bore our sins in his body on the tree, that we might die to sin and live to righteousness. By his wounds you have been healed."
+
+**Hebraico:** citação de Isaías 53:5: וּבַחֲבֻרָתוֹ נִרְפָּא־לָנוּ, *uvachavurato nirpa-lanu*, "e pelas suas pisaduras fomos sarados".
+
+**Grego:** *hos tas hamartias hēmōn autos anēnenken en tō sōmati autou epi to xylon, hina tais hamartiais apogenomenoi tē dikaiosynē zēsōmen; hou tō mōlōpi iathēte* (*xylon*, "madeiro"; *mōlōps*, "vergão, marca do açoite").
+</details>
+
+**Da cruz para a vida:** a cruz é ao mesmo tempo o preço da nossa salvação e o modelo do nosso sofrimento. Quem foi curado pelas chagas de Cristo aprende a sofrer injustamente sem revidar (vv. 19-23), a se submeter por causa do Senhor (v. 13) e a viver como pedra viva, encaixada ao lado das outras.
+
+**Cuidado:** não pregue a cruz só como exemplo moral ("sofra como Jesus sofreu"). Pedro primeiro diz que ele levou os nossos pecados (v. 24), depois que deixou exemplo (v. 21). Sem o substituto, o exemplo vira peso.
+
+**Para o púlpito:**
+> "A pedra que os homens rejeitaram na cruz é a pedra sobre a qual Deus edifica a sua casa. E cada pedra viva dessa casa foi comprada no madeiro."
+
+---
+## 13. Considerações finais
 
 1 Pedro 2 começa com um bebê com fome e termina com uma ovelha que voltou para o pastor. Entre uma imagem e outra, há uma casa de pedras vivas, um povo de estrangeiros que brilha no meio dos gentios e servos que sofrem sem revidar porque olham para o Servo que sofreu por eles.
 

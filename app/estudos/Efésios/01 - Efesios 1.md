@@ -388,7 +388,41 @@ O capítulo inteiro responde a duas perguntas:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** uma longa frase de louvor (vv. 3-14) que vai da eternidade passada ("antes da fundação do mundo") à eternidade futura ("a redenção da possessão"). No centro dessa frase há uma palavra que não pode faltar: sangue.
+
+**O caminho até a cruz:**
+1. **O plano do Pai.** Fomos escolhidos e predestinados "em amor" (vv. 4-5). O plano eterno incluía a cruz desde o início (At 2:23; Ap 13:8).
+2. **A obra do Filho.** "No qual temos a redenção, pelo seu sangue, a remissão dos pecados" (v. 7). Todas as bênçãos espirituais chegam por esse sangue.
+3. **O selo do Espírito.** O Espírito é o penhor da herança (vv. 13-14), dado porque a redenção foi paga.
+4. **Do túmulo ao trono.** O poder que "o ressuscitou dentre os mortos e o fez sentar à sua direita" (v. 20) é o mesmo que atua em nós. A cruz não terminou no túmulo; terminou no trono.
+5. **Tudo em Cristo.** O propósito é "fazer convergir nele todas as coisas" (v. 10). A cruz é o centro para onde tudo converge (Cl 1:20).
+
+**Texto-chave da cruz: Efésios 1:7**
+
+> **ARA:** "no qual temos a redenção, pelo seu sangue, a remissão dos pecados, segundo a riqueza da sua graça."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *en hō echomen tēn apolytrōsin dia tou haimatos autou, tēn aphesin tōn paraptōmatōn, kata to ploutos tēs charitos autou* (*apolytrōsis*, "resgate, libertação mediante preço").
+</details>
+
+**Da cruz para a vida:** o crente não precisa buscar bênçãos que já tem; precisa de olhos para ver o que a cruz já lhe deu (vv. 17-19). A gratidão e o louvor nascem de entender o preço.
+
+**Cuidado:** não deixe a doutrina da eleição eclipsar a cruz, nem a cruz eclipsar a eleição. Paulo põe as duas na mesma frase: escolhidos nele, redimidos pelo seu sangue.
+
+**Para o púlpito:**
+> "Antes da fundação do mundo, Deus já tinha um plano. No centro desse plano havia uma cruz, e no sangue dessa cruz está toda bênção espiritual."
+
+---
+## 13. Considerações finais
 
 Efésios 1 começa com um prisioneiro louvando e termina com Cristo assentado acima de tudo. Entre uma coisa e outra, Paulo desenha a salvação inteira: o **Pai** que planejou antes do mundo existir, o **Filho** que executou com o próprio sangue, o **Espírito** que aplica e garante a herança. Tudo "para louvor da sua glória".
 

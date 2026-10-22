@@ -28,9 +28,9 @@ As partes aparecem na ordem dos nomes dos arquivos.
 
 ## 01a - Capitulo 1 - Estudo.md (quando o capítulo terminar)
 
-Mesma estrutura de 12 partes dos estudos bíblicos: informações básicas, considerações iniciais,
+Mesma estrutura de 13 partes dos estudos bíblicos: informações básicas, considerações iniciais,
 panorama e contexto, exposição fiel, análise, hermenêutica, divisão homilética (entra sozinha na
-aba Esboços), perguntas provocativas, ilustrações, comentários famosos, aplicações e considerações finais.
+aba Esboços), perguntas provocativas, ilustrações, comentários famosos, aplicações, o caminho para a cruz e considerações finais.
 
 ## 01b - Capitulo 1 - Fichamento.md (anotações página por página, à medida que a leitura avança)
 

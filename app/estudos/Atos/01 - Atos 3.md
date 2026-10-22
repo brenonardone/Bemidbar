@@ -354,7 +354,41 @@ Pedro diz que Deus "**glorificou** a seu **Servo** Jesus". Ele usa justamente as
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** um homem coxo de nascença, carregado todos os dias até a porta Formosa, que pede moedas e recebe muito mais. Pedro desvia os olhos da multidão do milagre para Jesus. Mas por que um milagre leva a falar de morte e arrependimento?
+
+**O caminho até a cruz:**
+1. **O nome.** O coxo anda "em nome de Jesus Cristo, o Nazareno" (v. 6). O poder não está nos apóstolos, mas no nome do Crucificado.
+2. **O Servo rejeitado.** "Vós negastes o Santo e o Justo e pedistes que vos concedessem um homicida" (v. 14). O povo trocou o Autor da vida por Barrabás.
+3. **O Autor da vida morto.** "Matastes o Autor da vida, a quem Deus ressuscitou dentre os mortos" (v. 15). A cruz foi crime humano e, ao mesmo tempo, plano de Deus.
+4. **O sofrimento anunciado.** "Deus assim cumpriu o que dantes anunciara [...]: que o seu Cristo havia de padecer" (v. 18). Todos os profetas apontavam para a cruz.
+5. **O convite.** Por isso: "arrependei-vos e convertei-vos, para serem cancelados os vossos pecados" (v. 19). O mesmo nome que levantou o coxo apaga os pecados.
+
+**Texto-chave da cruz: Atos 3:18**
+
+> **ARA:** "Mas Deus, assim, cumpriu o que dantes anunciara por boca de todos os profetas: que o seu Cristo havia de padecer."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "But what God foretold by the mouth of all the prophets, that his Christ would suffer, he thus fulfilled."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *ho de theos ha prokatēngeilen dia stomatos pantōn tōn prophētōn pathein ton Christon autou eplērōsen houtōs* (*pathein*, "sofrer, padecer").
+</details>
+
+**Da cruz para a vida:** a igreja não tem prata nem ouro, mas tem o nome do Crucificado e Ressuscitado. Esse nome levanta quem está caído à porta e apaga pecados. O milagre maior não é o coxo andando; é o culpado perdoado.
+
+**Cuidado:** não use o texto para prometer cura física a todos "em nome de Jesus". O milagre é sinal que aponta para a mensagem; o centro é o Cristo que padeceu e o chamado ao arrependimento.
+
+**Para o púlpito:**
+> "O coxo pediu moedas e recebeu pernas. Nós pedimos alívio e Deus nos oferece perdão, comprado pelo Autor da vida que morreu e ressuscitou."
+
+---
+## 13. Considerações finais
 
 Atos 3 começa com dois homens indo orar e um homem que não podia andar. Termina com Jesus anunciado como o Servo glorificado, o Autor da vida, o Profeta como Moisés e a Descendência em quem todas as nações serão abençoadas. Entre uma coisa e outra, há um salto, um louvor e um convite.
 

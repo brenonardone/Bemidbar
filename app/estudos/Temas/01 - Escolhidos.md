@@ -442,7 +442,41 @@ Quatro perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste tema até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** a eleição costuma levantar perguntas difíceis ("por que eu?", "e se eu não for escolhido?"). A Escritura não responde apontando para dentro de nós, mas para um lugar fora de nós: Cristo, o Escolhido, e a cruz, onde a eleição se torna salvação.
+
+**O caminho até a cruz:**
+1. **O Escolhido.** "Eis aqui o meu servo [...] o meu escolhido" (Is 42:1); "Este é o meu Filho, o meu eleito" (Lc 9:35). Antes de sermos escolhidos, Cristo foi escolhido.
+2. **Escolhido para ser rejeitado.** Na cruz zombaram: "salve-se a si mesmo, se é, de fato, o Cristo de Deus, o escolhido" (Lc 23:35). Ele não se salvou, justamente porque era o escolhido.
+3. **Escolhidos nele.** Fomos escolhidos "nele, antes da fundação do mundo" (Ef 1:4), e a eleição chega até nós "pelo seu sangue" (Ef 1:7). Não há eleição fora da cruz.
+4. **Ninguém acusa os eleitos.** Porque Cristo morreu e ressuscitou, nenhuma acusação contra os escolhidos se sustenta (Rm 8:33-34).
+5. **Escolhidos para anunciar.** O povo eleito existe "a fim de proclamardes as virtudes daquele que vos chamou" (1Pe 2:9). A cruz que nos escolheu nos envia.
+
+**Texto-chave da cruz: Romanos 8:33-34**
+
+> **ARA:** "Quem intentará acusação contra os eleitos de Deus? É Deus quem os justifica. Quem os condenará? É Cristo Jesus quem morreu ou, antes, quem ressuscitou, o qual está à direita de Deus e também intercede por nós."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "Who shall bring any charge against God's elect? It is God who justifies. Who is to condemn? Christ Jesus is the one who died—more than that, who was raised—who is at the right hand of God, who indeed is interceding for us."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *tis enkalesei kata eklektōn theou? theos ho dikaiōn; tis ho katakrinōn? Christos Iēsous ho apothanōn, mallon de egertheis, hos kai estin en dexia tou theou, hos kai entynchanei hyper hēmōn* (*eklektos*, "escolhido, eleito").
+</details>
+
+**Da cruz para a vida:** a certeza da eleição não vem de olhar para os próprios sentimentos, mas de olhar para a cruz. Quem confia no Crucificado está no Escolhido, e quem está no Escolhido está seguro. Isso gera humildade (nada em nós explica a escolha) e coragem (ninguém pode desfazê-la).
+
+**Cuidado:** não use a cruz para resolver todos os mistérios da eleição, nem a eleição para esfriar o convite do evangelho. A mesma Bíblia que diz "escolhidos nele" diz "vinde a mim, todos" (Mt 11:28). Pregue os dois.
+
+**Para o púlpito:**
+> "O Escolhido de Deus não se salvou na cruz, para que os escolhidos de Deus fossem salvos por ela."
+
+---
+## 13. Considerações finais
 
 A palavra "escolhidos" começa no coração de Deus. Antes de existirmos, antes de qualquer mérito ou falha, ele nos amou e nos escolheu em Cristo. Não porque éramos muitos, fortes, sábios ou bons, mas "porque o SENHOR vos amava".
 

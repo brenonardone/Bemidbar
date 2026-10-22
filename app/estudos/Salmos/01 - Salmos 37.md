@@ -391,7 +391,41 @@ Três perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste salmo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** um justo que vê o ímpio prosperar e é tentado a se indignar. O salmo responde com verbos de confiança (confia, deleita-te, entrega, descansa, espera) e com uma promessa: "os mansos herdarão a terra" (v. 11). Mas quem é, de verdade, justo? E como os mansos herdam a terra, se tantos morrem sem herdar nada?
+
+**O caminho até a cruz:**
+1. **O Justo que não se indignou.** Jesus viveu o salmo: "quando ultrajado, não revidava [...] entregava-se àquele que julga retamente" (1Pe 2:23). Entregou o seu caminho ao Senhor (v. 5) até o fim.
+2. **O Justo tratado como ímpio.** Na cruz, ele foi "contado com os transgressores" (Is 53:12) e "cortado da terra dos viventes" (Is 53:8), o destino que o salmo reserva aos ímpios (vv. 9, 22, 38).
+3. **A troca.** Ele foi cortado para que nós, os ímpios, fôssemos recebidos como justos: "o justo pelos injustos, para conduzir-vos a Deus" (1Pe 3:18).
+4. **O Herdeiro.** Ressuscitado, ele é o "herdeiro de todas as coisas" (Hb 1:2), e reparte a herança com os seus: "Bem-aventurados os mansos, porque herdarão a terra" (Mt 5:5; Rm 8:17).
+5. **A salvação que vem do Senhor.** "Vem do SENHOR a salvação [*teshu'ah*] dos justos" (v. 39). Essa salvação tem nome: *Yeshua*.
+
+**Texto-chave da cruz: 1 Pedro 3:18**
+
+> **ARA:** "Pois também Cristo morreu, uma única vez, pelos pecados, o justo pelos injustos, para conduzir-vos a Deus; morto, sim, na carne, mas vivificado no espírito."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *hoti kai Christos hapax peri hamartiōn epathen, dikaios hyper adikōn, hina hymas prosagagē tō theō* (*dikaios hyper adikōn*, "justo em favor de injustos").
+</details>
+
+**Da cruz para a vida:** o crente não descansa porque é melhor que o ímpio, mas porque o Justo morreu por ele. Por isso pode parar de se indignar (vv. 1, 7, 8): a justiça de Deus já apareceu na cruz e vai aparecer por completo no fim. Enquanto isso, deleita-se no Senhor e espera.
+
+**Cuidado:** não leia o salmo como promessa de prosperidade imediata para o justo. Davi fala do fim (vv. 37-38) e da herança; a cruz mostra que o caminho do Justo passou pela perda antes da herança.
+
+**Para o púlpito:**
+> "Ele foi cortado da terra dos viventes como um ímpio, para que eu, ímpio, herdasse a terra como um manso."
+
+---
+## 13. Considerações finais
 
 O Salmo 37 é o conselho de um velho que viu muita coisa. Ele viu o ímpio crescer como cedro e sumir; nunca viu o justo desamparado; e aprendeu que a raiva e a inveja queimam por dentro sem mudar nada lá fora.
 

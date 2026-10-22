@@ -332,7 +332,40 @@ Spurgeon apresenta oito áreas em que o pregador depende do Espírito. Elas pode
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo do livro até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** Spurgeon insiste que o pregador nada pode sem o Espírito Santo: sem ele, a pregação é som; com ele, é poder. Mas o que o Espírito faz quando vem sobre o pregador? Para onde ele aponta?
+
+**O caminho até a cruz:**
+1. **O Espírito glorifica a Cristo.** "Ele me glorificará, porque há de receber do que é meu e vo-lo há de anunciar" (Jo 16:14). O Espírito não chama atenção para si nem para o pregador; aponta para Cristo.
+2. **O Espírito foi dado pela cruz.** Ele veio porque Jesus foi glorificado (Jo 7:39) e nos resgatou da maldição "a fim de que recebêssemos, pela fé, o Espírito prometido" (Gl 3:14).
+3. **A mensagem que o Espírito usa.** Paulo decidiu "nada saber [...] senão a Jesus Cristo e este crucificado", e a sua pregação foi "em demonstração do Espírito e de poder" (1Co 2:2, 4).
+4. **Pentecostes começa no Calvário.** O primeiro sermão cheio do Espírito anunciou o Crucificado: "a este [...] vós o matastes, crucificando-o" (At 2:23), e três mil foram convertidos.
+
+**Texto-chave da cruz: 1 Coríntios 2:2, 4**
+
+> **ARA:** "Porque decidi nada saber entre vós, senão a Jesus Cristo e este crucificado. [...] A minha palavra e a minha pregação não consistiram em linguagem persuasiva de sabedoria, mas em demonstração do Espírito e de poder."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "For I decided to know nothing among you except Jesus Christ and him crucified. [...] and my speech and my message were not in plausible words of wisdom, but in demonstration of the Spirit and of power."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *ou gar ekrina ti eidenai en hymin ei mē Iēsoun Christon kai touton estaurōmenon [...] en apodeixei pneumatos kai dynameōs* (*estaurōmenon*, particípio perfeito: "o que foi crucificado e assim permanece").
+</details>
+
+**Da cruz para a vida:** o pregador que deseja a unção de Spurgeon precisa pregar o que o Espírito gosta de usar: Cristo crucificado. Oração pelo Espírito e pregação da cruz andam juntas; uma sem a outra é fogo sem lenha ou lenha sem fogo.
+
+**Cuidado:** não separe o "poder do Espírito" da mensagem da cruz, como se a unção fosse uma energia independente do conteúdo. O Espírito vem com a Palavra e por meio dela, sobretudo pela palavra da cruz (1Co 1:18).
+
+**Para o púlpito:**
+> "O Espírito Santo não unge o pregador para que ele seja visto, mas para que Cristo crucificado seja visto."
+
+---
+## 13. Considerações finais
 
 O capítulo 1 de *Lições aos meus alunos* é um convite e uma advertência. O convite é buscar o Espírito em tudo: no estudo, na escolha do texto, no tom, na boca, na oração, na vida e no pastoreio. A advertência é que ele pode ser entristecido, e que um ministério pode continuar de pé por fora enquanto está vazio por dentro, como Sansão, que "não sabia ainda que já o SENHOR se tinha retirado dele".
 

@@ -427,7 +427,41 @@ Quatro perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste tema até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** o selo marca propriedade, autenticidade e proteção. O crente é selado com o Espírito Santo da promessa (Ef 1:13). Mas como pecadores recebem o selo do Deus santo? Como o Espírito vem habitar em quem antes estava sob maldição?
+
+**O caminho até a cruz:**
+1. **O Selado.** Jesus é aquele que "Deus, o Pai, o confirmou com o seu selo" (Jo 6:27), ungido pelo Espírito no batismo (Mt 3:16-17).
+2. **O túmulo selado.** Os homens selaram a pedra do sepulcro (Mt 27:66). O selo humano tentou guardar a morte; o selo divino guarda a vida.
+3. **A maldição levada.** Pendurado no madeiro, Cristo se fez maldição por nós, "a fim de que recebêssemos, pela fé, o Espírito prometido" (Gl 3:13-14). O selo do Espírito é fruto da cruz.
+4. **O selo comprado.** Somos selados "para o dia da redenção" (Ef 4:30), redenção conquistada "pelo seu sangue" (Ef 1:7).
+5. **O Cordeiro que abre os selos.** No céu, só o Cordeiro "que foi morto" é digno de abrir os selos (Ap 5:9). Quem foi selado nele está guardado na história e no fim.
+
+**Texto-chave da cruz: Gálatas 3:13-14**
+
+> **ARA:** "Cristo nos resgatou da maldição da lei, fazendo-se ele próprio maldição em nosso lugar (porque está escrito: Maldito todo aquele que for pendurado em madeiro), para que a bênção de Abraão chegasse aos gentios, em Jesus Cristo, a fim de que recebêssemos, pela fé, o Espírito prometido."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, 'Cursed is everyone who is hanged on a tree'— so that in Christ Jesus the blessing of Abraham might come to the Gentiles, so that we might receive the promised Spirit through faith."
+
+**Hebraico:** citação de Deuteronômio 21:23: כִּי־קִלְלַת אֱלֹהִים תָּלוּי, *ki-qilelat Elohim talui*, "porque o pendurado é maldito de Deus".
+
+**Grego:** *Christos hēmas exēgorasen ek tēs kataras tou nomou genomenos hyper hēmōn katara [...] hina tēn epangelian tou pneumatos labōmen dia tēs pisteōs* (*exagorazō*, "comprar para fora, resgatar").
+</details>
+
+**Da cruz para a vida:** o selo do Espírito não é prêmio por uma vida de méritos; é a assinatura de Deus sobre quem foi comprado na cruz. Por isso o crente não vive com medo de perder a marca, mas com cuidado de não entristecer quem a pôs (Ef 4:30).
+
+**Cuidado:** não confunda o selo do Espírito com experiências ou sinais visíveis. O selo é dado a todos os que creem (Ef 1:13) e se reconhece pelo fruto, não por um momento extraordinário.
+
+**Para o púlpito:**
+> "O selo de Roma não segurou o Cristo morto; o selo de Deus segura o cristão vivo, porque foi comprado na cruz."
+
+---
+## 13. Considerações finais
 
 O selo era a assinatura, a marca do dono, a proteção do que era valioso e a garantia de um compromisso. Deus usa essa imagem para dizer o que fez conosco: quando ouvimos o evangelho e cremos em Cristo, ele nos marcou com o seu próprio Espírito.
 

@@ -1,5 +1,6 @@
 import type { Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
+import { exportarPdf } from "./pdf.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
 const dados: Dados = JSON.parse(document.getElementById("dados")!.textContent!);
@@ -245,6 +246,7 @@ function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string
       <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
       <h1>${escapeHtml(e.titulo)}</h1>
       ${e.video ? `<a class="do-estudo" href="${escapeHtml(e.video)}" target="_blank" rel="noopener">▶ Assistir à pregação no YouTube</a>` : ""}
+      <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF</button>
       ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
     </header>
     <div class="livro-grade">
@@ -252,6 +254,8 @@ function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string
       <article class="card prose" id="texto">${e.html}</article>
     </div>`;
   ligarRefs();
+  const btPdf = $("#exportar-pdf") as HTMLButtonElement;
+  btPdf.addEventListener("click", () => exportarPdf(btPdf, [e.tipo, e.serie].filter(Boolean).join(" · "), e.titulo, e.html));
   const texto = $("#texto")!;
   texto.querySelector("h1")?.remove();
   const lista = app.querySelector(".indice-estudo ol")!;
@@ -444,6 +448,7 @@ function vLeitura(l: Leitura, n: number): void {
     <header class="hero hero-livro">
       <span class="rotulo">${escapeHtml(l.autor || "Livro")}</span>
       <h1>${escapeHtml(l.titulo)}</h1>
+      <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF desta parte</button>
     </header>
     <div class="livro-grade">
       <nav class="card indice" aria-label="Partes do livro">
@@ -461,6 +466,10 @@ function vLeitura(l: Leitura, n: number): void {
       </article>
     </div>`;
   ligarRefs();
+  const btPdf = $("#exportar-pdf") as HTMLButtonElement;
+  btPdf.addEventListener("click", () =>
+    exportarPdf(btPdf, [l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html),
+  );
   const primeiro = realcar($("#texto")!);
   if (primeiro) primeiro.scrollIntoView({ block: "center" });
   else window.scrollTo(0, 0);

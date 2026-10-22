@@ -326,7 +326,41 @@ Três perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo do livro até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** Tozer descreve a "bênção de não ter nada": soltar a mão de tudo o que possuímos, como Abraão no monte Moriá, para possuir só Deus. Mas Abraão recebeu Isaque de volta. E quanto a Deus? Alguém pagou o preço que Abraão não precisou pagar?
+
+**O caminho até a cruz:**
+1. **O monte Moriá.** Abraão levou o filho, a lenha e o fogo, e Deus o deteve: "não me negaste o filho, o teu único filho" (Gn 22:12).
+2. **O cordeiro providenciado.** "Deus proverá para si o cordeiro" (Gn 22:8). No Moriá, um carneiro morreu no lugar de Isaque; no Calvário, o Cordeiro de Deus morreu no nosso.
+3. **O Pai que não poupou.** Abraão foi poupado de entregar o filho. Deus "não poupou o seu próprio Filho" (Rm 8:32). O que Deus não exigiu de Abraão, ele mesmo fez.
+4. **O Rico que se fez pobre.** "Sendo rico, se fez pobre por amor de vós" (2Co 8:9). Na cruz, Cristo ficou sem nada, sem roupa, sem amigos, sem a presença sentida do Pai (Mt 27:46).
+5. **Todas as coisas com ele.** Quem tem a Cristo, não tendo nada, tem tudo: "como não nos dará graciosamente com ele todas as coisas?" (Rm 8:32).
+
+**Texto-chave da cruz: Romanos 8:32**
+
+> **ARA:** "Aquele que não poupou o seu próprio Filho, antes, por todos nós o entregou, porventura, não nos dará graciosamente com ele todas as coisas?"
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "He who did not spare his own Son but gave him up for us all, how will he not also with him graciously give us all things?"
+
+**Hebraico:** eco de Gênesis 22:12: וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ, *velo chasakhta et-binkha et-yechidkha*, "e não me negaste o teu filho, o teu único".
+
+**Grego:** *hos ge tou idiou huiou ouk epheisato, alla hyper hēmōn pantōn paredōken auton, pōs ouchi kai syn autō ta panta hēmin charisetai?* (*ouk epheisato*, "não poupou", o mesmo verbo da Septuaginta em Gn 22:12, 16).
+</details>
+
+**Da cruz para a vida:** soltar as coisas deixa de ser perda quando se olha para a cruz. Quem viu o Pai entregar o Filho não tem medo de entregar o seu Isaque: sabe que Deus não está tirando, está dando tudo "com ele".
+
+**Cuidado:** "não ter nada" não é desprezar as coisas criadas nem buscar a pobreza como mérito. É tirar as coisas do trono do coração. A cruz não nos ensina a desprezar os dons, mas a amar mais o Doador.
+
+**Para o púlpito:**
+> "No Moriá, Deus poupou o filho de Abraão. No Calvário, não poupou o seu. Por isso quem perdeu tudo por Cristo não perdeu nada."
+
+---
+## 13. Considerações finais
 
 O capítulo 2 é um diagnóstico e uma cirurgia. O diagnóstico: as coisas, boas em si, entraram no santuário do coração e expulsaram Deus. A cirurgia: a cruz, que arranca o velho eu como uma planta, como um dente, como os cambistas do templo.
 

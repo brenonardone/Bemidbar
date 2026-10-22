@@ -268,6 +268,12 @@ mark { background: rgba(255, 59, 82, 0.22); color: inherit; border-radius: 3px; 
 /* esboços homiléticos */
 .do-estudo { font: 600 12px/1.3 var(--mono); letter-spacing: 0.08em; color: var(--vinho); text-decoration: none; }
 .do-estudo:hover { color: var(--vermelho); }
+.exportar {
+  align-self: flex-start; margin-top: 4px; font: 600 12px/1 var(--mono); letter-spacing: 0.06em; cursor: pointer;
+  color: var(--vinho); background: transparent; border: 1px solid currentColor; border-radius: 999px; padding: 8px 14px;
+}
+.exportar:hover:not(:disabled) { color: var(--vermelho); }
+.exportar:disabled { opacity: 0.6; cursor: wait; }
 .prose.esboco { margin-top: 16px; max-width: 860px; }
 .prose.esboco > p > strong { color: var(--vinho); }
 

@@ -314,7 +314,40 @@ Três perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo do livro até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** Tozer chama o crente a seguir Deus de perto, com sede santa, e lembra que antes de o buscarmos ele nos buscou (graça preveniente). Mas como um pecador pode chegar perto de um Deus santo? O que abriu o caminho da busca?
+
+**O caminho até a cruz:**
+1. **Deus nos buscou primeiro.** "O Filho do Homem veio buscar e salvar o perdido" (Lc 19:10). A busca de Deus por nós chegou ao ponto mais alto na cruz.
+2. **Longe, e trazidos para perto.** "Vós, que antes estáveis longe, fostes aproximados pelo sangue de Cristo" (Ef 2:13). Não há "seguir de perto" sem o sangue que aproxima.
+3. **O véu rasgado.** Temos "intrepidez para entrar no Santo dos Santos, pelo sangue de Jesus" (Hb 10:19-20). O convite de Tozer à intimidade só é possível porque a cruz abriu o caminho.
+4. **Conhecê-lo na cruz.** Paulo, o exemplo do capítulo, quer conhecer a Cristo "e a comunhão dos seus sofrimentos, conformando-me com ele na sua morte" (Fp 3:10). A busca passa pela cruz.
+
+**Texto-chave da cruz: Efésios 2:13**
+
+> **ARA:** "Mas, agora, em Cristo Jesus, vós, que antes estáveis longe, fostes aproximados pelo sangue de Cristo."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *nyni de en Christō Iēsou hymeis hoi pote ontes makran egenēthēte engys en tō haimati tou Christou* (*makran*, "longe"; *engys*, "perto").
+</details>
+
+**Da cruz para a vida:** a sede de Deus que Tozer descreve não é um esforço para merecer a presença dele, mas a resposta de quem foi aproximado pelo sangue. Quanto mais o crente contempla a cruz, mais deseja o Deus que o buscou até lá.
+
+**Cuidado:** Tozer enfatiza a experiência da busca; ao pregar, mantenha a ordem bíblica: primeiro a obra de Cristo, depois a nossa busca. A sede santa é fruto da graça, não condição para ela.
+
+**Para o púlpito:**
+> "Eu só posso seguir Deus de perto porque, na cruz, ele veio de longe me buscar."
+
+---
+## 13. Considerações finais
 
 O capítulo 1 de *Em busca de Deus* é um chamado para quem já está no caminho, mas parou. Tozer começa com a graça: Deus nos buscou primeiro, e a sua mão nos sustenta. E termina com o desejo: quem foi alcançado por Deus deve segui-lo de perto, como Moisés, Davi e Paulo.
 

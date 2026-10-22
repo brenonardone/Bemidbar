@@ -11,6 +11,7 @@
     "@types/node": "^22.10.0",
     "esbuild": "^0.25.0",
     "fflate": "^0.8.2",
+    "html2pdf.js": "^0.14.0",
     "marked": "^14.1.4",
     "typescript": "^5.7.0"
   }

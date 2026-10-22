@@ -366,7 +366,41 @@ A teologia termina em doxologia. Quem entende a graça não consegue só explic�
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste capítulo até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** falsos mestres usando a lei de forma errada, e um apóstolo que se chama "o principal dos pecadores". O capítulo pergunta: qual é o centro da sã doutrina? E como um blasfemo, perseguidor e insolente se torna ministro?
+
+**O caminho até a cruz:**
+1. **A lei que acusa.** A lei é boa, mas foi dada "para os transgressores e rebeldes" (vv. 8-10). Ela diagnostica; não cura.
+2. **O pior dos pecadores.** Paulo se coloca na lista: blasfemo, perseguidor, insolente (v. 13). A lei o condenava.
+3. **O Cristo que veio.** "Cristo Jesus veio ao mundo para salvar os pecadores" (v. 15). Ele veio para morrer: "deu-se a si mesmo em resgate por todos" (1Tm 2:6).
+4. **A graça transbordante.** A graça "transbordou" com a fé e o amor (v. 14). Na cruz, a misericórdia alcançou o pior, "para que em mim [...] evidenciasse Jesus Cristo a sua completa longanimidade" (v. 16).
+5. **A doxologia.** A resposta à cruz é adoração: "ao Rei eterno, imortal, invisível, Deus único, honra e glória" (v. 17).
+
+**Texto-chave da cruz: 1 Timóteo 1:15**
+
+> **ARA:** "Fiel é a palavra e digna de toda aceitação: que Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o principal."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "The saying is trustworthy and deserving of full acceptance, that Christ Jesus came into the world to save sinners, of whom I am the foremost."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *pistos ho logos kai pasēs apodochēs axios, hoti Christos Iēsous ēlthen eis ton kosmon hamartōlous sōsai, hōn prōtos eimi egō* (*prōtos*, "primeiro, principal").
+</details>
+
+**Da cruz para a vida:** a sã doutrina não é uma lista de regras; é a notícia de que Cristo morreu por pecadores. Quem esquece a cruz usa a lei como arma contra os outros; quem se lembra dela combate o bom combate com humildade e consciência limpa.
+
+**Cuidado:** não use Paulo como desculpa ("se Deus salvou Paulo, posso continuar pecando"). A graça que salvou o perseguidor o transformou em servo (v. 12).
+
+**Para o púlpito:**
+> "A sã doutrina cabe numa frase: Cristo Jesus veio ao mundo para salvar os pecadores. E a cruz prova que ele veio para o pior deles."
+
+---
+## 13. Considerações finais
 
 1 Timóteo 1 coloca lado a lado duas coisas que muitas vezes andam separadas: a **firmeza na verdade** e a **memória da graça**. Paulo é duro com os falsos mestres e, logo depois, se põe no chão como o principal dos pecadores. Não há contradição: quem conhece a graça defende a verdade porque sabe o preço que ela custou, e defende com humildade porque sabe de onde foi tirado.
 

@@ -456,7 +456,41 @@ Quatro perguntas guiam o estudo:
 
 ---
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+
+*Todo texto da Escritura, de um jeito ou de outro, desemboca no Calvário. Esta parte traça o caminho deste tema até a cruz. Os versículos estão transcritos de memória: confira na sua Bíblia.*
+
+**De onde partimos:** redimir é resgatar mediante pagamento. Toda a linguagem da redenção (o escravo comprado, o parente resgatador, o primogênito poupado pelo sangue) pede uma resposta: qual foi o preço, e quem pagou?
+
+**O caminho até a cruz:**
+1. **O cordeiro no Egito.** Israel foi redimido pelo sangue do cordeiro nos umbrais (Êx 12:13). Paulo diz: "Cristo, nosso Cordeiro pascal, foi imolado" (1Co 5:7).
+2. **O parente resgatador.** O *go'el* precisava ser parente, ter condições e querer pagar (Rt 4). Cristo se fez nosso parente, "participou de carne e sangue" (Hb 2:14), para nos resgatar.
+3. **O preço.** Não foi prata nem ouro, mas "o precioso sangue, como de cordeiro sem defeito e sem mácula, o sangue de Cristo" (1Pe 1:18-19).
+4. **A maldição levada.** "Cristo nos resgatou da maldição da lei, fazendo-se ele próprio maldição em nosso lugar" (Gl 3:13).
+5. **O cântico.** No céu, os redimidos cantam ao Cordeiro: "com o teu sangue compraste para Deus os que procedem de toda tribo" (Ap 5:9).
+
+**Texto-chave da cruz: 1 Pedro 1:18-19**
+
+> **ARA:** "sabendo que não foi mediante coisas corruptíveis, como prata ou ouro, que fostes resgatados do vosso fútil procedimento que vossos pais vos legaram, mas pelo precioso sangue, como de cordeiro sem defeito e sem mácula, o sangue de Cristo."
+
+<details><summary>Inglês, hebraico e grego</summary>
+
+**Inglês (ESV):** "knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot."
+
+**Hebraico:** — (não se aplica)
+
+**Grego:** *eidotes hoti ou phthartois, argyriō ē chrysiō, elytrōthēte ek tēs mataias hymōn anastrophēs patroparadotou, alla timiō haimati hōs amnou amōmou kai aspilou Christou* (*lytroō*, "resgatar mediante pagamento").
+</details>
+
+**Da cruz para a vida:** quem foi comprado não pertence mais a si mesmo: "fostes comprados por preço; agora, pois, glorificai a Deus no vosso corpo" (1Co 6:20). A cruz mostra quanto valemos para Deus e a quem pertencemos agora.
+
+**Cuidado:** evite a pergunta especulativa "a quem foi pago o resgate?" (ao diabo?). A Escritura enfatiza o preço e o resultado, não um negócio com Satanás. O resgate satisfaz a justiça de Deus e liberta o escravo.
+
+**Para o púlpito:**
+> "Eu não fui comprado com prata nem com ouro. Fui comprado com sangue, e sangue de Cordeiro."
+
+---
+## 13. Considerações finais
 
 Redimir é pagar para libertar. A Bíblia conta essa história do começo ao fim: Deus tirou Israel do Egito com braço estendido e o sangue do cordeiro; Boaz pagou o preço e recebeu Rute; Jó, nas cinzas, confiou que o seu Redentor vivia; e, na plenitude dos tempos, o Filho de Deus se fez nosso parente para pagar com o próprio sangue o preço que nenhuma prata ou ouro podia pagar.
 

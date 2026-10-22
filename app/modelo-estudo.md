@@ -22,4 +22,7 @@
 
 ## 11. Aplicações
 
-## 12. Considerações finais
+## 12. O caminho para a cruz
+(como o texto aponta para a cruz: de onde partimos, o caminho até a cruz, texto-chave da cruz, da cruz para a vida, cuidado, frase para o púlpito)
+
+## 13. Considerações finais
