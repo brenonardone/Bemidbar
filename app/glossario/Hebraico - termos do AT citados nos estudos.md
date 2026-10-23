@@ -49,3 +49,48 @@
 | Tiago 3 | Gn 1:26 | דְּמוּת | *demut* | semelhança | "conforme a nossa semelhança"; na Septuaginta, *homoiōsis*, a palavra de Tg 3:9 |
 | Tiago 3 | Is 32:17 | צְדָקָה | *tsedaqah* | justiça | "o efeito da justiça será paz" (cf. Tg 3:18) |
 | Tiago 3 | Is 32:17 | שָׁלוֹם | *shalom* | paz, inteireza, bem-estar | mais que ausência de conflito: a vida inteira em ordem diante de Deus |
+| Colossenses 1 | Êx 6:6 | גָּאַל | *ga'al* | resgatar (como parente resgatador) | "vos resgatarei"; base da redenção de Cl 1:13-14 |
+| Colossenses 1 | Sl 89:27 | בְּכוֹר | *bekhor* | primogênito | título de posição e herança: Davi não era o primeiro filho de Jessé; cf. Cl 1:15, 18 |
+| Colossenses 2 | Pv 2:4 | מַטְמוֹנִים | *matmonim* | tesouros escondidos | a sabedoria buscada como tesouro; em Cl 2:3, todos os tesouros estão em Cristo |
+| Colossenses 2 | Dt 30:6 | מוּל | *mul* | circuncidar | "o SENHOR [...] circuncidará o teu coração"; a circuncisão "não feita por mãos" (Cl 2:11) |
+| Colossenses 2 | Os 2:11 | חֹדֶשׁ | *chodesh* | lua nova, mês | festas, luas novas e sábados (Cl 2:16) |
+| Colossenses 2 | Is 29:13 | מִצְוַת אֲנָשִׁים | *mitsvat anashim* | mandamento de homens | o temor aprendido maquinalmente; Cl 2:22; Mc 7:7 |
+| Colossenses 3 | Sl 110:1 | שֵׁב לִימִינִי | *shev limini* | assenta-te à minha direita | o texto do AT mais citado no NT; Cl 3:1 |
+| Colossenses 3 | Gn 1:27 | צֶלֶם | *tselem* | imagem | o homem criado à imagem de Deus; renovado "segundo a imagem" (Cl 3:10) |
+| Colossenses 3 | Êx 34:6 | אֶרֶךְ אַפַּיִם | *erekh appayim* | longânimo | lit. "longo de narinas", lento para a ira; Cl 3:12 |
+| Colossenses 3 | Dt 10:17 | נָשָׂא פָנִים | *nasa fanim* | fazer acepção de pessoas | lit. "levantar o rosto"; Cl 3:25; Gl 2:6 |
+| Colossenses 4 | Lv 25:43 | בְּפָרֶךְ | *befarekh* | com tirania | com dureza, opressão; o senhor que tem Senhor no céu (Cl 4:1) |
+| Colossenses 4 | Lv 2:13 | מֶלַח בְּרִית | *melach berit* | sal da aliança | o sal em todas as ofertas; a palavra "temperada com sal" (Cl 4:6) |
+| Efésios 2 | Is 57:19 | רָחוֹק / קָרוֹב | *rachoq / qarov* | longe / perto | "paz, paz para o que está longe e para o que está perto"; Ef 2:13, 17 |
+| Efésios 2 | Sl 118:22 | רֹאשׁ פִּנָּה | *rosh pinnah* | pedra angular | "cabeça da esquina"; Cristo, a pedra angular (Ef 2:20) |
+| Efésios 3 | Is 49:6 | אוֹר גּוֹיִם | *or goyim* | luz para os gentios | o Servo enviado às nações; o mistério dos gentios co-herdeiros (Ef 3:6); Gl 1:16 |
+| Efésios 4 | Sl 68:18 | מַתָּנוֹת | *mattanot* | dons, presentes | "recebeste dons entre os homens"; Paulo lê "concedeu dons" (Ef 4:8) |
+| Efésios 4 | Sl 4:4 | רָגַז | *ragaz* | tremer, irar-se | "irai-vos e não pequeis" (Ef 4:26) |
+| Efésios 4 | Zc 8:16 | אֱמֶת | *emet* | verdade, firmeza | "falai a verdade cada um com o seu próximo" (Ef 4:25) |
+| Efésios 5 | Lv 1:9 | רֵיחַ נִיחוֹחַ | *reach nichoach* | aroma agradável | a linguagem dos sacrifícios; Cristo, "oferta [...] em aroma suave" (Ef 5:2) |
+| Efésios 5 | Is 60:1 | קוּמִי אוֹרִי | *qumi ori* | levanta-te, resplandece | eco no hino "Desperta, ó tu que dormes" (Ef 5:14) |
+| Efésios 5 | Gn 2:24 | בָּשָׂר אֶחָד | *basar echad* | uma só carne | a união do casamento, figura de Cristo e a igreja (Ef 5:31-32) |
+| 1 Timóteo 2 | Dt 6:4 | אֶחָד | *echad* | um, único | o *Shemá*; "um só Deus e um só Mediador" (1Tm 2:5); Ef 4:4-6 |
+| 1 Timóteo 2 | Jr 29:7 | שָׁלוֹם | *shalom* | paz, bem-estar | "procurai a paz da cidade [...] e orai por ela"; 1Tm 2:2 |
+| 1 Timóteo 2 | Gn 3:13 | הִשִּׁיא | *hishshi* | enganar | "a serpente me enganou"; 1Tm 2:14 |
+| 1 Timóteo 2 | Gn 3:15 | זֶרַע | *zera'* | descendência, semente | a promessa à mulher (1Tm 2:15); o "descendente" de Abraão (Gl 3:16) |
+| 1 Timóteo 3 | Êx 18:21 | אַנְשֵׁי־חַיִל | *anshei-chayil* | homens capazes | líderes tementes a Deus, verdadeiros, que aborrecem a avareza; 1Tm 3:1-13 |
+| 1 Timóteo 3 | Pv 9:1 | עַמּוּד | *ammud* | coluna | as colunas da casa da Sabedoria; a igreja, "coluna e baluarte da verdade" (1Tm 3:15) |
+| 1 Timóteo 4 | Gn 1:31 | טוֹב מְאֹד | *tov me'od* | muito bom | "tudo que Deus criou é bom" (1Tm 4:4) |
+| 1 Timóteo 4 | Js 1:8 | הָגָה | *hagah* | meditar | murmurar, ruminar a Palavra; "medita estas coisas" (1Tm 4:15) |
+| Gálatas 1 | Jr 1:5 | קָדַשׁ | *qadash* | consagrar, separar | "antes que saísses da madre, te consagrei"; Gl 1:15 |
+| Gálatas 1 | Dt 7:26 | חֵרֶם | *cherem* | coisa consagrada à destruição | a Septuaginta traduz por *anathema*; Gl 1:8-9 |
+| Gálatas 2 | Sl 143:2 | צָדַק | *tsadaq* | ser justo, ser justificado | "à tua vista não há justo nenhum vivente"; Gl 2:16 |
+| Gálatas 3 | Gn 15:6 | חָשַׁב | *chashav* | imputar, creditar | "isso lhe foi imputado para justiça"; Gl 3:6; Rm 4:3 |
+| Gálatas 3 | Gn 15:6 | צְדָקָה | *tsedaqah* | justiça | a justiça creditada a Abraão pela fé; Gl 3:6 |
+| Gálatas 3 | Dt 27:26 | אָרוּר | *arur* | maldito | "maldito aquele que não confirmar as palavras desta lei"; Gl 3:10 |
+| Gálatas 3 | Hc 2:4 | אֱמוּנָה | *emunah* | fé, fidelidade | "o justo viverá pela sua fé"; Gl 3:11; Rm 1:17 |
+| Gálatas 3 | Dt 21:23 | קְלָלָה | *qelalah* | maldição | "o pendurado é maldição de Deus"; Cristo feito maldição (Gl 3:13) |
+| Gálatas 3 | Dt 21:23 | תָּלוּי | *talui* | pendurado | o pendurado no madeiro; Gl 3:13 |
+| Gálatas 4 | Mc 14:36 (aramaico) | אַבָּא | *abba* | pai | palavra aramaica da intimidade familiar; o clamor do Espírito (Gl 4:6; Rm 8:15) |
+| Gálatas 4 | Is 54:1 | עֲקָרָה | *aqarah* | estéril | "alegra-te, ó estéril"; Gl 4:27 |
+| Gálatas 4 | Gn 21:10 | אָמָה | *amah* | serva, escrava | "lança fora esta escrava e seu filho"; Gl 4:30 |
+| Gálatas 5 | Lv 19:18 | רֵעַ | *rea'* | próximo, companheiro | "amarás o teu próximo como a ti mesmo"; Gl 5:14 |
+| Gálatas 5 | Ez 36:27 | רוּחַ | *ruach* | Espírito, vento, sopro | "porei dentro de vós o meu Espírito"; andar no Espírito (Gl 5:16-25) |
+| Gálatas 6 | Pv 22:8 | קָצַר | *qatsar* | ceifar, colher | "o que semeia a injustiça segará males"; Gl 6:7-8 |
+| Gálatas 6 | Is 65:17 | חָדָשׁ | *chadash* | novo | "novos céus e nova terra"; a nova criatura (Gl 6:15) |
