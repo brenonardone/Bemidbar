@@ -454,6 +454,7 @@ Quatro perguntas guiam o estudo:
 - **Redimidos:** o perdão de "todos os nossos delitos" e a dívida cancelada.
 - **1 Timóteo 1:** os falsos mestres e o uso errado da lei.
 - **Deuteronômio 7:** a "circuncisão do coração" prometida em Dt 30:6 e o amor exclusivo de Dt 6-7, cumpridos em Cristo.
+- **Seu livro *A Majestade de Cristo*:** a segunda e a terceira das "cinco razões" da Introdução, a suficiência de Cristo ("não precisamos de legalismo [...] nem de misticismo") e o poder da cruz ("nossa dívida foi cancelada"), são o resumo de Colossenses 2.
 - **Sermão "A Alegria de Estar Continuamente na Presença de Deus" (Sl 16):** "na tua presença há plenitude de alegria" (Sl 16:11); a plenitude está na presença, não nas regras.
 
 ---

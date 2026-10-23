@@ -438,6 +438,8 @@ Quatro perguntas guiam o estudo:
 - **Daniel 6:** Daniel servia ao rei com excelência porque servia antes a Deus; "a Cristo, o Senhor, é que estais servindo" (v. 24).
 - **Sermão "A Alegria de Estar Continuamente na Presença de Deus" (Sl 16):** "o SENHOR [...] está à minha direita" (Sl 16:8) e Cristo "assentado à direita de Deus" (v. 1); e o Irmão Lourenço, na ilustração 6.
 - **Sermão "Vós Sois" (Mt 5:13-16):** a identidade ("vós sois") antes da missão, como "eleitos, santos e amados" antes do "revesti-vos".
+- **Seu livro *A Majestade de Cristo*:** a quarta das "cinco razões" da Introdução, a nova vida em Cristo ("morremos com Cristo, fomos ressuscitados com Ele e agora somos chamados a viver revestidos"), e a quinta, "Cristo governa o cotidiano", resumem Colossenses 3.
+- **Seu livro *Enchei-vos do Espírito*, cap. 7:** "A Plenitude no Cotidiano" (adoração, casamento, família, trabalho), o mesmo caminho de Cl 3:16-25 e do seu paralelo em Ef 5:18-6:9.
 - **Tozer, cap. 2:** a avareza e as coisas no trono do coração.
 
 ---

@@ -420,6 +420,7 @@ Quatro perguntas guiam o estudo:
 - **Escolhidos:** os gentios feitos "idôneos" à herança dos santos (v. 12).
 - **Deuteronômio 7:** Deus libertou Israel "com mão poderosa" e o resgatou da casa da servidão (Dt 7:8), o êxodo que o v. 13 retoma em Cristo.
 - **Sermão "O Que Te Impede?" (At 8):** o evangelho que se espalha "em todo o mundo" e chega a um estrangeiro (v. 6).
+- **Seu livro *A Majestade de Cristo*:** os capítulos 1 a 6 seguem Colossenses 1 passo a passo: "Chamado, Comunhão e Identidade" (1:1-2), "Quando o Evangelho Dá Fruto" (1:3-8), "Vivendo de Modo Digno do Senhor" (1:9-14), "O Senhor de Todas as Coisas" (1:15-20), "Reconciliados pela Morte de Cristo" (1:21-23) e "Cristo em Nós, a Esperança da Glória" (1:24-29).
 - **Spurgeon, cap. 1 e Tozer, cap. 1:** o poder do Espírito no ministério (v. 29) e a busca do conhecimento de Deus (v. 10).
 
 ---

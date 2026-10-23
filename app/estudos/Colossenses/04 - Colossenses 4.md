@@ -452,6 +452,7 @@ Quatro perguntas guiam o estudo:
 - **Sermão "Vós Sois" (Mt 5:13-16):** "vós sois o sal da terra" e a palavra "temperada com sal" (v. 6).
 - **Sermão "O Que Te Impede?" (At 8):** Filipe aproveitou a oportunidade na estrada de Gaza ("aproveitai as oportunidades", v. 5) e respondeu ao eunuco a partir do texto que ele lia ("saber como deveis responder a cada um", v. 6).
 - **1 Timóteo 1:** o "bom combate" e o encargo a Timóteo; aqui, o recado a Arquipo (v. 17).
+- **Seu livro *A Majestade de Cristo*:** a quinta das "cinco razões" da Introdução, "Cristo reina sobre a família, sobre o trabalho, sobre os relacionamentos e sobre o testemunho", é o fechamento de Colossenses (4:1-6).
 - **Spurgeon, cap. 1:** a dependência de Deus no ministério da palavra.
 
 ---
