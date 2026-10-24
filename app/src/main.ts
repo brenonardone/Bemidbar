@@ -156,10 +156,14 @@ function vLista(
     return;
   }
   const tipos = ["Textual", "Temático"];
-  const livros = [...new Set(itens.flatMap((e) => e.refs.map((r) => r.l)))].sort(
-    (a, b) => (ORDEM_LIVRO[a] ?? 99) - (ORDEM_LIVRO[b] ?? 99),
-  );
-  const lista = itens.filter((e) => (!f.tipo || e.tipo === f.tipo) && (!f.livro || e.refs.some((r) => r.l === f.livro)));
+  // os 66 livros, em ordem canônica; o filtro mostra só os estudos daquele livro (pasta = nome do livro)
+  const livros = Object.keys(NOME_LIVRO).sort((a, b) => ORDEM_LIVRO[a] - ORDEM_LIVRO[b]);
+  const doLivro = (e: Estudo) => norm(e.serie) === norm(NOME_LIVRO[f.livro] ?? "");
+  // o capítulo vem do nome do arquivo ("02 - Efesios 2.md"); serve também para os esboços tirados dos estudos
+  const capitulo = (e: Estudo) => Number(/(\d+)\.md$/.exec(e.caminho)?.[1] ?? /\s(\d+)/.exec(e.titulo)?.[1] ?? 0);
+  const lista = itens
+    .filter((e) => (!f.tipo || e.tipo === f.tipo) && (!f.livro || doLivro(e)))
+    .sort((a, b) => (f.livro ? capitulo(a) - capitulo(b) : 0));
   app.innerHTML = `
     ${secao(titulo)}
     <div class="card filtros">
@@ -175,7 +179,9 @@ function vLista(
         ? `<div class="card vazio-card"><p><b>${itens.length} estudos.</b></p><p>Escolha um tipo ou um livro da Bíblia para ver os estudos.</p></div>`
         : lista.length
           ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e, "", rota)).join("")}</div>`
-          : `<div class="card vazio-card"><p>Nada com esses filtros.</p></div>`
+          : `<div class="card vazio-card"><p>${
+              f.livro ? `Ainda não há ${escapeHtml(titulo.toLowerCase())} de ${escapeHtml(NOME_LIVRO[f.livro])}.` : "Nada com esses filtros."
+            }</p></div>`
     }`;
   for (const k of ["tipo", "livro"] as const) {
     ($(`#f-${k}`) as HTMLSelectElement).addEventListener("change", (ev) => {
