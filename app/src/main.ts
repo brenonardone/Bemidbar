@@ -142,7 +142,15 @@ function vManuscritos(): void {
 }
 
 /** Lista com filtros de tipo e de livro da Bíblia (usada em Estudos e em Esboços). */
-function vLista(titulo: string, itens: Estudo[], f: { tipo: string; livro: string }, rota: string, vazio: string, refazer: () => void): void {
+function vLista(
+  titulo: string,
+  itens: Estudo[],
+  f: { tipo: string; livro: string },
+  rota: string,
+  vazio: string,
+  refazer: () => void,
+  exigeFiltro = false,
+): void {
   if (!itens.length) {
     app.innerHTML = `${secao(titulo)}${vazio}`;
     return;
@@ -162,7 +170,13 @@ function vLista(titulo: string, itens: Estudo[], f: { tipo: string; livro: strin
         .map((l) => `<option value="${l}"${l === f.livro ? " selected" : ""}>${escapeHtml(NOME_LIVRO[l] ?? l)}</option>`)
         .join("")}</select></label>
     </div>
-    ${lista.length ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e, "", rota)).join("")}</div>` : `<div class="card vazio-card"><p>Nada com esses filtros.</p></div>`}`;
+    ${
+      exigeFiltro && !f.tipo && !f.livro
+        ? `<div class="card vazio-card"><p><b>${itens.length} estudos.</b></p><p>Escolha um tipo ou um livro da Bíblia para ver os estudos.</p></div>`
+        : lista.length
+          ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e, "", rota)).join("")}</div>`
+          : `<div class="card vazio-card"><p>Nada com esses filtros.</p></div>`
+    }`;
   for (const k of ["tipo", "livro"] as const) {
     ($(`#f-${k}`) as HTMLSelectElement).addEventListener("change", (ev) => {
       f[k] = (ev.target as HTMLSelectElement).value;
@@ -172,7 +186,7 @@ function vLista(titulo: string, itens: Estudo[], f: { tipo: string; livro: strin
 }
 
 function vEstudos(): void {
-  vLista("Estudos", dados.estudos, estado.filtro, "estudo", vazioEstudos, vEstudos);
+  vLista("Estudos", dados.estudos, estado.filtro, "estudo", vazioEstudos, vEstudos, true);
 }
 
 const vazioEsbocos = `<div class="card vazio-card">
