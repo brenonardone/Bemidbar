@@ -94,3 +94,11 @@
 | Gálatas 5 | Ez 36:27 | רוּחַ | *ruach* | Espírito, vento, sopro | "porei dentro de vós o meu Espírito"; andar no Espírito (Gl 5:16-25) |
 | Gálatas 6 | Pv 22:8 | קָצַר | *qatsar* | ceifar, colher | "o que semeia a injustiça segará males"; Gl 6:7-8 |
 | Gálatas 6 | Is 65:17 | חָדָשׁ | *chadash* | novo | "novos céus e nova terra"; a nova criatura (Gl 6:15) |
+| Lucas 7 | Sl 107:20 | דָּבָר | *davar* | palavra, coisa, assunto | "enviou a sua palavra e os sarou"; o centurião: "dize uma palavra" (Lc 7:7) |
+| Lucas 7 | 1Rs 17:23 | אֵם | *'em* | mãe | Elias "o deu à sua mãe"; Lc 7:15 repete o gesto em Naim |
+| Lucas 7 | Rt 1:6 | פָּקַד | *paqad* | visitar, intervir, cuidar | "o SENHOR visitara o seu povo"; "Deus visitou o seu povo" (Lc 7:16) |
+| Lucas 7 | Is 61:1 | בָּשַׂר | *basar* | anunciar boas-novas | "pregar boas-novas aos quebrantados"; resposta a João (Lc 7:22) |
+| Lucas 7 | Is 61:1 | עָנָו | *'anav* | humilde, pobre, oprimido | "aos pobres está sendo pregado o evangelho" (Lc 7:22) |
+| Lucas 7 | Ml 3:1 | מַלְאָךְ | *mal'akh* | mensageiro, anjo | "eis que eu envio o meu mensageiro"; João Batista (Lc 7:27) |
+| Lucas 7 | Is 53:12 | נָשָׂא | *nasa'* | levar, carregar, erguer | "levou sobre si o pecado de muitos"; o perdão de Lc 7:47-48 tem preço na cruz |
+| Lucas 7 | Is 53:12 | פָּגַע | *paga'* | interceder, intervir | "pelos transgressores intercedeu" |
