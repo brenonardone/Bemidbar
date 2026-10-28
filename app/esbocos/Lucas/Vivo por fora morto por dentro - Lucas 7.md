@@ -109,6 +109,13 @@
 
 *Contraste: o morto não via a mãe chorando, mas **Jesus viu** (v. 13). Quem está morto não percebe a dor que causa; Jesus vê a dor de quem chora e se compadece.*
 
+**As 5 ações de Jesus**
+1. **Ele olhou:** "Vendo-a" (v. 13)
+2. **Ele consolou:** "Não chores!" (v. 13)
+3. **Ele tocou:** "tocou o esquife" (v. 14)
+4. **Ele ordenou:** "Jovem, eu te mando: levanta-te!" (v. 14)
+5. **Ele visitou o seu povo:** "Deus visitou o seu povo" (v. 16)
+
 **IV. O resultado** (vv. 16-17)
 1. Glorificaram a Deus
 2. Reconheceram quem Jesus é
