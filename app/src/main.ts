@@ -76,6 +76,7 @@ function abas(rota: string): void {
     ["leituras", "Estudos de Livros"],
     ["glossario", "Glossário"],
     ["sermoes", "O Comum Extraordinário"],
+    ["pregadores", "Pregadores"],
     ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
@@ -87,6 +88,7 @@ function abas(rota: string): void {
           (h === "esbocos" && rota.startsWith("esboco-")) ||
           (h === "leituras" && rota.startsWith("leitura-")) ||
           (h === "sermoes" && rota.startsWith("sermao-")) ||
+          (h === "pregadores" && rota.startsWith("pregador-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
@@ -460,28 +462,49 @@ function vLeituras(): void {
   }`;
 }
 
-function vLeitura(l: Leitura, n: number): void {
+const vazioPregadores = `<div class="card vazio-card">
+  <p><b>Nenhum pregador ainda.</b></p>
+  <p>Cada pregador ganha uma pasta em <code>app/pregadores/</code>, com biografia, teologia, sermões marcantes e frases.</p>
+</div>`;
+
+function vPregadores(): void {
+  app.innerHTML = `${secao("Pregadores", "vida, teologia e pregação")}${
+    dados.pregadores.length
+      ? `<div class="resultados">${dados.pregadores
+          .map(
+            (l) => `<a class="card res livro-card" href="#pregador-${l.id}">
+              <span class="rotulo">${escapeHtml(l.autor || "Pregador")}</span>
+              <strong>${escapeHtml(l.titulo)}</strong>
+              <span class="res-trecho">${l.partes.map((p) => escapeHtml(p.titulo)).join(" · ")}</span>
+            </a>`,
+          )
+          .join("")}</div>`
+      : vazioPregadores
+  }`;
+}
+
+function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras", voltarTxt = "Estudos de Livros", rotuloPadrao = "Livro"): void {
   const p = l.partes[n] ?? l.partes[0];
   n = l.partes.indexOf(p);
   app.innerHTML = `
-    <a href="#leituras" class="voltar">← Estudos de Livros</a>
+    <a href="${voltar}" class="voltar">← ${escapeHtml(voltarTxt)}</a>
     <header class="hero hero-livro">
-      <span class="rotulo">${escapeHtml(l.autor || "Livro")}</span>
+      <span class="rotulo">${escapeHtml(l.autor || rotuloPadrao)}</span>
       <h1>${escapeHtml(l.titulo)}</h1>
       <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF desta parte</button>
     </header>
     <div class="livro-grade">
-      <nav class="card indice" aria-label="Partes do livro">
+      <nav class="card indice" aria-label="Partes">
         <h3 class="rotulo">Partes</h3>
         <ol>${l.partes
-          .map((x, i) => `<li><a href="#leitura-${l.id}-p${i}"${i === n ? ' class="atual" aria-current="true"' : ""}>${escapeHtml(x.titulo)}</a></li>`)
+          .map((x, i) => `<li><a href="#${base}-${l.id}-p${i}"${i === n ? ' class="atual" aria-current="true"' : ""}>${escapeHtml(x.titulo)}</a></li>`)
           .join("")}</ol>
       </nav>
       <article class="card prose livro-texto" id="texto">
         ${p.html}
         <nav class="paginacao">
-          ${n > 0 ? `<a href="#leitura-${l.id}-p${n - 1}">← ${escapeHtml(l.partes[n - 1].titulo)}</a>` : "<span></span>"}
-          ${n < l.partes.length - 1 ? `<a href="#leitura-${l.id}-p${n + 1}">${escapeHtml(l.partes[n + 1].titulo)} →</a>` : ""}
+          ${n > 0 ? `<a href="#${base}-${l.id}-p${n - 1}">← ${escapeHtml(l.partes[n - 1].titulo)}</a>` : "<span></span>"}
+          ${n < l.partes.length - 1 ? `<a href="#${base}-${l.id}-p${n + 1}">${escapeHtml(l.partes[n + 1].titulo)} →</a>` : ""}
         </nav>
       </article>
     </div>`;
@@ -531,6 +554,15 @@ function vBusca(q: string): void {
   }
   rSe.sort((a, b) => b.p - a.p);
   const rLe: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
+  const rPr: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
+  for (const l of dados.pregadores)
+    l.partes.forEach((pt, n) => {
+      if (ref) {
+        if (pt.refs.some((r) => refCasa(ref, r))) rPr.push({ l, n, p: 1, html: `<span class="res-trecho">${trecho(pt.texto, termosRef)}</span>` });
+      } else if (termos.length && temTodos(`${l.titulo}\n${pt.titulo}\n${pt.texto}`))
+        rPr.push({ l, n, p: pontos(pt.texto), html: `<span class="res-trecho">${trecho(pt.texto, realce(pt.texto))}</span>` });
+    });
+  rPr.sort((a, b) => b.p - a.p);
   for (const l of dados.leituras)
     l.partes.forEach((pt, n) => {
       if (ref) {
@@ -585,7 +617,7 @@ function vBusca(q: string): void {
   const destaque = ref ? [] : comFrase ? [frase] : termos;
   const destaqueAlt = comFrase ? termos : [];
 
-  const nada = !rE.length && !rS.length && !rG.length && !rLe.length && !rSe.length && !rL.length && !secoes.length;
+  const nada = !rE.length && !rPr.length && !rS.length && !rG.length && !rLe.length && !rSe.length && !rL.length && !secoes.length;
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
     ${
@@ -629,6 +661,17 @@ function vBusca(q: string): void {
             .map(
               (r) => `<a class="card res" href="#leitura-${r.l.id}-p${r.n}" data-destaque="1">
                 <span class="rotulo">${escapeHtml([r.l.titulo, r.l.autor].filter(Boolean).join(" · "))}</span>
+                <strong>${escapeHtml(r.l.partes[r.n].titulo)}</strong>${r.html}</a>`,
+            )
+            .join("")}</div>`
+        : ""
+    }
+    ${
+      rPr.length
+        ? `<h3 class="grupo">Pregadores</h3><div class="resultados">${rPr
+            .map(
+              (r) => `<a class="card res" href="#pregador-${r.l.id}-p${r.n}" data-destaque="1">
+                <span class="rotulo">${escapeHtml(r.l.titulo)}</span>
                 <strong>${escapeHtml(r.l.partes[r.n].titulo)}</strong>${r.html}</a>`,
             )
             .join("")}</div>`
@@ -693,6 +736,12 @@ function render(): void {
   if (rota === "glossario") return vGlossario();
   if (rota === "leituras") return vLeituras();
   if (rota === "sermoes") return vSermoes();
+  if (rota === "pregadores") return vPregadores();
+  for (const l of dados.pregadores) {
+    if (rota === `pregador-${l.id}`) return vLeitura(l, 0, "pregador", "#pregadores", "Pregadores", "Pregador");
+    const m = new RegExp(`^pregador-${l.id}-p(\\d+)$`).exec(rota);
+    if (m) return vLeitura(l, Number(m[1]), "pregador", "#pregadores", "Pregadores", "Pregador");
+  }
   if (rota.startsWith("sermao-")) return vSermao(rota.slice(7));
   for (const l of dados.leituras) {
     if (rota === `leitura-${l.id}`) return vLeitura(l, 0);

@@ -78,6 +78,8 @@ export interface Dados {
   esbocos: Estudo[];
   glossario: Termo[];
   leituras: Leitura[];
+  /** Pregadores: uma pasta por pregador ("Nome - período"), um .md por parte. */
+  pregadores: Leitura[];
   sermoes: Estudo[];
   livros: Livro[];
 }

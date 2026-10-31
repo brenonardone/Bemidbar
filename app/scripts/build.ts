@@ -18,6 +18,7 @@ const PASTA_ESTUDOS = path.join(APP, "estudos");
 const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
+const PASTA_PREGADORES = path.join(APP, "pregadores");
 const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
@@ -203,17 +204,17 @@ function lerGlossario(estudos: Estudo[]): Termo[] {
 /** Estudos de livros: uma pasta por livro ("Título - Autor"), um .md por parte (visão geral, capítulos). */
 type LeituraComMd = Omit<Leitura, "partes"> & { partes: Array<Leitura["partes"][number] & { md: string }> };
 
-function lerLeituras(): LeituraComMd[] {
+function lerLeituras(dir = PASTA_LEITURAS): LeituraComMd[] {
   let pastas: string[] = [];
   try {
-    pastas = readdirSync(PASTA_LEITURAS).filter((n) => statSync(path.join(PASTA_LEITURAS, n)).isDirectory());
+    pastas = readdirSync(dir).filter((n) => statSync(path.join(dir, n)).isDirectory());
   } catch {
     return [];
   }
   return pastas
     .map((pasta) => {
       const corte = pasta.lastIndexOf(" - ");
-      const partes = arquivosMd(path.join(PASTA_LEITURAS, pasta))
+      const partes = arquivosMd(path.join(dir, pasta))
         .sort((a, b) => a.localeCompare(b, "pt", { numeric: true }))
         .map((arq) => {
           const md = readFileSync(arq, "utf8");
@@ -326,6 +327,7 @@ async function main(): Promise<void> {
     esbocos: [],
     glossario: [],
     leituras: [],
+    pregadores: [],
     sermoes: lerSermoes(),
     livros: lerLivros(),
   };
@@ -333,6 +335,7 @@ async function main(): Promise<void> {
   dados.esbocos = lerEsbocos(dados.estudos, leituras);
   dados.leituras = leituras.map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.glossario = lerGlossario(dados.estudos);
+  dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
     bundle: true,
@@ -367,7 +370,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.pregadores.length} pregadores · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
   );
 }
 
