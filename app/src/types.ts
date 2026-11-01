@@ -80,6 +80,8 @@ export interface Dados {
   leituras: Leitura[];
   /** Pregadores: uma pasta por pregador ("Nome - período"), um .md por parte. */
   pregadores: Leitura[];
+  /** Encontro com a Palavra (Dr. Dick Woodward): uma pasta por parte do curso, um fichamento por livro bíblico. */
+  encontro: Leitura[];
   sermoes: Estudo[];
   livros: Livro[];
 }

@@ -19,6 +19,7 @@ const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
 const PASTA_PREGADORES = path.join(APP, "pregadores");
+const PASTA_ENCONTRO = path.join(APP, "encontro");
 const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
@@ -328,6 +329,7 @@ async function main(): Promise<void> {
     glossario: [],
     leituras: [],
     pregadores: [],
+    encontro: [],
     sermoes: lerSermoes(),
     livros: lerLivros(),
   };
@@ -335,6 +337,7 @@ async function main(): Promise<void> {
   dados.esbocos = lerEsbocos(dados.estudos, leituras);
   dados.leituras = leituras.map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.glossario = lerGlossario(dados.estudos);
+  dados.encontro = lerLeituras(PASTA_ENCONTRO).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
@@ -370,7 +373,7 @@ async function main(): Promise<void> {
   writeFileSync(path.join(APP, "dist/index.html"), html);
   const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
   console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.pregadores.length} pregadores · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
+    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.pregadores.length} pregadores · ${dados.encontro.length} partes do Encontro · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
   );
 }
 

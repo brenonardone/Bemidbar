@@ -77,6 +77,7 @@ function abas(rota: string): void {
     ["glossario", "Glossário"],
     ["sermoes", "O Comum Extraordinário"],
     ["pregadores", "Pregadores"],
+    ["encontro", "Encontro com a Palavra"],
     ["manuscritos", "Manuscritos"],
   ];
   document.getElementById("abas")!.innerHTML = itens
@@ -89,6 +90,7 @@ function abas(rota: string): void {
           (h === "leituras" && rota.startsWith("leitura-")) ||
           (h === "sermoes" && rota.startsWith("sermao-")) ||
           (h === "pregadores" && rota.startsWith("pregador-")) ||
+          (h === "encontro" && rota.startsWith("encontro-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
     })
@@ -467,6 +469,26 @@ const vazioPregadores = `<div class="card vazio-card">
   <p>Cada pregador ganha uma pasta em <code>app/pregadores/</code>, com biografia, teologia, sermões marcantes e frases.</p>
 </div>`;
 
+function vEncontro(): void {
+  app.innerHTML = `${secao("Encontro com a Palavra", "Dr. Dick Woodward · a Bíblia inteira em 360 lições")}
+    <div class="card vazio-card">
+      <p><b>O curso.</b> Versão em português do <i>Mini Bible College</i> do Dr. Dick Woodward (veja a aba Pregadores). Aqui ficam os fichamentos de cada livro bíblico, com o minuto do vídeo para conferir.</p>
+      <p>Os fichamentos foram feitos a partir das legendas automáticas do YouTube, que podem conter erros. As frases entre aspas são trechos curtos: confira no vídeo antes de citar.</p>
+    </div>${
+    dados.encontro.length
+      ? `<div class="resultados">${dados.encontro
+          .map(
+            (l) => `<a class="card res livro-card" href="#encontro-${l.id}">
+              <span class="rotulo">${escapeHtml(l.titulo)}</span>
+              <strong>${escapeHtml(l.autor || l.titulo)}</strong>
+              <span class="res-trecho">${l.partes.map((p) => escapeHtml(p.titulo)).join(" · ")}</span>
+            </a>`,
+          )
+          .join("")}</div>`
+      : ""
+  }`;
+}
+
 function vPregadores(): void {
   app.innerHTML = `${secao("Pregadores", "vida, teologia e pregação")}${
     dados.pregadores.length
@@ -554,13 +576,13 @@ function vBusca(q: string): void {
   }
   rSe.sort((a, b) => b.p - a.p);
   const rLe: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
-  const rPr: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
-  for (const l of dados.pregadores)
+  const rPr: Array<{ l: Leitura; n: number; html: string; p: number; base: string }> = [];
+  for (const [l, base] of [...dados.pregadores.map((x) => [x, "pregador"] as const), ...dados.encontro.map((x) => [x, "encontro"] as const)])
     l.partes.forEach((pt, n) => {
       if (ref) {
-        if (pt.refs.some((r) => refCasa(ref, r))) rPr.push({ l, n, p: 1, html: `<span class="res-trecho">${trecho(pt.texto, termosRef)}</span>` });
+        if (pt.refs.some((r) => refCasa(ref, r))) rPr.push({ l, n, base, p: 1, html: `<span class="res-trecho">${trecho(pt.texto, termosRef)}</span>` });
       } else if (termos.length && temTodos(`${l.titulo}\n${pt.titulo}\n${pt.texto}`))
-        rPr.push({ l, n, p: pontos(pt.texto), html: `<span class="res-trecho">${trecho(pt.texto, realce(pt.texto))}</span>` });
+        rPr.push({ l, n, base, p: pontos(pt.texto), html: `<span class="res-trecho">${trecho(pt.texto, realce(pt.texto))}</span>` });
     });
   rPr.sort((a, b) => b.p - a.p);
   for (const l of dados.leituras)
@@ -668,9 +690,9 @@ function vBusca(q: string): void {
     }
     ${
       rPr.length
-        ? `<h3 class="grupo">Pregadores</h3><div class="resultados">${rPr
+        ? `<h3 class="grupo">Pregadores e Encontro com a Palavra</h3><div class="resultados">${rPr
             .map(
-              (r) => `<a class="card res" href="#pregador-${r.l.id}-p${r.n}" data-destaque="1">
+              (r) => `<a class="card res" href="#${r.base}-${r.l.id}-p${r.n}" data-destaque="1">
                 <span class="rotulo">${escapeHtml(r.l.titulo)}</span>
                 <strong>${escapeHtml(r.l.partes[r.n].titulo)}</strong>${r.html}</a>`,
             )
@@ -737,6 +759,13 @@ function render(): void {
   if (rota === "leituras") return vLeituras();
   if (rota === "sermoes") return vSermoes();
   if (rota === "pregadores") return vPregadores();
+  if (rota === "encontro") return vEncontro();
+  for (const l of dados.encontro) {
+    const nome = [l.titulo, l.autor].filter(Boolean).join(" · ");
+    if (rota === `encontro-${l.id}`) return vLeitura({ ...l, titulo: l.autor || l.titulo, autor: l.titulo }, 0, "encontro", "#encontro", "Encontro com a Palavra", nome);
+    const m = new RegExp(`^encontro-${l.id}-p(\\d+)$`).exec(rota);
+    if (m) return vLeitura({ ...l, titulo: l.autor || l.titulo, autor: l.titulo }, Number(m[1]), "encontro", "#encontro", "Encontro com a Palavra", nome);
+  }
   for (const l of dados.pregadores) {
     if (rota === `pregador-${l.id}`) return vLeitura(l, 0, "pregador", "#pregadores", "Pregadores", "Pregador");
     const m = new RegExp(`^pregador-${l.id}-p(\\d+)$`).exec(rota);
