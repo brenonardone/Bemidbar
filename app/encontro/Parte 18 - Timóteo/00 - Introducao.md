@@ -6,7 +6,7 @@
 |---|---|
 | **Livros** | 1 Timóteo, Tito e 2 Timóteo (as cartas pastorais) e, no meio, Filemom |
 | **Parte do curso** | 18 · [vídeo](https://www.youtube.com/watch?v=wJ2ZIdG8AU0) |
-| **Trecho da aula** | de {{00:00:00}} a {{00:15:00}} |
+| **Trecho da aula** | de [00:00:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=0s) a [00:15:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=900s) |
 | **Tema, segundo Woodward** | Cartas escritas a pastores que Paulo recrutou, discipulou e treinou, para mostrar como a igreja deve ser e viver |
 | **Palavra ou ideia-chave** | Mentoria: a relação de "pai e filho" entre Paulo e Timóteo (2Tm 2:2) |
 
@@ -14,21 +14,21 @@
 
 ## 1. Resumo da aula
 
-**Abertura e versículos-chave** ({{00:00:00}}). O programa anuncia o estudo das três cartas pastorais: duas a Timóteo, pastor em Éfeso, e uma a Tito. Os versículos que "dão o tom" são 1Tm 3:14-16: a igreja como casa de Deus, "coluna e fundamento da verdade", e o "mistério da piedade" ({{00:01:00}}).
+**Abertura e versículos-chave** ([00:00:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=0s)). O programa anuncia o estudo das três cartas pastorais: duas a Timóteo, pastor em Éfeso, e uma a Tito. Os versículos que "dão o tom" são 1Tm 3:14-16: a igreja como casa de Deus, "coluna e fundamento da verdade", e o "mistério da piedade" ([00:01:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=60s)).
 
-**Por que "pastorais" e a ordem do estudo** ({{00:01:00}}). São cartas a dois homens que Paulo recrutou, discipulou e treinou para serem pastores. Woodward explica que a Bíblia não organiza os livros pela ordem em que foram escritos, e que ele vai fazer algo que nunca fez no curso: estudar 1 Timóteo, depois Tito (cartas parecidas, escritas quase ao mesmo tempo), depois Filemom, e por último 2 Timóteo, escrita na segunda prisão em Roma ({{00:02:00}}).
+**Por que "pastorais" e a ordem do estudo** ([00:01:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=60s)). São cartas a dois homens que Paulo recrutou, discipulou e treinou para serem pastores. Woodward explica que a Bíblia não organiza os livros pela ordem em que foram escritos, e que ele vai fazer algo que nunca fez no curso: estudar 1 Timóteo, depois Tito (cartas parecidas, escritas quase ao mesmo tempo), depois Filemom, e por último 2 Timóteo, escrita na segunda prisão em Roma ([00:02:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=120s)).
 
-**O perfil de Timóteo** ({{00:03:00}}). Pelas cartas, Timóteo era jovem, carinhoso, movido por compaixão, um pouco tímido e de saúde frágil (o conselho do "pouco de vinho", 1Tm 5:23). Paulo o apresenta em Fp 2 como alguém que tinha amor sincero pela igreja ({{00:04:00}}). Woodward observa que pastores sensíveis e amorosos costumam pagar um preço alto na saúde, mas são muito frutíferos.
+**O perfil de Timóteo** ([00:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=180s)). Pelas cartas, Timóteo era jovem, carinhoso, movido por compaixão, um pouco tímido e de saúde frágil (o conselho do "pouco de vinho", 1Tm 5:23). Paulo o apresenta em Fp 2 como alguém que tinha amor sincero pela igreja ([00:04:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=240s)). Woodward observa que pastores sensíveis e amorosos costumam pagar um preço alto na saúde, mas são muito frutíferos.
 
-**Woodward e a timidez** ({{00:05:00}}). O narrador conta que Woodward se identifica com Timóteo: era tão tímido no início do ministério que uma senhora perguntou se ele tinha problema mental. Estudou psicologia achando que tinha complexo de inferioridade e, com humor, conclui que "era inferior mesmo"; só o Espírito Santo o libertou ({{00:06:00}}).
+**Woodward e a timidez** ([00:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=300s)). O narrador conta que Woodward se identifica com Timóteo: era tão tímido no início do ministério que uma senhora perguntou se ele tinha problema mental. Estudou psicologia achando que tinha complexo de inferioridade e, com humor, conclui que "era inferior mesmo"; só o Espírito Santo o libertou ([00:06:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=360s)).
 
-**O perfil de Tito** ({{00:06:00}}). Tito parece mais velho, maduro e estável: Paulo não o exorta sobre saúde nem sobre timidez. Woodward diz que Tito levou as cartas aos Coríntios e precisou explicá-las e defendê-las numa igreja famosa pela imoralidade ({{00:07:00}}). Depois foi enviado a Creta, ilha de povo tido como violento, mentiroso e preguiçoso ({{00:08:00}}). Conclusão: Tito era o homem certo para lugares difíceis ({{00:09:00}}).
+**O perfil de Tito** ([00:06:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=360s)). Tito parece mais velho, maduro e estável: Paulo não o exorta sobre saúde nem sobre timidez. Woodward diz que Tito levou as cartas aos Coríntios e precisou explicá-las e defendê-las numa igreja famosa pela imoralidade ([00:07:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=420s)). Depois foi enviado a Creta, ilha de povo tido como violento, mentiroso e preguiçoso ([00:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=480s)). Conclusão: Tito era o homem certo para lugares difíceis ([00:09:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=540s)).
 
-**Mentoria: o modelo Paulo e Timóteo** ({{00:09:00}}). A relação de pai e filho entre os dois é modelo para pastores e para crentes maduros e novos. O seminário não basta: o jovem pastor precisa trabalhar ao lado de um pastor mais velho, como ensina 2Tm 2:2 ({{00:10:00}}). A igreja deveria aprender com a medicina, que exige residência antes de entregar o bisturi ({{00:11:00}}). Timóteo talvez tenha sido aluno de Paulo na escola de Tirano e o conheceu em Listra, onde Paulo foi apedrejado e deixado como morto (At 14:19-20); Paulo se tornou o "herói" do jovem ({{00:12:00}}).
+**Mentoria: o modelo Paulo e Timóteo** ([00:09:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=540s)). A relação de pai e filho entre os dois é modelo para pastores e para crentes maduros e novos. O seminário não basta: o jovem pastor precisa trabalhar ao lado de um pastor mais velho, como ensina 2Tm 2:2 ([00:10:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=600s)). A igreja deveria aprender com a medicina, que exige residência antes de entregar o bisturi ([00:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=660s)). Timóteo talvez tenha sido aluno de Paulo na escola de Tirano e o conheceu em Listra, onde Paulo foi apedrejado e deixado como morto (At 14:19-20); Paulo se tornou o "herói" do jovem ([00:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=720s)).
 
-**Terceira geração de fé** ({{00:12:00}}). Timóteo era a terceira geração de crentes da família (avó e mãe, 2Tm 1:5) ({{00:13:00}}). Citando um historiador da igreja (a legenda diz "Kenneth Scott"; provavelmente Kenneth Scott Latourette, confira), Woodward afirma que os grandes obreiros, na maioria, vêm de lares cristãos, e que filhos de missionários são a maior fonte de novos missionários ({{00:14:00}}).
+**Terceira geração de fé** ([00:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=720s)). Timóteo era a terceira geração de crentes da família (avó e mãe, 2Tm 1:5) ([00:13:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=780s)). Citando um historiador da igreja (a legenda diz "Kenneth Scott"; provavelmente Kenneth Scott Latourette, confira), Woodward afirma que os grandes obreiros, na maioria, vêm de lares cristãos, e que filhos de missionários são a maior fonte de novos missionários ([00:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=840s)).
 
-**Datação** ({{00:14:00}}). A hipótese "bem aceita" que ele apresenta: Paulo foi solto da primeira prisão em Roma (At 28), foi à Espanha, voltou a Éfeso e Trôade; depois do incêndio de Roma sob Nero foi preso de novo e martirizado. 1 Timóteo teria sido escrita entre as duas prisões ({{00:15:00}}). Ele mesmo diz que não sabemos a veracidade de todas essas afirmações.
+**Datação** ([00:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=840s)). A hipótese "bem aceita" que ele apresenta: Paulo foi solto da primeira prisão em Roma (At 28), foi à Espanha, voltou a Éfeso e Trôade; depois do incêndio de Roma sob Nero foi preso de novo e martirizado. 1 Timóteo teria sido escrita entre as duas prisões ([00:15:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=900s)). Ele mesmo diz que não sabemos a veracidade de todas essas afirmações.
 
 ## 2. Ideias centrais
 
@@ -50,20 +50,20 @@
 
 ## 4. Frases-chave
 
-- "No estudo destas três cartas pastorais, farei uma coisa que nunca fiz antes" ({{00:01:00}}) *(legenda automática; confira no vídeo)*
-- "Pastores jovens, sensíveis, atenciosos e amorosos geralmente pagam um preço alto com sua saúde física" ({{00:04:00}}) *(legenda automática; confira no vídeo)*
-- Sobre a timidez de Woodward: descobriu que "o seu problema não era nada de complexo. Ele era inferior mesmo" ({{00:05:00}}) *(legenda automática; confira no vídeo)*
-- "Foi necessário o milagre do Espírito Santo para superar aquele sentimento de inferioridade" ({{00:06:00}}) *(legenda automática; confira no vídeo)*
-- "Esse modelo de formação é o mais importante que um jovem pastor pode ter" ({{00:10:00}}) *(legenda automática; confira no vídeo)*
-- "Paulo se transformou no herói de Timóteo. É bom termos bons heróis" ({{00:12:00}}) *(legenda automática; confira no vídeo)*
+- "No estudo destas três cartas pastorais, farei uma coisa que nunca fiz antes" ([00:01:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=60s)) *(legenda automática; confira no vídeo)*
+- "Pastores jovens, sensíveis, atenciosos e amorosos geralmente pagam um preço alto com sua saúde física" ([00:04:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=240s)) *(legenda automática; confira no vídeo)*
+- Sobre a timidez de Woodward: descobriu que "o seu problema não era nada de complexo. Ele era inferior mesmo" ([00:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=300s)) *(legenda automática; confira no vídeo)*
+- "Foi necessário o milagre do Espírito Santo para superar aquele sentimento de inferioridade" ([00:06:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=360s)) *(legenda automática; confira no vídeo)*
+- "Esse modelo de formação é o mais importante que um jovem pastor pode ter" ([00:10:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=600s)) *(legenda automática; confira no vídeo)*
+- "Paulo se transformou no herói de Timóteo. É bom termos bons heróis" ([00:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=720s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **A senhora que achou que ele tinha problema mental** ({{00:05:00}}): a timidez extrema de Woodward no começo do ministério, vencida pelo Espírito, não pela psicologia.
-- **Ditados gregos sobre Corinto e Creta** ({{00:07:00}}, {{00:08:00}}): "viver como em Corinto" (imoralidade) e "agir como cretense" (emboscar, mentir), para mostrar a dificuldade das missões de Tito.
-- **A residência médica** ({{00:11:00}}): o médico só opera depois de centenas de horas como residente; o pastor também precisa de estágio ao lado de alguém mais experiente.
-- **Paulo apedrejado em Listra** ({{00:11:00}}): o jovem Timóteo teria visto Paulo se levantar e voltar à cidade para pregar.
-- **Filhos de missionários** ({{00:14:00}}): a principal fonte de missionários transculturais.
+- **A senhora que achou que ele tinha problema mental** ([00:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=300s)): a timidez extrema de Woodward no começo do ministério, vencida pelo Espírito, não pela psicologia.
+- **Ditados gregos sobre Corinto e Creta** ([00:07:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=420s), [00:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=480s)): "viver como em Corinto" (imoralidade) e "agir como cretense" (emboscar, mentir), para mostrar a dificuldade das missões de Tito.
+- **A residência médica** ([00:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=660s)): o médico só opera depois de centenas de horas como residente; o pastor também precisa de estágio ao lado de alguém mais experiente.
+- **Paulo apedrejado em Listra** ([00:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=660s)): o jovem Timóteo teria visto Paulo se levantar e voltar à cidade para pregar.
+- **Filhos de missionários** ([00:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=840s)): a principal fonte de missionários transculturais.
 
 ## 6. Base bíblica citada
 

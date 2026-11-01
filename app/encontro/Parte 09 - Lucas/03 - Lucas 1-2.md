@@ -5,32 +5,32 @@
 | | |
 |---|---|
 | **Livro** | Evangelho de Lucas (Lc 1:1 – 2:38) |
-| **Parte do curso** | 09 · [vídeo]({{VIDEO}}) |
-| **Trecho da aula** | de [[01:13:00]] a [[01:38:00]] |
+| **Parte do curso** | 09 · [vídeo](https://www.youtube.com/watch?v=0peSLZRyr7o) |
+| **Trecho da aula** | de [01:13:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4380s) a [01:38:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5880s) |
 | **Tema do livro, segundo Woodward** | Deus entrou na história em Cristo e informou poucas pessoas; a reação delas ensina como devemos viver à espera da segunda vinda |
 | **Palavra ou ideia-chave** | Crer e contar: não ser como Zacarias (incrédulo e mudo), nem só como Maria (guardando no coração), mas como os pastores, Simeão e Ana |
 
 ## 1. Resumo da aula
 
-**Transição.** A aula lê Lc 1:1-5 e resume os programas anteriores: Jesus anunciou seu manifesto, provou-o, praticou-o e nos convida a participar ([[01:13:00]]–[[01:14:00]]). Woodward volta a Lenin: o comunismo tinha 17 membros até ele escrever *O que fazer?*. Não seria bom que discípulos escrevessem seu "o que fazer" baseado no manifesto de Cristo? Mas Deus guia de outro modo: cada discípulo deve perguntar, como Paulo, "Senhor, que queres que eu faça?" ([[01:15:00]]–[[01:16:00]]).
+**Transição.** A aula lê Lc 1:1-5 e resume os programas anteriores: Jesus anunciou seu manifesto, provou-o, praticou-o e nos convida a participar ([01:13:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4380s)–[01:14:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4440s)). Woodward volta a Lenin: o comunismo tinha 17 membros até ele escrever *O que fazer?*. Não seria bom que discípulos escrevessem seu "o que fazer" baseado no manifesto de Cristo? Mas Deus guia de outro modo: cada discípulo deve perguntar, como Paulo, "Senhor, que queres que eu faça?" ([01:15:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4500s)–[01:16:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4560s)).
 
-**Os 120 versículos do nascimento.** Agora ele passa ao material que Mateus não registra. Lucas dedica cerca de 120 versículos ao nascimento de Jesus; Marcos e João nada dizem, Mateus pouco. Ele divide o relato em seis tópicos ([[01:16:00]]–[[01:17:00]]).
+**Os 120 versículos do nascimento.** Agora ele passa ao material que Mateus não registra. Lucas dedica cerca de 120 versículos ao nascimento de Jesus; Marcos e João nada dizem, Mateus pouco. Ele divide o relato em seis tópicos ([01:16:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4560s)–[01:17:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4620s)).
 
-**Zacarias: a incredulidade fecha a boca.** João Batista foi o último profeta messiânico e o único que pôde apontar para Jesus e dizer "eis o Cordeiro de Deus". Seus pais eram idosos e irrepreensíveis. Gabriel anuncia a Zacarias, no templo, o nascimento do filho; ele duvida e fica mudo ([[01:17:00]]–[[01:19:00]]). Aplicação: a incredulidade ainda fecha a boca de muitos ministros; ele cita (atribuindo a Rudyard Kipling) a frase sobre ovelhas que olham para cima e não são alimentadas ([[01:19:00]]–[[01:20:00]]).
+**Zacarias: a incredulidade fecha a boca.** João Batista foi o último profeta messiânico e o único que pôde apontar para Jesus e dizer "eis o Cordeiro de Deus". Seus pais eram idosos e irrepreensíveis. Gabriel anuncia a Zacarias, no templo, o nascimento do filho; ele duvida e fica mudo ([01:17:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4620s)–[01:19:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4740s)). Aplicação: a incredulidade ainda fecha a boca de muitos ministros; ele cita (atribuindo a Rudyard Kipling) a frase sobre ovelhas que olham para cima e não são alimentadas ([01:19:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4740s)–[01:20:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4800s)).
 
-**Maria: perguntar não é descrer.** Gabriel vai a Maria, moça simples do campo. Ela fica perturbada e pergunta "como será isto?" — a primeira pessoa a questionar o nascimento virginal foi a própria Maria. Mas uma coisa é perguntar, outra é não crer. Isabel, cheia do Espírito, a abençoa ([[01:20:00]]–[[01:21:00]]).
+**Maria: perguntar não é descrer.** Gabriel vai a Maria, moça simples do campo. Ela fica perturbada e pergunta "como será isto?" — a primeira pessoa a questionar o nascimento virginal foi a própria Maria. Mas uma coisa é perguntar, outra é não crer. Isabel, cheia do Espírito, a abençoa ([01:20:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4800s)–[01:21:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4860s)).
 
-**César Augusto e Belém.** Lucas relata o recenseamento sob Quirino. Woodward diz que historiadores questionaram o dado e que pesquisas sobre a mudança do nome de Otávio para "Augusto" confirmaram a precisão de Lucas ([[01:21:00]]–[[01:22:00]]). O decreto foi a providência de Deus: levou Maria de Nazaré a Belém, cumprindo Mq 5:2 ([[01:23:00]]).
+**César Augusto e Belém.** Lucas relata o recenseamento sob Quirino. Woodward diz que historiadores questionaram o dado e que pesquisas sobre a mudança do nome de Otávio para "Augusto" confirmaram a precisão de Lucas ([01:21:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4860s)–[01:22:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4920s)). O decreto foi a providência de Deus: levou Maria de Nazaré a Belém, cumprindo Mq 5:2 ([01:23:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4980s)).
 
-**Os pastores.** O anjo anuncia "grande alegria, que o será para todo o povo"; o sinal é um bebê numa manjedoura, onde ninguém esperaria encontrá-lo. O evangelho não é regionalista nem "religião do Ocidente" ([[01:24:00]]–[[01:25:00]]). Os pastores disseram "vamos e vejamos isto que aconteceu" antes de ver: creram primeiro ([[01:25:00]]).
+**Os pastores.** O anjo anuncia "grande alegria, que o será para todo o povo"; o sinal é um bebê numa manjedoura, onde ninguém esperaria encontrá-lo. O evangelho não é regionalista nem "religião do Ocidente" ([01:24:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5040s)–[01:25:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5100s)). Os pastores disseram "vamos e vejamos isto que aconteceu" antes de ver: creram primeiro ([01:25:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5100s)).
 
-**Por que tão poucos sabiam?** No programa seguinte, responde a um jovem: por que, 30 anos depois, ninguém acreditava que Jesus era o Messias? Porque pouquíssimos souberam do milagre — Zacarias e Isabel, Maria, José — e cada um foi informado porque tinha um papel. E os pastores? Deus sabia que eles creriam e contariam a todos ([[01:26:00]]–[[01:29:00]]). Maria creu, mas não contou: guardou tudo no coração ([[01:29:00]]).
+**Por que tão poucos sabiam?** No programa seguinte, responde a um jovem: por que, 30 anos depois, ninguém acreditava que Jesus era o Messias? Porque pouquíssimos souberam do milagre — Zacarias e Isabel, Maria, José — e cada um foi informado porque tinha um papel. E os pastores? Deus sabia que eles creriam e contariam a todos ([01:26:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5160s)–[01:29:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5340s)). Maria creu, mas não contou: guardou tudo no coração ([01:29:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5340s)).
 
-**Aplicação: a segunda vinda.** Deus entrou na história e a dividiu em antes e depois de Cristo; e as Escrituras dizem que ele fará isso de novo. Is 61 fala das duas vindas (por isso Jesus parou antes do "dia da vingança"). Vivemos no "grande parêntese"; segundo ele, a volta de Cristo é citada mais de 325 vezes no NT; a história vai piorar, e a intervenção divina é a única esperança ([[01:29:00]]–[[01:32:00]]). Conta, como ouviu de um membro da equipe de Billy Graham, que Winston Churchill, ao ouvir sobre a volta de Cristo, disse que, se aquilo não fosse verdade, não havia esperança ([[01:32:00]]–[[01:33:00]]).
+**Aplicação: a segunda vinda.** Deus entrou na história e a dividiu em antes e depois de Cristo; e as Escrituras dizem que ele fará isso de novo. Is 61 fala das duas vindas (por isso Jesus parou antes do "dia da vingança"). Vivemos no "grande parêntese"; segundo ele, a volta de Cristo é citada mais de 325 vezes no NT; a história vai piorar, e a intervenção divina é a única esperança ([01:29:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5340s)–[01:32:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5520s)). Conta, como ouviu de um membro da equipe de Billy Graham, que Winston Churchill, ao ouvir sobre a volta de Cristo, disse que, se aquilo não fosse verdade, não havia esperança ([01:32:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5520s)–[01:33:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5580s)).
 
-**Três reações.** Um teste: há quanto tempo você não diz a alguém que Jesus está voltando? A manchete sobre o suicida que pulou "no fim da Rua da Esperança", em Los Angeles ([[01:34:00]]). Não ser como Zacarias, cuja incredulidade fecha a boca; nem só como Maria, presos na "paralisia da análise" sobre pré, meio ou pós-tribulação; mas como os pastores, que creram e contaram ([[01:34:00]]–[[01:36:00]]).
+**Três reações.** Um teste: há quanto tempo você não diz a alguém que Jesus está voltando? A manchete sobre o suicida que pulou "no fim da Rua da Esperança", em Los Angeles ([01:34:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5640s)). Não ser como Zacarias, cuja incredulidade fecha a boca; nem só como Maria, presos na "paralisia da análise" sobre pré, meio ou pós-tribulação; mas como os pastores, que creram e contaram ([01:34:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5640s)–[01:36:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5760s)).
 
-**Simeão e Ana.** Os dois últimos tópicos: Simeão, a quem Deus prometera ver o Messias, toma o menino e diz "agora despedes em paz o teu servo"; Ana, viúva de 84 anos, que jejuava e orava, dá graças e fala do menino a todos. Eles esperavam a primeira vinda; nós esperamos a segunda. Sejamos como eles e como os pastores ([[01:36:00]]–[[01:38:00]]).
+**Simeão e Ana.** Os dois últimos tópicos: Simeão, a quem Deus prometera ver o Messias, toma o menino e diz "agora despedes em paz o teu servo"; Ana, viúva de 84 anos, que jejuava e orava, dá graças e fala do menino a todos. Eles esperavam a primeira vinda; nós esperamos a segunda. Sejamos como eles e como os pastores ([01:36:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5760s)–[01:38:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5880s)).
 
 ## 2. Ideias centrais
 
@@ -60,25 +60,25 @@ Woodward diz que os textos do nascimento se dividem em seis tópicos. Ele não o
 
 ## 4. Frases-chave
 
-- "Jesus, o que o Senhor quer que eu faça?" ([[01:16:00]]) *(legenda automática; confira no vídeo)*
-- "A incredulidade ainda fecha a boca de muitos ministros que deveriam estar proclamando as boas novas." ([[01:19:00]]) *(legenda automática; confira no vídeo)*
-- "Duvidar ou questionar não implica necessariamente não crer." ([[01:21:00]]) *(legenda automática; confira no vídeo)*
-- "O cristianismo sempre foi para todos." ([[01:25:00]]) *(legenda automática; confira no vídeo)*
-- "Sua vinda é a esperança da igreja e a única esperança do mundo." ([[01:31:00]]) *(legenda automática; confira no vídeo)*
-- Churchill, segundo a aula: "A não ser que tudo isso seja verdade, não há esperança." ([[01:32:00]]) *(legenda automática; confira no vídeo)*
-- "Faz quanto tempo que você falou para alguém que Jesus Cristo está voltando?" ([[01:34:00]]) *(legenda automática; confira no vídeo)*
-- "Sejamos como Simeão e Ana e como os pastores." ([[01:38:00]]) *(legenda automática; confira no vídeo)*
+- "Jesus, o que o Senhor quer que eu faça?" ([01:16:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4560s)) *(legenda automática; confira no vídeo)*
+- "A incredulidade ainda fecha a boca de muitos ministros que deveriam estar proclamando as boas novas." ([01:19:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4740s)) *(legenda automática; confira no vídeo)*
+- "Duvidar ou questionar não implica necessariamente não crer." ([01:21:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4860s)) *(legenda automática; confira no vídeo)*
+- "O cristianismo sempre foi para todos." ([01:25:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5100s)) *(legenda automática; confira no vídeo)*
+- "Sua vinda é a esperança da igreja e a única esperança do mundo." ([01:31:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5460s)) *(legenda automática; confira no vídeo)*
+- Churchill, segundo a aula: "A não ser que tudo isso seja verdade, não há esperança." ([01:32:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5520s)) *(legenda automática; confira no vídeo)*
+- "Faz quanto tempo que você falou para alguém que Jesus Cristo está voltando?" ([01:34:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5640s)) *(legenda automática; confira no vídeo)*
+- "Sejamos como Simeão e Ana e como os pastores." ([01:38:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5880s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **Lenin e os 17 membros** ([[01:15:00]]): um panfleto mudou um movimento; o discípulo, porém, pergunta a Cristo o que fazer.
-- **"As ovelhas olham para cima e não são alimentadas"** ([[01:19:00]]): frase que ele atribui a Kipling, sobre igrejas sem alimento da Palavra.
-- **"Há mais fé numa dúvida honesta..."** ([[01:21:00]]): ditado citado sem autor ("dizem que").
-- **O noivo e a noiva grávida "do Espírito Santo"** ([[01:28:00]]): por que José também precisava ser avisado.
-- **O trânsito do recenseamento** ([[01:23:00]]): imaginar todos voltando à cidade natal.
-- **Billy Graham e Winston Churchill** ([[01:32:00]]): história ouvida de alguém da equipe de Graham.
-- **A Rua da Esperança** ([[01:34:00]]): manchete sobre um suicídio em Los Angeles.
-- **A "paralisia da análise"** ([[01:35:00]]): crentes que discutem a tribulação e não anunciam a volta de Cristo.
+- **Lenin e os 17 membros** ([01:15:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4500s)): um panfleto mudou um movimento; o discípulo, porém, pergunta a Cristo o que fazer.
+- **"As ovelhas olham para cima e não são alimentadas"** ([01:19:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4740s)): frase que ele atribui a Kipling, sobre igrejas sem alimento da Palavra.
+- **"Há mais fé numa dúvida honesta..."** ([01:21:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4860s)): ditado citado sem autor ("dizem que").
+- **O noivo e a noiva grávida "do Espírito Santo"** ([01:28:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5280s)): por que José também precisava ser avisado.
+- **O trânsito do recenseamento** ([01:23:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=4980s)): imaginar todos voltando à cidade natal.
+- **Billy Graham e Winston Churchill** ([01:32:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5520s)): história ouvida de alguém da equipe de Graham.
+- **A Rua da Esperança** ([01:34:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5640s)): manchete sobre um suicídio em Los Angeles.
+- **A "paralisia da análise"** ([01:35:00](https://www.youtube.com/watch?v=0peSLZRyr7o&t=5700s)): crentes que discutem a tribulação e não anunciam a volta de Cristo.
 
 ## 6. Base bíblica citada
 

@@ -6,23 +6,23 @@
 |---|---|
 | **Livro** | Tito |
 | **Parte do curso** | 18 · [vídeo](https://www.youtube.com/watch?v=wJ2ZIdG8AU0) |
-| **Trecho da aula** | de {{01:02:00}} a {{01:14:00}} |
+| **Trecho da aula** | de [01:02:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3720s) a [01:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4440s) |
 | **Tema do livro, segundo Woodward** | "Líderes santos para uma igreja santa" |
 | **Palavra ou ideia-chave** | A igreja das **duas** (e depois **três**) **manifestações** (Tt 2:11-14) |
 
 ## 1. Resumo da aula
 
-**Tito e Timóteo, cartas "sinópticas"** ({{01:02:00}}). Woodward retoma os perfis: Timóteo jovem, sensível e tímido; Tito mais velho, maduro e equilibrado, enviado a Creta, lugar difícil. 1 Timóteo e Tito poderiam ser chamadas de "epístolas pastorais sinópticas", porque tratam do mesmo assunto: a organização da igreja ({{01:03:00}}). São como o "manual do ministro" que as denominações dão aos pastores. Tito tem menos toque pessoal; a relação com Paulo parece mais impessoal. A ênfase: líderes santos para uma igreja santa ({{01:03:00}}).
+**Tito e Timóteo, cartas "sinópticas"** ([01:02:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3720s)). Woodward retoma os perfis: Timóteo jovem, sensível e tímido; Tito mais velho, maduro e equilibrado, enviado a Creta, lugar difícil. 1 Timóteo e Tito poderiam ser chamadas de "epístolas pastorais sinópticas", porque tratam do mesmo assunto: a organização da igreja ([01:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3780s)). São como o "manual do ministro" que as denominações dão aos pastores. Tito tem menos toque pessoal; a relação com Paulo parece mais impessoal. A ênfase: líderes santos para uma igreja santa ([01:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3780s)).
 
-**O problema de Creta** ({{01:04:00}}). Tt 1:5: Tito ficou em Creta para pôr em ordem o que faltava e constituir presbíteros em cada cidade. Tito era o "resolvedor de problemas" de Paulo: houve problema em Corinto, foi Tito; em Creta, foi Tito ({{01:05:00}}). Os problemas eram os de sempre: judaizantes ensinando que era preciso guardar a lei e ser circuncidado, e falsos mestres atrás de dinheiro ({{01:05:00}}). Como as qualificações dos líderes repetem 1 Timóteo, ele não as repete.
+**O problema de Creta** ([01:04:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3840s)). Tt 1:5: Tito ficou em Creta para pôr em ordem o que faltava e constituir presbíteros em cada cidade. Tito era o "resolvedor de problemas" de Paulo: houve problema em Corinto, foi Tito; em Creta, foi Tito ([01:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3900s)). Os problemas eram os de sempre: judaizantes ensinando que era preciso guardar a lei e ser circuncidado, e falsos mestres atrás de dinheiro ([01:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3900s)). Como as qualificações dos líderes repetem 1 Timóteo, ele não as repete.
 
-**Para os puros, tudo é puro** ({{01:05:00}}). Tt 1:15-16: a mente e a consciência dos impuros estão corrompidas; afirmam conhecer a Deus, mas o negam pelas obras. "A beleza está nos olhos de quem vê" ({{01:06:00}}).
+**Para os puros, tudo é puro** ([01:05:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3900s)). Tt 1:15-16: a mente e a consciência dos impuros estão corrompidas; afirmam conhecer a Deus, mas o negam pelas obras. "A beleza está nos olhos de quem vê" ([01:06:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3960s)).
 
-**A igreja das duas manifestações** ({{01:06:00}}). Tt 2:11-15 é, para ele, "a essência e a beleza" da carta. A graça de Deus se manifestou (a encarnação, a primeira vinda) e nos ensina a viver de modo sensato, justo e piedoso enquanto aguardamos a manifestação gloriosa de Cristo (a segunda vinda) ({{01:07:00}}, {{01:08:00}}). A igreja existe entre essas duas manifestações ({{01:08:00}}). Ele afirma que o NT fala 380 vezes da volta de Cristo ({{01:08:00}}).
+**A igreja das duas manifestações** ([01:06:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3960s)). Tt 2:11-15 é, para ele, "a essência e a beleza" da carta. A graça de Deus se manifestou (a encarnação, a primeira vinda) e nos ensina a viver de modo sensato, justo e piedoso enquanto aguardamos a manifestação gloriosa de Cristo (a segunda vinda) ([01:07:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4020s), [01:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4080s)). A igreja existe entre essas duas manifestações ([01:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4080s)). Ele afirma que o NT fala 380 vezes da volta de Cristo ([01:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4080s)).
 
-**Um povo "particular"** ({{01:09:00}}). Cristo nos remiu para ter um povo exclusivamente seu, zeloso de boas obras. A história do homem-sanduíche com cartazes ("Sou bobo de Cristo" / "Você é bobo de quem?") ({{01:09:00}}). Mas "particular" não quer dizer esquisito: quer dizer único, como um diamante raro ou o único quadro valioso que ele tem ({{01:10:00}}).
+**Um povo "particular"** ([01:09:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4140s)). Cristo nos remiu para ter um povo exclusivamente seu, zeloso de boas obras. A história do homem-sanduíche com cartazes ("Sou bobo de Cristo" / "Você é bobo de quem?") ([01:09:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4140s)). Mas "particular" não quer dizer esquisito: quer dizer único, como um diamante raro ou o único quadro valioso que ele tem ([01:10:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4200s)).
 
-**A terceira manifestação** ({{01:11:00}}). Melhor ainda seria "a igreja das três manifestações": entre a primeira e a segunda vinda, Deus se manifesta por meio do seu povo ({{01:11:00}}). "Talvez você seja a única manifestação de Jesus que seu vizinho verá" ({{01:11:00}}). Estamos escrevendo um evangelho, um capítulo por dia ({{01:12:00}}). Jesus definiu essa manifestação: cidade sobre o monte, candeia, luz, sal, videira e ramos, fruto que permanece (Mt 5:13-16; Jo 15) ({{01:13:00}}). Encerra com um apelo a quem ainda não se entregou a Cristo ({{01:14:00}}).
+**A terceira manifestação** ([01:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4260s)). Melhor ainda seria "a igreja das três manifestações": entre a primeira e a segunda vinda, Deus se manifesta por meio do seu povo ([01:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4260s)). "Talvez você seja a única manifestação de Jesus que seu vizinho verá" ([01:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4260s)). Estamos escrevendo um evangelho, um capítulo por dia ([01:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4320s)). Jesus definiu essa manifestação: cidade sobre o monte, candeia, luz, sal, videira e ramos, fruto que permanece (Mt 5:13-16; Jo 15) ([01:13:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4380s)). Encerra com um apelo a quem ainda não se entregou a Cristo ([01:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4440s)).
 
 ## 2. Ideias centrais
 
@@ -47,20 +47,20 @@ Woodward não apresenta um esboço completo. Destaca:
 
 ## 4. Frases-chave
 
-- "Estas duas epístolas pastorais poderiam ser chamadas de o manual do ministro" ({{01:03:00}}) *(legenda automática; confira no vídeo)*
-- "A ênfase da carta de Paulo a Tito é: líderes santos para uma igreja santa" ({{01:03:00}}) *(legenda automática; confira no vídeo)*
-- "A igreja existe entre estas duas manifestações de Deus" ({{01:08:00}}) *(legenda automática; confira no vídeo)*
-- "Particular significa, neste contexto, o mesmo que um diamante raro" ({{01:10:00}}) *(legenda automática; confira no vídeo)*
-- "Talvez você seja a única manifestação de Jesus que seu vizinho verá" ({{01:11:00}}) *(legenda automática; confira no vídeo)*
-- "Estamos escrevendo um evangelho, um capítulo a cada dia, através daquilo que fazemos e dizemos" ({{01:12:00}}) *(legenda automática; confira no vídeo)*
+- "Estas duas epístolas pastorais poderiam ser chamadas de o manual do ministro" ([01:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3780s)) *(legenda automática; confira no vídeo)*
+- "A ênfase da carta de Paulo a Tito é: líderes santos para uma igreja santa" ([01:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3780s)) *(legenda automática; confira no vídeo)*
+- "A igreja existe entre estas duas manifestações de Deus" ([01:08:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4080s)) *(legenda automática; confira no vídeo)*
+- "Particular significa, neste contexto, o mesmo que um diamante raro" ([01:10:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4200s)) *(legenda automática; confira no vídeo)*
+- "Talvez você seja a única manifestação de Jesus que seu vizinho verá" ([01:11:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4260s)) *(legenda automática; confira no vídeo)*
+- "Estamos escrevendo um evangelho, um capítulo a cada dia, através daquilo que fazemos e dizemos" ([01:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4320s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **O manual do ministro** ({{01:03:00}}): o livreto que as denominações dão aos pastores com diretrizes para casamentos, funerais e batismos; 1 Timóteo e Tito são o manual de Deus.
-- **"A igreja da manifestação"** ({{01:07:00}}): uma igreja que ele conheceu com esse nome; ele sugere "das duas manifestações".
-- **O homem-sanduíche** ({{01:09:00}}): cartaz na frente, "Sou bobo de Cristo"; nas costas, "Você é bobo de quem?".
-- **O diamante raro e o único quadro valioso** ({{01:10:00}}): o sentido de "povo particular".
-- **O evangelho escrito a cada dia** ({{01:12:00}}): a vida do crente como um evangelho que as pessoas leem (a ideia lembra um poema conhecido, que ele não identifica).
+- **O manual do ministro** ([01:03:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=3780s)): o livreto que as denominações dão aos pastores com diretrizes para casamentos, funerais e batismos; 1 Timóteo e Tito são o manual de Deus.
+- **"A igreja da manifestação"** ([01:07:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4020s)): uma igreja que ele conheceu com esse nome; ele sugere "das duas manifestações".
+- **O homem-sanduíche** ([01:09:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4140s)): cartaz na frente, "Sou bobo de Cristo"; nas costas, "Você é bobo de quem?".
+- **O diamante raro e o único quadro valioso** ([01:10:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4200s)): o sentido de "povo particular".
+- **O evangelho escrito a cada dia** ([01:12:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4320s)): a vida do crente como um evangelho que as pessoas leem (a ideia lembra um poema conhecido, que ele não identifica).
 
 ## 6. Base bíblica citada
 
@@ -87,7 +87,7 @@ Woodward não apresenta um esboço completo. Destaca:
 **Cuidados.**
 - A "terceira manifestação" é aplicação homilética, não está no texto de Tito; Paulo fala de duas epifanias.
 - O número "380 vezes" sobre a volta de Cristo não é conferível pela aula; costuma-se citar números diferentes (por exemplo, cerca de 300 versículos). Melhor não repetir o número sem conferir.
-- A frase "sem ele nada podemos fazer, mas sem nós ele nada fará" ({{01:13:00}}) precisa de cuidado: Deus escolheu agir por meio da igreja, mas não depende dela.
+- A frase "sem ele nada podemos fazer, mas sem nós ele nada fará" ([01:13:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4380s)) precisa de cuidado: Deus escolheu agir por meio da igreja, mas não depende dela.
 - A aula sobre Tito é curta (cerca de 12 minutos); ele pula as qualificações dos presbíteros (1:5-9) e as instruções a idosos, jovens e servos (2:1-10) e não comenta o capítulo 3 (a regeneração e renovação do Espírito, 3:4-7).
 
 ## 8. Para o púlpito

@@ -6,7 +6,7 @@
 |---|---|
 | **Livro** | Filemom |
 | **Parte do curso** | 18 · [vídeo](https://www.youtube.com/watch?v=wJ2ZIdG8AU0) |
-| **Trecho da aula** | de {{01:14:00}} a {{01:39:00}} |
+| **Trecho da aula** | de [01:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4440s) a [01:39:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5940s) |
 | **Tema do livro, segundo Woodward** | Jesus transforma as pessoas e, por isso, transforma os relacionamentos |
 | **Palavra ou ideia-chave** | **Útil** (o nome Onésimo) e "**põe isso na minha conta**" (Fm 18) |
 
@@ -14,23 +14,23 @@
 
 ## 1. Resumo da aula
 
-**A história por trás da carta** ({{01:14:00}}). Filemom é uma carta curta, mas de grande aplicação social. É a quarta carta da prisão (2 Timóteo será a quinta) ({{01:15:00}}). Filemom era um gentio rico de Colossos; a igreja se reunia na casa dele. Seu escravo Onésimo ("útil") roubou e fugiu, encontrou Paulo em Roma e se converteu ({{01:16:00}}). Para Onésimo, arrepender-se significava voltar e enfrentar as consequências, levando uma carta de Paulo.
+**A história por trás da carta** ([01:14:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4440s)). Filemom é uma carta curta, mas de grande aplicação social. É a quarta carta da prisão (2 Timóteo será a quinta) ([01:15:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4500s)). Filemom era um gentio rico de Colossos; a igreja se reunia na casa dele. Seu escravo Onésimo ("útil") roubou e fugiu, encontrou Paulo em Roma e se converteu ([01:16:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4560s)). Para Onésimo, arrepender-se significava voltar e enfrentar as consequências, levando uma carta de Paulo.
 
-**Uma obra-prima de diplomacia** ({{01:17:00}}). Paulo deixou obras-primas em teologia e em teologia pastoral; Filemom é sua obra-prima em diplomacia e ação social. Senhores de escravos cristãos nas Américas encomendavam sermões sobre Ef 6 e Cl 3, mas não queriam que os escravos lessem Filemom ({{01:18:00}}). A carta pesou na Guerra Civil americana, porque nela está implícito que somos um em Cristo (Gl 3:28) ({{01:18:00}}).
+**Uma obra-prima de diplomacia** ([01:17:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4620s)). Paulo deixou obras-primas em teologia e em teologia pastoral; Filemom é sua obra-prima em diplomacia e ação social. Senhores de escravos cristãos nas Américas encomendavam sermões sobre Ef 6 e Cl 3, mas não queriam que os escravos lessem Filemom ([01:18:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4680s)). A carta pesou na Guerra Civil americana, porque nela está implícito que somos um em Cristo (Gl 3:28) ([01:18:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4680s)).
 
-**Lendo a carta** ({{01:19:00}}). Woodward lê a carta inteira com comentários: a carta é dirigida também a Áfia (talvez a esposa), a Arquipo (talvez o filho) e à igreja da casa, porque o assunto seria tratado com toda a igreja ({{01:19:00}}, {{01:20:00}}). Paulo começa com elogios sinceros e orações (vv. 4-7) ({{01:20:00}}). Depois apela com amor, não com ordem: "eu, Paulo, já velho, e agora prisioneiro" ({{01:21:00}}). Brinca com o nome: antes inútil, agora útil ({{01:21:00}}). Não quer nada forçado, porque valoriza a livre vontade, como em 2Co 8-9 ("Deus ama a quem dá com alegria") ({{01:22:00}}). "Talvez ele tenha sido separado por algum tempo para que o tivesses para sempre, como irmão amado" ({{01:22:00}}). "Se te deve algo, põe na minha conta" ({{01:23:00}}). Paulo espera ser solto e pede um quarto (v. 22) ({{01:23:00}}). Saudações de Epafras, pastor de Colossos, Marcos, Aristarco, Demas e Lucas ({{01:24:00}}).
+**Lendo a carta** ([01:19:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4740s)). Woodward lê a carta inteira com comentários: a carta é dirigida também a Áfia (talvez a esposa), a Arquipo (talvez o filho) e à igreja da casa, porque o assunto seria tratado com toda a igreja ([01:19:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4740s), [01:20:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4800s)). Paulo começa com elogios sinceros e orações (vv. 4-7) ([01:20:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4800s)). Depois apela com amor, não com ordem: "eu, Paulo, já velho, e agora prisioneiro" ([01:21:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4860s)). Brinca com o nome: antes inútil, agora útil ([01:21:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4860s)). Não quer nada forçado, porque valoriza a livre vontade, como em 2Co 8-9 ("Deus ama a quem dá com alegria") ([01:22:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4920s)). "Talvez ele tenha sido separado por algum tempo para que o tivesses para sempre, como irmão amado" ([01:22:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4920s)). "Se te deve algo, põe na minha conta" ([01:23:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4980s)). Paulo espera ser solto e pede um quarto (v. 22) ([01:23:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4980s)). Saudações de Epafras, pastor de Colossos, Marcos, Aristarco, Demas e Lucas ([01:24:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5040s)).
 
-**O ponto principal: Cristo transforma** ({{01:24:00}}). Sem Cristo, como um rabino fariseu se relacionaria com um gentio rico, e pior, com um escravo fugitivo e ladrão? ({{01:25:00}}). Woodward diz que a pena para os dois crimes de Onésimo era a morte, e Paulo pede que Filemom o receba como irmão ({{01:25:00}}, {{01:26:00}}).
+**O ponto principal: Cristo transforma** ([01:24:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5040s)). Sem Cristo, como um rabino fariseu se relacionaria com um gentio rico, e pior, com um escravo fugitivo e ladrão? ([01:25:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5100s)). Woodward diz que a pena para os dois crimes de Onésimo era a morte, e Paulo pede que Filemom o receba como irmão ([01:25:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5100s), [01:26:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5160s)).
 
-**Todos os problemas são pessoais** ({{01:27:00}}). No segundo programa, ele conta o café da manhã com um executivo aflito que respondeu: "existe outro tipo de problema a não ser pessoal?" ({{01:28:00}}). Os grandes problemas giram em torno de relacionamentos, e só Cristo muda o ser humano: o que nasce da carne é carne (Jo 3:3, 6) ({{01:28:00}}, {{01:29:00}}).
+**Todos os problemas são pessoais** ([01:27:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5220s)). No segundo programa, ele conta o café da manhã com um executivo aflito que respondeu: "existe outro tipo de problema a não ser pessoal?" ([01:28:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5280s)). Os grandes problemas giram em torno de relacionamentos, e só Cristo muda o ser humano: o que nasce da carne é carne (Jo 3:3, 6) ([01:28:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5280s), [01:29:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5340s)).
 
-**Figura da redenção** ({{01:29:00}}). Muitos veem na carta uma alegoria da redenção: comprar de volta o que estava perdido (lembra Rute). "Separado por algum tempo para que o tivesses para sempre" ({{01:30:00}}). Também ilustra os filhos: às vezes os pais "perdem" os filhos por um tempo. Conta a filha que quis morar fora; um professor aconselhou deixá-la ir; em menos de três meses ela voltou ({{01:31:00}}, {{01:32:00}}). Quando a fé dos pais se torna a fé dos filhos, eles são ganhos para a vida toda.
+**Figura da redenção** ([01:29:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5340s)). Muitos veem na carta uma alegoria da redenção: comprar de volta o que estava perdido (lembra Rute). "Separado por algum tempo para que o tivesses para sempre" ([01:30:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5400s)). Também ilustra os filhos: às vezes os pais "perdem" os filhos por um tempo. Conta a filha que quis morar fora; um professor aconselhou deixá-la ir; em menos de três meses ela voltou ([01:31:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5460s), [01:32:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5520s)). Quando a fé dos pais se torna a fé dos filhos, eles são ganhos para a vida toda.
 
-**"Põe na minha conta": figura da cruz** ({{01:33:00}}). Para alguns, é a imagem do que Cristo fez: pagou a nossa dívida (2Co 5:21; Is 53:5-6).
+**"Põe na minha conta": figura da cruz** ([01:33:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5580s)). Para alguns, é a imagem do que Cristo fez: pagou a nossa dívida (2Co 5:21; Is 53:5-6).
 
-**Figura da santificação** ({{01:34:00}}). Onésimo não honrava o próprio nome; depois de Cristo, passou a ser "útil". Assim como Jesus chamou Pedro de "pedra" até ele se tornar uma, os pais devem acreditar no melhor dos filhos (1Co 13:7) ({{01:34:00}}, {{01:35:00}}). Mas não se pode esperar fruto do Espírito de filhos que ainda não nasceram de novo ({{01:35:00}}).
+**Figura da santificação** ([01:34:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5640s)). Onésimo não honrava o próprio nome; depois de Cristo, passou a ser "útil". Assim como Jesus chamou Pedro de "pedra" até ele se tornar uma, os pais devem acreditar no melhor dos filhos (1Co 13:7) ([01:34:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5640s), [01:35:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5700s)). Mas não se pode esperar fruto do Espírito de filhos que ainda não nasceram de novo ([01:35:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5700s)).
 
-**"A tua própria vida"** ({{01:36:00}}). No v. 19, Paulo diz que Filemom lhe deve "a própria vida". Woodward lê "própria" como "única": a vida singular que Deus planejou, que só recebemos pelo novo nascimento ({{01:36:00}}, {{01:37:00}}). Muitas crises de identidade vêm de não sermos quem Deus planejou. Encerra com um convite à fé ({{01:38:00}}).
+**"A tua própria vida"** ([01:36:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5760s)). No v. 19, Paulo diz que Filemom lhe deve "a própria vida". Woodward lê "própria" como "única": a vida singular que Deus planejou, que só recebemos pelo novo nascimento ([01:36:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5760s), [01:37:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5820s)). Muitas crises de identidade vêm de não sermos quem Deus planejou. Encerra com um convite à fé ([01:38:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5880s)).
 
 ## 2. Ideias centrais
 
@@ -55,22 +55,22 @@
 
 ## 4. Frases-chave
 
-- "Para Onésimo, arrependimento significou ter de voltar para seu mestre Filemom e encarar as consequências" ({{01:16:00}}) *(legenda automática; confira no vídeo)*
-- "Esta carta é uma obra-prima na questão da diplomacia" ({{01:17:00}}) *(legenda automática; confira no vídeo)*
-- "Jesus transforma os homens. E quando isso acontece, ele também transforma a maneira como esta pessoa se relaciona com outros" ({{01:24:00}}) *(legenda automática; confira no vídeo)*
-- "Existe outro tipo de problema a não ser pessoal?" (o executivo) ({{01:28:00}}) *(legenda automática; confira no vídeo)*
-- "Jesus Cristo é o único que pode mudar seres humanos" ({{01:28:00}}) *(legenda automática; confira no vídeo)*
-- Sobre a cruz: "não importa o quanto eles devam, eu pago a conta" ({{01:33:00}}) *(legenda automática; confira no vídeo)*
-- "Jamais seremos o que Deus planejou que fôssemos se não formos até Jesus Cristo" ({{01:38:00}}) *(legenda automática; confira no vídeo)*
+- "Para Onésimo, arrependimento significou ter de voltar para seu mestre Filemom e encarar as consequências" ([01:16:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4560s)) *(legenda automática; confira no vídeo)*
+- "Esta carta é uma obra-prima na questão da diplomacia" ([01:17:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4620s)) *(legenda automática; confira no vídeo)*
+- "Jesus transforma os homens. E quando isso acontece, ele também transforma a maneira como esta pessoa se relaciona com outros" ([01:24:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5040s)) *(legenda automática; confira no vídeo)*
+- "Existe outro tipo de problema a não ser pessoal?" (o executivo) ([01:28:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5280s)) *(legenda automática; confira no vídeo)*
+- "Jesus Cristo é o único que pode mudar seres humanos" ([01:28:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5280s)) *(legenda automática; confira no vídeo)*
+- Sobre a cruz: "não importa o quanto eles devam, eu pago a conta" ([01:33:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5580s)) *(legenda automática; confira no vídeo)*
+- "Jamais seremos o que Deus planejou que fôssemos se não formos até Jesus Cristo" ([01:38:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5880s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **Senhores de escravos e os sermões encomendados** ({{01:18:00}}): pregavam Ef 6 e Cl 3, mas escondiam Filemom.
-- **O executivo no café da manhã** ({{01:27:00}}): todos os problemas são pessoais, giram em torno de pessoas.
-- **Achar o que estava perdido** ({{01:29:00}}): o objeto reencontrado ganha outro valor; assim é a redenção.
-- **A filha que saiu de casa** ({{01:31:00}}): o conselho de deixá-la ir; ela voltou em menos de três meses, pronta para viver os valores da família.
-- **Pedro, a "pedra"** ({{01:34:00}}): Jesus o chamou pelo que ele seria; os pais devem crer no melhor dos filhos.
-- **Cinco filhos** ({{01:35:00}}): a experiência de Woodward e da esposa na criação dos filhos.
+- **Senhores de escravos e os sermões encomendados** ([01:18:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=4680s)): pregavam Ef 6 e Cl 3, mas escondiam Filemom.
+- **O executivo no café da manhã** ([01:27:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5220s)): todos os problemas são pessoais, giram em torno de pessoas.
+- **Achar o que estava perdido** ([01:29:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5340s)): o objeto reencontrado ganha outro valor; assim é a redenção.
+- **A filha que saiu de casa** ([01:31:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5460s)): o conselho de deixá-la ir; ela voltou em menos de três meses, pronta para viver os valores da família.
+- **Pedro, a "pedra"** ([01:34:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5640s)): Jesus o chamou pelo que ele seria; os pais devem crer no melhor dos filhos.
+- **Cinco filhos** ([01:35:00](https://www.youtube.com/watch?v=wJ2ZIdG8AU0&t=5700s)): a experiência de Woodward e da esposa na criação dos filhos.
 
 ## 6. Base bíblica citada
 
