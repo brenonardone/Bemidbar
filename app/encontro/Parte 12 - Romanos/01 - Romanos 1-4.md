@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Romanos (visão geral e capítulos 1-4) |
-| **Parte do curso** | 12 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
 | **Trecho da aula** | de {{00:00:00}} a {{00:29:00}} |
 | **Tema do livro, segundo Woodward** | Como Deus declara justo o pecador: "justificado", como se nunca tivesse pecado. |
 | **Palavra ou ideia-chave** | Justificado |

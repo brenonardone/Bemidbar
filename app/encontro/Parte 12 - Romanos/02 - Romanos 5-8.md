@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Romanos (capítulos 5-8) |
-| **Parte do curso** | 12 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
 | **Trecho da aula** | de {{00:28:00}} a {{00:46:00}} (com a apresentação inicial em {{00:07:00}}) |
 | **Tema do livro, segundo Woodward** | Como a pessoa justificada pode viver de modo justo, "firme" na graça, num mundo de pecado. |
 | **Palavra ou ideia-chave** | Graça (*charis*) que nos mantém de pé; reinar em vida |

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Romanos (capítulos 9-11) |
-| **Parte do curso** | 12 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
 | **Trecho da aula** | de {{00:08:00}} a {{00:12:00}} (visão geral) e de {{00:45:00}} a {{00:51:00}} |
 | **Tema do livro, segundo Woodward** | A justificação relacionada com o mundo inteiro por meio de Israel, chave do plano de Deus para a história. |
 | **Palavra ou ideia-chave** | Eleição e livre escolha; "ó profundidade" |
