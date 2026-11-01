@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Gálatas (capítulos 3-4) |
-| **Parte do curso** | 15 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 15 · [vídeo](https://www.youtube.com/watch?v=LpCsbN5dd3o) |
 | **Trecho da aula** | de {{00:33:00}} a {{00:46:00}} |
 | **Tema do livro, segundo Woodward** | A fé (dom de Deus) justifica; a lei tem a função de mostrar que precisamos de um Salvador; Ismael e Isaque, carne e Espírito. |
 | **Palavra ou ideia-chave** | A "doença" da fé de Abraão; a lei como tutor |

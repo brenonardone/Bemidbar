@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Gálatas (introdução e capítulos 1-2) |
-| **Parte do curso** | 15 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 15 · [vídeo](https://www.youtube.com/watch?v=LpCsbN5dd3o) |
 | **Trecho da aula** | de {{00:00:00}} a {{00:34:00}} |
 | **Tema do livro, segundo Woodward** | Um evangelho apóstata (graça + lei) confrontado pelo evangelho absoluto (só graça, só fé). |
 | **Palavra ou ideia-chave** | Outro evangelho / apostasia; Gl 2:20 |
