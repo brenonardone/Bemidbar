@@ -5,26 +5,26 @@
 | | |
 |---|---|
 | **Livro** | 2 Coríntios (capítulos 4-6, com 5:17 e 11:23-28) |
-| **Parte do curso** | 14 · [vídeo](⟦VIDEO⟧) |
-| **Trecho da aula** | de ⟦00:37:00⟧ a ⟦00:49:00⟧ |
+| **Parte do curso** | 14 · [vídeo](https://www.youtube.com/watch?v=CymGvfDuHbg) |
+| **Trecho da aula** | de [00:37:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2220s) a [00:49:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2940s) |
 | **Tema do livro, segundo Woodward** | O ministro é transformado em Cristo e chamado a ser transparente: sob pressão, o vaso de barro mostra o tesouro que carrega. |
 | **Palavra ou ideia-chave** | Por meio de Cristo, em Cristo, para Cristo · vaso de barro · pressão externa e recursos espirituais |
 
 ## 1. Resumo da aula
 
-**O que é estar "em Cristo"** (⟦00:37:00⟧). Retomando 2Co 5:13-6:1, Woodward destaca 5:17: "se alguém está em Cristo, é nova criatura" (⟦00:37:00⟧ a ⟦00:38:00⟧). Não basta dizer "aceitei Jesus" ou "incluí Jesus nos meus planos"; a questão é se ele nos aceita e nos inclui nos planos dele (⟦00:38:00⟧). Lc 5: primeiro Pedro convidou Jesus para o seu barco e recebeu peixes (viver *por meio de* Cristo); depois Jesus levou Pedro para os planos dele, e Pedro deixou tudo (viver *em* Cristo) (⟦00:39:00⟧ a ⟦00:40:00⟧).
+**O que é estar "em Cristo"** ([00:37:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2220s)). Retomando 2Co 5:13-6:1, Woodward destaca 5:17: "se alguém está em Cristo, é nova criatura" ([00:37:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2220s) a [00:38:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2280s)). Não basta dizer "aceitei Jesus" ou "incluí Jesus nos meus planos"; a questão é se ele nos aceita e nos inclui nos planos dele ([00:38:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2280s)). Lc 5: primeiro Pedro convidou Jesus para o seu barco e recebeu peixes (viver *por meio de* Cristo); depois Jesus levou Pedro para os planos dele, e Pedro deixou tudo (viver *em* Cristo) ([00:39:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2340s) a [00:40:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2400s)).
 
-**O terceiro nível: para Cristo** (⟦00:40:00⟧). Somos embaixadores *de* (ou *para*) Cristo, e "o amor de Cristo nos constrange": reconciliados, não vivemos mais para nós, mas para ele. Os três níveis: *por meio de* Cristo, *em* Cristo, *para* Cristo (⟦00:40:00⟧ a ⟦00:41:00⟧).
+**O terceiro nível: para Cristo** ([00:40:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2400s)). Somos embaixadores *de* (ou *para*) Cristo, e "o amor de Cristo nos constrange": reconciliados, não vivemos mais para nós, mas para ele. Os três níveis: *por meio de* Cristo, *em* Cristo, *para* Cristo ([00:40:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2400s) a [00:41:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2460s)).
 
-**O tesouro no vaso de barro** (⟦00:41:00⟧). O ministro tem um tesouro, Cristo, morando no seu corpo, o vaso de barro (2Co 4:7). Ao conhecer Jesus, é transformado à semelhança dele; seu ministério é mostrar, de modo transparente, o Cristo que nele habita (⟦00:41:00⟧). Para isso, o Senhor permite pressão externa: sem pressão, ninguém percebe que há um tesouro no vaso. Os outros veem como o crente reage e dizem: "deve haver algo diferente naquele vaso" (⟦00:42:00⟧ a ⟦00:43:00⟧).
+**O tesouro no vaso de barro** ([00:41:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2460s)). O ministro tem um tesouro, Cristo, morando no seu corpo, o vaso de barro (2Co 4:7). Ao conhecer Jesus, é transformado à semelhança dele; seu ministério é mostrar, de modo transparente, o Cristo que nele habita ([00:41:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2460s)). Para isso, o Senhor permite pressão externa: sem pressão, ninguém percebe que há um tesouro no vaso. Os outros veem como o crente reage e dizem: "deve haver algo diferente naquele vaso" ([00:42:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2520s) a [00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s)).
 
-**O que Paulo não diz** (⟦00:43:00⟧). Paulo não fala de metodologia, estratégia, sermão brilhante, teologia, grego ou hebraico: para ele, ministério é ser como Cristo e ser transparente (⟦00:43:00⟧).
+**O que Paulo não diz** ([00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s)). Paulo não fala de metodologia, estratégia, sermão brilhante, teologia, grego ou hebraico: para ele, ministério é ser como Cristo e ser transparente ([00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s)).
 
-**As preposições de 2Co 6:4-10** (⟦00:43:00⟧). Paulo usa "em" (perseverança, sofrimentos, açoites, prisões, tumultos, trabalhos, vigílias, jejuns; e também pureza, conhecimento, paciência, bondade), depois "no" (Espírito Santo, amor sincero, palavra da verdade, poder de Deus) e depois "por" (honra e desonra; "como morrendo, mas eis que vivemos... nada tendo, mas possuindo tudo") (⟦00:43:00⟧ a ⟦00:44:00⟧). A leitura de Woodward: primeiro a **tempestade** (as pressões); depois a **resposta** (pureza, conhecimento, paciência, bondade); depois os **recursos** que permitem essa resposta (o Espírito, o amor, a Palavra, o poder de Deus, as armas da justiça) (⟦00:44:00⟧ a ⟦00:45:00⟧).
+**As preposições de 2Co 6:4-10** ([00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s)). Paulo usa "em" (perseverança, sofrimentos, açoites, prisões, tumultos, trabalhos, vigílias, jejuns; e também pureza, conhecimento, paciência, bondade), depois "no" (Espírito Santo, amor sincero, palavra da verdade, poder de Deus) e depois "por" (honra e desonra; "como morrendo, mas eis que vivemos... nada tendo, mas possuindo tudo") ([00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s) a [00:44:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2640s)). A leitura de Woodward: primeiro a **tempestade** (as pressões); depois a **resposta** (pureza, conhecimento, paciência, bondade); depois os **recursos** que permitem essa resposta (o Espírito, o amor, a Palavra, o poder de Deus, as armas da justiça) ([00:44:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2640s) a [00:45:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2700s)).
 
-**Vasos rachados** (⟦00:45:00⟧). "Todo ministro é um vaso de barro, mas alguns estão mais rachados que outros." Quando o mundo atribui a nós as grandes coisas, Deus permite lutas para lembrar que somos barro, e dá recursos para responder (⟦00:45:00⟧ a ⟦00:46:00⟧). A parábola das duas casas (Mt 7:24-27): pareciam iguais até a chuva (⟦00:46:00⟧). Por isso, diz ele, a teologia da prosperidade é impossível: se Deus quisesse todos sempre prósperos, não haveria como mostrar o tesouro (⟦00:46:00⟧ a ⟦00:47:00⟧).
+**Vasos rachados** ([00:45:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2700s)). "Todo ministro é um vaso de barro, mas alguns estão mais rachados que outros." Quando o mundo atribui a nós as grandes coisas, Deus permite lutas para lembrar que somos barro, e dá recursos para responder ([00:45:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2700s) a [00:46:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2760s)). A parábola das duas casas (Mt 7:24-27): pareciam iguais até a chuva ([00:46:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2760s)). Por isso, diz ele, a teologia da prosperidade é impossível: se Deus quisesse todos sempre prósperos, não haveria como mostrar o tesouro ([00:46:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2760s) a [00:47:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2820s)).
 
-**A resistência do ministro** (⟦00:47:00⟧). Leitura de 2Co 11:23-28: prisões, açoites, cinco vezes 39 chicotadas, varas, apedrejamento, naufrágios, perigos de todo lado, fome, sede, frio e nudez. "Isso sim é tempestade." Por meio de tudo isso, Paulo provou ser ministro de Deus (⟦00:47:00⟧ a ⟦00:48:00⟧). Quando usamos os recursos de Deus nas lutas, exercemos o ministério, porque as pessoas observam e veem Cristo no vaso (⟦00:48:00⟧ a ⟦00:49:00⟧). Esse ministério autêntico não tem a ver com igrejas grandes, multidões, rol de membros ou estratégias para encher bancos (⟦00:49:00⟧).
+**A resistência do ministro** ([00:47:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2820s)). Leitura de 2Co 11:23-28: prisões, açoites, cinco vezes 39 chicotadas, varas, apedrejamento, naufrágios, perigos de todo lado, fome, sede, frio e nudez. "Isso sim é tempestade." Por meio de tudo isso, Paulo provou ser ministro de Deus ([00:47:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2820s) a [00:48:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2880s)). Quando usamos os recursos de Deus nas lutas, exercemos o ministério, porque as pessoas observam e veem Cristo no vaso ([00:48:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2880s) a [00:49:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2940s)). Esse ministério autêntico não tem a ver com igrejas grandes, multidões, rol de membros ou estratégias para encher bancos ([00:49:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2940s)).
 
 ## 2. Ideias centrais
 
@@ -51,20 +51,20 @@ Ele chama esse bloco de "transformação" e "transparência" do ministro, dentro
 
 ## 4. Frases-chave
 
-- "A questão não é se você o aceitou, mas se ele aceita você." (⟦00:38:00⟧, legenda automática; confira no vídeo)
-- "Por meio de Cristo, em Cristo e para Cristo." (⟦00:41:00⟧, legenda automática; confira no vídeo)
-- "Como saber que há um tesouro neste vaso se não houver certa pressão externa sobre ele?" (⟦00:42:00⟧, legenda automática; confira no vídeo)
-- "Para Paulo, o ministério consiste em ser como Cristo e ser transparente para evidenciar esta semelhança." (⟦00:43:00⟧, legenda automática; confira no vídeo)
-- "Todo ministro é um vaso de barro, mas alguns estão mais rachados que outros." (⟦00:45:00⟧, legenda automática; confira no vídeo)
-- "Isso torna a chamada teologia da prosperidade impossível." (⟦00:46:00⟧, legenda automática; confira no vídeo)
-- "Isso sim é tempestade, hein?" (⟦00:48:00⟧, sobre 2Co 11; legenda automática; confira no vídeo)
+- "A questão não é se você o aceitou, mas se ele aceita você." ([00:38:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2280s), legenda automática; confira no vídeo)
+- "Por meio de Cristo, em Cristo e para Cristo." ([00:41:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2460s), legenda automática; confira no vídeo)
+- "Como saber que há um tesouro neste vaso se não houver certa pressão externa sobre ele?" ([00:42:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2520s), legenda automática; confira no vídeo)
+- "Para Paulo, o ministério consiste em ser como Cristo e ser transparente para evidenciar esta semelhança." ([00:43:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2580s), legenda automática; confira no vídeo)
+- "Todo ministro é um vaso de barro, mas alguns estão mais rachados que outros." ([00:45:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2700s), legenda automática; confira no vídeo)
+- "Isso torna a chamada teologia da prosperidade impossível." ([00:46:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2760s), legenda automática; confira no vídeo)
+- "Isso sim é tempestade, hein?" ([00:48:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2880s), sobre 2Co 11; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **Pedro e o barco (Lc 5)** (⟦00:39:00⟧ a ⟦00:40:00⟧): primeiro Pedro inclui Jesus nos seus planos; depois Jesus inclui Pedro nos planos dele.
-- **O vaso sob pressão** (⟦00:42:00⟧): quem observa a reação do crente percebe que há algo diferente dentro dele.
-- **O "vaso de barro Paulo"** (⟦00:44:00⟧ a ⟦00:45:00⟧): Paulo como exemplo do vaso que sofre pressão e responde com os recursos de Deus.
-- **As duas casas** (⟦00:46:00⟧): iguais por fora; a chuva revela o fundamento.
+- **Pedro e o barco (Lc 5)** ([00:39:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2340s) a [00:40:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2400s)): primeiro Pedro inclui Jesus nos seus planos; depois Jesus inclui Pedro nos planos dele.
+- **O vaso sob pressão** ([00:42:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2520s)): quem observa a reação do crente percebe que há algo diferente dentro dele.
+- **O "vaso de barro Paulo"** ([00:44:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2640s) a [00:45:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2700s)): Paulo como exemplo do vaso que sofre pressão e responde com os recursos de Deus.
+- **As duas casas** ([00:46:00](https://www.youtube.com/watch?v=CymGvfDuHbg&t=2760s)): iguais por fora; a chuva revela o fundamento.
 
 ## 6. Base bíblica citada
 
