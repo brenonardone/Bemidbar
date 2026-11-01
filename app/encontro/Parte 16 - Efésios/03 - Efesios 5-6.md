@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Efésios (capítulos 5-6) |
-| **Parte do curso** | 16 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 16 · [vídeo](https://www.youtube.com/watch?v=Y5btwyz-P6o) |
 | **Trecho da aula** | de {{00:46:00}} a {{01:16:00}} (com resumo em {{00:53:00}}) |
 | **Tema do livro, segundo Woodward** | A vida nas regiões celestiais se prova no andar diário, começando em casa, e na batalha espiritual. |
 | **Palavra ou ideia-chave** | "Andai"; "enchei-vos do Espírito" (Ef 5:18); os cinco elos do casamento |

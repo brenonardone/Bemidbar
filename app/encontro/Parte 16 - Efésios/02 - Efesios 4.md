@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Livro** | Efésios (capítulo 4) |
-| **Parte do curso** | 16 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 16 · [vídeo](https://www.youtube.com/watch?v=Y5btwyz-P6o) |
 | **Trecho da aula** | de {{00:39:00}} a {{00:46:00}} e de {{00:52:00}} a {{00:55:00}} (com a apresentação de Ef 4:1-16 em {{00:19:00}}) |
 | **Tema do livro, segundo Woodward** | A igreja é um corpo em que cada membro ministra; a nova vida se veste tirando os "trapos" velhos e pondo as "capas" novas. |
 | **Palavra ou ideia-chave** | Resolução; despir e vestir; "aperfeiçoamento dos santos" (Ef 4:12) |

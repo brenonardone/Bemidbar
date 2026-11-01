@@ -5,14 +5,14 @@
 | | |
 |---|---|
 | **Livro** | Efésios (introdução e capítulos 1-3) |
-| **Parte do curso** | 16 · [vídeo]({{VIDEO}}) |
+| **Parte do curso** | 16 · [vídeo](https://www.youtube.com/watch?v=Y5btwyz-P6o) |
 | **Trecho da aula** | de {{00:09:00}} a {{00:40:00}} |
 | **Tema do livro, segundo Woodward** | A igreja, milagre de Deus, chamada a viver "nas regiões celestiais em Cristo", onde estão todas as bênçãos espirituais de que precisa. |
 | **Palavra ou ideia-chave** | Regiões celestiais; cap. 1 "reflexão", cap. 2 "lembrar", cap. 3 "revelação" |
 
 ## 1. Resumo da aula
 
-**Observação sobre o início do vídeo.** A legenda começa em [00:02:00]; os dois primeiros minutos não aparecem. De [00:02:00] a [00:09:00] Woodward ainda fala de Gálatas (o espinho na carne, Gl 4:19 e Gl 5:1); esse trecho foi resumido como complemento no fichamento de Gálatas 5-6 (Parte 15).
+**Observação sobre o início do vídeo.** A legenda começa em {{00:02:00}}; os dois primeiros minutos não aparecem. De {{00:02:00}} a {{00:09:00}} Woodward ainda fala de Gálatas (o espinho na carne, Gl 4:19 e Gl 5:1); esse trecho foi resumido como complemento no fichamento de Gálatas 5-6 (Parte 15).
 
 **Éfeso e a Escola de Tirano.** Paulo passou mais tempo em Éfeso que em qualquer outro lugar (At 18-19), dois a três anos ensinando diariamente na Escola de Tirano; algumas Bíblias trazem a nota "das 11h às 17h". Woodward diz que a visão do ministério Encontro com a Palavra nasceu desse modelo ({{00:09:00}}, {{00:10:00}}).
 
@@ -134,7 +134,7 @@ Ele diz que a carta tem "três capítulos e meio" de ensino e "dois e meio" de a
 - "Tomar posse/reivindicar as bênçãos" deve ser bem explicado: a posse é pela fé e obediência (como ele mesmo diz), não por fórmulas de "reivindicação", que ele critica na aula de Gálatas.
 - Ligar a revelação de Paulo ao apedrejamento em Listra (e a hipótese de que ele morreu) é uma conjectura a partir de 2Co 12:1-4.
 - Jo 3:13 "que está no céu" falta em vários manuscritos antigos; a ilustração de Nicodemos depende dessa variante.
-- Num trecho de transição (fim de Gálatas, [00:06:00]), ele diz não encontrar nas Escrituras a prática de "receber Cristo no coração"; vale lembrar Jo 1:12 ("a todos quantos o receberam") e Ef 3:17 ("habite Cristo no vosso coração"), que dão base à linguagem, ainda que não ao método.
+- Num trecho de transição (fim de Gálatas, {{00:06:00}}), ele diz não encontrar nas Escrituras a prática de "receber Cristo no coração"; vale lembrar Jo 1:12 ("a todos quantos o receberam") e Ef 3:17 ("habite Cristo no vosso coração"), que dão base à linguagem, ainda que não ao método.
 
 ## 8. Para o púlpito
 
