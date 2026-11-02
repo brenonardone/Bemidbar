@@ -6,25 +6,25 @@
 |---|---|
 | **Livro** | Romanos (capítulos 9-11) |
 | **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
-| **Trecho da aula** | de {{00:08:00}} a {{00:12:00}} (visão geral) e de {{00:45:00}} a {{00:51:00}} |
+| **Trecho da aula** | de {[00:08:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=480s)} a {[00:12:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=720s)} (visão geral) e de {[00:45:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2700s)} a {[00:51:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3060s)} |
 | **Tema do livro, segundo Woodward** | A justificação relacionada com o mundo inteiro por meio de Israel, chave do plano de Deus para a história. |
 | **Palavra ou ideia-chave** | Eleição e livre escolha; "ó profundidade" |
 
 ## 1. Resumo da aula
 
-**Israel, chave da profecia.** Na visão geral, Woodward chama Rm 9-11 de os três capítulos mais importantes da Bíblia sobre profecia: Deus tem um plano para a consumação da história, e Israel é a chave. "Se você quiser saber o que vai acontecer no mundo, mantenha seus olhos em Israel" ({{00:08:00}}, {{00:09:00}}).
+**Israel, chave da profecia.** Na visão geral, Woodward chama Rm 9-11 de os três capítulos mais importantes da Bíblia sobre profecia: Deus tem um plano para a consumação da história, e Israel é a chave. "Se você quiser saber o que vai acontecer no mundo, mantenha seus olhos em Israel" ({[00:08:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=480s)}, {[00:09:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=540s)}).
 
-**Eleição e livre escolha.** Israel ilustra a eleição: entre muitas nações antigas, Deus escolheu uma; quem acha isso injusto precisa explicar o Antigo Testamento inteiro. Mas Israel ilustra também a livre escolha: "Israel escolheu não ser escolhido", rejeitando o Messias. Por isso Deus se voltou aos gentios, salvando gentios suficientes para "castigar" Israel; e em Rm 11:26 "todo Israel será salvo" ({{00:10:00}}, {{00:11:00}}).
+**Eleição e livre escolha.** Israel ilustra a eleição: entre muitas nações antigas, Deus escolheu uma; quem acha isso injusto precisa explicar o Antigo Testamento inteiro. Mas Israel ilustra também a livre escolha: "Israel escolheu não ser escolhido", rejeitando o Messias. Por isso Deus se voltou aos gentios, salvando gentios suficientes para "castigar" Israel; e em Rm 11:26 "todo Israel será salvo" ({[00:10:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=600s)}, {[00:11:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=660s)}).
 
-**Dois retornos.** Quem observa Israel verá dois retornos: o geográfico, à terra, que Woodward diz ter visto cumprido em sua geração; e o espiritual, a volta de Israel para Deus, que Paulo profetiza em Rm 9-11. Ele desafia o aluno a ser estudante das profecias ({{00:11:00}}, {{00:12:00}}).
+**Dois retornos.** Quem observa Israel verá dois retornos: o geográfico, à terra, que Woodward diz ter visto cumprido em sua geração; e o espiritual, a volta de Israel para Deus, que Paulo profetiza em Rm 9-11. Ele desafia o aluno a ser estudante das profecias ({[00:11:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=660s)}, {[00:12:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=720s)}).
 
-**Jacó e Esaú.** No programa de recapitulação, retoma: Rm 9 fala dos gêmeos no ventre de Rebeca; antes de fazerem bem ou mal, Deus disse "o mais velho servirá ao mais novo" e "amei Jacó, porém me aborreci de Esaú". É assunto pesado; temos a sensação de que Deus deveria nos ter consultado ({{00:46:00}}, {{00:47:00}}).
+**Jacó e Esaú.** No programa de recapitulação, retoma: Rm 9 fala dos gêmeos no ventre de Rebeca; antes de fazerem bem ou mal, Deus disse "o mais velho servirá ao mais novo" e "amei Jacó, porém me aborreci de Esaú". É assunto pesado; temos a sensação de que Deus deveria nos ter consultado ({[00:46:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2760s)}, {[00:47:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2820s)}).
 
-**A doxologia (Rm 11:33-36).** Paulo encerra toda a parte doutrinária (1-11) com um hino: "Ó profundidade da riqueza, da sabedoria e do conhecimento de Deus!". A sabedoria de Deus é infinita; Ele não teve conselheiro, não deve nada a ninguém e não é obrigado a salvar ninguém. Não é Deus que precisa que digamos o que é justo; nós é que vamos a Deus para saber o que é justiça ({{00:47:00}}, {{00:48:00}}, {{00:49:00}}).
+**A doxologia (Rm 11:33-36).** Paulo encerra toda a parte doutrinária (1-11) com um hino: "Ó profundidade da riqueza, da sabedoria e do conhecimento de Deus!". A sabedoria de Deus é infinita; Ele não teve conselheiro, não deve nada a ninguém e não é obrigado a salvar ninguém. Não é Deus que precisa que digamos o que é justo; nós é que vamos a Deus para saber o que é justiça ({[00:47:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2820s)}, {[00:48:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2880s)}, {[00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)}).
 
-**A porta da cabine.** Woodward não entende nada dos botões do painel de um avião, mas não precisa entender para voar: a tripulação entende. Quando a Escritura fala de eleição, é como se Deus deixasse a porta da cabine entreaberta: espiamos um pouco, sem entender tudo. Dt 29:29: as coisas encobertas pertencem ao Senhor; as reveladas, a nós. Não tente entender as secretas; adore com Paulo ({{00:49:00}}, {{00:50:00}}, {{00:51:00}}).
+**A porta da cabine.** Woodward não entende nada dos botões do painel de um avião, mas não precisa entender para voar: a tripulação entende. Quando a Escritura fala de eleição, é como se Deus deixasse a porta da cabine entreaberta: espiamos um pouco, sem entender tudo. Dt 29:29: as coisas encobertas pertencem ao Senhor; as reveladas, a nós. Não tente entender as secretas; adore com Paulo ({[00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)}, {[00:50:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3000s)}, {[00:51:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3060s)}).
 
-**Três afirmações sobre Deus.** Rm 11:36, "dele, por ele e para ele", diz que Deus é a fonte, o poder e o propósito de todas as coisas. Essas três afirmações preparam a aplicação de Rm 12 (veja o fichamento 04) ({{00:51:00}}).
+**Três afirmações sobre Deus.** Rm 11:36, "dele, por ele e para ele", diz que Deus é a fonte, o poder e o propósito de todas as coisas. Essas três afirmações preparam a aplicação de Rm 12 (veja o fichamento 04) ({[00:51:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3060s)}).
 
 **Observação.** A aula não expõe Rm 10 (a justiça pela fé, "como crerão naquele de quem nada ouviram?") nem a imagem da oliveira de Rm 11; fala do bloco 9-11 em linhas gerais.
 
@@ -48,17 +48,17 @@ Woodward não subdivide os capítulos 9-11. Ele os apresenta assim:
 
 ## 4. Frases-chave
 
-1. "Se você quiser saber o que vai acontecer no mundo [...], mantenha seus olhos em Israel." ({{00:09:00}}; legenda automática; confira no vídeo)
-2. "Israel escolheu não ser escolhido." ({{00:10:00}}; legenda automática; confira no vídeo)
-3. "Vocês é que precisam ir a Deus para descobrir o que é justiça, porque Deus é justiça." ({{00:49:00}}; legenda automática; confira no vídeo)
-4. É "como se Deus deixasse a porta da sua cabine um pouquinho aberta." ({{00:50:00}}; legenda automática; confira no vídeo)
-5. "Não tente entender as coisas secretas. Junte-se a Paulo e adore a Deus." ({{00:50:00}}; legenda automática; confira no vídeo)
+1. "Se você quiser saber o que vai acontecer no mundo [...], mantenha seus olhos em Israel." ({[00:09:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=540s)}; legenda automática; confira no vídeo)
+2. "Israel escolheu não ser escolhido." ({[00:10:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=600s)}; legenda automática; confira no vídeo)
+3. "Vocês é que precisam ir a Deus para descobrir o que é justiça, porque Deus é justiça." ({[00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)}; legenda automática; confira no vídeo)
+4. É "como se Deus deixasse a porta da sua cabine um pouquinho aberta." ({[00:50:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3000s)}; legenda automática; confira no vídeo)
+5. "Não tente entender as coisas secretas. Junte-se a Paulo e adore a Deus." ({[00:50:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3000s)}; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **Os gêmeos no ventre de Rebeca:** destino traçado antes do nascimento ({{00:46:00}}).
-- **"Deus deveria ter-nos consultado":** a reação humana diante da eleição ({{00:47:00}}).
-- **A porta da cabine do avião:** não precisamos entender o painel para voar; Deus nos deixa espiar um pouco ({{00:49:00}}).
+- **Os gêmeos no ventre de Rebeca:** destino traçado antes do nascimento ({[00:46:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2760s)}).
+- **"Deus deveria ter-nos consultado":** a reação humana diante da eleição ({[00:47:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2820s)}).
+- **A porta da cabine do avião:** não precisamos entender o painel para voar; Deus nos deixa espiar um pouco ({[00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)}).
 
 ## 6. Base bíblica citada
 

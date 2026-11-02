@@ -6,26 +6,26 @@
 |---|---|
 | **Livro** | Jonas |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {01:38:00} a {02:28:00} |
+| **Trecho da aula** | de [01:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5880s) a [02:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8880s) |
 | **Tema do livro, segundo Woodward** | Deus ama o mundo inteiro, e o preconceito do seu povo impede esse amor de fluir. |
 | **Palavra ou ideia-chave** | Amor de Deus x preconceito; "vir a Deus leva a ir por Deus" |
 
 ## 1. Resumo da aula
-**A leitura de Jn 1.** A aula começa com a leitura de Jn 1 ({01:38:00}). Woodward deixa de lado, por ora, a discussão sobre a "baleia": nossa salvação é um milagre maior. O que importa é a verdade do livro para a nossa vida ({01:42:00}).
+**A leitura de Jn 1.** A aula começa com a leitura de Jn 1 ([01:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5880s)). Woodward deixa de lado, por ora, a discussão sobre a "baleia": nossa salvação é um milagre maior. O que importa é a verdade do livro para a nossa vida ([01:42:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6120s)).
 
-**Como ler a Bíblia.** Com Jo 17:17 ("a tua palavra é a verdade") e Jo 7:17 ("se alguém decidir fazer a vontade de Deus, saberá..."), ele propõe: estude buscando a verdade e decida obedecer quando Deus mostrar; assim se terá certeza de que é Palavra de Deus ({01:43:00}).
+**Como ler a Bíblia.** Com Jo 17:17 ("a tua palavra é a verdade") e Jo 7:17 ("se alguém decidir fazer a vontade de Deus, saberá..."), ele propõe: estude buscando a verdade e decida obedecer quando Deus mostrar; assim se terá certeza de que é Palavra de Deus ([01:43:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6180s)).
 
-**Nínive.** Os profetas mostram a queda de quatro cidades: Samaria, Jerusalém, Babilônia e Nínive. Jonas pregou em Nínive uns 130 anos antes de Naum anunciar a sua destruição ({01:46:00}). Jonas conhecia o caráter de Deus e sabia que, se Nínive se arrependesse, seria poupada. Os 120 mil que não sabiam distinguir a mão direita da esquerda seriam, para alguns, crianças, o que daria uma cidade de um a dois milhões ({01:48:00}). Ele descreve a crueldade assíria (esfolar cativos, anzóis no nariz, pilhas de cabeças) ({01:49:00}). Nesse cenário, Deus mostra uma de suas joias: "Ame seus inimigos" ({01:50:00}).
+**Nínive.** Os profetas mostram a queda de quatro cidades: Samaria, Jerusalém, Babilônia e Nínive. Jonas pregou em Nínive uns 130 anos antes de Naum anunciar a sua destruição ([01:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6360s)). Jonas conhecia o caráter de Deus e sabia que, se Nínive se arrependesse, seria poupada. Os 120 mil que não sabiam distinguir a mão direita da esquerda seriam, para alguns, crianças, o que daria uma cidade de um a dois milhões ([01:48:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6480s)). Ele descreve a crueldade assíria (esfolar cativos, anzóis no nariz, pilhas de cabeças) ([01:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6540s)). Nesse cenário, Deus mostra uma de suas joias: "Ame seus inimigos" ([01:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6600s)).
 
-**Cap. 1: "Eu não vou".** Quem vem a Deus vai por Deus; quem não quer ir não vem. "Evangélico" sugere um "ide"; a Grande Comissão não é pôr uma placa e esperar o salão encher ({01:51:00}). Ninguém foge de Deus (Sl 139). Como em Gn 3, a religião é o homem buscando Deus, mas a revelação bíblica é Deus buscando o homem que se esconde ({01:53:00}). Deus não força ninguém (Ap 3:20: a porta só tem maçaneta por dentro), mas pode pôr uma pressão "do peso de um elefante" até que obedecer seja a única coisa sensata ({01:56:00}). Deus é soberano; se recusamos, ele chama outro (Et 4:14) ({01:58:00}). Quem foge de Deus tenta se esconder no trabalho, no jogo, na bebida ou no sono, como Jonas dormindo no porão ({01:59:00}). Mesmo fugindo, Jonas serviu de instrumento para os marinheiros temerem ao Senhor ({02:01:00}).
+**Cap. 1: "Eu não vou".** Quem vem a Deus vai por Deus; quem não quer ir não vem. "Evangélico" sugere um "ide"; a Grande Comissão não é pôr uma placa e esperar o salão encher ([01:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6660s)). Ninguém foge de Deus (Sl 139). Como em Gn 3, a religião é o homem buscando Deus, mas a revelação bíblica é Deus buscando o homem que se esconde ([01:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6780s)). Deus não força ninguém (Ap 3:20: a porta só tem maçaneta por dentro), mas pode pôr uma pressão "do peso de um elefante" até que obedecer seja a única coisa sensata ([01:56:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6960s)). Deus é soberano; se recusamos, ele chama outro (Et 4:14) ([01:58:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7080s)). Quem foge de Deus tenta se esconder no trabalho, no jogo, na bebida ou no sono, como Jonas dormindo no porão ([01:59:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7140s)). Mesmo fugindo, Jonas serviu de instrumento para os marinheiros temerem ao Senhor ([02:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7260s)).
 
-**Cap. 2: "Eu vou".** O grande peixe foi preparado por Deus ({02:02:00}). Ele lê a oração de Jn 2 ({02:04:00}). "Sempre tem um navio indo na direção contrária" quando queremos fugir, e Satanás tem prazer em providenciar o transporte ({02:06:00}). A oração de Jonas está cheia de Escritura, como o Magnificat de Maria; ele lista alusões a Jó, Lamentações 3, 1 Samuel 30, Jeremias 7, 1 Reis 8 e Salmos ({02:08:00}). Jonas faz três compromissos: olhar de novo para o templo, oferecer sacrifício, cumprir o voto. É a "teologia da barriga do peixe", como a "teologia da trincheira": Deus permite ou prepara tempestades para obter uma resposta, como fez com Jó ({02:10:00}).
+**Cap. 2: "Eu vou".** O grande peixe foi preparado por Deus ([02:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7320s)). Ele lê a oração de Jn 2 ([02:04:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7440s)). "Sempre tem um navio indo na direção contrária" quando queremos fugir, e Satanás tem prazer em providenciar o transporte ([02:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7560s)). A oração de Jonas está cheia de Escritura, como o Magnificat de Maria; ele lista alusões a Jó, Lamentações 3, 1 Samuel 30, Jeremias 7, 1 Reis 8 e Salmos ([02:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7680s)). Jonas faz três compromissos: olhar de novo para o templo, oferecer sacrifício, cumprir o voto. É a "teologia da barriga do peixe", como a "teologia da trincheira": Deus permite ou prepara tempestades para obter uma resposta, como fez com Jó ([02:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7800s)).
 
-**Cap. 3: a segunda chance e o avivamento.** "A palavra do Senhor veio a Jonas pela segunda vez": a paciência de Deus ({02:12:00}). Nínive inteira se arrepende, do maior ao menor, com o rei de pano de saco ({02:13:00}). Talvez a explicação seja a conversão do rei, numa sociedade em que tudo vem de cima. Ele conta a história da missionária Joan nas Filipinas e do chefe da tribo ({02:15:00}).
+**Cap. 3: a segunda chance e o avivamento.** "A palavra do Senhor veio a Jonas pela segunda vez": a paciência de Deus ([02:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7920s)). Nínive inteira se arrepende, do maior ao menor, com o rei de pano de saco ([02:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7980s)). Talvez a explicação seja a conversão do rei, numa sociedade em que tudo vem de cima. Ele conta a história da missionária Joan nas Filipinas e do chefe da tribo ([02:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8100s)).
 
-**Cap. 4: o coração do profeta.** Para Woodward, a mensagem principal está no capítulo 4: Jonas fica furioso com o sucesso, porque sabia que Deus é "misericordioso e compassivo" ({02:18:00}). Deus usa a planta, a lagarta e o vento quente para confrontá-lo: "Não deveria eu ter pena dessa grande cidade?" ({02:19:00}). O problema de Jonas era preconceito, talvez alimentado por atrocidades que seu povo sofreu ({02:21:00}). O obstáculo à obra de Deus era o preconceito do profeta e do povo; Deus ama todas as raças e povos ({02:22:00}).
+**Cap. 4: o coração do profeta.** Para Woodward, a mensagem principal está no capítulo 4: Jonas fica furioso com o sucesso, porque sabia que Deus é "misericordioso e compassivo" ([02:18:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8280s)). Deus usa a planta, a lagarta e o vento quente para confrontá-lo: "Não deveria eu ter pena dessa grande cidade?" ([02:19:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8340s)). O problema de Jonas era preconceito, talvez alimentado por atrocidades que seu povo sofreu ([02:21:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8460s)). O obstáculo à obra de Deus era o preconceito do profeta e do povo; Deus ama todas as raças e povos ([02:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8520s)).
 
-**Quem é o personagem principal?** O peixe aparece 4 vezes; Jonas, 17; Deus, 35. O livro é sobre Deus e o seu amor ({02:24:00}). Jonas escreveu a própria história sem se embelezar ({02:25:00}). Woodward resume em linguagem que lembra os seus "segredos espirituais": "eu não tinha amor, mas Deus tinha e estava em mim; eu não podia amar, mas Deus podia..." ({02:26:00}). Por fim, alguns veem em Jonas também a morte e ressurreição (Mt 12:40) ({02:27:00}).
+**Quem é o personagem principal?** O peixe aparece 4 vezes; Jonas, 17; Deus, 35. O livro é sobre Deus e o seu amor ([02:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8640s)). Jonas escreveu a própria história sem se embelezar ([02:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8700s)). Woodward resume em linguagem que lembra os seus "segredos espirituais": "eu não tinha amor, mas Deus tinha e estava em mim; eu não podia amar, mas Deus podia..." ([02:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8760s)). Por fim, alguns veem em Jonas também a morte e ressurreição (Mt 12:40) ([02:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8820s)).
 
 ## 2. Ideias centrais
 1. O personagem principal de Jonas é Deus, não o peixe.
@@ -46,22 +46,22 @@
 | Jn 4 | (sem título; "a principal mensagem") | A ira de Jonas e a compaixão de Deus |
 
 ## 4. Frases-chave
-- "A mensagem do livro de Jonas é: ame seus inimigos." ({01:50:00}) *(legenda automática; confira no vídeo)*
-- "Aquele que vem a ele também vai por ele." ({01:51:00}) *(legenda automática; confira no vídeo)*
-- "A revelação judaico-cristã da verdade é Deus buscando o homem." ({01:55:00}) *(legenda automática; confira no vídeo)*
-- A porta do coração "só tem maçaneta do lado de dentro." ({01:57:00}) *(legenda automática; confira no vídeo)*
-- "Sempre tem um navio indo na direção contrária quando queremos nos rebelar contra a vontade de Deus." ({02:06:00}) *(legenda automática; confira no vídeo)*
-- "A palavra do Senhor veio a Jonas pela segunda vez." (Jn 3:1, comentado em {02:12:00}) *(legenda automática; confira no vídeo)*
-- "Eu não podia amar os ninivitas [...] mas Deus podia, e ele estava em mim." ({02:26:00}) *(legenda automática; confira no vídeo)*
+- "A mensagem do livro de Jonas é: ame seus inimigos." ([01:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6600s)) *(legenda automática; confira no vídeo)*
+- "Aquele que vem a ele também vai por ele." ([01:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6660s)) *(legenda automática; confira no vídeo)*
+- "A revelação judaico-cristã da verdade é Deus buscando o homem." ([01:55:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6900s)) *(legenda automática; confira no vídeo)*
+- A porta do coração "só tem maçaneta do lado de dentro." ([01:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7020s)) *(legenda automática; confira no vídeo)*
+- "Sempre tem um navio indo na direção contrária quando queremos nos rebelar contra a vontade de Deus." ([02:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7560s)) *(legenda automática; confira no vídeo)*
+- "A palavra do Senhor veio a Jonas pela segunda vez." (Jn 3:1, comentado em [02:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7920s)) *(legenda automática; confira no vídeo)*
+- "Eu não podia amar os ninivitas [...] mas Deus podia, e ele estava em mim." ([02:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8760s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **Os psicólogos e Gênesis 3**: as pessoas se escondem da verdade ({01:55:00}).
-- **Dois soldados na Segunda Guerra**: o governo não força você a lutar, ele só o leva para o meio da batalha ({01:57:00}).
-- **Mardoqueu a Ester**: se você se calar, o livramento virá de outra parte ({01:59:00}).
-- **"Teologia da trincheira"** / "teologia da barriga do peixe" ({02:10:00}).
-- **O Magnificat de Maria** cheio de citações do AT ({02:08:00}).
-- **A missionária Joan nas Filipinas** e o chefe que passou a ensinar a tribo ({02:16:00}).
-- **Contagem de nomes** no livro: peixe 4, Jonas 17, Deus 35 ({02:24:00}).
+- **Os psicólogos e Gênesis 3**: as pessoas se escondem da verdade ([01:55:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=6900s)).
+- **Dois soldados na Segunda Guerra**: o governo não força você a lutar, ele só o leva para o meio da batalha ([01:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7020s)).
+- **Mardoqueu a Ester**: se você se calar, o livramento virá de outra parte ([01:59:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7140s)).
+- **"Teologia da trincheira"** / "teologia da barriga do peixe" ([02:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7800s)).
+- **O Magnificat de Maria** cheio de citações do AT ([02:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=7680s)).
+- **A missionária Joan nas Filipinas** e o chefe que passou a ensinar a tribo ([02:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8160s)).
+- **Contagem de nomes** no livro: peixe 4, Jonas 17, Deus 35 ([02:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8640s)).
 
 ## 6. Base bíblica citada
 - **Jn 1-4** — lido e comentado capítulo a capítulo.
@@ -114,7 +114,7 @@
 - Se você fugiu de um chamado, voltar hoje: Deus fala "pela segunda vez".
 
 ## 11. Ligações com o Bemidbar
-- **Os Quatro Segredos Espirituais** de Woodward: o resumo de Jonas ({02:26:00}) segue o mesmo molde ("eu não posso, mas Ele pode, e Ele está em mim"). Veja **Dick Woodward** na aba Pregadores.
+- **Os Quatro Segredos Espirituais** de Woodward: o resumo de Jonas ([02:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8760s)) segue o mesmo molde ("eu não posso, mas Ele pode, e Ele está em mim"). Veja **Dick Woodward** na aba Pregadores.
 - **Gênesis 3** (`app/estudos/Gênesis`): "Onde estás?", que ele usa para mostrar Deus buscando o homem.
 - **Gênesis 12** (`app/estudos/Gênesis`): a bênção a todas as famílias da terra.
 - **Lucas 7** (`app/estudos/Lucas`) e **"Não chores"**: o centurião gentio e a compaixão de Jesus por quem estava "de fora".

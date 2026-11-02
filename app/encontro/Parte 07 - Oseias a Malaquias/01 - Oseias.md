@@ -6,30 +6,30 @@
 |---|---|
 | **Livro** | Oseias |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {00:02:00} a {00:24:00} |
+| **Trecho da aula** | de [00:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=120s) a [00:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1440s) |
 | **Tema do livro, segundo Woodward** | O amor incondicional de Deus por um povo infiel. |
 | **Palavra ou ideia-chave** | Amor de Deus; adultério espiritual |
 
 ## 1. Resumo da aula
-**O casamento com Gomer.** Woodward chama Oseias de "o profeta do amor de Deus". Deus manda Oseias casar com Gomer, uma prostituta, e amá-la como se fosse a mulher mais temente do mundo. Gomer volta aos amantes; Oseias fica arrasado. Depois Deus manda buscá-la, deixá-la um tempo numa casa à parte e então trazê-la de volta para casa e para os filhos. Só depois dessa experiência Oseias é comissionado a pregar ({00:02:00}).
+**O casamento com Gomer.** Woodward chama Oseias de "o profeta do amor de Deus". Deus manda Oseias casar com Gomer, uma prostituta, e amá-la como se fosse a mulher mais temente do mundo. Gomer volta aos amantes; Oseias fica arrasado. Depois Deus manda buscá-la, deixá-la um tempo numa casa à parte e então trazê-la de volta para casa e para os filhos. Só depois dessa experiência Oseias é comissionado a pregar ([00:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=120s)).
 
-**O profeta do norte.** Oseias e Amós foram os únicos profetas que pregaram ao reino do norte. Oseias provavelmente nasceu lá; Woodward o chama de "o Jeremias do reino do norte", pregando antes do cativeiro assírio. Ele observa que, apesar de ter uma grande biblioteca, não tem nenhum livro dedicado ao amor de Deus, e que deveríamos ter muitos ({00:03:00}).
+**O profeta do norte.** Oseias e Amós foram os únicos profetas que pregaram ao reino do norte. Oseias provavelmente nasceu lá; Woodward o chama de "o Jeremias do reino do norte", pregando antes do cativeiro assírio. Ele observa que, apesar de ter uma grande biblioteca, não tem nenhum livro dedicado ao amor de Deus, e que deveríamos ter muitos ([00:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=180s)).
 
-**A mensagem.** Num tempo de idolatria e imoralidade, Oseias contou a própria história e disse ao povo: é assim que Deus se sente em relação a vocês. Idolatria é adultério espiritual ({00:05:00}). Todos os profetas, diz Woodward, pregaram também esperança e amor; ele liga Oseias a Lamentações ("as suas misericórdias são inesgotáveis") e a 1 Coríntios 13 ({00:06:00}).
+**A mensagem.** Num tempo de idolatria e imoralidade, Oseias contou a própria história e disse ao povo: é assim que Deus se sente em relação a vocês. Idolatria é adultério espiritual ([00:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=300s)). Todos os profetas, diz Woodward, pregaram também esperança e amor; ele liga Oseias a Lamentações ("as suas misericórdias são inesgotáveis") e a 1 Coríntios 13 ([00:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=360s)).
 
-**Aconselhamento pastoral.** Diante da infidelidade conjugal, ele diz que a vontade de Deus para o casamento é a exclusividade e que a Bíblia não obriga o cristão a permanecer com um cônjuge infiel; mas talvez Deus chame alguém a "ser um Oseias" e dê a graça para isso. É uma escolha pessoal ({00:07:00}).
+**Aconselhamento pastoral.** Diante da infidelidade conjugal, ele diz que a vontade de Deus para o casamento é a exclusividade e que a Bíblia não obriga o cristão a permanecer com um cônjuge infiel; mas talvez Deus chame alguém a "ser um Oseias" e dê a graça para isso. É uma escolha pessoal ([00:07:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=420s)).
 
-**Deus prepara seus servos.** Deus chama pastores (Moisés, Davi, Amós) para pastorear e pescadores para "pescar homens". A experiência de Oseias tornou sua pregação autêntica ({00:09:00}). Ele cita um poema sobre o amor de Deus encontrado na parede de um quarto de hospital psiquiátrico ({00:10:00}).
+**Deus prepara seus servos.** Deus chama pastores (Moisés, Davi, Amós) para pastorear e pescadores para "pescar homens". A experiência de Oseias tornou sua pregação autêntica ([00:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=540s)). Ele cita um poema sobre o amor de Deus encontrado na parede de um quarto de hospital psiquiátrico ([00:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=600s)).
 
-**Os sermões de Oseias.** Num novo programa ({00:12:00}), ele lê trechos: Efraim é "um bolo que não foi virado" (Os 7:8), queimado por fora e cru por dentro, sem utilidade ({00:13:00}); "semeiam vento e colhem tempestade" (Os 8:7), frase que virou ditado ({00:14:00}); a culpa dos reis e dos sacerdotes, que "se alimentam do pecado do meu povo" ({00:15:00}).
+**Os sermões de Oseias.** Num novo programa ([00:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=720s)), ele lê trechos: Efraim é "um bolo que não foi virado" (Os 7:8), queimado por fora e cru por dentro, sem utilidade ([00:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=780s)); "semeiam vento e colhem tempestade" (Os 8:7), frase que virou ditado ([00:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=840s)); a culpa dos reis e dos sacerdotes, que "se alimentam do pecado do meu povo" ([00:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=900s)).
 
-**Os nomes dos filhos.** Lo-Ruama ("acabou a misericórdia") anuncia o cativeiro assírio; Lo-Ami ("não meu povo"). Woodward liga Lo-Ami a Romanos 9-11: um período em que Deus se volta aos gentios, que alguns chamam de "grande parêntese" ou "tempo do Lo-Ami", antes de Israel voltar a Deus ({00:16:00}).
+**Os nomes dos filhos.** Lo-Ruama ("acabou a misericórdia") anuncia o cativeiro assírio; Lo-Ami ("não meu povo"). Woodward liga Lo-Ami a Romanos 9-11: um período em que Deus se volta aos gentios, que alguns chamam de "grande parêntese" ou "tempo do Lo-Ami", antes de Israel voltar a Deus ([00:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=960s)).
 
-**Esperança para os últimos dias.** O reino do norte não voltaria do cativeiro assírio, mas Oseias prega um retorno espiritual de Israel nos últimos dias: "você me chamará 'meu marido'" e "você é o meu povo" (Os 2). O retorno geográfico já ocorreu, diz ele; o espiritual ainda não ({00:18:00}). Ele cita "Venham, voltemos para o Senhor" (Os 6:1-3) e o coração de Deus: "Como posso desistir de você, Efraim?" (Os 11:8) ({00:20:00}).
+**Esperança para os últimos dias.** O reino do norte não voltaria do cativeiro assírio, mas Oseias prega um retorno espiritual de Israel nos últimos dias: "você me chamará 'meu marido'" e "você é o meu povo" (Os 2). O retorno geográfico já ocorreu, diz ele; o espiritual ainda não ([00:18:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1080s)). Ele cita "Venham, voltemos para o Senhor" (Os 6:1-3) e o coração de Deus: "Como posso desistir de você, Efraim?" (Os 11:8) ([00:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1200s)).
 
-**Reis, parto e sabedoria.** Deus não queria reis para Israel ("dei-lhe um rei na minha ira", Os 13:11). A imagem do bebê que se recusa a nascer (Os 13:13) mostra pessoas que lutam contra o novo nascimento espiritual. O livro termina com "quem é sábio?" (Os 14:9) ({00:22:00}).
+**Reis, parto e sabedoria.** Deus não queria reis para Israel ("dei-lhe um rei na minha ira", Os 13:11). A imagem do bebê que se recusa a nascer (Os 13:13) mostra pessoas que lutam contra o novo nascimento espiritual. O livro termina com "quem é sábio?" (Os 14:9) ([00:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1320s)).
 
-**Alegoria.** Para ele, o livro tem um sentido alegórico: aconteça ou não literalmente, a vida de Oseias significa outra coisa, e essa "alegoria dolorosa" fala do amor de Deus ({00:24:00}).
+**Alegoria.** Para ele, o livro tem um sentido alegórico: aconteça ou não literalmente, a vida de Oseias significa outra coisa, e essa "alegoria dolorosa" fala do amor de Deus ([00:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1440s)).
 
 ## 2. Ideias centrais
 1. Oseias é o livro do amor de Deus: amor incondicional por um povo que o trai.
@@ -50,19 +50,19 @@ Ele não apresenta uma divisão formal por capítulos. Pela ordem da aula:
 | Os 2; 6; 11; 14 | Chamados ao arrependimento e promessas de restauração |
 
 ## 4. Frases-chave
-- Oseias é "o profeta do amor de Deus." ({00:02:00}) *(legenda automática; confira no vídeo)*
-- "A idolatria de vocês é um adultério espiritual." ({00:05:00}) *(legenda automática; confira no vídeo)*
-- "Talvez Deus tenha chamado você para ser um Oseias." ({00:08:00}) *(legenda automática; confira no vídeo)*
-- "Deus dá a seus líderes uma vivência na área para a qual são chamados." ({00:09:00}) *(legenda automática; confira no vídeo)*
-- Israel era como um bolo "assado por fora e cru por dentro." ({00:13:00}) *(legenda automática; confira no vídeo)*
-- "O retorno geográfico [...] já ocorreu, mas ainda não aconteceu o retorno espiritual." ({00:19:00}) *(legenda automática; confira no vídeo)*
+- Oseias é "o profeta do amor de Deus." ([00:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=120s)) *(legenda automática; confira no vídeo)*
+- "A idolatria de vocês é um adultério espiritual." ([00:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=300s)) *(legenda automática; confira no vídeo)*
+- "Talvez Deus tenha chamado você para ser um Oseias." ([00:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=480s)) *(legenda automática; confira no vídeo)*
+- "Deus dá a seus líderes uma vivência na área para a qual são chamados." ([00:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=540s)) *(legenda automática; confira no vídeo)*
+- Israel era como um bolo "assado por fora e cru por dentro." ([00:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=780s)) *(legenda automática; confira no vídeo)*
+- "O retorno geográfico [...] já ocorreu, mas ainda não aconteceu o retorno espiritual." ([00:19:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1140s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **A própria biblioteca** sem nenhum livro sobre o amor de Deus ({00:04:00}).
-- **Aconselhamento de casais** marcados pela infidelidade ({00:07:00}).
-- **Poema na parede do hospital psiquiátrico** sobre o amor de Deus ("se o oceano fosse tinta e o céu pergaminho"), que lembra o hino *The Love of God* ({00:10:00}).
-- **A igreja que "manteve" o pastor** porque ter ou não ter pastor "dá na mesma" — como Israel, que não valia nada ({00:13:00}).
-- **O bebê que não quer nascer** (Os 13:13) ({00:22:00}).
+- **A própria biblioteca** sem nenhum livro sobre o amor de Deus ([00:04:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=240s)).
+- **Aconselhamento de casais** marcados pela infidelidade ([00:07:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=420s)).
+- **Poema na parede do hospital psiquiátrico** sobre o amor de Deus ("se o oceano fosse tinta e o céu pergaminho"), que lembra o hino *The Love of God* ([00:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=600s)).
+- **A igreja que "manteve" o pastor** porque ter ou não ter pastor "dá na mesma" — como Israel, que não valia nada ([00:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=780s)).
+- **O bebê que não quer nascer** (Os 13:13) ([00:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1320s)).
 
 ## 6. Base bíblica citada
 - **Os 1-3** — o casamento com Gomer e os nomes dos filhos.

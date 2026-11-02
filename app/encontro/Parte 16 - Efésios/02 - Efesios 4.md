@@ -6,27 +6,27 @@
 |---|---|
 | **Livro** | Efésios (capítulo 4) |
 | **Parte do curso** | 16 · [vídeo](https://www.youtube.com/watch?v=Y5btwyz-P6o) |
-| **Trecho da aula** | de {{00:39:00}} a {{00:46:00}} e de {{00:52:00}} a {{00:55:00}} (com a apresentação de Ef 4:1-16 em {{00:19:00}}) |
+| **Trecho da aula** | de {[00:39:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2340s)} a {[00:46:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2760s)} e de {[00:52:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3120s)} a {[00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)} (com a apresentação de Ef 4:1-16 em {[00:19:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=1140s)}) |
 | **Tema do livro, segundo Woodward** | A igreja é um corpo em que cada membro ministra; a nova vida se veste tirando os "trapos" velhos e pondo as "capas" novas. |
 | **Palavra ou ideia-chave** | Resolução; despir e vestir; "aperfeiçoamento dos santos" (Ef 4:12) |
 
 ## 1. Resumo da aula
 
-**O corpo em que cada parte funciona.** Já na introdução, Woodward diz que Ef 4:1-16 é a melhor descrição da igreja na Bíblia: natureza, essência, função e propósito. Cristo é a cabeça; o corpo cresce "na medida em que cada parte realiza a sua função", e isso inclui você e eu ({{00:19:00}}, {{00:20:00}}).
+**O corpo em que cada parte funciona.** Já na introdução, Woodward diz que Ef 4:1-16 é a melhor descrição da igreja na Bíblia: natureza, essência, função e propósito. Cristo é a cabeça; o corpo cresce "na medida em que cada parte realiza a sua função", e isso inclui você e eu ({[00:19:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=1140s)}, {[00:20:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=1200s)}).
 
-**"E daí, Paulo?"** O capítulo 4 é o preferido dele. A aplicação começa em Ef 4:17, e ele resume o capítulo com a palavra **resolução** (ou solução) ({{00:40:00}}).
+**"E daí, Paulo?"** O capítulo 4 é o preferido dele. A aplicação começa em Ef 4:17, e ele resume o capítulo com a palavra **resolução** (ou solução) ({[00:40:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2400s)}).
 
-**O guarda-roupa.** De manhã, você abre o armário: de um lado, os trapos da vida velha; do outro, as roupas da vida nova. Os trapos: alienação, dureza de coração, consciência calejada, imoralidade, desejos enganosos, falsidade, desonestidade e ira ({{00:40:00}}, {{00:41:00}}).
+**O guarda-roupa.** De manhã, você abre o armário: de um lado, os trapos da vida velha; do outro, as roupas da vida nova. Os trapos: alienação, dureza de coração, consciência calejada, imoralidade, desejos enganosos, falsidade, desonestidade e ira ({[00:40:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2400s)}, {[00:41:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2460s)}).
 
-**A ira (Ef 4:26, 31).** "Irai-vos e não pequeis" não é licença para ficar com raiva; Paulo sabe que vamos nos irar e manda não pecar e resolver antes do pôr do sol. Depois manda livrar-se de toda amargura, cólera, gritaria e blasfêmia. O tambor cheio de óleo soa abafado; o vazio estronda: quem não está cheio do Espírito grita, esperneia e critica ({{00:41:00}}, {{00:42:00}}).
+**A ira (Ef 4:26, 31).** "Irai-vos e não pequeis" não é licença para ficar com raiva; Paulo sabe que vamos nos irar e manda não pecar e resolver antes do pôr do sol. Depois manda livrar-se de toda amargura, cólera, gritaria e blasfêmia. O tambor cheio de óleo soa abafado; o vazio estronda: quem não está cheio do Espírito grita, esperneia e critica ({[00:41:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2460s)}, {[00:42:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2520s)}).
 
-**A raiva guardada.** Se o sol se põe sobre a ira, ela vira bola de neve (malícia, amargura) e acaba saindo de algum jeito. No início do ministério, ele aconselhou uma senhora calma que tinha compulsão de matar a filha de 3 anos. Um amigo psicólogo cristão disse: "descubra de quem ela está com raiva". Ela trouxe uma lista com 35 nomes; tratada a raiva, a compulsão passou. Lição: não é sábio suprimir a ira; ela precisa ser tratada "nas regiões celestiais em Cristo" ({{00:43:00}}, {{00:44:00}}).
+**A raiva guardada.** Se o sol se põe sobre a ira, ela vira bola de neve (malícia, amargura) e acaba saindo de algum jeito. No início do ministério, ele aconselhou uma senhora calma que tinha compulsão de matar a filha de 3 anos. Um amigo psicólogo cristão disse: "descubra de quem ela está com raiva". Ela trouxe uma lista com 35 nomes; tratada a raiva, a compulsão passou. Lição: não é sábio suprimir a ira; ela precisa ser tratada "nas regiões celestiais em Cristo" ({[00:43:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2580s)}, {[00:44:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2640s)}).
 
-**Mente renovada e palavras que edificam.** Despir o velho homem, ser renovado no espírito da mente, vestir o novo (Ef 4:22-24). Nenhuma palavra torpe; só a que edifica e "transmite graça" aos que ouvem (Ef 4:29). Comunicar-se bem é um dom; nossas palavras às vezes deixam o irmão "em frangalhos" ({{00:45:00}}).
+**Mente renovada e palavras que edificam.** Despir o velho homem, ser renovado no espírito da mente, vestir o novo (Ef 4:22-24). Nenhuma palavra torpe; só a que edifica e "transmite graça" aos que ouvem (Ef 4:29). Comunicar-se bem é um dom; nossas palavras às vezes deixam o irmão "em frangalhos" ({[00:45:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2700s)}).
 
-**Os dons e o ministério dos santos (Ef 4:11-12).** Num programa seguinte, recapitula: a doutrina sobre a igreja como milagre de Deus; quanto mais profundo o ensino, mais prática a aplicação ({{00:52:00}}, {{00:53:00}}). Deus dá à igreja pessoas com dons (pastores e mestres) para preparar os santos para o ministério. Ef 4:12 marcou o ministério dele. "Santos" são todos os membros. O pastor é o técnico; os membros são os jogadores. O ministério não é o culto de domingo: "quando acaba o culto, começa o trabalho do ministério" ({{00:53:00}}, {{00:54:00}}, {{00:55:00}}).
+**Os dons e o ministério dos santos (Ef 4:11-12).** Num programa seguinte, recapitula: a doutrina sobre a igreja como milagre de Deus; quanto mais profundo o ensino, mais prática a aplicação ({[00:52:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3120s)}, {[00:53:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3180s)}). Deus dá à igreja pessoas com dons (pastores e mestres) para preparar os santos para o ministério. Ef 4:12 marcou o ministério dele. "Santos" são todos os membros. O pastor é o técnico; os membros são os jogadores. O ministério não é o culto de domingo: "quando acaba o culto, começa o trabalho do ministério" ({[00:53:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3180s)}, {[00:54:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3240s)}, {[00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)}).
 
-**Observação.** Ele não comenta Ef 4:1-6 (os "sete uns": um só corpo, um só Espírito...) nem Ef 4:7-10 (a ascensão e os dons) em detalhe. Também conta que pregou dois anos, todos os domingos, sobre os três primeiros capítulos de Efésios ({{00:52:00}}).
+**Observação.** Ele não comenta Ef 4:1-6 (os "sete uns": um só corpo, um só Espírito...) nem Ef 4:7-10 (a ascensão e os dons) em detalhe. Também conta que pregou dois anos, todos os domingos, sobre os três primeiros capítulos de Efésios ({[00:52:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3120s)}).
 
 ## 2. Ideias centrais
 
@@ -49,22 +49,22 @@
 
 ## 4. Frases-chave
 
-1. "Paulo não disse: fiquem irados." ({{00:41:00}}; legenda automática; confira no vídeo)
-2. "Quando você está vazio, você grita, esperneia, reclama e critica." ({{00:42:00}}; legenda automática; confira no vídeo)
-3. "Descubra de quem ela está com raiva." (o amigo psicólogo, {{00:43:00}}; legenda automática; confira no vídeo)
-4. "Se a raiva não for tratada do jeito certo, acaba se manifestando da maneira errada." ({{00:43:00}}; legenda automática; confira no vídeo)
-5. O pastor-mestre "é como se fosse o técnico e as pessoas da igreja [...] seriam então os jogadores." ({{00:54:00}}; legenda automática; confira no vídeo)
-6. "Quando acaba a liturgia do culto, é que começa o trabalho do ministério." ({{00:54:00}}; legenda automática; confira no vídeo)
+1. "Paulo não disse: fiquem irados." ({[00:41:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2460s)}; legenda automática; confira no vídeo)
+2. "Quando você está vazio, você grita, esperneia, reclama e critica." ({[00:42:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2520s)}; legenda automática; confira no vídeo)
+3. "Descubra de quem ela está com raiva." (o amigo psicólogo, {[00:43:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2580s)}; legenda automática; confira no vídeo)
+4. "Se a raiva não for tratada do jeito certo, acaba se manifestando da maneira errada." ({[00:43:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2580s)}; legenda automática; confira no vídeo)
+5. O pastor-mestre "é como se fosse o técnico e as pessoas da igreja [...] seriam então os jogadores." ({[00:54:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3240s)}; legenda automática; confira no vídeo)
+6. "Quando acaba a liturgia do culto, é que começa o trabalho do ministério." ({[00:54:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3240s)}; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **"E daí, Paulo?":** a passagem da doutrina para a prática ({{00:40:00}}).
-- **O guarda-roupa com trapos e roupas novas** ({{00:40:00}}).
-- **O tambor de óleo cheio e o vazio** ({{00:42:00}}).
-- **A senhora com compulsão contra a filha e a lista de 35 nomes** ({{00:43:00}}).
-- **O pneu prestes a estourar:** tratar a raiva é tirar o ar ({{00:44:00}}).
-- **Dois anos pregando Efésios 1-3** ({{00:52:00}}).
-- **O técnico e os jogadores** ({{00:54:00}}).
+- **"E daí, Paulo?":** a passagem da doutrina para a prática ({[00:40:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2400s)}).
+- **O guarda-roupa com trapos e roupas novas** ({[00:40:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2400s)}).
+- **O tambor de óleo cheio e o vazio** ({[00:42:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2520s)}).
+- **A senhora com compulsão contra a filha e a lista de 35 nomes** ({[00:43:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2580s)}).
+- **O pneu prestes a estourar:** tratar a raiva é tirar o ar ({[00:44:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2640s)}).
+- **Dois anos pregando Efésios 1-3** ({[00:52:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3120s)}).
+- **O técnico e os jogadores** ({[00:54:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3240s)}).
 
 ## 6. Base bíblica citada
 

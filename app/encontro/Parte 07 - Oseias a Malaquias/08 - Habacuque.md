@@ -6,26 +6,26 @@
 |---|---|
 | **Livro** | Habacuque |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {03:42:00} a {04:06:00} |
+| **Trecho da aula** | de [03:42:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13320s) a [04:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14760s) |
 | **Tema do livro, segundo Woodward** | Na crise, suba à torre de vigia, pergunte a Deus, ouça a resposta e termine cantando: o justo viverá pela fé. |
 | **Palavra ou ideia-chave** | A torre de vigia; "o justo viverá pela sua fé" (Hc 2:4) |
 
 ## 1. Resumo da aula
-**As perguntas.** A aula começa com Hc 1:1-2:5: "Até quando, Senhor?", a resposta sobre os babilônios, a segunda queixa e a torre de vigia ({03:42:00}). Habacuque já foi chamado de "o profeta agnóstico" ou "o que sempre questiona". Woodward se identifica: no seminário, foi convidado a sair por fazer perguntas demais ({03:45:00}).
+**As perguntas.** A aula começa com Hc 1:1-2:5: "Até quando, Senhor?", a resposta sobre os babilônios, a segunda queixa e a torre de vigia ([03:42:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13320s)). Habacuque já foi chamado de "o profeta agnóstico" ou "o que sempre questiona". Woodward se identifica: no seminário, foi convidado a sair por fazer perguntas demais ([03:45:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13500s)).
 
-**Contexto.** Habacuque vive logo depois da queda de Nínive; a Babilônia é a nova potência e virá contra Jerusalém. Foi contemporâneo de Jeremias, no reinado de Jeoaquim, e também viu o avivamento de Josias ({03:46:00}). Jeremias era odiado e preso por pregar a vinda dos babilônios ({03:47:00}).
+**Contexto.** Habacuque vive logo depois da queda de Nínive; a Babilônia é a nova potência e virá contra Jerusalém. Foi contemporâneo de Jeremias, no reinado de Jeoaquim, e também viu o avivamento de Josias ([03:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13560s)). Jeremias era odiado e preso por pregar a vinda dos babilônios ([03:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13620s)).
 
-**O levita músico.** Habacuque seria um levita músico, regente de coral (cf. 1Cr 23, os 4 mil levitas músicos de Davi) ({03:48:00}). Para não acabar preso como Jeremias, ele apresentou a mensagem como uma obra literária criativa: o "roteiro original de um programa de entrevistas", com Deus como entrevistado ({03:48:00}).
+**O levita músico.** Habacuque seria um levita músico, regente de coral (cf. 1Cr 23, os 4 mil levitas músicos de Davi) ([03:48:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13680s)). Para não acabar preso como Jeremias, ele apresentou a mensagem como uma obra literária criativa: o "roteiro original de um programa de entrevistas", com Deus como entrevistado ([03:48:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13680s)).
 
-**Perguntas do povo.** Woodward acha que Habacuque não era agnóstico: suas perguntas eram as perguntas do povo, e ele as usou para dar a resposta de Deus ({03:50:00}). Conta de um pastor que fez um programa de TV por dez anos e aprendeu que, sem diálogo, os espectadores mudam de canal ({03:50:00}). Habacuque diz: "vou construir uma torre e vigiar a Deus", até ele responder ({03:52:00}). A resposta principal: "o justo viverá pela sua fé" (Hc 2:4) ({03:53:00}).
+**Perguntas do povo.** Woodward acha que Habacuque não era agnóstico: suas perguntas eram as perguntas do povo, e ele as usou para dar a resposta de Deus ([03:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13800s)). Conta de um pastor que fez um programa de TV por dez anos e aprendeu que, sem diálogo, os espectadores mudam de canal ([03:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13800s)). Habacuque diz: "vou construir uma torre e vigiar a Deus", até ele responder ([03:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13920s)). A resposta principal: "o justo viverá pela sua fé" (Hc 2:4) ([03:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13980s)).
 
-**Lutero.** No programa seguinte ({03:54:00}), ele lembra que Hc 2:4 é citado em Rm 1:17, Gl 3:11 e Hb 10:38 e que, lendo Romanos 1:17, Lutero foi tocado e começou a Reforma: pela fé, não por obras, penitência ou indulgências ({03:55:00}). Deus diz a Habacuque: estou no controle; a Babilônia traz em si a semente da própria destruição; o meu povo viverá pela fé ({03:56:00}).
+**Lutero.** No programa seguinte ([03:54:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14040s)), ele lembra que Hc 2:4 é citado em Rm 1:17, Gl 3:11 e Hb 10:38 e que, lendo Romanos 1:17, Lutero foi tocado e começou a Reforma: pela fé, não por obras, penitência ou indulgências ([03:55:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14100s)). Deus diz a Habacuque: estou no controle; a Babilônia traz em si a semente da própria destruição; o meu povo viverá pela fé ([03:56:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14160s)).
 
-**A aplicação: a torre de vigia.** Nas crises, construa a sua torre espiritual, leve a Deus as perguntas e espere até ver Deus agindo ({03:56:00}). Um teólogo inglês disse que o problema não é Deus ter deixado de falar, mas o homem ter deixado de ouvir. Oração é conversa, e conversa tem duas mãos ({03:57:00}).
+**A aplicação: a torre de vigia.** Nas crises, construa a sua torre espiritual, leve a Deus as perguntas e espere até ver Deus agindo ([03:56:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14160s)). Um teólogo inglês disse que o problema não é Deus ter deixado de falar, mas o homem ter deixado de ouvir. Oração é conversa, e conversa tem duas mãos ([03:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14220s)).
 
-**Do suspiro à canção.** O livro começa em desespero e termina num hino (Hc 3), com instruções para o mestre de música ({03:59:00}). Não sabemos o que aconteceu com Habacuque, mas ele deixou Hc 3:17-19: "ainda que a figueira não floresça... eu me alegrarei no Senhor" ({04:00:00}). Ele compara aos amigos de Daniel ("e, se não...", Dn 3:17-18) e aos mártires de Hb 11 ({04:00:00}). Habacuque pede: "na ira, lembra-te da misericórdia" (Hc 3:2), e lembra o Sl 73 (Asafe e a inveja do ímpio) ({04:02:00}). "O Senhor está no seu santo templo; cale-se diante dele toda a terra" (Hc 2:20) não é pedido de silêncio no culto, mas convite a descansar em Deus ({04:03:00}). Liga com Jesus na tempestade ("por que tendes medo?") ({04:03:00}).
+**Do suspiro à canção.** O livro começa em desespero e termina num hino (Hc 3), com instruções para o mestre de música ([03:59:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14340s)). Não sabemos o que aconteceu com Habacuque, mas ele deixou Hc 3:17-19: "ainda que a figueira não floresça... eu me alegrarei no Senhor" ([04:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14400s)). Ele compara aos amigos de Daniel ("e, se não...", Dn 3:17-18) e aos mártires de Hb 11 ([04:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14400s)). Habacuque pede: "na ira, lembra-te da misericórdia" (Hc 3:2), e lembra o Sl 73 (Asafe e a inveja do ímpio) ([04:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14520s)). "O Senhor está no seu santo templo; cale-se diante dele toda a terra" (Hc 2:20) não é pedido de silêncio no culto, mas convite a descansar em Deus ([04:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14580s)). Liga com Jesus na tempestade ("por que tendes medo?") ([04:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14580s)).
 
-**A figueira de Natanael.** Natanael tinha sua "torre de vigia" debaixo da figueira (Jo 1:47-49). Você tem um lugar e uma hora para falar com Deus e ouvi-lo? ({04:05:00})
+**A figueira de Natanael.** Natanael tinha sua "torre de vigia" debaixo da figueira (Jo 1:47-49). Você tem um lugar e uma hora para falar com Deus e ouvi-lo? ([04:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14700s))
 
 ## 2. Ideias centrais
 1. É legítimo levar a Deus perguntas honestas.
@@ -44,22 +44,22 @@
 | Hc 3 | O hino: da queixa ao louvor |
 
 ## 4. Frases-chave
-- "Quando eu estava fazendo o seminário, fui convidado a abandonar o curso porque fazia pergunta demais." ({03:46:00}) *(legenda automática; confira no vídeo)*
-- O livro é como "o roteiro original de um programa de entrevistas." ({03:49:00}) *(legenda automática; confira no vídeo)*
-- "Vou construir uma torre de vigia e vou vigiar Deus." ({03:52:00}) *(legenda automática; confira no vídeo)*
-- "O justo viverá pela sua fé." (Hc 2:4, citado em {03:53:00}) *(legenda automática; confira no vídeo)*
-- "Se os homens escutassem, Deus falaria." (teólogo inglês) ({03:57:00}) *(legenda automática; confira no vídeo)*
-- "Mesmo que você tenha começado com desespero e medo, terminará cantando." ({03:58:00}) *(legenda automática; confira no vídeo)*
+- "Quando eu estava fazendo o seminário, fui convidado a abandonar o curso porque fazia pergunta demais." ([03:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13560s)) *(legenda automática; confira no vídeo)*
+- O livro é como "o roteiro original de um programa de entrevistas." ([03:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13740s)) *(legenda automática; confira no vídeo)*
+- "Vou construir uma torre de vigia e vou vigiar Deus." ([03:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13920s)) *(legenda automática; confira no vídeo)*
+- "O justo viverá pela sua fé." (Hc 2:4, citado em [03:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13980s)) *(legenda automática; confira no vídeo)*
+- "Se os homens escutassem, Deus falaria." (teólogo inglês) ([03:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14220s)) *(legenda automática; confira no vídeo)*
+- "Mesmo que você tenha começado com desespero e medo, terminará cantando." ([03:58:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14280s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **A charge do recenseador**: "só tenho perguntas" ({03:45:00}).
-- **Woodward convidado a deixar o seminário** por perguntar demais ({03:46:00}).
-- **O pastor no programa de TV** e o "homem do tempo" ({03:50:00}).
-- **"Pregadores coçam onde não coça"** (frase de um famoso pregador) ({03:50:00}).
-- **Lutero e Romanos 1:17** ({03:55:00}).
-- **Os amigos de Daniel na fornalha** ({04:00:00}).
-- **Jesus dormindo na tempestade** ({04:03:00}).
-- **Natanael debaixo da figueira** ({04:05:00}).
+- **A charge do recenseador**: "só tenho perguntas" ([03:45:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13500s)).
+- **Woodward convidado a deixar o seminário** por perguntar demais ([03:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13560s)).
+- **O pastor no programa de TV** e o "homem do tempo" ([03:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13800s)).
+- **"Pregadores coçam onde não coça"** (frase de um famoso pregador) ([03:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=13800s)).
+- **Lutero e Romanos 1:17** ([03:55:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14100s)).
+- **Os amigos de Daniel na fornalha** ([04:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14400s)).
+- **Jesus dormindo na tempestade** ([04:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14580s)).
+- **Natanael debaixo da figueira** ([04:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14700s)).
 
 ## 6. Base bíblica citada
 - **Hc 1:2-4; 1:5-11; 1:12-17** — as queixas e a primeira resposta.
@@ -96,7 +96,7 @@
   - A ideia de que ele escolheu o formato de diálogo para escapar da perseguição é especulação de Woodward.
   - Ele diz que Habacuque foi contemporâneo de Daniel e viu o avivamento de Josias; datação possível, mas não certa.
   - A frase sobre Asafe passar "5 minutos no inferno" é uma forma livre de dizer que ele entrou no santuário e entendeu o fim dos ímpios (Sl 73:17).
-  - A legenda diz "reforma protestante do século X"; é século XVI ({03:55:00}).
+  - A legenda diz "reforma protestante do século X"; é século XVI ([03:55:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14100s)).
 
 ## 8. Para o púlpito
 - **"Até quando, Senhor?" (Hc 1:1-4)**: (1) a pergunta honesta; (2) a resposta inesperada; (3) Deus está agindo mesmo quando parece calado.

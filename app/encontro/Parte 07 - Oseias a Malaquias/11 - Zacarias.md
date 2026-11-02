@@ -6,30 +6,30 @@
 |---|---|
 | **Livro** | Zacarias |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {05:20:00} a {06:10:00} |
+| **Trecho da aula** | de [05:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19200s) a [06:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=22200s) |
 | **Tema do livro, segundo Woodward** | Ver o invisível: o segredo da força é a visão do Senhor dos Exércitos agindo por trás dos problemas. |
 | **Palavra ou ideia-chave** | "Senhor dos Exércitos"; "não por força, nem por violência, mas pelo meu Espírito" (Zc 4:6) |
 
 ## 1. Resumo da aula
-**Abertura e contexto.** A aula começa com Zc 1:1-6: "Voltem para mim, e eu me voltarei para vocês" ({05:20:00}). Ageu e Zacarias voltaram com Zorobabel e Josué no primeiro retorno; Malaquias vem cerca de cem anos depois, uns dez anos após Neemias ({05:22:00}). Ageu era bem mais velho que Zacarias ({05:25:00}). O povo estava em ruínas, por fora e por dentro; as únicas palavras de esperança vinham desses dois profetas ({05:25:00}).
+**Abertura e contexto.** A aula começa com Zc 1:1-6: "Voltem para mim, e eu me voltarei para vocês" ([05:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19200s)). Ageu e Zacarias voltaram com Zorobabel e Josué no primeiro retorno; Malaquias vem cerca de cem anos depois, uns dez anos após Neemias ([05:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19320s)). Ageu era bem mais velho que Zacarias ([05:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19500s)). O povo estava em ruínas, por fora e por dentro; as únicas palavras de esperança vinham desses dois profetas ([05:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19500s)).
 
-**Ageu, o prático; Zacarias, o visionário.** Ageu dizia: "sejam fortes e trabalhem"; era pragmático ({05:26:00}). Zacarias concordava com o alvo, mas dizia que a chave da força é a visão: "onde não há visão, o povo perece" (Pv 29:18) ({05:27:00}). Ilustração: o policial e o suicida que trocaram "cinco razões" e pularam juntos da ponte ({05:29:00}). Nas tragédias, precisamos ver o invisível, como Habacuque na torre ({05:30:00}). "O que você vê?", Deus perguntava aos profetas; "os olhos são a candeia do corpo" (Mt 6:22) ({05:31:00}).
+**Ageu, o prático; Zacarias, o visionário.** Ageu dizia: "sejam fortes e trabalhem"; era pragmático ([05:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19560s)). Zacarias concordava com o alvo, mas dizia que a chave da força é a visão: "onde não há visão, o povo perece" (Pv 29:18) ([05:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19620s)). Ilustração: o policial e o suicida que trocaram "cinco razões" e pularam juntos da ponte ([05:29:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19740s)). Nas tragédias, precisamos ver o invisível, como Habacuque na torre ([05:30:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19800s)). "O que você vê?", Deus perguntava aos profetas; "os olhos são a candeia do corpo" (Mt 6:22) ([05:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19860s)).
 
-**Os nomes.** No programa seguinte ({05:32:00}), ele observa que há 29 Zacarias na Bíblia. Os nomes do primeiro versículo contam a mensagem: **Zacarias** = "o Senhor se lembra"; **Berequias** = "o Senhor abençoa"; **Ido** = "no tempo apropriado". O pai teria morrido cedo, e Zacarias, criado pelo avô ({05:33:00}).
+**Os nomes.** No programa seguinte ([05:32:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19920s)), ele observa que há 29 Zacarias na Bíblia. Os nomes do primeiro versículo contam a mensagem: **Zacarias** = "o Senhor se lembra"; **Berequias** = "o Senhor abençoa"; **Ido** = "no tempo apropriado". O pai teria morrido cedo, e Zacarias, criado pelo avô ([05:33:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19980s)).
 
-**"Voltem para mim."** O povo já vivia um retorno geográfico, mas faltava o retorno espiritual ({05:35:00}). "Senhor dos Exércitos" aparece cerca de 50 vezes: um povo sem exército tem o Senhor dos Exércitos ({05:36:00}), como Eliseu e os carros de fogo (2Rs 6) ({05:37:00}). Três caminhos de volta: (1) a **Palavra** (Rm 10:17; Sl 119:105) ({05:39:00}); (2) o **Messias**: Zacarias é, depois de Isaías, o profeta mais messiânico; Jesus diz "eu sou o caminho" ({05:39:00}); (3) o **Espírito**: "não por força, nem por violência, mas pelo meu Espírito" (Zc 4:6), uma "profecia do Pentecostes" ({05:40:00}). Ele vê aí a Trindade: o Pai dá a Palavra, o Filho é o Renovo, o Espírito volta ao povo ({05:41:00}).
+**"Voltem para mim."** O povo já vivia um retorno geográfico, mas faltava o retorno espiritual ([05:35:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20100s)). "Senhor dos Exércitos" aparece cerca de 50 vezes: um povo sem exército tem o Senhor dos Exércitos ([05:36:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20160s)), como Eliseu e os carros de fogo (2Rs 6) ([05:37:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20220s)). Três caminhos de volta: (1) a **Palavra** (Rm 10:17; Sl 119:105) ([05:39:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20340s)); (2) o **Messias**: Zacarias é, depois de Isaías, o profeta mais messiânico; Jesus diz "eu sou o caminho" ([05:39:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20340s)); (3) o **Espírito**: "não por força, nem por violência, mas pelo meu Espírito" (Zc 4:6), uma "profecia do Pentecostes" ([05:40:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20400s)). Ele vê aí a Trindade: o Pai dá a Palavra, o Filho é o Renovo, o Espírito volta ao povo ([05:41:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20460s)).
 
-**Oito visões, "Apocalipse já".** Em Zc 1-6, oito vezes Zacarias mostra um problema visível e depois "tira o véu" para revelar o Senhor dos Exércitos agindo ({05:42:00}). Ele liga com 2Co 4:16-18 ("não atentando nas coisas que se veem") e cita Campbell Morgan: "o segredo da força é a visão, e a prova da visão é a força" ({05:43:00}). No programa seguinte ({05:45:00}), sugere o título "Apocalipse já" ({05:46:00}). Fé é ver o invisível (Hb 11:1; Tomé, Jo 20:24-29) ({05:47:00}). Cada obra exige um tipo de força; ele conta que suas forças para pastorear jovens se esgotaram ({05:49:00}). "O que você é determina o que você vê, e o que você vê determina o que você faz" ({05:51:00}). Cita J. B. Phillips: o nosso Deus é pequeno demais ({05:53:00}).
+**Oito visões, "Apocalipse já".** Em Zc 1-6, oito vezes Zacarias mostra um problema visível e depois "tira o véu" para revelar o Senhor dos Exércitos agindo ([05:42:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20520s)). Ele liga com 2Co 4:16-18 ("não atentando nas coisas que se veem") e cita Campbell Morgan: "o segredo da força é a visão, e a prova da visão é a força" ([05:43:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20580s)). No programa seguinte ([05:45:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20700s)), sugere o título "Apocalipse já" ([05:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20760s)). Fé é ver o invisível (Hb 11:1; Tomé, Jo 20:24-29) ([05:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20820s)). Cada obra exige um tipo de força; ele conta que suas forças para pastorear jovens se esgotaram ([05:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20940s)). "O que você é determina o que você vê, e o que você vê determina o que você faz" ([05:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21060s)). Cita J. B. Phillips: o nosso Deus é pequeno demais ([05:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21180s)).
 
 **As visões comentadas.**
-- **1ª: o homem entre as murtas (Zc 1:7-17)**: o povo num vale sombrio, em transição; Deus diz que voltará com misericórdia e o templo será reconstruído ({05:53:00}). Ele explica as três etapas de Deus quando quer fazer algo novo: tirar-nos do lugar velho (às vezes com "um puxão e um chute"), conduzir-nos na transição e estabelecer-nos no novo ({05:57:00}).
-- **2ª: os quatro chifres (Zc 1:18-21)**: quatro potências (Babilônia, Pérsia, Grécia, Roma); impérios sobem e caem, e Deus dá o governo a quem quer ({06:00:00}).
-- **3ª (sem nome na aula): Jerusalém medida (Zc 2)**: a cidade restaurada não precisará de muros, pois o Senhor será sua proteção ({06:01:00}).
-- **4ª: Josué e o acusador (Zc 3)**: Satanás é real, "anjo de luz"; acusa Josué de vestes sujas (o pecado não confessado do povo). Deus o repreende e promete tirar a iniquidade da terra "num só dia" pelo Messias, o Renovo e a Pedra ({06:02:00}). Ele liga com Ap 12:10 e Rm 8:33 e alerta: quem acusa um irmão pode estar sendo usado pelo acusador, como Pedro em Mt 16:23 ({06:04:00}).
-- **5ª: o candelabro (Zc 4)**: o povo chamado a ser luz do mundo; a resposta é "pelo meu Espírito", cumprida no Pentecostes ({06:06:00}).
-- **O rolo voante (Zc 5:1-4)**: Deus conhece o poder do mal e pode detê-lo; ele aplica ao fim do Holocausto ({06:08:00}).
+- **1ª: o homem entre as murtas (Zc 1:7-17)**: o povo num vale sombrio, em transição; Deus diz que voltará com misericórdia e o templo será reconstruído ([05:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21180s)). Ele explica as três etapas de Deus quando quer fazer algo novo: tirar-nos do lugar velho (às vezes com "um puxão e um chute"), conduzir-nos na transição e estabelecer-nos no novo ([05:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21420s)).
+- **2ª: os quatro chifres (Zc 1:18-21)**: quatro potências (Babilônia, Pérsia, Grécia, Roma); impérios sobem e caem, e Deus dá o governo a quem quer ([06:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21600s)).
+- **3ª (sem nome na aula): Jerusalém medida (Zc 2)**: a cidade restaurada não precisará de muros, pois o Senhor será sua proteção ([06:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21660s)).
+- **4ª: Josué e o acusador (Zc 3)**: Satanás é real, "anjo de luz"; acusa Josué de vestes sujas (o pecado não confessado do povo). Deus o repreende e promete tirar a iniquidade da terra "num só dia" pelo Messias, o Renovo e a Pedra ([06:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21720s)). Ele liga com Ap 12:10 e Rm 8:33 e alerta: quem acusa um irmão pode estar sendo usado pelo acusador, como Pedro em Mt 16:23 ([06:04:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21840s)).
+- **5ª: o candelabro (Zc 4)**: o povo chamado a ser luz do mundo; a resposta é "pelo meu Espírito", cumprida no Pentecostes ([06:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21960s)).
+- **O rolo voante (Zc 5:1-4)**: Deus conhece o poder do mal e pode detê-lo; ele aplica ao fim do Holocausto ([06:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=22080s)).
 
-**Aplicação final.** Qual é o seu problema? Tire o véu e veja o Deus invisível trabalhando por trás das cenas. O Messias reinará como sacerdote e rei (Zc 6:13) ({06:08:00}).
+**Aplicação final.** Qual é o seu problema? Tire o véu e veja o Deus invisível trabalhando por trás das cenas. O Messias reinará como sacerdote e rei (Zc 6:13) ([06:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=22080s)).
 
 ## 2. Ideias centrais
 1. O segredo da força espiritual é a visão de Deus.
@@ -53,23 +53,23 @@ Ele trata só da primeira metade com detalhe:
 Ele não comenta as visões da mulher no efa (Zc 5:5-11) e dos quatro carros (Zc 6:1-8), nem as grandes profecias messiânicas de Zc 9-14 (o rei montado num jumento, as trinta moedas, "olharão para aquele a quem traspassaram", o pastor ferido). *Não ficou claro na legenda se esses textos foram tratados em outro programa não incluído no vídeo.*
 
 ## 4. Frases-chave
-- "A chave para ser forte, para ter força, é a visão." ({05:27:00}) *(legenda automática; confira no vídeo)*
-- Zacarias, Berequias e Ido: "Jeová se lembra, ele abençoa no seu tempo apropriado." ({05:34:00}) *(legenda automática; confira no vídeo)*
-- "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos." (Zc 4:6, citado em {05:40:00}) *(legenda automática; confira no vídeo)*
-- "O segredo da força é a visão, e a prova da visão é a força." (Campbell Morgan) ({05:44:00}) *(legenda automática; confira no vídeo)*
-- "O que você é determina o que você vê, e o que você vê determina o que você faz." ({05:51:00}) *(legenda automática; confira no vídeo)*
-- "Se você não acredita [no inimigo], provavelmente ele tem você exatamente onde ele quer." ({06:02:00}) *(legenda automática; confira no vídeo)*
+- "A chave para ser forte, para ter força, é a visão." ([05:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19620s)) *(legenda automática; confira no vídeo)*
+- Zacarias, Berequias e Ido: "Jeová se lembra, ele abençoa no seu tempo apropriado." ([05:34:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20040s)) *(legenda automática; confira no vídeo)*
+- "Não por força, nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos." (Zc 4:6, citado em [05:40:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20400s)) *(legenda automática; confira no vídeo)*
+- "O segredo da força é a visão, e a prova da visão é a força." (Campbell Morgan) ([05:44:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20640s)) *(legenda automática; confira no vídeo)*
+- "O que você é determina o que você vê, e o que você vê determina o que você faz." ([05:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21060s)) *(legenda automática; confira no vídeo)*
+- "Se você não acredita [no inimigo], provavelmente ele tem você exatamente onde ele quer." ([06:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21720s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **O policial e o suicida na ponte** ({05:29:00}).
-- **Eliseu e os carros de fogo** (2Rs 6:15-17) ({05:37:00}).
-- **Tomé**: "felizes os que não viram e creram" ({05:47:00}).
-- **O fim de suas forças como pastor de jovens** ({05:50:00}).
-- **"Você tem o que você vê"** ({05:52:00}).
-- **J. B. Phillips**: o Deus que vemos é pequeno demais ({05:53:00}).
-- **"Um puxão e um chute"**: Deus nos tirando do lugar velho ({05:58:00}).
-- **Pedro, porta-voz do Pai e depois de Satanás** (Mt 16) ({06:05:00}).
-- **O Holocausto e o rolo voante** ({06:08:00}).
+- **O policial e o suicida na ponte** ([05:29:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19740s)).
+- **Eliseu e os carros de fogo** (2Rs 6:15-17) ([05:37:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20220s)).
+- **Tomé**: "felizes os que não viram e creram" ([05:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=20820s)).
+- **O fim de suas forças como pastor de jovens** ([05:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21000s)).
+- **"Você tem o que você vê"** ([05:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21120s)).
+- **J. B. Phillips**: o Deus que vemos é pequeno demais ([05:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21180s)).
+- **"Um puxão e um chute"**: Deus nos tirando do lugar velho ([05:58:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21480s)).
+- **Pedro, porta-voz do Pai e depois de Satanás** (Mt 16) ([06:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=21900s)).
+- **O Holocausto e o rolo voante** ([06:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=22080s)).
 
 ## 6. Base bíblica citada
 - **Zc 1:1-6** — "voltem para mim".

@@ -6,26 +6,26 @@
 |---|---|
 | **Livro** | Obadias |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {01:14:00} a {01:38:00} |
+| **Trecho da aula** | de [01:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4440s) a [01:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5880s) |
 | **Tema do livro, segundo Woodward** | Edom, que se alegrou com a queda do irmão, cai; em nós há um Jacó e um Esaú, e cada um leva a um destino. |
 | **Palavra ou ideia-chave** | "Como você fez, assim lhe será feito"; Jacó x Esaú |
 
 ## 1. Resumo da aula
-**A arrogância de Edom.** A aula abre com Ob 1-4: "ainda que você faça o seu ninho entre as estrelas, dali eu o derrubarei" ({01:14:00}). Obadias tem um só capítulo. Alguns aplicam isso à corrida espacial, mas Woodward diz que não é exatamente disso que o livro fala ({01:15:00}). Sem data no início, o contexto vem do v. 11 em diante: Edom se alegrou no dia da desgraça de Judá ({01:16:00}).
+**A arrogância de Edom.** A aula abre com Ob 1-4: "ainda que você faça o seu ninho entre as estrelas, dali eu o derrubarei" ([01:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4440s)). Obadias tem um só capítulo. Alguns aplicam isso à corrida espacial, mas Woodward diz que não é exatamente disso que o livro fala ([01:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4500s)). Sem data no início, o contexto vem do v. 11 em diante: Edom se alegrou no dia da desgraça de Judá ([01:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4560s)).
 
-**Petra.** Ele descreve Petra, a "cidade rosa-vermelha", ao sudeste do Mar Morto: desfiladeiros com cavernas onde os edomitas moravam, subindo por cordas depois de assaltar viajantes, sentindo-se inalcançáveis. Hoje é "a cidade silenciosa do passado esquecido" ({01:17:00}).
+**Petra.** Ele descreve Petra, a "cidade rosa-vermelha", ao sudeste do Mar Morto: desfiladeiros com cavernas onde os edomitas moravam, subindo por cordas depois de assaltar viajantes, sentindo-se inalcançáveis. Hoje é "a cidade silenciosa do passado esquecido" ([01:17:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4620s)).
 
-**Jacó e Esaú.** Os edomitas descendem de Esaú, figura do homem que não valoriza o espiritual; Jacó, mesmo imperfeito e "usurpador", buscava os valores espirituais ({01:19:00}). Edom sempre odiou Israel e se juntava aos inimigos dele. Na queda de Jerusalém sob Zedequias, os edomitas ajudaram os babilônios, saquearam e pegaram os fugitivos nas encruzilhadas ({01:20:00}). Obadias diz oito vezes "você não devia" (vv. 12-14) e anuncia: "o dia do Senhor está próximo" ({01:21:00}).
+**Jacó e Esaú.** Os edomitas descendem de Esaú, figura do homem que não valoriza o espiritual; Jacó, mesmo imperfeito e "usurpador", buscava os valores espirituais ([01:19:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4740s)). Edom sempre odiou Israel e se juntava aos inimigos dele. Na queda de Jerusalém sob Zedequias, os edomitas ajudaram os babilônios, saquearam e pegaram os fugitivos nas encruzilhadas ([01:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4800s)). Obadias diz oito vezes "você não devia" (vv. 12-14) e anuncia: "o dia do Senhor está próximo" ([01:21:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4860s)).
 
-**O cumprimento.** Cinco anos depois da queda de Jerusalém, Edom foi atacada pelos babilônios; depois pelos macabeus; os romanos fizeram de edomitas governantes da Judeia (Herodes); e em 70 d.C. Tito varreu Edom ({01:23:00}). Só sobraram os buracos na rocha ({01:24:00}).
+**O cumprimento.** Cinco anos depois da queda de Jerusalém, Edom foi atacada pelos babilônios; depois pelos macabeus; os romanos fizeram de edomitas governantes da Judeia (Herodes); e em 70 d.C. Tito varreu Edom ([01:23:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4980s)). Só sobraram os buracos na rocha ([01:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5040s)).
 
-**Aplicações.** (1) Rm 8:28 e Hb 12: o filho de Deus não "se sai bem" do pecado; Deus disciplina o seu povo ({01:25:00}). (2) A aliança com Abraão: "abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem"; quem persegue o povo escolhido acaba em cinzas, como Hitler. Ele cita a fala de um velho judeu num filme (*O Refúgio* / *The Hiding Place*): "agora ele mexeu com a menina dos olhos de Deus" ({01:26:00}). (3) A aplicação mais pessoal: Jacó e Esaú. Israel é exemplo para nós (1Co 10:11) ({01:28:00}). Esaú ("cabeludo") e Edom ("vermelho") mostram o "banquete de consequências" de uma vida carnal ({01:29:00}).
+**Aplicações.** (1) Rm 8:28 e Hb 12: o filho de Deus não "se sai bem" do pecado; Deus disciplina o seu povo ([01:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5100s)). (2) A aliança com Abraão: "abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem"; quem persegue o povo escolhido acaba em cinzas, como Hitler. Ele cita a fala de um velho judeu num filme (*O Refúgio* / *The Hiding Place*): "agora ele mexeu com a menina dos olhos de Deus" ([01:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5160s)). (3) A aplicação mais pessoal: Jacó e Esaú. Israel é exemplo para nós (1Co 10:11) ([01:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5280s)). Esaú ("cabeludo") e Edom ("vermelho") mostram o "banquete de consequências" de uma vida carnal ([01:29:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5340s)).
 
-**Os dois cachorros.** Jacó e Esaú estavam no mesmo ventre: todos temos o potencial de Jacó e de Esaú. O cacique convertido disse ter dois cachorros brigando dentro dele; ganha o que ele alimenta ({01:31:00}). Ele liga com Rm 7 ("miserável homem que sou") e com a vitória por Jesus Cristo ({01:32:00}).
+**Os dois cachorros.** Jacó e Esaú estavam no mesmo ventre: todos temos o potencial de Jacó e de Esaú. O cacique convertido disse ter dois cachorros brigando dentro dele; ganha o que ele alimenta ([01:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5460s)). Ele liga com Rm 7 ("miserável homem que sou") e com a vitória por Jesus Cristo ([01:32:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5520s)).
 
-**Jaboque.** Em Peniel, Jacó lutou com Deus, foi ferido na coxa e recebeu o nome Israel. Woodward resume: olhar para dentro (o que mudar), para o alto (só por Deus) e ao redor (relacionamentos) ({01:33:00}). Às vezes Deus nos leva ao "vale do Jaboque" para nos deixar mancos e depois nos coroar ({01:35:00}). Edom é o inverso da regra de ouro: "como você fez, assim lhe será feito" (Ob 15) ({01:36:00}).
+**Jaboque.** Em Peniel, Jacó lutou com Deus, foi ferido na coxa e recebeu o nome Israel. Woodward resume: olhar para dentro (o que mudar), para o alto (só por Deus) e ao redor (relacionamentos) ([01:33:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5580s)). Às vezes Deus nos leva ao "vale do Jaboque" para nos deixar mancos e depois nos coroar ([01:35:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5700s)). Edom é o inverso da regra de ouro: "como você fez, assim lhe será feito" (Ob 15) ([01:36:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5760s)).
 
-**O pecado de Esaú.** O exemplo do futuro médico missionário que, tentado a casar e "aproveitar a vida" antes da residência, troca o plano de Deus por um prato de lentilhas ({01:37:00}).
+**O pecado de Esaú.** O exemplo do futuro médico missionário que, tentado a casar e "aproveitar a vida" antes da residência, troca o plano de Deus por um prato de lentilhas ([01:37:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5820s)).
 
 ## 2. Ideias centrais
 1. O orgulho engana: ninguém está fora do alcance de Deus.
@@ -46,19 +46,19 @@ Ele não apresenta divisão formal. Pela aula:
 | Ob 15-21 | O dia do Senhor: Edom julgado, Sião restaurado |
 
 ## 4. Frases-chave
-- "Ainda que você [...] faça o seu ninho entre as estrelas, dali eu o derrubarei." (Ob 4, lido em {01:14:00}) *(legenda automática; confira no vídeo)*
-- Petra, "a cidade silenciosa do passado esquecido." ({01:19:00}) *(legenda automática; confira no vídeo)*
-- "Se você é filho de Deus [...] você não consegue se sair bem do pecado." ({01:25:00}) *(legenda automática; confira no vídeo)*
-- "Sempre ganha aquele que eu alimento." (o cacique) ({01:32:00}) *(legenda automática; confira no vídeo)*
-- "Você quer desenvolver o seu lado Jacó ou o seu lado Esaú?" ({01:33:00}) *(legenda automática; confira no vídeo)*
-- "Edom é o inverso da regra de ouro." ({01:36:00}) *(legenda automática; confira no vídeo)*
+- "Ainda que você [...] faça o seu ninho entre as estrelas, dali eu o derrubarei." (Ob 4, lido em [01:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4440s)) *(legenda automática; confira no vídeo)*
+- Petra, "a cidade silenciosa do passado esquecido." ([01:19:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4740s)) *(legenda automática; confira no vídeo)*
+- "Se você é filho de Deus [...] você não consegue se sair bem do pecado." ([01:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5100s)) *(legenda automática; confira no vídeo)*
+- "Sempre ganha aquele que eu alimento." (o cacique) ([01:32:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5520s)) *(legenda automática; confira no vídeo)*
+- "Você quer desenvolver o seu lado Jacó ou o seu lado Esaú?" ([01:33:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5580s)) *(legenda automática; confira no vídeo)*
+- "Edom é o inverso da regra de ouro." ([01:36:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5760s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **Viagem a Petra** e os edomitas nas cavernas com cordas ({01:17:00}).
-- **Herodes, o edomita**, posto pelos romanos sobre os judeus ({01:24:00}).
-- **O filme sobre o Holocausto** e "a menina dos olhos de Deus" ({01:27:00}).
-- **O cacique e os dois cachorros** ({01:31:00}).
-- **O futuro médico missionário** e o prato de lentilhas ({01:37:00}).
+- **Viagem a Petra** e os edomitas nas cavernas com cordas ([01:17:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=4620s)).
+- **Herodes, o edomita**, posto pelos romanos sobre os judeus ([01:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5040s)).
+- **O filme sobre o Holocausto** e "a menina dos olhos de Deus" ([01:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5220s)).
+- **O cacique e os dois cachorros** ([01:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5460s)).
+- **O futuro médico missionário** e o prato de lentilhas ([01:37:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=5820s)).
 
 ## 6. Base bíblica citada
 - **Ob 1-4** — o orgulho de Edom.

@@ -6,31 +6,31 @@
 |---|---|
 | **Livro** | Romanos (visão geral e capítulos 1-4) |
 | **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
-| **Trecho da aula** | de {{00:00:00}} a {{00:29:00}} |
+| **Trecho da aula** | de {[00:00:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=0s)} a {[00:29:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1740s)} |
 | **Tema do livro, segundo Woodward** | Como Deus declara justo o pecador: "justificado", como se nunca tivesse pecado. |
 | **Palavra ou ideia-chave** | Justificado |
 
 ## 1. Resumo da aula
 
-**Abertura das epístolas.** Woodward começa uma nova divisão do Novo Testamento: as cartas de Paulo. Lembra que Paulo escreveu cerca de metade do NT (13 ou 14 cartas, conforme se atribua ou não Hebreus a ele) e que a ordem das cartas na Bíblia não é a ordem em que foram escritas. Romanos teria sido escrita em Corinto, na terceira viagem missionária, por um Paulo já maduro. Diferente de Coríntios e Gálatas, que tratam de problemas locais, Romanos é um "estatuto teológico" que poderia ser enviado a qualquer igreja; Roma, capital do mundo, dava à carta alcance universal ({{00:00:00}}, {{00:01:00}}).
+**Abertura das epístolas.** Woodward começa uma nova divisão do Novo Testamento: as cartas de Paulo. Lembra que Paulo escreveu cerca de metade do NT (13 ou 14 cartas, conforme se atribua ou não Hebreus a ele) e que a ordem das cartas na Bíblia não é a ordem em que foram escritas. Romanos teria sido escrita em Corinto, na terceira viagem missionária, por um Paulo já maduro. Diferente de Coríntios e Gálatas, que tratam de problemas locais, Romanos é um "estatuto teológico" que poderia ser enviado a qualquer igreja; Roma, capital do mundo, dava à carta alcance universal ({[00:00:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=0s)}, {[00:01:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=60s)}).
 
-**A palavra "justificado".** A carta inteira se apoia numa palavra. Woodward volta à parábola do fariseu e do publicano: o fariseu "falou consigo mesmo em público"; o publicano, no fundo do templo, batendo no peito, pediu misericórdia e "foi para casa justificado". Justificar é mais que perdoar: é Deus declarar a pessoa justa "como se nunca tivesse pecado". Ilustra com a fita cassete da vida, da qual Deus corta os trechos de pecado ({{00:02:00}}, {{00:03:00}}, {{00:04:00}}).
+**A palavra "justificado".** A carta inteira se apoia numa palavra. Woodward volta à parábola do fariseu e do publicano: o fariseu "falou consigo mesmo em público"; o publicano, no fundo do templo, batendo no peito, pediu misericórdia e "foi para casa justificado". Justificar é mais que perdoar: é Deus declarar a pessoa justa "como se nunca tivesse pecado". Ilustra com a fita cassete da vida, da qual Deus corta os trechos de pecado ({[00:02:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=120s)}, {[00:03:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=180s)}, {[00:04:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=240s)}).
 
-**Os dois presos.** Dois homens condenados a 20 anos; um sai depois de 12 e carrega para sempre o estigma de ex-presidiário; o outro é declarado inocente porque o verdadeiro culpado confessa. Ele não quer perdão, quer ser declarado justo. A justiça humana não apaga a ficha de um culpado; Deus apaga ({{00:05:00}}, {{00:06:00}}).
+**Os dois presos.** Dois homens condenados a 20 anos; um sai depois de 12 e carrega para sempre o estigma de ex-presidiário; o outro é declarado inocente porque o verdadeiro culpado confessa. Ele não quer perdão, quer ser declarado justo. A justiça humana não apaga a ficha de um culpado; Deus apaga ({[00:05:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=300s)}, {[00:06:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=360s)}).
 
-**A tarefa e a estrutura.** Ele pede que o aluno leia Romanos "de uma vez só", sem televisão, pedindo a ajuda do Espírito, para descobrir o argumento único dos 16 capítulos. Divide a carta: 1-4 (justificação e o pecador), 5-8 (justificação e o justificado), 9-11 (justificação, o mundo e Israel), 12-16 (aplicações práticas) ({{00:06:00}}, {{00:07:00}}, {{00:08:00}}). A parte sobre Israel (9-11) está no fichamento 03.
+**A tarefa e a estrutura.** Ele pede que o aluno leia Romanos "de uma vez só", sem televisão, pedindo a ajuda do Espírito, para descobrir o argumento único dos 16 capítulos. Divide a carta: 1-4 (justificação e o pecador), 5-8 (justificação e o justificado), 9-11 (justificação, o mundo e Israel), 12-16 (aplicações práticas) ({[00:06:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=360s)}, {[00:07:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=420s)}, {[00:08:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=480s)}). A parte sobre Israel (9-11) está no fichamento 03.
 
-**Doutrina e "portanto".** No segundo programa, mostra um padrão de todas as cartas de Paulo: primeiro a doutrina, depois a prática; a parte prática costuma começar com "portanto". É como se alguém perguntasse "E daí, Paulo?" ({{00:13:00}}, {{00:14:00}}).
+**Doutrina e "portanto".** No segundo programa, mostra um padrão de todas as cartas de Paulo: primeiro a doutrina, depois a prática; a parte prática costuma começar com "portanto". É como se alguém perguntasse "E daí, Paulo?" ({[00:13:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=780s)}, {[00:14:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=840s)}).
 
-**"Isso é para mim".** História de um pastor anglicano de um bairro nobre de Londres, chamado por uma menina de rua para "fazer entrar" no céu sua mãe moribunda, uma ex-prostituta com tuberculose. Ela recusou o Jesus mestre e o Jesus exemplo moral, mas sorriu quando ouviu que Jesus veio salvar pecadores: "agora sim, isso é para mim". Romanos é dirigido a quem sabe que é pecador ({{00:14:00}}, {{00:15:00}}, {{00:16:00}}).
+**"Isso é para mim".** História de um pastor anglicano de um bairro nobre de Londres, chamado por uma menina de rua para "fazer entrar" no céu sua mãe moribunda, uma ex-prostituta com tuberculose. Ela recusou o Jesus mestre e o Jesus exemplo moral, mas sorriu quando ouviu que Jesus veio salvar pecadores: "agora sim, isso é para mim". Romanos é dirigido a quem sabe que é pecador ({[00:14:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=840s)}, {[00:15:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=900s)}, {[00:16:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=960s)}).
 
-**As acusações de Deus (Rm 1).** Os homens "suprimem a verdade pela injustiça" (Rm 1:18): abafam a verdade para justificar o modo de vida que já escolheram. Seguem as acusações (pensamentos fúteis, troca da verdade pela mentira, adoração da criatura) e a reação de Deus, três vezes: "Deus os entregou". Ler Romanos 1 é como ler Gênesis: verbos no passado, mas descrevendo o que acontece hoje ({{00:17:00}}, {{00:18:00}}).
+**As acusações de Deus (Rm 1).** Os homens "suprimem a verdade pela injustiça" (Rm 1:18): abafam a verdade para justificar o modo de vida que já escolheram. Seguem as acusações (pensamentos fúteis, troca da verdade pela mentira, adoração da criatura) e a reação de Deus, três vezes: "Deus os entregou". Ler Romanos 1 é como ler Gênesis: verbos no passado, mas descrevendo o que acontece hoje ({[00:17:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1020s)}, {[00:18:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1080s)}).
 
-**"Deus os entregou".** Deus nos fez com livre escolha. Imagem do livro da vida: Deus escreve o índice, mas em certo momento entrega a caneta e diz "continue como quiser"; colhemos as consequências. Depois vêm os resultados: "toda sorte de injustiça" (inveja, homicídio, engano, arrogância, falta de amor pela família) ({{00:19:00}}, {{00:20:00}}).
+**"Deus os entregou".** Deus nos fez com livre escolha. Imagem do livro da vida: Deus escreve o índice, mas em certo momento entrega a caneta e diz "continue como quiser"; colhemos as consequências. Depois vêm os resultados: "toda sorte de injustiça" (inveja, homicídio, engano, arrogância, falta de amor pela família) ({[00:19:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1140s)}, {[00:20:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1200s)}).
 
-**Justiça e ira de Deus.** O capítulo 1 revela também como Deus é: justo, com padrão absoluto, e irado contra a injustiça. Woodward retoma a definição dada no estudo de Sofonias: a ira de Deus é a reação de um Deus amoroso contra aquilo que destrói o objeto do seu amor. Ilustra com o pai calmo que precisou ser contido pelos policiais diante do homem que estuprou e matou sua filha. O evangelho revela a justiça e a ira de Deus ({{00:21:00}}, {{00:22:00}}, {{00:23:00}}, {{00:24:00}}).
+**Justiça e ira de Deus.** O capítulo 1 revela também como Deus é: justo, com padrão absoluto, e irado contra a injustiça. Woodward retoma a definição dada no estudo de Sofonias: a ira de Deus é a reação de um Deus amoroso contra aquilo que destrói o objeto do seu amor. Ilustra com o pai calmo que precisou ser contido pelos policiais diante do homem que estuprou e matou sua filha. O evangelho revela a justiça e a ira de Deus ({[00:21:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1260s)}, {[00:22:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1320s)}, {[00:23:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1380s)}, {[00:24:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1440s)}).
 
-**Más notícias como veludo preto.** No terceiro programa, ele recapitula: os capítulos 1-4 são as más notícias; elas são o veludo preto em que o joalheiro expõe os diamantes das boas-novas. Alerta contra usar versículos fora de contexto: é preciso achar o argumento central, que vai de Rm 1:17 a Rm 5:2. Rm 5:1-2 resume os quatro primeiros capítulos: justificados pela fé, temos paz com Deus e acesso à graça "na qual estamos firmes" ({{00:25:00}}, {{00:26:00}}, {{00:27:00}}, {{00:28:00}}).
+**Más notícias como veludo preto.** No terceiro programa, ele recapitula: os capítulos 1-4 são as más notícias; elas são o veludo preto em que o joalheiro expõe os diamantes das boas-novas. Alerta contra usar versículos fora de contexto: é preciso achar o argumento central, que vai de Rm 1:17 a Rm 5:2. Rm 5:1-2 resume os quatro primeiros capítulos: justificados pela fé, temos paz com Deus e acesso à graça "na qual estamos firmes" ({[00:25:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1500s)}, {[00:26:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1560s)}, {[00:27:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1620s)}, {[00:28:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1680s)}).
 
 **Observação.** A aula quase não comenta Romanos 2, 3 e 4 em detalhe (não fala, por exemplo, de Abraão em Rm 4); trata o bloco 1-4 a partir do capítulo 1 e do resumo de Rm 5:1-2.
 
@@ -58,25 +58,25 @@ Dentro de 1-4, a aula destaca: acusações de Deus (Rm 1:18 em diante), a respos
 
 ## 4. Frases-chave
 
-1. "Essa palavra justificado significa como se nunca tivesse pecado antes." ({{00:03:00}}; legenda automática; confira no vídeo)
-2. "Só seremos declarados justos depois de sermos declarados pecadores." ({{00:07:00}}; legenda automática; confira no vídeo)
-3. "Nosso sistema judiciário não tem como limpar da ficha de uma pessoa todos os crimes [...], mas Deus pode." ({{00:06:00}}; legenda automática; confira no vídeo)
-4. "Agora sim, isso é para mim." (a mulher moribunda, {{00:16:00}}; legenda automática; confira no vídeo)
-5. "Deus os entregou para que tenham aquilo que querem ter." ({{00:19:00}}; legenda automática; confira no vídeo)
-6. A ira de Deus é "a reação destruidora de um Deus amoroso contra o que estiver destruindo o que é objeto do seu amor." ({{00:22:00}}; legenda automática; confira no vídeo)
-7. As más notícias "servem como um veludo preto sobre o qual o joalheiro expõe seus diamantes." ({{00:26:00}}; legenda automática; confira no vídeo)
+1. "Essa palavra justificado significa como se nunca tivesse pecado antes." ({[00:03:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=180s)}; legenda automática; confira no vídeo)
+2. "Só seremos declarados justos depois de sermos declarados pecadores." ({[00:07:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=420s)}; legenda automática; confira no vídeo)
+3. "Nosso sistema judiciário não tem como limpar da ficha de uma pessoa todos os crimes [...], mas Deus pode." ({[00:06:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=360s)}; legenda automática; confira no vídeo)
+4. "Agora sim, isso é para mim." (a mulher moribunda, {[00:16:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=960s)}; legenda automática; confira no vídeo)
+5. "Deus os entregou para que tenham aquilo que querem ter." ({[00:19:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1140s)}; legenda automática; confira no vídeo)
+6. A ira de Deus é "a reação destruidora de um Deus amoroso contra o que estiver destruindo o que é objeto do seu amor." ({[00:22:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1320s)}; legenda automática; confira no vídeo)
+7. As más notícias "servem como um veludo preto sobre o qual o joalheiro expõe seus diamantes." ({[00:26:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1560s)}; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **O fariseu e o publicano** (Lc 18): o publicano volta para casa justificado; para Woodward, primeira vez que a palavra aparece no NT ({{00:02:00}}).
-- **A fita cassete da vida:** Deus corta os trechos de pecado; ao tocar a fita, é como se nunca tivesse havido pecado ({{00:03:00}}).
-- **Os dois presos:** o libertado com estigma e o inocentado; a justificação é o segundo caso ({{00:05:00}}).
-- **Leia sem televisão:** a tarefa de ler Romanos inteiro de uma vez ({{00:07:00}}).
-- **"E daí, Paulo?":** o "portanto" como resposta prática ao ensino ({{00:14:00}}).
-- **O pastor de Londres e a ex-prostituta:** "isso é para mim" ({{00:14:00}}).
-- **O índice e a caneta:** Deus escreve o plano e entrega a caneta ao homem ({{00:19:00}}).
-- **O pai contido pelos policiais:** a ira como reação do amor ({{00:22:00}}).
-- **O veludo preto do joalheiro:** as más notícias fazem brilhar as boas ({{00:26:00}}).
+- **O fariseu e o publicano** (Lc 18): o publicano volta para casa justificado; para Woodward, primeira vez que a palavra aparece no NT ({[00:02:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=120s)}).
+- **A fita cassete da vida:** Deus corta os trechos de pecado; ao tocar a fita, é como se nunca tivesse havido pecado ({[00:03:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=180s)}).
+- **Os dois presos:** o libertado com estigma e o inocentado; a justificação é o segundo caso ({[00:05:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=300s)}).
+- **Leia sem televisão:** a tarefa de ler Romanos inteiro de uma vez ({[00:07:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=420s)}).
+- **"E daí, Paulo?":** o "portanto" como resposta prática ao ensino ({[00:14:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=840s)}).
+- **O pastor de Londres e a ex-prostituta:** "isso é para mim" ({[00:14:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=840s)}).
+- **O índice e a caneta:** Deus escreve o plano e entrega a caneta ao homem ({[00:19:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1140s)}).
+- **O pai contido pelos policiais:** a ira como reação do amor ({[00:22:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1320s)}).
+- **O veludo preto do joalheiro:** as más notícias fazem brilhar as boas ({[00:26:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=1560s)}).
 
 ## 6. Base bíblica citada
 

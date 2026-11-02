@@ -6,26 +6,26 @@
 |---|---|
 | **Livro** | Sofonias |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {04:06:00} a {04:31:00} |
+| **Trecho da aula** | de [04:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14760s) a [04:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16260s) |
 | **Tema do livro, segundo Woodward** | O grande e terrível dia do Senhor: Deus mesmo fará uma "faxina completa" e criará novos céus e nova terra. |
 | **Palavra ou ideia-chave** | "O dia do Senhor"; "destruirei" |
 
 ## 1. Resumo da aula
-**Contexto.** Sofonias data seu livro no reinado de Josias, o rei do reavivamento que começou quando o rolo da Lei foi achado no templo ({04:06:00}). Curiosamente, Sofonias não menciona esse avivamento: talvez por humildade, talvez por ter pregado antes (e contribuído para ele), ou porque o avivamento foi curto ({04:08:00}). Sofonias era trineto do rei Ezequias, o que lhe dava acesso à corte e autoridade para falar aos nobres (Sf 1:1, 8) ({04:09:00}).
+**Contexto.** Sofonias data seu livro no reinado de Josias, o rei do reavivamento que começou quando o rolo da Lei foi achado no templo ([04:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14760s)). Curiosamente, Sofonias não menciona esse avivamento: talvez por humildade, talvez por ter pregado antes (e contribuído para ele), ou porque o avivamento foi curto ([04:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14880s)). Sofonias era trineto do rei Ezequias, o que lhe dava acesso à corte e autoridade para falar aos nobres (Sf 1:1, 8) ([04:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14940s)).
 
-**O dia do Senhor.** Como Joel, Sofonias é movido pela expressão "o dia do Senhor", e a usa mais que qualquer outro profeta ({04:09:00}). Woodward recorda as dimensões de Joel (passado, presente, futuro próximo e fim dos tempos) e sua aplicação: "este é o dia do Senhor para mim" ({04:10:00}). Sofonias fala às vezes do cativeiro babilônico, mas sobretudo do fim dos tempos ({04:11:00}).
+**O dia do Senhor.** Como Joel, Sofonias é movido pela expressão "o dia do Senhor", e a usa mais que qualquer outro profeta ([04:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14940s)). Woodward recorda as dimensões de Joel (passado, presente, futuro próximo e fim dos tempos) e sua aplicação: "este é o dia do Senhor para mim" ([04:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15000s)). Sofonias fala às vezes do cativeiro babilônico, mas sobretudo do fim dos tempos ([04:11:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15060s)).
 
-**A "salada profética".** Nos profetas, e também no Sermão do Monte das Oliveiras, é difícil separar acontecimentos próximos e distantes (a queda de Jerusalém em 70 d.C. e a grande tribulação, por exemplo). É preciso separar os "ingredientes" ({04:11:00}). Ele explica o "futuro profético" (falar do futuro como já acontecido), com o Sl 46 ({04:13:00}), e cita 2Pe 3 e Ag 2:6 / Hb 12:26-28: depois que Deus abalar tudo, sobrará em você um reino inabalável? ({04:13:00})
+**A "salada profética".** Nos profetas, e também no Sermão do Monte das Oliveiras, é difícil separar acontecimentos próximos e distantes (a queda de Jerusalém em 70 d.C. e a grande tribulação, por exemplo). É preciso separar os "ingredientes" ([04:11:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15060s)). Ele explica o "futuro profético" (falar do futuro como já acontecido), com o Sl 46 ([04:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15180s)), e cita 2Pe 3 e Ag 2:6 / Hb 12:26-28: depois que Deus abalar tudo, sobrará em você um reino inabalável? ([04:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15180s))
 
-**"Destruirei".** Ele chama a mensagem de Sofonias de "faxina completa": "destruirei todas as coisas da face da terra" (Sf 1:2-3) ({04:15:00}). Lê Sf 1:1-18: o dia de ira, angústia, trevas e trombeta; nem prata nem ouro livrarão ({04:16:00}). Mas há esperança: "buscai o Senhor, vós todos os mansos da terra... talvez sereis escondidos no dia da ira" (Sf 2:1-3) ({04:18:00}).
+**"Destruirei".** Ele chama a mensagem de Sofonias de "faxina completa": "destruirei todas as coisas da face da terra" (Sf 1:2-3) ([04:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15300s)). Lê Sf 1:1-18: o dia de ira, angústia, trevas e trombeta; nem prata nem ouro livrarão ([04:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15360s)). Mas há esperança: "buscai o Senhor, vós todos os mansos da terra... talvez sereis escondidos no dia da ira" (Sf 2:1-3) ([04:18:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15480s)).
 
-**As nações e Jerusalém.** No cap. 2, Sofonias anuncia juízo sobre as nações que perseguiram Judá (Filístia, Moabe, Amom, Etiópia, Assíria), incluindo Nínive, que dizia "eu e mais ninguém" (Sf 2:13-15); a profecia se cumpriu ao pé da letra ({04:19:00}). No cap. 3, volta-se contra Jerusalém: líderes como leões, juízes como lobos, profetas traiçoeiros, sacerdotes que profanam (Sf 3:1-4) ({04:21:00}).
+**As nações e Jerusalém.** No cap. 2, Sofonias anuncia juízo sobre as nações que perseguiram Judá (Filístia, Moabe, Amom, Etiópia, Assíria), incluindo Nínive, que dizia "eu e mais ninguém" (Sf 2:13-15); a profecia se cumpriu ao pé da letra ([04:19:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15540s)). No cap. 3, volta-se contra Jerusalém: líderes como leões, juízes como lobos, profetas traiçoeiros, sacerdotes que profanam (Sf 3:1-4) ([04:21:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15660s)).
 
-**Governo segundo Deus.** Como Miqueias, Sofonias ensina que o governo não existe para enriquecer os governantes; retoma os três níveis (sacerdote, profeta, líder civil) ({04:22:00}). Quando os governantes falham, Deus retoma o governo e, por fim, o dará ao Filho (Dn 4; Rm 13; Jo 3:17) ({04:23:00}).
+**Governo segundo Deus.** Como Miqueias, Sofonias ensina que o governo não existe para enriquecer os governantes; retoma os três níveis (sacerdote, profeta, líder civil) ([04:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15720s)). Quando os governantes falham, Deus retoma o governo e, por fim, o dará ao Filho (Dn 4; Rm 13; Jo 3:17) ([04:23:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15780s)).
 
-**O conteúdo, o caráter, a causa e o resultado do dia.** Resumindo ({04:25:00}): (1) **conteúdo**: tudo e todos serão destruídos; (2) **caráter**: é ação direta de Deus, não de Babilônia ou da Assíria nem de uma guerra nuclear humana (ele cita uma pergunta de Eisenhower) ({04:26:00}); (3) **causa**: os pecados do povo de Deus que Sofonias enfatiza: luxúria, indiferença, falta de fé, desobediência, rebeldia e falta de temor ({04:27:00}); (4) **resultado**: novos céus e nova terra onde habita justiça ({04:28:00}). Volta à imagem de Moody: o navio vai afundar; salve as pessoas ({04:28:00}).
+**O conteúdo, o caráter, a causa e o resultado do dia.** Resumindo ([04:25:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15900s)): (1) **conteúdo**: tudo e todos serão destruídos; (2) **caráter**: é ação direta de Deus, não de Babilônia ou da Assíria nem de uma guerra nuclear humana (ele cita uma pergunta de Eisenhower) ([04:26:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15960s)); (3) **causa**: os pecados do povo de Deus que Sofonias enfatiza: luxúria, indiferença, falta de fé, desobediência, rebeldia e falta de temor ([04:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16020s)); (4) **resultado**: novos céus e nova terra onde habita justiça ([04:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16080s)). Volta à imagem de Moody: o navio vai afundar; salve as pessoas ([04:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16080s)).
 
-**Restauração e língua pura.** Como todos os profetas, termina com otimismo: restauração geográfica e espiritual de Israel, e uma "linguagem pura" (Sf 3:9), talvez um retorno ao tempo anterior a Babel ({04:30:00}). Aplicação: "Que tipo de pessoas devemos ser?" e "você está ajudando outros a se prepararem?" ({04:30:00}).
+**Restauração e língua pura.** Como todos os profetas, termina com otimismo: restauração geográfica e espiritual de Israel, e uma "linguagem pura" (Sf 3:9), talvez um retorno ao tempo anterior a Babel ([04:30:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16200s)). Aplicação: "Que tipo de pessoas devemos ser?" e "você está ajudando outros a se prepararem?" ([04:30:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16200s)).
 
 ## 2. Ideias centrais
 1. "O dia do Senhor" é a chave de Sofonias, sobretudo no sentido final.
@@ -44,17 +44,17 @@
 | Sf 3 | Ai de Jerusalém; restauração, língua pura e alegria de Deus pelo seu povo |
 
 ## 4. Frases-chave
-- "Todos esses textos formam uma salada profética [...] Temos que separar os ingredientes." ({04:12:00}) *(legenda automática; confira no vídeo)*
-- "Será que você tem um fundamento forte em sua vida que não pode ser abalado?" ({04:15:00}) *(legenda automática; confira no vídeo)*
-- Sofonias descreve "uma faxina completa ou uma limpeza completa." ({04:15:00}) *(legenda automática; confira no vídeo)*
-- "O grande e terrível dia do Senhor será um ato dirigido por Deus." ({04:27:00}) *(legenda automática; confira no vídeo)*
-- "Você está pronto para o dia do Senhor?" ({04:30:00}) *(legenda automática; confira no vídeo)*
+- "Todos esses textos formam uma salada profética [...] Temos que separar os ingredientes." ([04:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15120s)) *(legenda automática; confira no vídeo)*
+- "Será que você tem um fundamento forte em sua vida que não pode ser abalado?" ([04:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15300s)) *(legenda automática; confira no vídeo)*
+- Sofonias descreve "uma faxina completa ou uma limpeza completa." ([04:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15300s)) *(legenda automática; confira no vídeo)*
+- "O grande e terrível dia do Senhor será um ato dirigido por Deus." ([04:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16020s)) *(legenda automática; confira no vídeo)*
+- "Você está pronto para o dia do Senhor?" ([04:30:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16200s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **A "salada profética"** ({04:12:00}).
-- **O bebê chacoalhando o brinquedo** (Ag 2:6) ({04:14:00}).
-- **A pergunta de Eisenhower** sobre desaparecer numa guerra termonuclear ({04:27:00}).
-- **D. L. Moody e o navio que afunda** ({04:28:00}).
+- **A "salada profética"** ([04:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15120s)).
+- **O bebê chacoalhando o brinquedo** (Ag 2:6) ([04:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=15240s)).
+- **A pergunta de Eisenhower** sobre desaparecer numa guerra termonuclear ([04:27:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16020s)).
+- **D. L. Moody e o navio que afunda** ([04:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16080s)).
 
 ## 6. Base bíblica citada
 - **Sf 1:1-3, 4-18** — genealogia; "destruirei"; o dia da ira.
@@ -80,7 +80,7 @@
 ## 7. Avaliação
 - **Pontos fortes:** o alerta sobre a "salada profética" é muito útil para ler os profetas com humildade; a lista de pecados (indiferença, falta de temor) é atual; o esquema conteúdo–caráter–causa–resultado organiza bem o livro.
 - **Cuidados:**
-  - Ele diz que quem achou o rolo foi "um descendente de Esdras"; segundo 2Rs 22, foi o sumo sacerdote Hilquias. Esdras é posterior. Parece confusão ou erro da legenda ({04:07:00}).
+  - Ele diz que quem achou o rolo foi "um descendente de Esdras"; segundo 2Rs 22, foi o sumo sacerdote Hilquias. Esdras é posterior. Parece confusão ou erro da legenda ([04:07:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=14820s)).
   - A afirmação de que Sofonias "não culpa o povo pela idolatria" não confere com Sf 1:4-6, que condena Baal, Moloque e o culto aos astros.
   - A ligação de Sf 3:9 com uma volta à língua de antes de Babel é sugestão dele ("talvez"); o texto fala em "lábios puros" para invocar o Senhor.
   - O esquema escatológico e o "retorno geográfico" de Israel seguem a linha dispensacionalista vista em toda a aula.

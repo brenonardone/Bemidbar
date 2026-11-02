@@ -6,26 +6,26 @@
 |---|---|
 | **Livro** | Miqueias |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {02:28:00} a {03:17:00} |
+| **Trecho da aula** | de [02:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8880s) a [03:17:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11820s) |
 | **Tema do livro, segundo Woodward** | Os líderes falharam nos três níveis de governo; Deus dará o governo ao Messias nascido em Belém. |
 | **Palavra ou ideia-chave** | Governo segundo Deus; Mq 5:2 e Mq 6:8 |
 
 ## 1. Resumo da aula
-**O rapaz do interior.** A aula abre com Mq 1:2-6 ({02:28:00}). Miqueias pregou nos reinados de Jotão, Acaz e Ezequias, uns cem anos antes do cativeiro babilônico, e viu o cativeiro assírio; foi contemporâneo de Isaías e Oseias ({02:29:00}). Como Amós, era um homem simples do interior, mas pregou nas duas capitais, Samaria e Jerusalém ({02:31:00}).
+**O rapaz do interior.** A aula abre com Mq 1:2-6 ([02:28:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8880s)). Miqueias pregou nos reinados de Jotão, Acaz e Ezequias, uns cem anos antes do cativeiro babilônico, e viu o cativeiro assírio; foi contemporâneo de Isaías e Oseias ([02:29:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=8940s)). Como Amós, era um homem simples do interior, mas pregou nas duas capitais, Samaria e Jerusalém ([02:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9060s)).
 
-**Os caminhos de Deus.** Deus usou os Wesley e Whitefield, formados em Oxford, para alcançar gente simples, e D. L. Moody, um vendedor de sapatos sem instrução, para pregar em Oxford e Cambridge ({02:32:00}). Paulo, o mais instruído, foi aos gentios; pescadores foram ao Sinédrio ({02:33:00}). Ele conta a primeira noite de Moody na Inglaterra, com Ira Sankey cantando sobre a ovelha perdida antes do sermão sobre o filho pródigo ({02:34:00}).
+**Os caminhos de Deus.** Deus usou os Wesley e Whitefield, formados em Oxford, para alcançar gente simples, e D. L. Moody, um vendedor de sapatos sem instrução, para pregar em Oxford e Cambridge ([02:32:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9120s)). Paulo, o mais instruído, foi aos gentios; pescadores foram ao Sinédrio ([02:33:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9180s)). Ele conta a primeira noite de Moody na Inglaterra, com Ira Sankey cantando sobre a ovelha perdida antes do sermão sobre o filho pródigo ([02:34:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9240s)).
 
-**Primeiro sermão (Mq 1-2): para todos os povos.** O livro tem sete capítulos e, para ele, três sermões ({02:35:00}). Em Mq 1:10-15 há trocadilhos com os nomes das cidades (Safir = "beleza", Zaanã = "sair", Bete-Ezel etc.) que se perdem na tradução ({02:36:00}). Deus criou o homem para refletir sua imagem; o povo hebreu deveria mostrar ao mundo como Deus é. Como não o fez, Deus o puniria diante do mundo, e assim mesmo se revelaria ({02:38:00}). Ele compara com o castigo público na escola de antigamente ({02:39:00}).
+**Primeiro sermão (Mq 1-2): para todos os povos.** O livro tem sete capítulos e, para ele, três sermões ([02:35:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9300s)). Em Mq 1:10-15 há trocadilhos com os nomes das cidades (Safir = "beleza", Zaanã = "sair", Bete-Ezel etc.) que se perdem na tradução ([02:36:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9360s)). Deus criou o homem para refletir sua imagem; o povo hebreu deveria mostrar ao mundo como Deus é. Como não o fez, Deus o puniria diante do mundo, e assim mesmo se revelaria ([02:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9480s)). Ele compara com o castigo público na escola de antigamente ([02:39:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9540s)).
 
-**Segundo sermão (Mq 3:1-5:15): para os líderes.** Ele vê em Miqueias três níveis de governo: o sacerdote (ensina e é exemplo), o profeta (líder moral, exorta) e o líder civil (aplica a lei). Liga o líder civil a Rm 13: o policial é "ministro de Deus" ({02:40:00}). Lê Mq 3: chefes que "arrancam a pele do meu povo", profetas que pregam paz a quem os alimenta, e Miqueias "cheio do poder do Espírito do Senhor" ({02:43:00}). Juízes por suborno, sacerdotes que ensinam por lucro, profetas que adivinham por dinheiro (Mq 3:11) ({02:45:00}). O ministério é chamado, não profissão: ele conta de um pastor que dizia que nenhum salário pagaria o que ele faz, embora a igreja deva sustentar o pastor ({02:46:00}). Liga com os falsos profetas de Jr 23 ({02:49:00}). Isaías destaca o trono de Deus; Miqueias, o poder que Deus delega aos governantes ({02:50:00}). Para ele, Miqueias não apoia o cristão que diz "não tenho nada a ver com política" ({02:51:00}).
+**Segundo sermão (Mq 3:1-5:15): para os líderes.** Ele vê em Miqueias três níveis de governo: o sacerdote (ensina e é exemplo), o profeta (líder moral, exorta) e o líder civil (aplica a lei). Liga o líder civil a Rm 13: o policial é "ministro de Deus" ([02:40:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9600s)). Lê Mq 3: chefes que "arrancam a pele do meu povo", profetas que pregam paz a quem os alimenta, e Miqueias "cheio do poder do Espírito do Senhor" ([02:43:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9780s)). Juízes por suborno, sacerdotes que ensinam por lucro, profetas que adivinham por dinheiro (Mq 3:11) ([02:45:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9900s)). O ministério é chamado, não profissão: ele conta de um pastor que dizia que nenhum salário pagaria o que ele faz, embora a igreja deva sustentar o pastor ([02:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9960s)). Liga com os falsos profetas de Jr 23 ([02:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10140s)). Isaías destaca o trono de Deus; Miqueias, o poder que Deus delega aos governantes ([02:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10200s)). Para ele, Miqueias não apoia o cristão que diz "não tenho nada a ver com política" ([02:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10260s)).
 
-**Belém.** Nesse contexto vem Mq 5:2: o Messias nascerá em Belém Efrata; Miqueias é o único profeta que diz onde ({02:52:00}). Ele lembra que, em Jr 26:18, citar Miqueias salvou a vida de Jeremias ({02:53:00}).
+**Belém.** Nesse contexto vem Mq 5:2: o Messias nascerá em Belém Efrata; Miqueias é o único profeta que diz onde ([02:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10320s)). Ele lembra que, em Jr 26:18, citar Miqueias salvou a vida de Jeremias ([02:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10380s)).
 
-**O Messias, governante perfeito.** Retomando o esquema ({02:54:00}), diz que o Messias virá ser o governante que os três níveis não foram, pastoreando "na força do Senhor" (Mq 5:4) ({02:57:00}). Por isso os apóstolos esperavam um reino político (Simão, o Zelote; Judas) ({02:58:00}). Mas há o "grande parêntese" entre os dois adventos: em Lc 4:18-19, Jesus parou a leitura de Is 61 antes do "dia da vingança" ({03:00:00}). Na primeira vinda, o servo sofredor; na segunda, o Rei com cetro de ferro (Sl 2). Ele volta a mencionar as posições sobre o milênio ({03:01:00}). No fim, Deus dará o governo ao Filho, e "o seu governo não terá fim" ({03:03:00}).
+**O Messias, governante perfeito.** Retomando o esquema ([02:54:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10440s)), diz que o Messias virá ser o governante que os três níveis não foram, pastoreando "na força do Senhor" (Mq 5:4) ([02:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10620s)). Por isso os apóstolos esperavam um reino político (Simão, o Zelote; Judas) ([02:58:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10680s)). Mas há o "grande parêntese" entre os dois adventos: em Lc 4:18-19, Jesus parou a leitura de Is 61 antes do "dia da vingança" ([03:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10800s)). Na primeira vinda, o servo sofredor; na segunda, o Rei com cetro de ferro (Sl 2). Ele volta a mencionar as posições sobre o milênio ([03:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10860s)). No fim, Deus dará o governo ao Filho, e "o seu governo não terá fim" ([03:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10980s)).
 
-**Terceiro sermão (Mq 6-7): o tribunal e a esperança.** Miqueias também anuncia o cativeiro e a volta da Babilônia (Mq 4:10) e a cura da idolatria (Mq 5:13-14) ({03:05:00}). Em Mq 6, Deus abre um processo contra o povo, com montes como testemunhas: "Meu povo, que te fiz?" ({03:07:00}). Seguem as perguntas: com que me apresentarei? Bezerros, carneiros, rios de azeite, o primogênito? A resposta: praticar a justiça, amar a misericórdia e andar humildemente com Deus (Mq 6:8), que muitos consideram "o versículo mais importante" ({03:09:00}). Mas ninguém se justifica por obras: o que Deus quer é o coração quebrantado (Sl 51) ({03:10:00}). Mq 7:6 é citado por Jesus em Mt 10:35-36 ({03:11:00}). "Embora eu tenha caído, eu me levantarei" (Mq 7:8), esperança como em Jonas, Lamentações e Sl 34 ({03:12:00}). Ele vê no turismo em Israel um cumprimento parcial da peregrinação das nações ({03:15:00}).
+**Terceiro sermão (Mq 6-7): o tribunal e a esperança.** Miqueias também anuncia o cativeiro e a volta da Babilônia (Mq 4:10) e a cura da idolatria (Mq 5:13-14) ([03:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11100s)). Em Mq 6, Deus abre um processo contra o povo, com montes como testemunhas: "Meu povo, que te fiz?" ([03:07:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11220s)). Seguem as perguntas: com que me apresentarei? Bezerros, carneiros, rios de azeite, o primogênito? A resposta: praticar a justiça, amar a misericórdia e andar humildemente com Deus (Mq 6:8), que muitos consideram "o versículo mais importante" ([03:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11340s)). Mas ninguém se justifica por obras: o que Deus quer é o coração quebrantado (Sl 51) ([03:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11400s)). Mq 7:6 é citado por Jesus em Mt 10:35-36 ([03:11:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11460s)). "Embora eu tenha caído, eu me levantarei" (Mq 7:8), esperança como em Jonas, Lamentações e Sl 34 ([03:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11520s)). Ele vê no turismo em Israel um cumprimento parcial da peregrinação das nações ([03:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11700s)).
 
-**A graça.** O livro termina com Mq 7:18-19: Deus "lança os nossos pecados nas profundezas do mar". Graça é o favor que não conquistamos por bom comportamento e também não perdemos por mau comportamento ({03:15:00}).
+**A graça.** O livro termina com Mq 7:18-19: Deus "lança os nossos pecados nas profundezas do mar". Graça é o favor que não conquistamos por bom comportamento e também não perdemos por mau comportamento ([03:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11700s)).
 
 ## 2. Ideias centrais
 1. Deus usa pessoas simples, muitas vezes onde menos esperaríamos.
@@ -45,23 +45,23 @@
 | 3º | Mq 6-7 | O tribunal de Deus; Mq 6:8; esperança e graça |
 
 ## 4. Frases-chave
-- "Os seus caminhos não são os nossos caminhos." (sobre Miqueias, Moody e os Wesley) ({02:31:00}) *(legenda automática; confira no vídeo)*
-- "Deus criou o homem porque queria criaturas que fossem um reflexo da sua imagem." ({02:38:00}) *(legenda automática; confira no vídeo)*
-- "O sacerdócio não é uma profissão, é um chamado." ({02:46:00}) *(legenda automática; confira no vídeo)*
-- "Mas tu, Belém Efrata, embora pequena entre os clãs de Judá, de ti virá para mim aquele que será o governante." (Mq 5:2, lido em {02:52:00}) *(legenda automática; confira no vídeo)*
-- "Pratique a justiça, ame a fidelidade e ande humildemente com o seu Deus." (Mq 6:8, lido em {03:09:00}) *(legenda automática; confira no vídeo)*
-- Graça: você não a conquista com boas atitudes e "também não a perde por um mau comportamento." ({03:16:00}) *(legenda automática; confira no vídeo)*
+- "Os seus caminhos não são os nossos caminhos." (sobre Miqueias, Moody e os Wesley) ([02:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9060s)) *(legenda automática; confira no vídeo)*
+- "Deus criou o homem porque queria criaturas que fossem um reflexo da sua imagem." ([02:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9480s)) *(legenda automática; confira no vídeo)*
+- "O sacerdócio não é uma profissão, é um chamado." ([02:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9960s)) *(legenda automática; confira no vídeo)*
+- "Mas tu, Belém Efrata, embora pequena entre os clãs de Judá, de ti virá para mim aquele que será o governante." (Mq 5:2, lido em [02:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10320s)) *(legenda automática; confira no vídeo)*
+- "Pratique a justiça, ame a fidelidade e ande humildemente com o seu Deus." (Mq 6:8, lido em [03:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11340s)) *(legenda automática; confira no vídeo)*
+- Graça: você não a conquista com boas atitudes e "também não a perde por um mau comportamento." ([03:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11760s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **Os Wesley, Whitefield e D. L. Moody** ({02:32:00}).
-- **Moody e Ira Sankey na Inglaterra**: a ovelha perdida e o filho pródigo ({02:34:00}).
-- **Castigo público na escola** e enforcamentos em praça pública ({02:39:00}).
-- **O policial como "ministro de Deus"** (Rm 13) ({02:42:00}).
-- **O pastor de igreja grande** que não aceitaria o cargo por dinheiro, só por chamado ({02:46:00}).
-- **Simão, o Zelote**, e William Barclay sobre as simpatias políticas dos apóstolos ({02:59:00}).
-- **Jesus na sinagoga de Nazaré** parando no meio de Is 61:2 ({03:00:00}).
-- **O vaso de porcelana e o cetro de ferro** (Sl 2) ({03:02:00}).
-- **O turismo em Israel** ({03:15:00}).
+- **Os Wesley, Whitefield e D. L. Moody** ([02:32:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9120s)).
+- **Moody e Ira Sankey na Inglaterra**: a ovelha perdida e o filho pródigo ([02:34:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9240s)).
+- **Castigo público na escola** e enforcamentos em praça pública ([02:39:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9540s)).
+- **O policial como "ministro de Deus"** (Rm 13) ([02:42:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9720s)).
+- **O pastor de igreja grande** que não aceitaria o cargo por dinheiro, só por chamado ([02:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=9960s)).
+- **Simão, o Zelote**, e William Barclay sobre as simpatias políticas dos apóstolos ([02:59:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10740s)).
+- **Jesus na sinagoga de Nazaré** parando no meio de Is 61:2 ([03:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10800s)).
+- **O vaso de porcelana e o cetro de ferro** (Sl 2) ([03:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10920s)).
+- **O turismo em Israel** ([03:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11700s)).
 
 ## 6. Base bíblica citada
 - **Mq 1:2-6; 1:10-15** — juízo sobre Samaria e Jerusalém; os trocadilhos.
@@ -103,8 +103,8 @@
 - **Cuidados:**
   - O esquema "três níveis de governo" (sacerdote, profeta, líder civil) é uma construção dele a partir de Mq 3:11; é útil, mas não é um ensino explícito do texto.
   - A aplicação de Rm 13 (o policial e a arma) e o incentivo à atividade política refletem o contexto americano; o princípio (as autoridades prestam contas a Deus) é bíblico, mas as aplicações pedem prudência.
-  - A legenda diz que "Ezequias o matou" (a Miqueias); Jr 26:19 diz o contrário: Ezequias **não** o matou, mas temeu ao Senhor. Provavelmente erro da legenda ({02:53:00}).
-  - A legenda diz que Jeremias citou Mt 10 e que "a profecia de Jeremias resgatou Judá dos assírios" ({03:06:00}); deve ser Isaías. Parece erro de fala ou legenda.
+  - A legenda diz que "Ezequias o matou" (a Miqueias); Jr 26:19 diz o contrário: Ezequias **não** o matou, mas temeu ao Senhor. Provavelmente erro da legenda ([02:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=10380s)).
+  - A legenda diz que Jeremias citou Mt 10 e que "a profecia de Jeremias resgatou Judá dos assírios" ([03:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=11160s)); deve ser Isaías. Parece erro de fala ou legenda.
   - Ler o turismo em Israel como cumprimento de Mq 4/7 é aplicação discutível.
   - Os trocadilhos de Mq 1:10-15 que ele cita estão parcialmente confusos na legenda; conferir num comentário.
 

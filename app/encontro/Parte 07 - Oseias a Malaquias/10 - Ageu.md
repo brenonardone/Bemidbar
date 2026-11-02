@@ -6,28 +6,28 @@
 |---|---|
 | **Livro** | Ageu |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {04:31:00} a {05:20:00} |
+| **Trecho da aula** | de [04:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16260s) a [05:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19200s) |
 | **Tema do livro, segundo Woodward** | "O foco da fé": a fé focaliza as prioridades, a perspectiva, as motivações e os temores. |
 | **Palavra ou ideia-chave** | "Considerem os seus caminhos"; Deus em primeiro lugar |
 
 ## 1. Resumo da aula
-**Abertura.** Ageu tem dois capítulos que resumem quatro sermões. A aula começa com Ag 1:1-11: "é tempo de vocês morarem em casas de fino acabamento enquanto a minha casa continua destruída?" ({04:31:00}).
+**Abertura.** Ageu tem dois capítulos que resumem quatro sermões. A aula começa com Ag 1:1-11: "é tempo de vocês morarem em casas de fino acabamento enquanto a minha casa continua destruída?" ([04:31:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16260s)).
 
-**Os profetas pós-exílicos.** Ageu, Zacarias e Malaquias são profetas do pós-exílio ({04:34:00}). Houve várias deportações e três retornos: (1) com Zorobabel e o sumo sacerdote Josué, para reconstruir o templo, graças ao decreto de Ciro; (2) com Esdras, para dar vida ao ministério do templo; (3) com Neemias, para reconstruir os muros ({04:35:00}). Ageu e Zacarias pertencem ao primeiro retorno ({04:37:00}). Voltaram uns 50 mil refugiados pobres, sem exército nem nação ({04:38:00}). O povo da terra (mais tarde chamados samaritanos) se opôs; a obra parou e, por 15 anos, o templo ficou em ruínas enquanto cada um construía a própria casa. Deus levantou Ageu e Zacarias para remover esse obstáculo ({04:39:00}).
+**Os profetas pós-exílicos.** Ageu, Zacarias e Malaquias são profetas do pós-exílio ([04:34:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16440s)). Houve várias deportações e três retornos: (1) com Zorobabel e o sumo sacerdote Josué, para reconstruir o templo, graças ao decreto de Ciro; (2) com Esdras, para dar vida ao ministério do templo; (3) com Neemias, para reconstruir os muros ([04:35:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16500s)). Ageu e Zacarias pertencem ao primeiro retorno ([04:37:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16620s)). Voltaram uns 50 mil refugiados pobres, sem exército nem nação ([04:38:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16680s)). O povo da terra (mais tarde chamados samaritanos) se opôs; a obra parou e, por 15 anos, o templo ficou em ruínas enquanto cada um construía a própria casa. Deus levantou Ageu e Zacarias para remover esse obstáculo ([04:39:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16740s)).
 
-**1º sermão: a fé focaliza as prioridades (Ag 1).** "Deus em primeiro lugar." Ele usa a imagem do alvo com círculos: Deus no centro, e as demais prioridades a partir dele (Mt 6:33) ({04:41:00}). "Ainda não é tempo" é desculpa esfarrapada ({04:43:00}). No programa seguinte ({04:43:00}), conta a regra de um amigo chinês: "sem Bíblia, sem café" ({04:44:00}). "Considerem os seus caminhos": plantam muito e colhem pouco; salário em "bolsa furada" — foi Deus quem furou a bolsa ({04:45:00}). Não era pobreza, mas uma "insatisfação divina"; arrepender-se é "pensar de novo" ({04:47:00}). Deus despertou o espírito de Zorobabel, de Josué e do povo, e a obra recomeçou: "eu estou com vocês" (Ag 1:13-14) ({04:47:00}).
+**1º sermão: a fé focaliza as prioridades (Ag 1).** "Deus em primeiro lugar." Ele usa a imagem do alvo com círculos: Deus no centro, e as demais prioridades a partir dele (Mt 6:33) ([04:41:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16860s)). "Ainda não é tempo" é desculpa esfarrapada ([04:43:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16980s)). No programa seguinte ([04:43:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16980s)), conta a regra de um amigo chinês: "sem Bíblia, sem café" ([04:44:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17040s)). "Considerem os seus caminhos": plantam muito e colhem pouco; salário em "bolsa furada" — foi Deus quem furou a bolsa ([04:45:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17100s)). Não era pobreza, mas uma "insatisfação divina"; arrepender-se é "pensar de novo" ([04:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17220s)). Deus despertou o espírito de Zorobabel, de Josué e do povo, e a obra recomeçou: "eu estou com vocês" (Ag 1:13-14) ([04:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17220s)).
 
-**O telhado da igreja.** No seu primeiro pastorado, construindo pela fé, o dinheiro acabou no telhado; ele pregou Ageu 1 e a igreja levantou o necessário num domingo ({04:49:00}). Ele fala de mordomia: tempo, saúde, dons e dinheiro pertencem a Deus (Lc 16) ({04:50:00}). Quem não é fiel no pouco não recebe as verdadeiras riquezas; a seca espiritual pode vir da perda de prioridade ({04:51:00}). Ele recusava saber quanto cada membro dava, até que o tesoureiro lhe mostrou que muitos que viviam no gabinete pastoral nunca contribuíam; ele deixou de evitar o tema e passou a pregar sobre mordomia todo dezembro ({04:53:00}).
+**O telhado da igreja.** No seu primeiro pastorado, construindo pela fé, o dinheiro acabou no telhado; ele pregou Ageu 1 e a igreja levantou o necessário num domingo ([04:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17340s)). Ele fala de mordomia: tempo, saúde, dons e dinheiro pertencem a Deus (Lc 16) ([04:50:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17400s)). Quem não é fiel no pouco não recebe as verdadeiras riquezas; a seca espiritual pode vir da perda de prioridade ([04:51:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17460s)). Ele recusava saber quanto cada membro dava, até que o tesoureiro lhe mostrou que muitos que viviam no gabinete pastoral nunca contribuíam; ele deixou de evitar o tema e passou a pregar sobre mordomia todo dezembro ([04:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17580s)).
 
-**2º sermão: a fé focaliza a perspectiva (Ag 2:1-9).** "Quem viu este templo na sua glória?" Os velhos choravam e os jovens se alegravam (Ed 3) ({04:56:00}). "Coragem... eu estou com vocês; o meu Espírito habita no meio de vocês"; "a glória deste templo será maior que a do primeiro" ({04:57:00}). Perspectiva é "olhar através", como a visão de Neemias ({04:58:00}). Aplicação: **"o pior inimigo do melhor de Deus é o bom"** — Satanás não tenta o futuro médico missionário com um assalto, mas com algo bom ({05:00:00}). Não olhe para trás nem se compare (Fp 3:13) ({05:02:00}).
+**2º sermão: a fé focaliza a perspectiva (Ag 2:1-9).** "Quem viu este templo na sua glória?" Os velhos choravam e os jovens se alegravam (Ed 3) ([04:56:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17760s)). "Coragem... eu estou com vocês; o meu Espírito habita no meio de vocês"; "a glória deste templo será maior que a do primeiro" ([04:57:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17820s)). Perspectiva é "olhar através", como a visão de Neemias ([04:58:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17880s)). Aplicação: **"o pior inimigo do melhor de Deus é o bom"** — Satanás não tenta o futuro médico missionário com um assalto, mas com algo bom ([05:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18000s)). Não olhe para trás nem se compare (Fp 3:13) ([05:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18120s)).
 
-**Nota do narrador brasileiro.** Neste ponto, o apresentador da versão brasileira (pastor Edson Bruno, segundo a legenda) informa que o Dr. Woodward está tetraplégico e passa mais de 20 horas por dia na cama, e que aprendeu a não lamentar o que perdeu, mas agradecer pelo que tem ({05:02:00}).
+**Nota do narrador brasileiro.** Neste ponto, o apresentador da versão brasileira (pastor Edson Bruno, segundo a legenda) informa que o Dr. Woodward está tetraplégico e passa mais de 20 horas por dia na cama, e que aprendeu a não lamentar o que perdeu, mas agradecer pelo que tem ([05:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18120s)).
 
-**Comparações.** "E quanto a ele?" (Jo 21:21-22); cada pessoa é única ({05:03:00}). Woodward e a esposa têm cinco filhos, todos diferentes; pais não devem dizer "por que você não é como seu irmão?" (2Co 10:12) ({05:04:00}). "Eis que faço uma coisa nova" (Is 43:19); "uma pegada é como uma sepultura" ({05:06:00}). A essência do templo era espiritual, como o tabernáculo ({05:07:00}).
+**Comparações.** "E quanto a ele?" (Jo 21:21-22); cada pessoa é única ([05:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18180s)). Woodward e a esposa têm cinco filhos, todos diferentes; pais não devem dizer "por que você não é como seu irmão?" (2Co 10:12) ([05:04:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18240s)). "Eis que faço uma coisa nova" (Is 43:19); "uma pegada é como uma sepultura" ([05:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18360s)). A essência do templo era espiritual, como o tabernáculo ([05:07:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18420s)).
 
-**3º sermão: a fé focaliza as motivações (Ag 2:10-19).** O povo trabalhava há meses e a bênção não vinha ({05:08:00}). Ele conta que, menino, deu sua moedinha e voltou para casa procurando dinheiro no chão ({05:09:00}). As perguntas aos sacerdotes: o santo não contagia pelo toque, mas o impuro sim ({05:10:00}). A santidade não é contagiosa; vem pela graça, no tempo de Deus ({05:11:00}). Ele conta do companheiro de viagem à Terra Santa que esperava "ficar santo" por dividir o quarto com um pastor ({05:12:00}). "A doença é transmissível, a saúde não" ({05:13:00}).
+**3º sermão: a fé focaliza as motivações (Ag 2:10-19).** O povo trabalhava há meses e a bênção não vinha ([05:08:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18480s)). Ele conta que, menino, deu sua moedinha e voltou para casa procurando dinheiro no chão ([05:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18540s)). As perguntas aos sacerdotes: o santo não contagia pelo toque, mas o impuro sim ([05:10:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18600s)). A santidade não é contagiosa; vem pela graça, no tempo de Deus ([05:11:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18660s)). Ele conta do companheiro de viagem à Terra Santa que esperava "ficar santo" por dividir o quarto com um pastor ([05:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18720s)). "A doença é transmissível, a saúde não" ([05:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18780s)).
 
-**4º sermão: a fé focaliza os temores (Ag 2:20-23).** O povo temia os vizinhos hostis: sem armas, sem exército, sem bandeira ({05:14:00}). Deus abalará os reinos e fará de Zorobabel um "anel de selar" ({05:16:00}). Ageu falava primeiro aos líderes; Woodward cita um grupo nos EUA que alcança políticos oferecendo-se para orar por eles ({05:17:00}). Hb 12:26-28 comenta Ag 2:6: só o inabalável permanece. Não tema guerras: Deus tem um plano para a história ({05:18:00}).
+**4º sermão: a fé focaliza os temores (Ag 2:20-23).** O povo temia os vizinhos hostis: sem armas, sem exército, sem bandeira ([05:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18840s)). Deus abalará os reinos e fará de Zorobabel um "anel de selar" ([05:16:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18960s)). Ageu falava primeiro aos líderes; Woodward cita um grupo nos EUA que alcança políticos oferecendo-se para orar por eles ([05:17:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19020s)). Hb 12:26-28 comenta Ag 2:6: só o inabalável permanece. Não tema guerras: Deus tem um plano para a história ([05:18:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19080s)).
 
 ## 2. Ideias centrais
 1. Deus em primeiro lugar: as demais prioridades se organizam a partir dele.
@@ -47,25 +47,25 @@
 | 4º | Ag 2:20-23 | os temores (Deus abala os reinos) |
 
 ## 4. Frases-chave
-- "Sem Bíblia não tem café." (regra de um amigo chinês) ({04:44:00}) *(legenda automática; confira no vídeo)*
-- "Fui eu que furei as bolsas e por isso o dinheiro de vocês some." (paráfrase de Ag 1:6, 9) ({04:46:00}) *(legenda automática; confira no vídeo)*
-- "Arrepender-se significa pensar outra vez." ({04:47:00}) *(legenda automática; confira no vídeo)*
-- "O pior inimigo do melhor de Deus é o bom." ({05:00:00}) *(legenda automática; confira no vídeo)*
-- "Uma pegada é como se fosse uma sepultura." (frase de um professor) ({05:06:00}) *(legenda automática; confira no vídeo)*
-- "A doença é transmissível, a saúde não." ({05:13:00}) *(legenda automática; confira no vídeo)*
+- "Sem Bíblia não tem café." (regra de um amigo chinês) ([04:44:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17040s)) *(legenda automática; confira no vídeo)*
+- "Fui eu que furei as bolsas e por isso o dinheiro de vocês some." (paráfrase de Ag 1:6, 9) ([04:46:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17160s)) *(legenda automática; confira no vídeo)*
+- "Arrepender-se significa pensar outra vez." ([04:47:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17220s)) *(legenda automática; confira no vídeo)*
+- "O pior inimigo do melhor de Deus é o bom." ([05:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18000s)) *(legenda automática; confira no vídeo)*
+- "Uma pegada é como se fosse uma sepultura." (frase de um professor) ([05:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18360s)) *(legenda automática; confira no vídeo)*
+- "A doença é transmissível, a saúde não." ([05:13:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18780s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
-- **O alvo de dardos** e as prioridades ({04:41:00}).
-- **"Sem Bíblia, sem café"** ({04:44:00}).
-- **O telhado da primeira igreja** ({04:49:00}).
-- **O tesoureiro e os membros que não contribuíam** ({04:53:00}).
-- **"A banda parou de tocar"**: marchar pela fé ({04:52:00}).
-- **O futuro médico missionário** tentado pelo "bom" ({05:00:00}).
-- **A tetraplegia de Woodward** (nota do narrador) ({05:02:00}).
-- **Os cinco filhos** e as comparações ({05:04:00}).
-- **A moedinha na escola bíblica de férias** ({05:09:00}).
-- **O companheiro de quarto na Terra Santa** que queria "pegar" santidade ({05:12:00}).
-- **Orar por políticos** ({05:17:00}).
+- **O alvo de dardos** e as prioridades ([04:41:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=16860s)).
+- **"Sem Bíblia, sem café"** ([04:44:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17040s)).
+- **O telhado da primeira igreja** ([04:49:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17340s)).
+- **O tesoureiro e os membros que não contribuíam** ([04:53:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17580s)).
+- **"A banda parou de tocar"**: marchar pela fé ([04:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=17520s)).
+- **O futuro médico missionário** tentado pelo "bom" ([05:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18000s)).
+- **A tetraplegia de Woodward** (nota do narrador) ([05:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18120s)).
+- **Os cinco filhos** e as comparações ([05:04:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18240s)).
+- **A moedinha na escola bíblica de férias** ([05:09:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18540s)).
+- **O companheiro de quarto na Terra Santa** que queria "pegar" santidade ([05:12:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=18720s)).
+- **Orar por políticos** ([05:17:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=19020s)).
 
 ## 6. Base bíblica citada
 - **Ag 1:1-15** — 1º sermão.

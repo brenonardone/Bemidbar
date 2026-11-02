@@ -6,17 +6,17 @@
 |---|---|
 | **Livro** | Romanos (capítulos 12-16) |
 | **Parte do curso** | 12 · [vídeo](https://www.youtube.com/watch?v=nO6qNU1kIHU) |
-| **Trecho da aula** | de {{00:51:00}} a {{01:28:00}} |
+| **Trecho da aula** | de {[00:51:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3060s)} a {[01:28:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5280s)} |
 | **Tema do livro, segundo Woodward** | A aplicação prática da justificação: Deus em primeiro lugar, depois a igreja, o governo e o mundo. |
 | **Palavra ou ideia-chave** | "Portanto"; a boa, agradável e perfeita vontade de Deus |
 
 ## 1. Resumo da aula
 
-**A virada para a prática.** Depois da doxologia, vem o "portanto" de Rm 12:1-2: oferecer o corpo em sacrifício vivo e ser transformado pela renovação da mente. Woodward liga isso a Rm 11:36: se Deus é fonte, poder e propósito de tudo, nossas prioridades mudam ({{00:51:00}}, {{00:52:00}}).
+**A virada para a prática.** Depois da doxologia, vem o "portanto" de Rm 12:1-2: oferecer o corpo em sacrifício vivo e ser transformado pela renovação da mente. Woodward liga isso a Rm 11:36: se Deus é fonte, poder e propósito de tudo, nossas prioridades mudam ({[00:51:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3060s)}, {[00:52:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3120s)}).
 
-**A decisão do pastor com fadiga crônica.** Um pastor com doença e deficiência grave decidiu não gastar energia em nenhum projeto que não venha de Deus, não tenha o poder de Deus e não seja para a glória de Deus. Woodward diz que essa decisão deve ser de todo discípulo, e não só dos doentes ou idosos ({{00:52:00}}, {{00:53:00}}).
+**A decisão do pastor com fadiga crônica.** Um pastor com doença e deficiência grave decidiu não gastar energia em nenhum projeto que não venha de Deus, não tenha o poder de Deus e não seja para a glória de Deus. Woodward diz que essa decisão deve ser de todo discípulo, e não só dos doentes ou idosos ({[00:52:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3120s)}, {[00:53:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3180s)}).
 
-**Deus tem uma vontade para você.** Deus é pessoal: pastor, Pai ("Abba"), conhece os fios de cabelo e os dias de nossa vida (Sl 139). É mentira achar que entregar-se a Deus é acabar no pior lugar possível; Woodward confessa que temia ser mandado para viver numa floresta. A vontade de Deus é boa, agradável e perfeita, e pode ser conhecida ({{00:54:00}}, {{00:55:00}}, {{00:56:00}}).
+**Deus tem uma vontade para você.** Deus é pessoal: pastor, Pai ("Abba"), conhece os fios de cabelo e os dias de nossa vida (Sl 139). É mentira achar que entregar-se a Deus é acabar no pior lugar possível; Woodward confessa que temia ser mandado para viver numa floresta. A vontade de Deus é boa, agradável e perfeita, e pode ser conhecida ({[00:54:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3240s)}, {[00:55:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3300s)}, {[00:56:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3360s)}).
 
 **Como conhecer a vontade de Deus (Rm 12:1-2).** Ele propõe passos:
 1. **Centrado em Deus:** reconhecer que Deus é fonte, poder e propósito (a doxologia).
@@ -24,22 +24,22 @@
 3. **Convertido/transformado por Deus:** aqui nossa atitude é passiva, como no nascimento físico; Deus renova a mente, porque os caminhos dele são mais altos que os nossos (Is 55).
 4. **Moldado por Deus, não pelo mundo:** "não vos conformeis". Os jovens se acham inconformados, mas são conformistas (a jaqueta de couro e o jeans do colégio dele). Deus quer "rebeldes santificados".
 5. **Confirmado em Deus:** descobrir os dons e devolvê-los a Deus, o que leva ao centro da vontade dele.
-({{00:57:00}}, {{00:58:00}}, {{00:59:00}}, {{01:00:00}}, {{01:01:00}}, {{01:02:00}}, {{01:03:00}})
+({[00:57:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3420s)}, {[00:58:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3480s)}, {[00:59:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3540s)}, {[01:00:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3600s)}, {[01:01:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3660s)}, {[01:02:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3720s)}, {[01:03:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3780s)})
 
-**O plano da aplicação.** Num novo programa, ele resume a ordem da parte prática: Deus em primeiro lugar (Rm 12:1-2); o corpo de Cristo (Rm 12 e 14); o governo (Rm 13); o mundo (Rm 15-16) ({{01:04:00}}, {{01:05:00}}, {{01:06:00}}).
+**O plano da aplicação.** Num novo programa, ele resume a ordem da parte prática: Deus em primeiro lugar (Rm 12:1-2); o corpo de Cristo (Rm 12 e 14); o governo (Rm 13); o mundo (Rm 15-16) ({[01:04:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3840s)}, {[01:05:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3900s)}, {[01:06:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3960s)}).
 
-**Dons e corpo (Rm 12).** Somando as listas de Romanos, 1 Coríntios e Efésios, são cerca de 20 ou 21 dons, todos do mesmo Espírito. O Espírito trabalha no mundo derramando dons sobre o povo de Deus. Como no corpo, cada membro tem função diferente; lembra Atos 6 (dons pastorais e práticos). Quem ensina deve se dedicar ao ensino e deixar a administração a quem tem esse dom: precisamos uns dos outros ({{01:06:00}}, {{01:07:00}}, {{01:08:00}}, {{01:09:00}}).
+**Dons e corpo (Rm 12).** Somando as listas de Romanos, 1 Coríntios e Efésios, são cerca de 20 ou 21 dons, todos do mesmo Espírito. O Espírito trabalha no mundo derramando dons sobre o povo de Deus. Como no corpo, cada membro tem função diferente; lembra Atos 6 (dons pastorais e práticos). Quem ensina deve se dedicar ao ensino e deixar a administração a quem tem esse dom: precisamos uns dos outros ({[01:06:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3960s)}, {[01:07:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4020s)}, {[01:08:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4080s)}, {[01:09:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4140s)}).
 
-**O amor em prática (Rm 12:9-21).** Amor sem fingimento, pureza, arrependimento, humildade ("ninguém tenha de si mesmo conceito mais elevado"), unidade. Ele distingue o ecumenismo da uniformidade (todos iguais porque ninguém crê em nada mais) do verdadeiro, baseado em sermos uma família em Cristo. Fala de afeto fraternal, partilha, hospitalidade (no grego, "perseguir" as pessoas com amor) e zelo: "nunca lhes falte o zelo" ({{01:09:00}}, {{01:10:00}}, {{01:11:00}}, {{01:12:00}}, {{01:13:00}}).
+**O amor em prática (Rm 12:9-21).** Amor sem fingimento, pureza, arrependimento, humildade ("ninguém tenha de si mesmo conceito mais elevado"), unidade. Ele distingue o ecumenismo da uniformidade (todos iguais porque ninguém crê em nada mais) do verdadeiro, baseado em sermos uma família em Cristo. Fala de afeto fraternal, partilha, hospitalidade (no grego, "perseguir" as pessoas com amor) e zelo: "nunca lhes falte o zelo" ({[01:09:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4140s)}, {[01:10:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4200s)}, {[01:11:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4260s)}, {[01:12:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4320s)}, {[01:13:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4380s)}).
 
-**Áreas cinzentas (Rm 14).** Na igreja de Roma, judeus e gentios discutiam comida, dias sagrados e bebida. Woodward comenta que os apóstolos passaram o dia do Senhor para o primeiro dia da semana por causa da ressurreição. Em questões "acinzentadas" (não preto no branco como roubo ou assassinato), Paulo dá três critérios ({{01:13:00}}, {{01:14:00}}, {{01:15:00}}, {{01:16:00}}, {{01:17:00}}):
-- **Consciência:** resposta condicionada pelo que aprendemos; não é infalível, mas não devemos ir contra ela. Exemplo: os pais legalistas dele não liam jornal no domingo, e até hoje ele deixa o jornal de domingo para segunda ({{01:18:00}}, {{01:19:00}}).
-- **Convicção:** o que o Espírito Santo nos convence; o Espírito não convence todos do mesmo jeito, então não devemos fazer "livrinhos de pode e não pode" para todos ({{01:19:00}}, {{01:20:00}}).
-- **Consideração:** ninguém vive para si; não fazer o irmão tropeçar. História do colega de seminário a quem a música que Woodward ouvia lembrava a vida antiga; ele parou de tocar, não pela regra, mas por amor. A questão deixa de ser "certo ou errado" e passa a ser "você ama seu irmão?" ({{01:20:00}}, {{01:21:00}}, {{01:22:00}}, {{01:23:00}}, {{01:24:00}}).
+**Áreas cinzentas (Rm 14).** Na igreja de Roma, judeus e gentios discutiam comida, dias sagrados e bebida. Woodward comenta que os apóstolos passaram o dia do Senhor para o primeiro dia da semana por causa da ressurreição. Em questões "acinzentadas" (não preto no branco como roubo ou assassinato), Paulo dá três critérios ({[01:13:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4380s)}, {[01:14:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4440s)}, {[01:15:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4500s)}, {[01:16:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4560s)}, {[01:17:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4620s)}):
+- **Consciência:** resposta condicionada pelo que aprendemos; não é infalível, mas não devemos ir contra ela. Exemplo: os pais legalistas dele não liam jornal no domingo, e até hoje ele deixa o jornal de domingo para segunda ({[01:18:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4680s)}, {[01:19:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4740s)}).
+- **Convicção:** o que o Espírito Santo nos convence; o Espírito não convence todos do mesmo jeito, então não devemos fazer "livrinhos de pode e não pode" para todos ({[01:19:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4740s)}, {[01:20:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4800s)}).
+- **Consideração:** ninguém vive para si; não fazer o irmão tropeçar. História do colega de seminário a quem a música que Woodward ouvia lembrava a vida antiga; ele parou de tocar, não pela regra, mas por amor. A questão deixa de ser "certo ou errado" e passa a ser "você ama seu irmão?" ({[01:20:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4800s)}, {[01:21:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4860s)}, {[01:22:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4920s)}, {[01:23:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4980s)}, {[01:24:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5040s)}).
 
-**O governo (Rm 13).** "Dai a César": Deus nunca nos pedirá o que é de César, mas César às vezes pedirá o que é de Deus; há tempo de obediência e de desobediência civil. Sobre temas como o aborto, ele afirma que a Grande Comissão manda fazer discípulos, não criar leis para obrigar descrentes a viver como cristãos. As autoridades são servas de Deus, agentes da justiça; existe uma ira presente de Deus por meio delas e uma ira futura ({{01:24:00}}, {{01:25:00}}, {{01:26:00}}, {{01:27:00}}).
+**O governo (Rm 13).** "Dai a César": Deus nunca nos pedirá o que é de César, mas César às vezes pedirá o que é de Deus; há tempo de obediência e de desobediência civil. Sobre temas como o aborto, ele afirma que a Grande Comissão manda fazer discípulos, não criar leis para obrigar descrentes a viver como cristãos. As autoridades são servas de Deus, agentes da justiça; existe uma ira presente de Deus por meio delas e uma ira futura ({[01:24:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5040s)}, {[01:25:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5100s)}, {[01:26:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5160s)}, {[01:27:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5220s)}).
 
-**O coração de Paulo pelo mundo (Rm 15-16).** Paulo queria ir à Espanha, além de Roma, contando com o apoio dos romanos; afirma ter pregado de Jerusalém até o Ilírico. O capítulo 16 mostra o coração voltado para pessoas. O desafio: aplicar as verdades de Romanos à nossa vida, como Paulo fez ({{01:27:00}}, {{01:28:00}}).
+**O coração de Paulo pelo mundo (Rm 15-16).** Paulo queria ir à Espanha, além de Roma, contando com o apoio dos romanos; afirma ter pregado de Jerusalém até o Ilírico. O capítulo 16 mostra o coração voltado para pessoas. O desafio: aplicar as verdades de Romanos à nossa vida, como Paulo fez ({[01:27:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5220s)}, {[01:28:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5280s)}).
 
 ## 2. Ideias centrais
 
@@ -65,24 +65,24 @@
 
 ## 4. Frases-chave
 
-1. "Não quero usar minha energia em nenhum projeto que não venha de Deus, que não tenha o poder de Deus e que não seja para glória de Deus." ({{00:53:00}}; legenda automática; confira no vídeo)
-2. "A maior dificuldade em conhecer a vontade de Deus não está na vontade de Deus, está na sua vontade." ({{00:57:00}}; legenda automática; confira no vídeo)
-3. "Deus não é chato." ({{00:55:00}}; legenda automática; confira no vídeo)
-4. "Deus coloca uma tendência em cada um de nós para sermos rebeldes santificados." ({{01:02:00}}; legenda automática; confira no vídeo)
-5. "A consciência é uma resposta condicionada." ({{01:18:00}}; legenda automática; confira no vídeo)
-6. "A questão é: você ama ou não ama o seu irmão?" ({{01:23:00}}; legenda automática; confira no vídeo)
-7. "Ele não disse: vão e criem leis para que todos vivam como cristãos." ({{01:25:00}}; legenda automática; confira no vídeo)
+1. "Não quero usar minha energia em nenhum projeto que não venha de Deus, que não tenha o poder de Deus e que não seja para glória de Deus." ({[00:53:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3180s)}; legenda automática; confira no vídeo)
+2. "A maior dificuldade em conhecer a vontade de Deus não está na vontade de Deus, está na sua vontade." ({[00:57:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3420s)}; legenda automática; confira no vídeo)
+3. "Deus não é chato." ({[00:55:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3300s)}; legenda automática; confira no vídeo)
+4. "Deus coloca uma tendência em cada um de nós para sermos rebeldes santificados." ({[01:02:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3720s)}; legenda automática; confira no vídeo)
+5. "A consciência é uma resposta condicionada." ({[01:18:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4680s)}; legenda automática; confira no vídeo)
+6. "A questão é: você ama ou não ama o seu irmão?" ({[01:23:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4980s)}; legenda automática; confira no vídeo)
+7. "Ele não disse: vão e criem leis para que todos vivam como cristãos." ({[01:25:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=5100s)}; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **O pastor com fadiga crônica:** só gastar energia no que vem de Deus, tem o poder de Deus e é para a glória de Deus ({{00:52:00}}). A aula não diz quem é; é possível que Woodward fale de si mesmo, mas isso não está dito.
-- **O medo da floresta:** ele achava que, se se entregasse, Deus o mandaria viver numa floresta ({{00:55:00}}).
-- **"Aceito" ou "rejeitado":** Deus examina nossos planos à luz dos dons que nos deu ({{00:56:00}}).
-- **Letras imensas no céu:** quem não quer obedecer não veria a vontade de Deus nem escrita no céu ({{00:58:00}}).
-- **O nascimento físico:** nossa participação foi passiva, como na transformação pela renovação da mente ({{00:59:00}}).
-- **Jaqueta de couro e jeans:** os "inconformados" do colégio eram todos iguais ({{01:02:00}}).
-- **O jornal de domingo:** a consciência formada pelos pais legalistas ({{01:18:00}}).
-- **A música no alojamento do seminário:** abrir mão por consideração, não por regra ({{01:21:00}}).
+- **O pastor com fadiga crônica:** só gastar energia no que vem de Deus, tem o poder de Deus e é para a glória de Deus ({[00:52:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3120s)}). A aula não diz quem é; é possível que Woodward fale de si mesmo, mas isso não está dito.
+- **O medo da floresta:** ele achava que, se se entregasse, Deus o mandaria viver numa floresta ({[00:55:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3300s)}).
+- **"Aceito" ou "rejeitado":** Deus examina nossos planos à luz dos dons que nos deu ({[00:56:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3360s)}).
+- **Letras imensas no céu:** quem não quer obedecer não veria a vontade de Deus nem escrita no céu ({[00:58:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3480s)}).
+- **O nascimento físico:** nossa participação foi passiva, como na transformação pela renovação da mente ({[00:59:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3540s)}).
+- **Jaqueta de couro e jeans:** os "inconformados" do colégio eram todos iguais ({[01:02:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=3720s)}).
+- **O jornal de domingo:** a consciência formada pelos pais legalistas ({[01:18:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4680s)}).
+- **A música no alojamento do seminário:** abrir mão por consideração, não por regra ({[01:21:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=4860s)}).
 
 ## 6. Base bíblica citada
 

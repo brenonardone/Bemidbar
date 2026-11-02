@@ -6,20 +6,20 @@
 |---|---|
 | **Livro** | Introdução aos profetas menores (Oseias a Malaquias) |
 | **Parte do curso** | 07 · [vídeo](https://www.youtube.com/watch?v=8iQvWTI9zek) |
-| **Trecho da aula** | de {00:00:00} a {00:02:00} (com retomadas ao longo da aula) |
+| **Trecho da aula** | de [00:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=0s) a [00:02:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=120s) (com retomadas ao longo da aula) |
 | **Tema, segundo Woodward** | Os "menores" não são inferiores: são os "Doze", que disseram a verdade com menos palavras. |
 | **Palavra ou ideia-chave** | "Os Doze" / "últimos profetas" |
 
 ## 1. Resumo da aula
-A introdução é curta. Woodward explica que os livros de Oseias a Malaquias são chamados "profetas menores" só por serem mais curtos que Isaías, Jeremias, Ezequiel e Daniel. Ele acha o nome infeliz, porque sugere inferioridade. Lembra que, no cânon hebraico, Isaías, Jeremias e Ezequiel eram chamados de "primeiros profetas" e os de Oseias a Malaquias de "últimos profetas", e que os doze livros eram guardados juntos, como uma unidade, conhecida como "os Doze", para que nenhum se perdesse ({00:00:00}).
+A introdução é curta. Woodward explica que os livros de Oseias a Malaquias são chamados "profetas menores" só por serem mais curtos que Isaías, Jeremias, Ezequiel e Daniel. Ele acha o nome infeliz, porque sugere inferioridade. Lembra que, no cânon hebraico, Isaías, Jeremias e Ezequiel eram chamados de "primeiros profetas" e os de Oseias a Malaquias de "últimos profetas", e que os doze livros eram guardados juntos, como uma unidade, conhecida como "os Doze", para que nenhum se perdesse ([00:00:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=0s)).
 
-Ele sugere que esses profetas talvez tenham sido até mais importantes, porque conseguiram sintetizar melhor a verdade e dizer o necessário com menos palavras ({00:01:00}).
+Ele sugere que esses profetas talvez tenham sido até mais importantes, porque conseguiram sintetizar melhor a verdade e dizer o necessário com menos palavras ([00:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=60s)).
 
 Ao longo da aula, ele volta a algumas ideias gerais sobre os Doze:
-- Só Oseias e Amós pregaram ao reino do norte; os demais pregaram principalmente a Judá; Jonas pregou a Nínive ({00:03:00}).
-- Todos pregaram o amor de Deus e uma mensagem de esperança, não apenas "fogo e enxofre" ({00:06:00}).
-- Todos anunciaram o retorno espiritual e a restauração de Israel, e muitas dessas profecias, segundo ele, ainda não se cumpriram ({00:20:00}).
-- Para ler os profetas, é útil observar os reis contemporâneos de cada um, mas o principal é buscar a aplicação pessoal da mensagem ({00:52:00}).
+- Só Oseias e Amós pregaram ao reino do norte; os demais pregaram principalmente a Judá; Jonas pregou a Nínive ([00:03:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=180s)).
+- Todos pregaram o amor de Deus e uma mensagem de esperança, não apenas "fogo e enxofre" ([00:06:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=360s)).
+- Todos anunciaram o retorno espiritual e a restauração de Israel, e muitas dessas profecias, segundo ele, ainda não se cumpriram ([00:20:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1200s)).
+- Para ler os profetas, é útil observar os reis contemporâneos de cada um, mas o principal é buscar a aplicação pessoal da mensagem ([00:52:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=3120s)).
 
 ## 2. Ideias centrais
 1. "Menor" se refere ao tamanho do livro, não à importância do profeta.
@@ -32,8 +32,8 @@ Ao longo da aula, ele volta a algumas ideias gerais sobre os Doze:
 A aula segue a ordem canônica: Oseias, Joel, Amós, Obadias, Jonas, Miqueias, Naum, Habacuque, Sofonias, Ageu, Zacarias e Malaquias. Ele não apresenta um esquema geral dos Doze além da distinção "primeiros/últimos profetas" e da divisão entre profetas do norte (Oseias, Amós), do sul (a maioria) e Jonas (Nínive).
 
 ## 4. Frases-chave
-- "Não há nada de inferior nos livros dos profetas menores." ({00:01:00}) *(legenda automática; confira no vídeo)*
-- Eles "foram capazes de dizer o que precisavam com menos palavras." ({00:01:00}) *(legenda automática; confira no vídeo)*
+- "Não há nada de inferior nos livros dos profetas menores." ([00:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=60s)) *(legenda automática; confira no vídeo)*
+- Eles "foram capazes de dizer o que precisavam com menos palavras." ([00:01:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=60s)) *(legenda automática; confira no vídeo)*
 
 ## 5. Ilustrações e histórias que ele usa
 Nenhuma ilustração na introdução propriamente dita.

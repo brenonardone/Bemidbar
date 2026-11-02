@@ -6,38 +6,38 @@
 |---|---|
 | **Livro** | Efésios (capítulos 5-6) |
 | **Parte do curso** | 16 · [vídeo](https://www.youtube.com/watch?v=Y5btwyz-P6o) |
-| **Trecho da aula** | de {{00:46:00}} a {{01:16:00}} (com resumo em {{00:53:00}}) |
+| **Trecho da aula** | de {[00:46:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2760s)} a {[01:16:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4560s)} (com resumo em {[00:53:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3180s)}) |
 | **Tema do livro, segundo Woodward** | A vida nas regiões celestiais se prova no andar diário, começando em casa, e na batalha espiritual. |
 | **Palavra ou ideia-chave** | "Andai"; "enchei-vos do Espírito" (Ef 5:18); os cinco elos do casamento |
 
 ## 1. Resumo da aula
 
-**Andar com Cristo (Ef 5:1-17).** Depois de vestir o novo homem, Paulo manda "andar". A vida cristã é um andar diário. Ele destaca: andar em amor, como imitadores de Deus (sem amor não há corpo de Cristo); andar como filhos da luz (bondade, justiça e verdade), discernindo o que agrada ao Senhor; andar com cuidado, como sábios, remindo o tempo. Alguns crentes estão com "a cabeça tão no céu" que esquecem de viver na terra: "ande de cabeça erguida e olhos abertos" ({{00:46:00}}, {{00:47:00}}).
+**Andar com Cristo (Ef 5:1-17).** Depois de vestir o novo homem, Paulo manda "andar". A vida cristã é um andar diário. Ele destaca: andar em amor, como imitadores de Deus (sem amor não há corpo de Cristo); andar como filhos da luz (bondade, justiça e verdade), discernindo o que agrada ao Senhor; andar com cuidado, como sábios, remindo o tempo. Alguns crentes estão com "a cabeça tão no céu" que esquecem de viver na terra: "ande de cabeça erguida e olhos abertos" ({[00:46:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2760s)}, {[00:47:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2820s)}).
 
-**Compaixão: o céu que toca a terra.** Viver nas regiões celestiais não é virar monge. A compaixão que gera obras sociais vem do coração de Deus; muitas instituições e hospitais nasceram assim. Um evangelista pregou numa favela; duas moças de rua se converteram e perguntaram: "Para onde vamos? Não temos onde morar". Ele abriu lares para moças e mães solteiras. O juízo final, segundo Jesus (Mt 25), será sobre ter dado de comer, beber, vestir e visitar, e "aí a igreja tem falhado" ({{00:47:00}}, {{00:48:00}}, {{00:49:00}}, {{00:50:00}}).
+**Compaixão: o céu que toca a terra.** Viver nas regiões celestiais não é virar monge. A compaixão que gera obras sociais vem do coração de Deus; muitas instituições e hospitais nasceram assim. Um evangelista pregou numa favela; duas moças de rua se converteram e perguntaram: "Para onde vamos? Não temos onde morar". Ele abriu lares para moças e mães solteiras. O juízo final, segundo Jesus (Mt 25), será sobre ter dado de comer, beber, vestir e visitar, e "aí a igreja tem falhado" ({[00:47:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2820s)}, {[00:48:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2880s)}, {[00:49:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2940s)}, {[00:50:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3000s)}).
 
-**Enchei-vos do Espírito (Ef 5:18).** É nesse contexto que vem a ordem: não vos embriagueis com vinho, mas enchei-vos do Espírito. Não é "teologia líquida", como se o Espírito fosse um líquido. "A questão não é quanto do Espírito Santo você tem, mas quanto o Espírito Santo tem de você." Em vez de estar sob a influência do álcool, estar sob a influência do Espírito: ser cheio é ser controlado por Ele, e é o Espírito que dá a "dinâmica" para viver nas regiões celestiais ({{00:50:00}}, {{00:51:00}}).
+**Enchei-vos do Espírito (Ef 5:18).** É nesse contexto que vem a ordem: não vos embriagueis com vinho, mas enchei-vos do Espírito. Não é "teologia líquida", como se o Espírito fosse um líquido. "A questão não é quanto do Espírito Santo você tem, mas quanto o Espírito Santo tem de você." Em vez de estar sob a influência do álcool, estar sob a influência do Espírito: ser cheio é ser controlado por Ele, e é o Espírito que dá a "dinâmica" para viver nas regiões celestiais ({[00:50:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3000s)}, {[00:51:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3060s)}).
 
-**Resumo da aplicação.** Ele recapitula: despir os trapos e vestir as roupas novas; viver em amor, como filhos da luz, no Espírito, com cuidado, nas regiões celestiais como parte da igreja ({{00:53:00}}).
+**Resumo da aplicação.** Ele recapitula: despir os trapos e vestir as roupas novas; viver em amor, como filhos da luz, no Espírito, com cuidado, nas regiões celestiais como parte da igreja ({[00:53:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3180s)}).
 
-**Em casa primeiro (Ef 5:21-33).** O lugar mais difícil para aplicar Efésios é a própria casa. Os recém-convertidos querem pregar em estádios e prisões, mas o último lugar onde querem aplicar a nova vida é em casa, e Paulo começa por lá ({{00:55:00}}). Ele lê a oração "o grande teste": Senhor, ajuda-me a viver diante dos que estão mais perto de mim, porque com quem vejo de vez em quando é fácil ser gentil ({{00:55:00}}, {{00:56:00}}, {{00:57:00}}). Em casa, quando a porta se fecha, "somos nós mesmos" ({{00:57:00}}).
+**Em casa primeiro (Ef 5:21-33).** O lugar mais difícil para aplicar Efésios é a própria casa. Os recém-convertidos querem pregar em estádios e prisões, mas o último lugar onde querem aplicar a nova vida é em casa, e Paulo começa por lá ({[00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)}). Ele lê a oração "o grande teste": Senhor, ajuda-me a viver diante dos que estão mais perto de mim, porque com quem vejo de vez em quando é fácil ser gentil ({[00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)}, {[00:56:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3360s)}, {[00:57:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3420s)}). Em casa, quando a porta se fecha, "somos nós mesmos" ({[00:57:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3420s)}).
 
-**Submissão e liderança.** Ele lê Ef 5:21-29. Muitas mulheres dizem não gostar de Paulo, mas onde o evangelho chega a mulher passa a ser valorizada. Ilustra com o comandante do avião: só um responde por tudo. Ser "cabeça" é ser responsável por todas as áreas da casa (finanças, educação dos filhos) diante de Deus; a mulher deve "facilitar" e ser parte da solução. O modelo é Cristo e a igreja (também 1Pe 3): o marido como pastor, a mulher como ovelha. "Para quem é mais difícil: para o pastor ou para a ovelha?" ({{00:58:00}}, {{00:59:00}}, {{01:00:00}}, {{01:01:00}}).
+**Submissão e liderança.** Ele lê Ef 5:21-29. Muitas mulheres dizem não gostar de Paulo, mas onde o evangelho chega a mulher passa a ser valorizada. Ilustra com o comandante do avião: só um responde por tudo. Ser "cabeça" é ser responsável por todas as áreas da casa (finanças, educação dos filhos) diante de Deus; a mulher deve "facilitar" e ser parte da solução. O modelo é Cristo e a igreja (também 1Pe 3): o marido como pastor, a mulher como ovelha. "Para quem é mais difícil: para o pastor ou para a ovelha?" ({[00:58:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3480s)}, {[00:59:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3540s)}, {[01:00:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3600s)}, {[01:01:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3660s)}).
 
-**"Assim como" Cristo.** No grego, "assim como" significa "exatamente da mesma maneira": o marido deve se entregar como Cristo se entregou. Woodward conta que chegava em casa como uma "esponja sugada" depois de pastorear o dia inteiro, e vinham as "quatro esponjinhas" e a "esponja maior" precisando absorver. Na carne, queria dar uns trocados às crianças e se fechar no quarto com o jornal; mas a ordem é entregar-se ({{01:02:00}}, {{01:03:00}}).
+**"Assim como" Cristo.** No grego, "assim como" significa "exatamente da mesma maneira": o marido deve se entregar como Cristo se entregou. Woodward conta que chegava em casa como uma "esponja sugada" depois de pastorear o dia inteiro, e vinham as "quatro esponjinhas" e a "esponja maior" precisando absorver. Na carne, queria dar uns trocados às crianças e se fechar no quarto com o jornal; mas a ordem é entregar-se ({[01:02:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3720s)}, {[01:03:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3780s)}).
 
-**Os cinco elos duplos.** Mostra uma escultura africana em madeira: homem e mulher unidos por uma corrente de cinco elos duplos (rua de mão dupla), cada um com uma argola no alto da cabeça ({{01:04:00}}, {{01:05:00}}, {{01:06:00}}):
+**Os cinco elos duplos.** Mostra uma escultura africana em madeira: homem e mulher unidos por uma corrente de cinco elos duplos (rua de mão dupla), cada um com uma argola no alto da cabeça ({[01:04:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3840s)}, {[01:05:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3900s)}, {[01:06:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3960s)}):
 - **Argola no alto da cabeça: relacionamento espiritual**, o fundamento da unidade. Antes de serem um, cada um é um com Cristo.
-- **Comunicação, a ferramenta da unidade.** "Sempre existe comunicação"; a questão é o que se comunica. A senhora que precisava "ouvir" o silêncio do marido. Problemas são como bactérias: multiplicam-se no escuro e morrem na luz ({{01:06:00}}, {{01:07:00}}).
-- **Compatibilidade, a evidência da unidade:** valores, objetivos, estilo de vida ({{01:08:00}}).
-- **Amor (ágape), a dinâmica da unidade:** incondicional, sem egoísmo; "mais bem-aventurado é dar" ({{01:08:00}}, {{01:09:00}}).
-- **Compreensão, o crescimento da unidade:** cita Paul Tournier (*Compreender-se um ao outro*): entender as diferenças entre homem e mulher e o passado do cônjuge; 1Pe 3:7 ({{01:09:00}}, {{01:10:00}}).
-- **Expressão física, a alegria da unidade:** o sexo como comunicação intensa; sem os outros elos, ele se torna estéril ({{01:11:00}}, {{01:12:00}}).
-E o **triângulo**: marido e mulher na base, Deus no topo; quanto mais se aproximam de Deus, mais perto ficam um do outro ({{01:13:00}}).
+- **Comunicação, a ferramenta da unidade.** "Sempre existe comunicação"; a questão é o que se comunica. A senhora que precisava "ouvir" o silêncio do marido. Problemas são como bactérias: multiplicam-se no escuro e morrem na luz ({[01:06:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3960s)}, {[01:07:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4020s)}).
+- **Compatibilidade, a evidência da unidade:** valores, objetivos, estilo de vida ({[01:08:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4080s)}).
+- **Amor (ágape), a dinâmica da unidade:** incondicional, sem egoísmo; "mais bem-aventurado é dar" ({[01:08:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4080s)}, {[01:09:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4140s)}).
+- **Compreensão, o crescimento da unidade:** cita Paul Tournier (*Compreender-se um ao outro*): entender as diferenças entre homem e mulher e o passado do cônjuge; 1Pe 3:7 ({[01:09:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4140s)}, {[01:10:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4200s)}).
+- **Expressão física, a alegria da unidade:** o sexo como comunicação intensa; sem os outros elos, ele se torna estéril ({[01:11:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4260s)}, {[01:12:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4320s)}).
+E o **triângulo**: marido e mulher na base, Deus no topo; quanto mais se aproximam de Deus, mais perto ficam um do outro ({[01:13:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4380s)}).
 
-**Todos os relacionamentos.** As mesmas verdades valem para senhores e servos (hoje, patrões e empregados), pais e filhos: "as capas para relacionamentos" ({{01:13:00}}, {{01:14:00}}).
+**Todos os relacionamentos.** As mesmas verdades valem para senhores e servos (hoje, patrões e empregados), pais e filhos: "as capas para relacionamentos" ({[01:13:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4380s)}, {[01:14:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4440s)}).
 
-**A batalha nas regiões celestiais (Ef 6:10-20).** No capítulo 6, "regiões celestiais" aparece em sentido negativo: há espíritos bons e maus; nossa luta não é contra carne e sangue. Paulo escreveu preso, acorrentado entre soldados que revezavam (Woodward imagina que ditava a carta a eles), e usou a armadura do soldado: capacete da salvação, couraça da justiça, escudo da fé, espada do Espírito (a Palavra), pés calçados com o evangelho da paz. "Um pé no mundo real e outro nos lugares celestiais"; lutar no poder do Espírito, não nas próprias forças ({{01:14:00}}, {{01:15:00}}, {{01:16:00}}).
+**A batalha nas regiões celestiais (Ef 6:10-20).** No capítulo 6, "regiões celestiais" aparece em sentido negativo: há espíritos bons e maus; nossa luta não é contra carne e sangue. Paulo escreveu preso, acorrentado entre soldados que revezavam (Woodward imagina que ditava a carta a eles), e usou a armadura do soldado: capacete da salvação, couraça da justiça, escudo da fé, espada do Espírito (a Palavra), pés calçados com o evangelho da paz. "Um pé no mundo real e outro nos lugares celestiais"; lutar no poder do Espírito, não nas próprias forças ({[01:14:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4440s)}, {[01:15:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4500s)}, {[01:16:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4560s)}).
 
 ## 2. Ideias centrais
 
@@ -63,29 +63,29 @@ E o **triângulo**: marido e mulher na base, Deus no topo; quanto mais se aproxi
 
 ## 4. Frases-chave
 
-1. "Ande olhando ao redor, de cabeça erguida e olhos bem abertos." ({{00:47:00}}; legenda automática; confira no vídeo)
-2. "A compaixão que motiva as obras sociais não nasce naturalmente dos corações dos homens, mas do coração de Deus." ({{00:48:00}}; legenda automática; confira no vídeo)
-3. "A questão, na verdade, não é saber quanto do Espírito Santo você tem, mas quanto o Espírito Santo tem de você." ({{00:51:00}}; legenda automática; confira no vídeo)
-4. "Ser cheio do Espírito Santo significa ser controlado por ele." ({{00:51:00}}; legenda automática; confira no vídeo)
-5. "Quando chegamos em casa e a porta se fecha, somos nós mesmos." ({{00:57:00}}; legenda automática; confira no vídeo)
-6. "Para quem é mais difícil? Para o pastor ou para a ovelha?" ({{01:01:00}}; legenda automática; confira no vídeo)
-7. Os problemas de comunicação "são como bactérias que se multiplicam no escuro, mas não resistem à luz." ({{01:07:00}}; legenda automática; confira no vídeo)
-8. "Devemos viver com um pé no mundo real e outro nos lugares celestiais." ({{01:16:00}}; legenda automática; confira no vídeo)
+1. "Ande olhando ao redor, de cabeça erguida e olhos bem abertos." ({[00:47:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2820s)}; legenda automática; confira no vídeo)
+2. "A compaixão que motiva as obras sociais não nasce naturalmente dos corações dos homens, mas do coração de Deus." ({[00:48:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2880s)}; legenda automática; confira no vídeo)
+3. "A questão, na verdade, não é saber quanto do Espírito Santo você tem, mas quanto o Espírito Santo tem de você." ({[00:51:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3060s)}; legenda automática; confira no vídeo)
+4. "Ser cheio do Espírito Santo significa ser controlado por ele." ({[00:51:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3060s)}; legenda automática; confira no vídeo)
+5. "Quando chegamos em casa e a porta se fecha, somos nós mesmos." ({[00:57:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3420s)}; legenda automática; confira no vídeo)
+6. "Para quem é mais difícil? Para o pastor ou para a ovelha?" ({[01:01:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3660s)}; legenda automática; confira no vídeo)
+7. Os problemas de comunicação "são como bactérias que se multiplicam no escuro, mas não resistem à luz." ({[01:07:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4020s)}; legenda automática; confira no vídeo)
+8. "Devemos viver com um pé no mundo real e outro nos lugares celestiais." ({[01:16:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4560s)}; legenda automática; confira no vídeo)
 
 ## 5. Ilustrações e histórias que ele usa
 
-- **Crentes com a "cabeça no céu" demais** ({{00:47:00}}).
-- **O evangelista e as duas moças de rua: "para onde vamos?"** ({{00:48:00}}).
-- **"Teologia líquida":** o Espírito não é um líquido ({{00:51:00}}).
-- **A oração "o grande teste"** ({{00:55:00}}).
-- **As várias "caras":** para o mundo, o trabalho, os amigos e a família ({{00:57:00}}).
-- **O comandante do avião:** só um responde por tudo ({{00:59:00}}).
-- **A esponja sugada e as "esponjinhas"** ({{01:02:00}}).
-- **A escultura africana dos cinco elos duplos** ({{01:04:00}}).
-- **"Preciso ouvir quando ele não fala"** ({{01:06:00}}).
-- **Bactérias no escuro e na luz** ({{01:07:00}}).
-- **O triângulo com Deus no topo** ({{01:13:00}}).
-- **Paulo acorrentado entre soldados e a armadura** ({{01:15:00}}).
+- **Crentes com a "cabeça no céu" demais** ({[00:47:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2820s)}).
+- **O evangelista e as duas moças de rua: "para onde vamos?"** ({[00:48:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=2880s)}).
+- **"Teologia líquida":** o Espírito não é um líquido ({[00:51:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3060s)}).
+- **A oração "o grande teste"** ({[00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)}).
+- **As várias "caras":** para o mundo, o trabalho, os amigos e a família ({[00:57:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3420s)}).
+- **O comandante do avião:** só um responde por tudo ({[00:59:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3540s)}).
+- **A esponja sugada e as "esponjinhas"** ({[01:02:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3720s)}).
+- **A escultura africana dos cinco elos duplos** ({[01:04:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3840s)}).
+- **"Preciso ouvir quando ele não fala"** ({[01:06:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3960s)}).
+- **Bactérias no escuro e na luz** ({[01:07:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4020s)}).
+- **O triângulo com Deus no topo** ({[01:13:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4380s)}).
+- **Paulo acorrentado entre soldados e a armadura** ({[01:15:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4500s)}).
 
 ## 6. Base bíblica citada
 
