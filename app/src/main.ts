@@ -3,7 +3,17 @@ import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.t
 import { exportarPdf } from "./pdf.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
-const dados: Dados = JSON.parse(document.getElementById("dados")!.textContent!);
+let dados = undefined as unknown as Dados;
+
+/** Os dados vêm comprimidos (gzip + base64) para caber no limite do artifact. */
+async function carregarDados(): Promise<Dados> {
+  const el = document.getElementById("dados")!;
+  const bruto = el.textContent!.trim();
+  if (el.getAttribute("type") === "application/json") return JSON.parse(bruto);
+  const bin = Uint8Array.from(atob(bruto), (c) => c.charCodeAt(0));
+  const fluxo = new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(fluxo).text());
+}
 const app = document.getElementById("app")!;
 const campoBusca = document.getElementById("busca") as HTMLInputElement;
 
@@ -750,6 +760,7 @@ function vBusca(q: string): void {
 /* ---------- roteador ---------- */
 
 function render(): void {
+  if (!dados) return;
   const rota = decodeURIComponent(location.hash.slice(1)) || "inicio";
   abas(rota);
   if (estado.busca.trim()) return vBusca(estado.busca.trim());
@@ -813,4 +824,11 @@ window.addEventListener("hashchange", () => {
   }
   render();
 });
-render();
+carregarDados()
+  .then((d) => {
+    dados = d;
+    render();
+  })
+  .catch((e) => {
+    app.innerHTML = `<div class="card vazio-card"><p>Não foi possível carregar os dados: ${escapeHtml(String(e))}</p></div>`;
+  });

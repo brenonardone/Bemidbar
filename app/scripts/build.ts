@@ -6,6 +6,7 @@
  */
 import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { gzipSync } from "node:zlib";
 import { build } from "esbuild";
 import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
@@ -348,7 +349,7 @@ async function main(): Promise<void> {
     write: false,
   });
   const css = readFileSync(path.join(APP, "src/styles.css"), "utf8");
-  const json = JSON.stringify(dados).replace(/</g, "\\u003c");
+  const json = gzipSync(Buffer.from(JSON.stringify(dados)), { level: 9 }).toString("base64");
   const html = `<title>Bemidbar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Estudos bíblicos, sermões e livros em escrita">
@@ -366,7 +367,7 @@ async function main(): Promise<void> {
   </div>
 </header>
 <main id="app"></main>
-<script id="dados" type="application/json">${json}</script>
+<script id="dados" type="application/gzip-base64">${json}</script>
 <script>${js.outputFiles[0].text}</script>
 `;
   mkdirSync(path.join(APP, "dist"), { recursive: true });
