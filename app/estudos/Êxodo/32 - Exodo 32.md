@@ -258,7 +258,7 @@ Quatro perguntas guiam o estudo:
 - **v. 30, "porventura, farei propiciação":** *'ulay akhapperah*. "Talvez." Moisés não tem certeza. Ele não pode garantir o perdão. *Kipper* é o verbo da expiação, o mesmo do propiciatório (*kapporet*, 25:17) e do resgate (*kofer*, 30:12). Moisés está disposto a ser, ele mesmo, o meio da expiação.
 - **v. 31, "Ora, o povo cometeu grande pecado":** *'anna*, "ah!", "por favor!": uma interjeição de dor. Diante de Deus, Moisés confessa o pecado do povo como se fosse seu (cf. Dn 9:5; Ne 1:6: "pecamos"). Ele não defende o pecado; ele se coloca ao lado dos pecadores.
 - **v. 31, "deuses de ouro":** Moisés chama o bezerro pelo que é. Sem eufemismos.
-- **v. 32, "Agora, pois, perdoa-lhe o pecado; ou, se não":** a frase no hebraico está quebrada. Literalmente: "E agora, se perdoares o pecado deles..." e a frase não termina. É uma anacoluto, a oração de quem engasga, de quem não consegue completar a frase. Depois, recomeça: "e, se não...". É uma das orações mais emocionadas da Bíblia. O verbo "perdoar" é *nasa'*, "levantar", "carregar": "se tu carregares o pecado deles". A pergunta implícita é: quem vai carregar?
+- **v. 32, "Agora, pois, perdoa-lhe o pecado; ou, se não":** a frase no hebraico está quebrada. Literalmente: "E agora, se perdoares o pecado deles..." e a frase não termina. É um anacoluto, a oração de quem engasga, de quem não consegue completar a frase. Depois, recomeça: "e, se não...". É uma das orações mais emocionadas da Bíblia. O verbo "perdoar" é *nasa'*, "levantar", "carregar": "se tu carregares o pecado deles". A pergunta implícita é: quem vai carregar?
 - **v. 32, "risca-me, peço-te, do livro que escreveste":** *mecheni na*, "apaga-me, por favor". Moisés não está pedindo para morrer com o povo; está oferecendo a própria vida (e a sua relação com Deus) no lugar do povo. Se não houver perdão, ele não quer ser salvo sozinho. Lembre-se do v. 10: Deus tinha oferecido destruir o povo e fazer de Moisés uma grande nação. Moisés agora diz o contrário: "se o povo for apagado, apaga-me também; e, se for possível, que eu seja apagado para que eles vivam". É amor de pastor. Ele recusa ser salvo sem o seu povo.
 - **Moisés e Paulo:** "Porque eu mesmo desejaria ser anátema, separado de Cristo, por amor de meus irmãos, meus compatriotas, segundo a carne" (Rm 9:3). Paulo usa o tempo verbal que expressa um desejo impossível ("eu desejaria", *ēuchomēn*), sabendo que nada pode separá-lo do amor de Cristo (Rm 8:38-39). Os dois homens mostram o mesmo coração: um amor que estaria disposto a perder tudo pela salvação dos outros. E os dois apontam, sem poder cumprir, para Aquele que realmente foi "feito maldição" em nosso lugar (Gl 3:13).
 - **v. 33, "Riscarei do meu livro todo aquele que pecar contra mim":** Deus recusa a oferta de Moisés. Por quê? Porque Moisés também era pecador (ele mesmo morreria fora da terra prometida, Nm 20:12) e não podia ser substituto de ninguém. "Cada um morrerá pela sua própria iniquidade" (Jr 31:30; Ez 18:4, 20). Um pecador não pode pagar pela dívida de outro. A oferta de Moisés é linda, mas insuficiente. O princípio da justiça permanece: o pecado não pode ser simplesmente ignorado.
@@ -277,7 +277,6 @@ Quatro perguntas guiam o estudo:
 |---|---|---|---|---|
 | 1 | בֹשֵׁשׁ | *boshesh* | tardava, demorava | a demora que testa a fé |
 | 1 | קוּם עֲשֵׂה־לָנוּ | *qum 'aseh-lanu* | levanta-te, faze-nos | o deus fabricado sob medida |
-| 1 | אֱלֹהִים | *elohim* | deuses (ou Deus) | aqui com verbo no plural |
 | 1 | יֵלְכוּ לְפָנֵינוּ | *yelekhu lefaneinu* | vão adiante de nós | contra a nuvem que ia adiante (13:21) |
 | 2 | נִזְמֵי הַזָּהָב | *nizmei hazzahav* | argolas de ouro | o despojo do Egito (12:35) |
 | 4 | חֶרֶט | *cheret* | buril, ferramenta de gravar | Arão como artesão |
@@ -289,7 +288,6 @@ Quatro perguntas guiam o estudo:
 | 8 | סָרוּ מַהֵר | *saru maher* | desviaram-se depressa | quarenta dias depois do "faremos" |
 | 9 | קְשֵׁה־עֹרֶף | *qesheh-'oref* | dura cerviz | o boi que não aceita o jugo; At 7:51 |
 | 10 | הַנִּיחָה לִּי | *hannichah li* | deixa-me | convite velado à intercessão |
-| 10 | אַף | *'af* | ira (lit. nariz) | a ira que "arde" |
 | 10 | כָּלָה | *kalah* | consumir, acabar | destruição total |
 | 10 | גּוֹי גָּדוֹל | *goy gadol* | grande nação | a promessa a Abraão (Gn 12:2) oferecida a Moisés |
 | 11 | וַיְחַל | *vaychal* | suplicou (abrandou a face) | buscar o favor de alguém |
@@ -299,7 +297,6 @@ Quatro perguntas guiam o estudo:
 | 13 | נִשְׁבַּעְתָּ בָּךְ | *nishba'ta bakh* | juraste por ti mesmo | Gn 22:16 |
 | 16 | מִכְתַּב אֱלֹהִים | *mikhtav Elohim* | escritura de Deus | a lei inteiramente divina |
 | 16 | חָרוּת | *charut* | gravada | os rabinos leram *cherut*, "liberdade" |
-| 18 | עַנּוֹת | *'annot* | cantar, gritar | o jogo de palavras de Moisés |
 | 19 | מְחֹלֹת | *mecholot* | danças | as mesmas de Miriã (15:20) |
 | 19 | שִׁבֵּר | *shibber* | despedaçou | a aliança rompida |
 | 20 | דַּק | *daq* | pó fino | a destruição completa do ídolo |
@@ -312,7 +309,6 @@ Quatro perguntas guiam o estudo:
 | 29 | מִלְאוּ יֶדְכֶם | *mil'u yedkhem* | enchei as mãos, consagrai-vos | a fórmula de ordenação (29:9) |
 | 30 | אוּלַי | *'ulay* | porventura, talvez | Moisés não pode garantir o perdão |
 | 30 | כִּפֶּר | *kipper* | fazer propiciação, expiar | cf. *kapporet*, *kofer* |
-| 31 | אָנָּא | *'anna* | ah!, por favor | interjeição de súplica |
 | 32 | נָשָׂא | *nasa'* | perdoar (lit. levantar, carregar) | quem carrega o pecado? |
 | 32 | מָחָה | *machah* | riscar, apagar | vv. 32-33; Sl 69:28 |
 | 32 | סֵפֶר | *sefer* | livro | o registro dos vivos; Fp 4:3; Ap 3:5 |
@@ -327,7 +323,6 @@ Quatro perguntas guiam o estudo:
 | 4 | *moschos* | bezerro | At 7:41: *emoschopoiēsan*, "fizeram um bezerro" |
 | 6 | *paizein* | brincar, folgar | 1Co 10:7 |
 | 9 | *sklērotrachēlos* | de dura cerviz | At 7:51 |
-| 12 | *metanoeō* | arrepender-se (alguns mss.) | a LXX evita dizer que Deus "se arrepende" no v. 14 |
 | 14 | *hilaskomai* | ser propício | Lc 18:13: "sê propício a mim, pecador"; Hb 2:17 |
 | 16 | *graphē theou* | escritura de Deus | 2Co 3:7 |
 | 30 | *exilaskomai* | fazer expiação | a LXX traduz *kipper* |
