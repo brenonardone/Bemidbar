@@ -177,7 +177,7 @@ Quatro perguntas guiam o estudo:
 **Hebraico (v. 25):** חֶרֶב נֹקֶמֶת נְקַם־בְּרִית
 *Cherev noqemet neqam-berit*, "espada que vinga a vingança da aliança".
 
-**Grego (Septuaginta, v. 18):** *kai prosthēsō tou paideusai hymas hepta­kis epi tais hamartiais hymōn*, "e acrescentarei a vos disciplinar (*paideuō*) sete vezes". *Paideuō* é o verbo de Hb 12:6: "o Senhor corrige (*paideuei*) a quem ama".
+**Grego (Septuaginta, v. 18):** *kai prosthēsō tou paideusai hymas heptakis epi tais hamartiais hymōn*, "e acrescentarei a vos disciplinar (*paideuō*) sete vezes". *Paideuō* é o verbo de Hb 12:6: "o Senhor corrige (*paideuei*) a quem ama".
 </details>
 
 - **v. 14, "se me não ouvirdes":** o problema começa nos ouvidos. "Ouvir" (*shama'*) na Bíblia é escutar e obedecer. O *Shemá* ("Ouve, Israel", Dt 6:4) é o coração da fé de Israel.

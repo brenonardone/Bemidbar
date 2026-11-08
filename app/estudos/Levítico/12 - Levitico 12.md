@@ -150,7 +150,7 @@ Quatro perguntas guiam o estudo:
 **Hebraico (v. 8):** וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה
 *Ve'im-lo timtsa' yadah dei seh*, "e se a sua mão não achar o suficiente para um cordeiro".
 
-**Grego (Septuaginta, v. 8):** *ean de mē heuriskē hē cheir autēs to hikanon eis amnon, kai lēmpsetai dyo trygonas ē dyo neossous peristerōn, mian eis holokautōma kai mian peri hamartias, kai exilasetai peri autēs ho hiereus, kai kathariothēsetai* (Lc 2:24 usa quase as mesmas palavras: *zeugos trygonōn ē dyo neossous peristerōn*, "um par de rolas ou dois pombinhos").
+**Grego (Septuaginta, v. 8):** *ean de mē heuriskē hē cheir autēs to hikanon eis amnon, kai lēmpsetai dyo trygonas ē dyo neossous peristerōn, mian eis holokautōma kai mian peri hamartias, kai exilasetai peri autēs ho hiereus, kai katharisthēsetai* (Lc 2:24 usa quase as mesmas palavras: *zeugos trygonōn ē dyo neossous peristerōn*, "um par de rolas ou dois pombinhos").
 </details>
 
 - **v. 6, "E, cumpridos os dias da sua purificação":** quarenta ou oitenta dias depois do parto. O fim do tempo é marcado por um ato de culto. A mãe não volta "de qualquer jeito"; volta com ofertas, à porta da tenda.
