@@ -11,6 +11,7 @@ import { build } from "esbuild";
 import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
 import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
+import { textoPlano } from "../src/texto.ts";
 import type { Bloco, Capitulo, Dados, Estudo, Leitura, Livro, Termo } from "../src/types.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
@@ -52,23 +53,6 @@ function tipoDe(pasta: string): string {
   return LIVROS_BIBLIA.has(slug(pasta.split(path.sep)[0])) ? "Textual" : "Temático";
 }
 
-function textoPlano(md: string): string {
-  return md
-    .replace(/```[^\n]*\n/g, "")
-    .replace(/^\s{0,3}#{1,6}\s*/gm, "")
-    .replace(/^\s*>\s?/gm, "")
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-    .replace(/[*_`~]+/g, "")
-    .replace(/^\s*\|?[-:| ]+\|?\s*$/gm, "")
-    .replace(/\|/g, " ")
-    .replace(/<[^>]+>/g, "")
-    .replace(/[═─━]{3,}/g, " ")
-    .replace(/[ \t]+/g, " ")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim();
-}
-
 function lerEstudos(): Estudo[] {
   const lista: Estudo[] = [];
   for (const arq of arquivosMd(PASTA_ESTUDOS)) {
@@ -87,6 +71,7 @@ function lerEstudos(): Estudo[] {
       refs: extrairRefs(texto),
       html: marked.parse(md, { async: false, gfm: true, breaks: true }),
       texto,
+      md,
     });
   }
   return lista.sort((a, b) => a.caminho.localeCompare(b.caminho, "pt"));
@@ -111,6 +96,7 @@ function lerEsbocos(estudos: Estudo[], leituras: LeituraComMd[]): Estudo[] {
       refs: extrairRefs(texto),
       html: marked.parse(md, { async: false, gfm: true, breaks: true }),
       texto,
+      md,
     });
   }
   for (const e of estudos) {
@@ -129,6 +115,7 @@ function lerEsbocos(estudos: Estudo[], leituras: LeituraComMd[]): Estudo[] {
       refs: extrairRefs(texto),
       html: marked.parse(corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""), { async: false, gfm: true, breaks: true }),
       texto,
+      md: corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""),
       estudo: e.id,
     });
   }
@@ -148,10 +135,18 @@ function lerEsbocos(estudos: Estudo[], leituras: LeituraComMd[]): Estudo[] {
         refs: extrairRefs(texto),
         html: marked.parse(corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""), { async: false, gfm: true, breaks: true }),
         texto,
+        md: corpo.replace(/^\*\*Título:\*\*.*\n?/m, ""),
         origem: { href: `#leitura-${l.id}-p${n}`, titulo: `${l.titulo}, ${p.titulo}` },
       });
     });
   return lista.sort((a, b) => a.serie.localeCompare(b.serie, "pt") || a.titulo.localeCompare(b.titulo, "pt"));
+}
+
+/** Para o painel: tira o HTML e o texto de busca de quem tem markdown (o navegador os refaz). */
+function compactar(e: Estudo): Estudo {
+  if (e.md === undefined) return e;
+  const { html: _h, texto: _t, ...resto } = e;
+  return resto as Estudo;
 }
 
 const semMd = (s: string) => s.replace(/[*_`]+/g, "").trim();
@@ -349,7 +344,9 @@ async function main(): Promise<void> {
     write: false,
   });
   const css = readFileSync(path.join(APP, "src/styles.css"), "utf8");
-  const json = gzipSync(Buffer.from(JSON.stringify(dados)), { level: 9 }).toString("base64");
+  // estudos e esboços vão só com o markdown (o navegador monta o HTML e o texto de busca): o painel fica bem menor
+  const enxuto = { ...dados, estudos: dados.estudos.map(compactar), esbocos: dados.esbocos.map(compactar) };
+  const json = gzipSync(Buffer.from(JSON.stringify(enxuto)), { level: 9 }).toString("base64");
   const html = `<title>Bemidbar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Estudos bíblicos, sermões e livros em escrita">

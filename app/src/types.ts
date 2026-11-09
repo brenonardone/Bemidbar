@@ -15,6 +15,8 @@ export interface Estudo {
   refs: RefData[];
   html: string;
   texto: string;
+  /** Markdown original (só no envio; o navegador monta html e texto a partir dele). */
+  md?: string;
   /** Em esboços tirados de um estudo: o id do estudo de origem. */
   estudo?: string;
   /** Em esboços tirados de um estudo de livro: o link da parte de origem. */

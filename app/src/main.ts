@@ -2,6 +2,7 @@ import type { Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
 import { exportarPdf } from "./pdf.ts";
 import { apresentar } from "./apresentacao.ts";
+import { hidratar } from "./texto.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
 let dados = undefined as unknown as Dados;
@@ -835,6 +836,8 @@ window.addEventListener("hashchange", () => {
 });
 carregarDados()
   .then((d) => {
+    hidratar(d.estudos);
+    hidratar(d.esbocos);
     dados = d;
     render();
   })
