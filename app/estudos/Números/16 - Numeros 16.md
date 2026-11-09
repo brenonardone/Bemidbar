@@ -217,7 +217,7 @@ Quatro perguntas guiam o estudo:
 **Hebraico (v. 40):** זִכָּרוֹן לִבְנֵי יִשְׂרָאֵל לְמַעַן אֲשֶׁר לֹא־יִקְרַב אִישׁ זָר
 *Zikkaron livnei Yisra'el lema'an asher lo-yiqrav ish zar*, "memorial para os filhos de Israel, para que não se aproxime homem estranho".
 
-**Grego (Septuaginta, v. 40):** *mnēmosynon tois huiois Israēl, hopōs an mē prosélthē mēthеis allogenēs*, "memorial para os filhos de Israel, para que nenhum estranho se aproxime".
+**Grego (Septuaginta, v. 40):** *mnēmosynon tois huiois Israēl, hopōs an mē prosélthē mētheis allogenēs*, "memorial para os filhos de Israel, para que nenhum estranho se aproxime".
 </details>
 
 - **v. 37, "Eleazar":** não Arão, mas o filho dele. Talvez para que o sumo sacerdote não se contaminasse com os mortos (Lv 21:10-12).
@@ -391,11 +391,6 @@ Quatro perguntas guiam o estudo:
 4. **Reescreve a história:** o Egito vira terra de leite e mel (v. 13)
 5. **Termina no abismo:** "desceram vivos" (v. 33)
 
-**Esboço alternativo (curto): "Os filhos de Coré" (Nm 26:11; Sl 84)**
-1. **Um pai que quis o altar pela força** (Nm 16:10)
-2. **Filhos que não morreram** (Nm 26:11)
-3. **Descendentes que cantaram: "prefiro estar à porta"** (Sl 84:10)
-
 ---
 
 ## 8. Perguntas provocativas
@@ -422,7 +417,6 @@ Quatro perguntas guiam o estudo:
 3. **O aceiro (H).** Nos incêndios florestais, os bombeiros abrem uma faixa de terra limpa, o aceiro, onde o fogo para. De um lado, a mata queimada; do outro, a mata viva. Arão foi o aceiro de Israel. Cristo é o nosso.
 4. **O médico na epidemia (H).** Em várias epidemias da história, médicos e pastores ficaram nas cidades enquanto outros fugiam, e morreram cuidando dos doentes. Conta-se isso, por exemplo, de pastores na peste de Londres (1665). *(Confira os detalhes históricos.)* Arão correu para dentro da praga, não para fora.
 5. **A inveja de Saul (B, 1Sm 18:6-9).** "Saul matou os seus milhares, porém Davi, os seus dez milhares". Desde aquele dia, Saul "não via a Davi com bons olhos". A inveja começa quando o que temos parece pouco.
-6. **"Eu não fiz, Ele fez" (H, Woodward).** Woodward fala da tentação do líder de tomar para si a glória do que Deus fez ([07:57:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=28620s)). Moisés disse: "não procedem de mim mesmo" (v. 28). Coré queria o lugar sem o chamado.
 
 ---
 
@@ -435,7 +429,6 @@ Quatro perguntas guiam o estudo:
 - **Matthew Henry** (*Comentário*): Arão, com o incensário, entre os mortos e os vivos, é uma figura de Cristo, que intercede e faz expiação; o povo que o acusava de ter matado foi salvo por ele, e assim Cristo salva aqueles que o crucificaram.
 - **C. H. Spurgeon** (sermões sobre Nm 16:48): o sumo sacerdote que corre é uma imagem da pressa do amor de Cristo; não há tempo a perder quando a morte avança, e o pregador deve também correr com o evangelho para o meio dos que perecem.
 - **Gordon Wenham** (*Numbers*, Tyndale): o capítulo mostra que a santidade de Israel não dependia da igualdade de funções, mas do respeito à ordem que Deus estabeleceu; o sacerdócio era um dom para proteger o povo da santidade de Deus, não um privilégio para ser disputado.
-- **R. Dennis Cole** (*Numbers*, New American Commentary): os castigos são simétricos aos pecados, e a intercessão de Moisés e Arão é decisiva para a sobrevivência do povo; o mediador escolhido por Deus é a única proteção contra a ira.
 
 ---
 
