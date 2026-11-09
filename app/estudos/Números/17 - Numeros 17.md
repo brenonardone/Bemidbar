@@ -341,6 +341,8 @@ Quatro perguntas guiam o estudo:
 4. **O túmulo de José de Arimateia (B, Jo 20:1-9).** Pedro e João correram ao sepulcro e viram os panos dobrados. "Viu e creu." Como os príncipes de Israel que "viram" as varas, os discípulos viram a prova de que Deus tinha confirmado o seu Escolhido.
 5. **O diploma na parede (H).** Muitos profissionais penduram o diploma no consultório, como prova de que estão habilitados. A vara de Arão era o "diploma" do seu sacerdócio, assinado por Deus. O de Jesus é o sepulcro vazio.
 6. **"Eu não fiz, Ele fez" (H, Woodward).** Woodward ensina que o servo de Deus deve sempre dizer: "eu não fiz, Ele fez" ([07:57:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=28620s)). Arão não podia se gabar das amêndoas.
+7. **A vara que bateu na rocha (B, Nm 20:8-11).** Pouco depois, Deus mandou Moisés tomar "a vara de diante do SENHOR", provavelmente esta mesma vara florida, e falar à rocha. Moisés feriu a rocha duas vezes. O sinal da graça que dá vida foi usado com ira. Woodward vê ali o pecado do líder que diz "tiraremos nós" em vez de "Deus fará" ([07:57:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=28620s)). O mesmo instrumento pode servir à graça ou ao orgulho.
+8. **O ramo seco de Arão nas catedrais (H).** Em vitrais e pinturas medievais, a vara florida de Arão aparece ao lado da Anunciação e da Ressurreição, como figura do que só Deus pode fazer. *(Tradição artística; use como ilustração, não como interpretação do texto.)*
 
 ---
 
