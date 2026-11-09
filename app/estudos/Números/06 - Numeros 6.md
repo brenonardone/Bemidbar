@@ -472,7 +472,7 @@ Quatro perguntas guiam o estudo:
 **Hebraico (Sl 22:1, citado por Jesus):** אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי
 *Eli, Eli, lamah 'azavtani?*, "Deus meu, Deus meu, por que me abandonaste?". Texto aludido, Nm 6:25: יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ, *ya'er YHWH panav eleikha vichunnekka*, "faça o SENHOR brilhar o seu rosto para ti e te seja gracioso".
 
-**Grego:** *apo de hektēs hōras skotos egeneto epi pasan tēn gēn heōs hōras enatēs. peri de tēn enatēn hōran anebоēsen ho Iēsous phōnē megalē legōn: Ēli ēli lema sabachthani? tout' estin: Thee mou thee mou, hinati me enkatelipes?*
+**Grego:** *apo de hektēs hōras skotos egeneto epi pasan tēn gēn heōs hōras enatēs. peri de tēn enatēn hōran aneboēsen ho Iēsous phōnē megalē legōn: Ēli ēli lema sabachthani? tout' estin: Thee mou thee mou, hinati me enkatelipes?*
 </details>
 
 **Da cruz para a vida:** porque o Filho ficou nas trevas, sem o rosto do Pai, nós podemos viver debaixo do rosto que resplandece. Porque ele completou o seu voto até o fim, a nossa consagração não é para conquistar a bênção, mas resposta a uma bênção já dada. Podemos nos separar para Deus com alegria, recomeçar quando falhamos e abençoar os outros com confiança, porque o nome de Deus foi posto sobre nós em Cristo.
