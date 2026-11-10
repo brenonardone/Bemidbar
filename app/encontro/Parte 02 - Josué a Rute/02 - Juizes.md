@@ -179,7 +179,7 @@ Ele também propõe três tipos de aplicação: **pessoal**, **nacional** e **bi
 - **Efésios 5** (`app/estudos/Efésios/05 - Efesios 5.md`): Ef 5:18 é a base da explicação sobre a plenitude do Espírito.
 - **Salmo 37** (`app/estudos/Salmos/01 - Salmos 37.md`): Sl 37:23 volta a aparecer, agora como chave da confirmação da fé de Gideão.
 - **Salmo 80** (`app/estudos/Salmos/03 - Salmos 80.md`): o clamor "restaura-nos" combina com as "7h–9h" do relógio (clamor, arrependimento, avivamento).
-- **Deuteronômio 7** (`app/estudos/Deuteronômio/01 - Deuteronomio 7.md`): o fundamento bíblico da ordem de não fazer aliança com os povos de Canaã, útil para completar o argumento sobre a guerra de extermínio.
+- **Deuteronômio 7** (`app/estudos/Deuteronômio/07 - Deuteronomio 7.md`): o fundamento bíblico da ordem de não fazer aliança com os povos de Canaã, útil para completar o argumento sobre a guerra de extermínio.
 - **Romanos 13 / 1 Pedro 2** (`app/estudos/1 Pedro/01 - 1 Pedro 2.md`): 1Pe 2:14, citado na defesa do papel das autoridades.
 - **Estudos temáticos "Discípulos x multidão"** (`app/estudos/Temas/06 - Discipulos x Multidao.md`): a "minoria comprometida × maioria apática" dos 300 de Gideão é o mesmo princípio.
 - **Quatro Segredos de Woodward**: ele os cita explicitamente no chamado de Gideão ([02:11:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=7860s)).
