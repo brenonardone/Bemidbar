@@ -74,8 +74,19 @@ export interface Leitura {
   partes: ParteLeitura[];
 }
 
+/** Um dos 7 painéis do Bemidbar (o conteúdo é dividido por grupo de livros da Bíblia). */
+export interface Painel {
+  id: string;
+  nome: string;
+  /** Abreviações dos livros da Bíblia deste painel (vazio no painel "Livros e sermões"). */
+  livros: string[];
+  /** Todos os painéis, com o link de cada um (vazio enquanto não publicado). */
+  todos: Array<{ id: string; nome: string; url: string; livros: string[] }>;
+}
+
 export interface Dados {
   gerado: string;
+  painel: Painel;
   estudos: Estudo[];
   esbocos: Estudo[];
   glossario: Termo[];

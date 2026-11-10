@@ -91,8 +91,20 @@ function abas(rota: string): void {
     ["pregadores", "Pregadores"],
     ["encontro", "Encontro com a Palavra"],
     ["manuscritos", "Manuscritos"],
+    ["paineis", "Outros painéis"],
   ];
+  const tem: Record<string, number> = {
+    estudos: dados.estudos.length,
+    esbocos: dados.esbocos.length,
+    leituras: dados.leituras.length,
+    glossario: dados.glossario.length,
+    sermoes: dados.sermoes.length,
+    pregadores: dados.pregadores.length,
+    encontro: dados.encontro.length,
+    manuscritos: dados.livros.length,
+  };
   document.getElementById("abas")!.innerHTML = itens
+    .filter(([h]) => tem[h] === undefined || tem[h] > 0)
     .map(([h, t]) => {
       const ativo =
         !estado.busca &&
@@ -124,17 +136,61 @@ function realcar(raiz: HTMLElement): HTMLElement | null {
 
 /* ---------- telas ---------- */
 
+/** Barra com os 7 painéis do Bemidbar (os outros abrem em nova aba). */
+function barraPaineis(): string {
+  return `<nav class="paineis" aria-label="Painéis do Bemidbar">${dados.painel.todos
+    .map((p) =>
+      p.id === dados.painel.id
+        ? `<span class="painel atual" aria-current="page">${escapeHtml(p.nome)}</span>`
+        : p.url
+          ? `<a class="painel" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.nome)} ↗</a>`
+          : `<span class="painel off">${escapeHtml(p.nome)}</span>`,
+    )
+    .join("")}</nav>`;
+}
+
+/** O painel que guarda um livro da Bíblia (pela abreviação). */
+function painelDoLivro(abrev: string) {
+  return dados.painel.todos.find((p) => p.livros.includes(abrev));
+}
+
+function vPaineis(): void {
+  app.innerHTML = `${secao("Painéis do Bemidbar")}
+    <div class="card vazio-card"><p>O Bemidbar está dividido em sete painéis. Este é o painel <b>${escapeHtml(dados.painel.nome)}</b>; os outros abrem em uma nova aba.</p></div>
+    ${barraPaineis()}`;
+}
+
 function vInicio(): void {
+  const p = dados.painel;
+  const contar = (abrev: string) => dados.estudos.filter((e) => norm(e.serie) === norm(NOME_LIVRO[abrev])).length;
+  const biblico = p.livros.length > 0;
   app.innerHTML = `
     <header class="hero">
       <p class="hero-he" lang="he" dir="rtl">בְּמִדְבַּר</p>
       <h1>Bemidbar</h1>
-      <p class="hero-sub">Pesquise um livro da Bíblia, um tema ou uma passagem.</p>
+      <p class="hero-sub">${escapeHtml(p.nome)} · ${biblico ? "estudos, esboços e glossário destes livros." : "livros, sermões, pregadores e estudos temáticos."}</p>
     </header>
-    ${secao("Manuscritos")}
-    ${cartoesLivros()}
-    ${secao("Estudos")}
-    ${dados.estudos.length ? `<div class="resultados">${dados.estudos.map((e) => cartaoEstudo(e)).join("")}</div>` : vazioEstudos}`;
+    ${barraPaineis()}
+    ${
+      biblico
+        ? `${secao("Livros deste painel")}<div class="resultados livros-painel">${p.livros
+            .map((a) => {
+              const n = contar(a);
+              return n
+                ? `<button type="button" class="card res livro-biblia" data-livro="${a}"><span class="rotulo">${n} ${n === 1 ? "estudo" : "estudos"}</span><strong>${escapeHtml(NOME_LIVRO[a])}</strong></button>`
+                : `<div class="card res livro-biblia vazio"><span class="rotulo">em breve</span><strong>${escapeHtml(NOME_LIVRO[a])}</strong></div>`;
+            })
+            .join("")}</div>`
+        : `${dados.livros.length ? `${secao("Manuscritos")}${cartoesLivros()}` : ""}
+           ${secao("Estudos temáticos")}
+           ${dados.estudos.length ? `<div class="resultados">${dados.estudos.map((e) => cartaoEstudo(e)).join("")}</div>` : vazioEstudos}`
+    }`;
+  app.querySelectorAll<HTMLButtonElement>("[data-livro]").forEach((b) =>
+    b.addEventListener("click", () => {
+      estado.filtro = { tipo: "", livro: b.dataset.livro! };
+      location.hash = "#estudos";
+    }),
+  );
   ligarRefs();
 }
 
@@ -173,7 +229,7 @@ function vLista(
   }
   const tipos = ["Textual", "Temático"];
   // os 66 livros, em ordem canônica; o filtro mostra só os estudos daquele livro (pasta = nome do livro)
-  const livros = Object.keys(NOME_LIVRO).sort((a, b) => ORDEM_LIVRO[a] - ORDEM_LIVRO[b]);
+  const livros = (dados.painel.livros.length ? dados.painel.livros : []).slice().sort((a, b) => ORDEM_LIVRO[a] - ORDEM_LIVRO[b]);
   const doLivro = (e: Estudo) => norm(e.serie) === norm(NOME_LIVRO[f.livro] ?? "");
   // o capítulo vem do nome do arquivo ("02 - Efesios 2.md"); serve também para os esboços tirados dos estudos
   const capitulo = (e: Estudo) => Number(/(\d+)\.md$/.exec(e.caminho)?.[1] ?? /\s(\d+)/.exec(e.titulo)?.[1] ?? 0);
@@ -660,12 +716,19 @@ function vBusca(q: string): void {
   const destaqueAlt = comFrase ? termos : [];
 
   const nada = !rE.length && !rPr.length && !rS.length && !rG.length && !rLe.length && !rSe.length && !rL.length && !secoes.length;
+  const outro = ref && !dados.painel.livros.includes(ref.l) ? painelDoLivro(ref.l) : undefined;
+  const avisoOutro = outro
+    ? `<div class="card vazio-card"><p><b>${escapeHtml(NOME_LIVRO[ref!.l] ?? ref!.l)}</b> fica no painel <b>${escapeHtml(outro.nome)}</b>.${
+        outro.url ? ` <a href="${escapeHtml(outro.url)}" target="_blank" rel="noopener">Abrir o painel ${escapeHtml(outro.nome)} ↗</a>` : ""
+      }</p><p>Abaixo, o que este painel tem sobre a passagem.</p></div>`
+    : "";
   app.innerHTML = `
     ${secao(ref ? refTexto(ref, true) : `“${q}”`, ref ? "passagem" : "tema")}
+    ${avisoOutro}
     ${
       nada
         ? `<div class="card vazio-card"><p>Nada encontrado para <b>${escapeHtml(q)}</b>.</p>
-           <p>Tente um livro (“Efésios”), uma passagem (“Mt 5:13”, “2 Reis 2”) ou um tema (“sal”, “makarios”).</p></div>`
+           <p>A busca procura só neste painel (${escapeHtml(dados.painel.nome)}). Para outros livros, abra o painel correspondente.</p></div>${barraPaineis()}`
         : ""
     }
     ${
@@ -800,6 +863,7 @@ function render(): void {
   }
   if (rota.startsWith("esboco-")) return vEsboco(rota.slice(7));
   if (rota === "manuscritos") return vManuscritos();
+  if (rota === "paineis") return vPaineis();
   if (rota.startsWith("estudo-")) return vEstudo(rota.slice(7));
   for (const l of dados.livros) {
     if (rota === `livro-${l.id}`) return vLivro(l, 0);

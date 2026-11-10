@@ -4,7 +4,7 @@
  *
  * Uso: npm run build   (dentro de app/)
  */
-import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { build } from "esbuild";
@@ -12,7 +12,8 @@ import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
 import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
 import { textoPlano } from "../src/texto.ts";
-import type { Bloco, Capitulo, Dados, Estudo, Leitura, Livro, Termo } from "../src/types.ts";
+import type { Bloco, Capitulo, Dados, Estudo, Leitura, Livro, Painel, Termo } from "../src/types.ts";
+import { ORDEM_LIVRO } from "../src/refs.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
 const RAIZ = path.resolve(APP, "..");
@@ -317,9 +318,58 @@ function lerLivros(): Livro[] {
   });
 }
 
+/** Os 7 painéis: seis por grupo de livros da Bíblia e um com livros, sermões, pregadores e estudos temáticos. */
+const PAINEIS: Array<{ id: string; nome: string; de?: number; ate?: number }> = [
+  { id: "pentateuco", nome: "Pentateuco", de: 0, ate: 4 },
+  { id: "historicos", nome: "Históricos", de: 5, ate: 16 },
+  { id: "poeticos", nome: "Poéticos", de: 17, ate: 21 },
+  { id: "profetas", nome: "Profetas", de: 22, ate: 38 },
+  { id: "evangelhos", nome: "Evangelhos e Atos", de: 39, ate: 43 },
+  { id: "cartas", nome: "Cartas e Apocalipse", de: 44, ate: 65 },
+  { id: "livros", nome: "Livros e sermões" },
+];
+const livrosDoPainel = (p: { de?: number; ate?: number }) =>
+  p.de === undefined ? [] : Object.keys(NOME_LIVRO).filter((a) => ORDEM_LIVRO[a] >= p.de! && ORDEM_LIVRO[a] <= p.ate!);
+const ABREV_DE: Record<string, string> = Object.fromEntries(Object.entries(NOME_LIVRO).map(([a, n]) => [slug(n), a]));
+/** O livro da Bíblia de um estudo ou esboço (pela pasta); indefinido nos temáticos e nos estudos de livros. */
+const livroDoEstudo = (e: Estudo) => (e.origem ? undefined : ABREV_DE[slug(e.serie.split(path.sep)[0] ?? "")]);
+
+/** Só o conteúdo de um painel. */
+function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, string>): Dados {
+  const livros = livrosDoPainel(p);
+  const meu = (e: Estudo) => {
+    const l = livroDoEstudo(e);
+    return p.de === undefined ? !l : !!l && livros.includes(l);
+  };
+  const estudos = d.estudos.filter(meu);
+  const ids = new Set(estudos.map((e) => e.id));
+  const biblico = p.de !== undefined;
+  const painel: Painel = {
+    id: p.id,
+    nome: p.nome,
+    livros,
+    todos: PAINEIS.map((x) => ({ id: x.id, nome: x.nome, url: urls[x.id] ?? "", livros: livrosDoPainel(x) })),
+  };
+  return {
+    ...d,
+    painel,
+    estudos,
+    esbocos: d.esbocos.filter((e) => (e.estudo ? ids.has(e.estudo) : meu(e))),
+    glossario: d.glossario
+      .map((t) => ({ ...t, usos: t.usos.filter((u) => (u.estudo ? ids.has(u.estudo) : true)) }))
+      .filter((t) => t.usos.length),
+    leituras: biblico ? [] : d.leituras,
+    pregadores: biblico ? [] : d.pregadores,
+    encontro: biblico ? [] : d.encontro,
+    sermoes: biblico ? [] : d.sermoes,
+    livros: biblico ? [] : d.livros,
+  };
+}
+
 async function main(): Promise<void> {
   const dados: Dados = {
     gerado: new Date().toISOString().slice(0, 10),
+    painel: { id: "", nome: "", livros: [], todos: [] },
     estudos: lerEstudos(),
     esbocos: [],
     glossario: [],
@@ -344,12 +394,17 @@ async function main(): Promise<void> {
     write: false,
   });
   const css = readFileSync(path.join(APP, "src/styles.css"), "utf8");
-  // estudos e esboços vão só com o markdown (o navegador monta o HTML e o texto de busca): o painel fica bem menor
-  const enxuto = { ...dados, estudos: dados.estudos.map(compactar), esbocos: dados.esbocos.map(compactar) };
-  const json = gzipSync(Buffer.from(JSON.stringify(enxuto)), { level: 9 }).toString("base64");
-  const html = `<title>Bemidbar</title>
+  const urls = JSON.parse(readFileSync(path.join(APP, "paineis.json"), "utf8")) as Record<string, string>;
+  mkdirSync(path.join(APP, "dist"), { recursive: true });
+  rmSync(path.join(APP, "dist/index.html"), { force: true });
+  for (const p of PAINEIS) {
+    const d = recorte(dados, p, urls);
+    // estudos e esboços vão só com o markdown (o navegador monta o HTML e o texto de busca): o painel fica bem menor
+    const enxuto = { ...d, estudos: d.estudos.map(compactar), esbocos: d.esbocos.map(compactar) };
+    const json = gzipSync(Buffer.from(JSON.stringify(enxuto)), { level: 9 }).toString("base64");
+    const html = `<title>Bemidbar · ${p.nome}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Estudos bíblicos, sermões e livros em escrita">
+<meta name="description" content="Bemidbar · ${p.nome}: estudos bíblicos, esboços e glossário">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -358,8 +413,8 @@ async function main(): Promise<void> {
 <div class="fundo-grade" aria-hidden="true"></div>
 <header class="topo">
   <div class="topo-in">
-    <a class="marca" href="#painel"><b>Bemidbar</b><i>estudos &amp; livros</i></a>
-    <form id="form-busca" role="search"><input id="busca" type="search" autocomplete="off" placeholder="Pesquise um livro, tema ou passagem: Efésios, sal da terra, Mt 5:13…" aria-label="Pesquisar livro, tema ou passagem bíblica"></form>
+    <a class="marca" href="#inicio"><b>Bemidbar</b><i>${p.nome}</i></a>
+    <form id="form-busca" role="search"><input id="busca" type="search" autocomplete="off" placeholder="Pesquise neste painel: um livro, tema ou passagem…" aria-label="Pesquisar livro, tema ou passagem bíblica"></form>
     <nav id="abas" aria-label="Seções"></nav>
   </div>
 </header>
@@ -367,12 +422,14 @@ async function main(): Promise<void> {
 <script id="dados" type="application/gzip-base64">${json}</script>
 <script>${js.outputFiles[0].text}</script>
 `;
-  mkdirSync(path.join(APP, "dist"), { recursive: true });
-  writeFileSync(path.join(APP, "dist/index.html"), html);
-  const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
-  console.log(
-    `dist/index.html  ${kb} KB · ${dados.estudos.length} estudos · ${dados.esbocos.length} esboços · ${dados.glossario.length} termos · ${dados.leituras.length} leituras · ${dados.pregadores.length} pregadores · ${dados.encontro.length} partes do Encontro · ${dados.sermoes.length} sermões · ${dados.livros.length} livros`,
-  );
+    writeFileSync(path.join(APP, `dist/${p.id}.html`), html);
+    const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
+    console.log(
+      `dist/${p.id}.html`.padEnd(24) +
+        `${kb.padStart(6)} KB · ${d.estudos.length} estudos · ${d.esbocos.length} esboços · ${d.glossario.length} termos` +
+        (p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
+    );
+  }
 }
 
 main().catch((e) => {

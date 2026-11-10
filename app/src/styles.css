@@ -363,3 +363,16 @@ body.ap-aberta { overflow: hidden; }
   .ap-barra { justify-content: space-between; gap: 6px; }
   .ap-slide { border-radius: 14px; }
 }
+
+/* painéis do Bemidbar */
+.paineis { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+.painel {
+  font: 600 12px/1 var(--mono); letter-spacing: 0.04em; padding: 9px 14px; border-radius: 999px; text-decoration: none;
+  color: var(--vinho); border: 1px solid var(--linha); background: var(--vidro);
+}
+a.painel:hover { color: var(--vermelho); border-color: currentColor; }
+.painel.atual { color: #fff; background: linear-gradient(135deg, var(--vermelho), var(--bordo)); border-color: transparent; }
+.painel.off { opacity: 0.5; }
+.livros-painel { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+button.livro-biblia { text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.livro-biblia.vazio { opacity: 0.55; }
