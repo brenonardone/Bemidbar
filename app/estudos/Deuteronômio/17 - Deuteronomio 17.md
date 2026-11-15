@@ -67,9 +67,7 @@ Cinco perguntas guiam o estudo:
 - **Nm 35:30; Dt 19:15; Mt 18:16; Jo 8:17; 2Co 13:1; 1Tm 5:19; Hb 10:28:** a regra das testemunhas, do Pentateuco à disciplina da igreja.
 - **1Sm 8; 10:25:** o pedido de um rei "como todas as nações" e o "direito do reino" escrito por Samuel.
 - **1Rs 3:9-14; 4:26; 10:14-29; 11:1-13:** Salomão, o rei sábio que multiplicou cavalos, ouro e mulheres.
-- **2Rs 11:12; 22-23:** o jovem Joás recebe "o Testemunho" na coroação; o rei Josias ouve o livro da Lei e se humilha.
 - **Sl 20:7; Is 31:1; Os 14:3:** a confiança em cavalos contra a confiança no SENHOR (ver o estudo de Salmos 20).
-- **Js 1:7-8; Sl 1; Sl 119:** o líder que medita na Lei dia e noite e não se desvia "nem para a direita nem para a esquerda".
 - **Zc 9:9; Mt 21:1-11; Mt 11:29; Fp 2:5-11:** o Rei humilde.
 
 ---

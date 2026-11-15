@@ -245,7 +245,6 @@ Quatro perguntas guiam o estudo:
 | 1 | שָׁמַר | *shamar* | guardar, observar | *shamor*, infinitivo enfático, como em Dt 5:12 |
 | 1 | אָבִיב | *aviv* | espiga verde; mês de abibe | o primeiro mês, depois chamado nisã |
 | 1 | פֶּסַח | *pesach* | Páscoa | de "passar por cima", "poupar" (Êx 12:13) |
-| 2 | זָבַח | *zavach* | sacrificar | o sacrifício pascal comido pelo ofertante |
 | 2 | מָקוֹם | *maqom* | lugar | "o lugar que o SENHOR escolher": seis vezes no capítulo |
 | 2 | בָּחַר | *bachar* | escolher | Deus escolhe o lugar, como escolheu o povo (Dt 7:6) |
 | 2 | שֵׁם | *shem* | nome | "fazer habitar o seu nome": presença revelada |
@@ -254,41 +253,31 @@ Quatro perguntas guiam o estudo:
 | 3 | לֶחֶם עֹנִי | *lechem oni* | pão de aflição | de *anah*, "afligir" (cf. Dt 8:2-3) |
 | 3 | חִפָּזוֹן | *chippazon* | pressa | Êx 12:11; Is 52:12 |
 | 3 | זָכַר | *zakhar* | lembrar | vv. 3 e 12; memória que molda a vida |
-| 4 | שְׂאֹר | *se'or* | fermento | a massa velha que leveda a nova |
 | 7 | בָּשַׁל | *bashal* | cozinhar, preparar | ver os Cuidados de leitura (Êx 12:9; 2Cr 35:13) |
-| 8 | עֲצֶרֶת | *atseret* | assembleia solene | o encerramento da festa |
 | 9 | שָׁבוּעַ | *shavua* | semana | daí *Shavu'ot*, "Semanas" |
-| 9 | חֶרְמֵשׁ | *chermesh* | foice | o marco do agricultor para contar |
 | 10 | חַג | *chag* | festa de peregrinação | aparentado ao árabe *hajj*, "peregrinação" |
 | 10 | נְדָבָה | *nedavah* | oferta voluntária | dada de coração, sem valor fixo |
 | 10 | מִסָּה | *missah* | medida, proporção | palavra única no AT: "na medida da oferta" |
 | 11 | שָׂמַח | *samach* | alegrar-se | vv. 11, 14, 15: a alegria ordenada |
-| 11 | לִפְנֵי יְהוָה | *lifnei Adonai* | diante do SENHOR | a alegria acontece na presença |
 | 11 | לֵוִי | *levi* | levita | sem herança de terra (Dt 14:27) |
 | 11 | גֵּר | *ger* | estrangeiro residente | o imigrante sem terra |
 | 11 | יָתוֹם | *yatom* | órfão | o que não tem pai que o defenda |
 | 11 | אַלְמָנָה | *almanah* | viúva | a que não tem marido que a sustente |
 | 12 | עֶבֶד | *eved* | servo, escravo | "foste servo no Egito" (Dt 5:15; 15:15) |
 | 13 | סֻכָּה | *sukkah* | tenda, cabana | plural *sukkot*, "Tabernáculos" |
-| 13 | גֹּרֶן | *goren* | eira | onde se debulhava o cereal |
-| 13 | יֶקֶב | *yeqev* | lagar | onde se espremia a uva |
 | 15 | אַךְ | *akh* | somente, inteiramente | "serás somente alegre" |
 | 16 | רָאָה (nifal) | *ra'ah* (*yera'eh*) | aparecer, ser visto | apresentar-se diante da face do SENHOR |
 | 16 | רֵיקָם | *reqam* | de mãos vazias | Êx 23:15; 34:20 |
-| 17 | בְּרָכָה | *berakhah* | bênção | a medida da oferta |
 | 18 | שֹׁפֵט | *shofet* | juiz | dá nome à porção *Shofetim* (16:18-21:9) |
 | 18 | שֹׁטֵר | *shoter* | oficial, escrivão | registra e executa (Êx 5:6; Dt 20:5) |
-| 18 | שַׁעַר | *sha'ar* | porta (da cidade) | o lugar do tribunal |
 | 18 | מִשְׁפָּט | *mishpat* | juízo, sentença, direito | "reto juízo" (*mishpat-tsedeq*) |
 | 19 | נָטָה | *natah* | torcer, inclinar | inclinar a balança |
 | 19 | הִכִּיר פָּנִים | *hikkir panim* | fazer acepção | literalmente "reconhecer rostos" |
 | 19 | שֹׁחַד | *shochad* | suborno | Êx 23:8; 1Sm 8:3 |
-| 19 | עִוֵּר | *ivver* | cegar | o suborno cega os sábios |
 | 19 | סָלַף | *salaf* | subverter, torcer | torce as palavras dos justos |
 | 20 | צֶדֶק | *tsedeq* | justiça, retidão | repetido: "justiça, justiça" |
 | 20 | רָדַף | *radaf* | perseguir, correr atrás | buscar a justiça com empenho |
 | 21 | אֲשֵׁרָה | *asherah* | poste-ídolo, Asherah | deusa cananeia e o tronco que a representava |
-| 21 | מִזְבֵּחַ | *mizbeach* | altar | ao lado dele, nada |
 | 22 | מַצֵּבָה | *matsevah* | coluna, pedra erguida | de *natsav*, "erguer" |
 | 22 | שָׂנֵא | *sane* | odiar | o ciúme santo de Deus |
 
@@ -440,11 +429,9 @@ Quatro perguntas guiam o estudo:
 2. **Os filhos de Samuel (B, 1Sm 8:1-5).** Samuel constituiu seus filhos como juízes; eles "se inclinaram à avareza, aceitavam subornos e perverteram o direito". A consequência foi política: o povo pediu um rei. A corrupção de um tribunal pode mudar a história de uma nação.
 3. **Pentecostes em Jerusalém (B, At 2:5-11, 41-47).** Partos, medos, elamitas, cretenses e árabes estavam ali porque Dt 16:16 mandava subir para a Festa das Semanas. Deus usou a peregrinação da Lei para inaugurar a colheita do evangelho. E a igreja nascida naquele dia comia "com alegria e singeleza de coração", repartindo "com todos, segundo a necessidade de cada um" (At 2:45-46): a festa de Dt 16:11 com nova força.
 4. **O eunuco que voltava de Jerusalém (B, At 8:27; L, O Comum Extraordinário).** No sermão "O Que Te Impede?" (Atos 8), o canal mostra um estrangeiro que tinha ido "adorar em Jerusalém" e voltava com perguntas. Dt 16:11 já convidava o estrangeiro para a festa; em Atos 8, ele finalmente encontra o Cordeiro (Is 53:7) e volta "jubiloso" (At 8:39).
-5. **A busca do fermento (H).** Na véspera da Páscoa, famílias judaicas percorrem a casa à luz de vela procurando migalhas de pão levedado, que são depois queimadas. O costume nasce de Dt 16:4. Paulo pensa em algo assim quando escreve "lançai fora o velho fermento".
-6. **A estátua da Justiça (H).** A figura da Justiça com os olhos vendados vem da arte europeia do séc. XVI. A venda quer dizer exatamente "não farás acepção de pessoas". Dt 16:19 acrescenta um detalhe que a estátua não mostra: há uma coisa que tira a visão até de quem enxerga bem, o suborno.
-7. **O cafezinho do fiscal (C).** Ninguém começa vendendo uma sentença. Começa aceitando um almoço, um presente de fim de ano, um favor pequeno. Por isso o texto diz que o suborno "cega": quem está sendo cegado não percebe.
-8. **A ceia de Natal com cadeira extra (C).** Algumas famílias põem um prato a mais na mesa de festa para alguém que estaria sozinho naquele dia: o vizinho viúvo, o estudante longe de casa, o porteiro que trabalha no feriado. É Dt 16:14 em linguagem brasileira.
-9. **O dízimo e a primeira parte (L, Woodward).** Na aula sobre Deuteronômio, Dick Woodward observa que o dízimo ensina a pôr Deus em primeiro lugar, e que o sacrifício é o que custa ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 16:17 completa: cada um dá "segundo a bênção". O dízimo festivo de Dt 14 era comido justamente nas festas de Dt 16.
+5. **A estátua da Justiça (H).** A figura da Justiça com os olhos vendados vem da arte europeia do séc. XVI. A venda quer dizer exatamente "não farás acepção de pessoas". Dt 16:19 acrescenta um detalhe que a estátua não mostra: há uma coisa que tira a visão até de quem enxerga bem, o suborno.
+6. **A ceia de Natal com cadeira extra (C).** Algumas famílias põem um prato a mais na mesa de festa para alguém que estaria sozinho naquele dia: o vizinho viúvo, o estudante longe de casa, o porteiro que trabalha no feriado. É Dt 16:14 em linguagem brasileira.
+7. **O dízimo e a primeira parte (L, Woodward).** Na aula sobre Deuteronômio, Dick Woodward observa que o dízimo ensina a pôr Deus em primeiro lugar, e que o sacrifício é o que custa ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 16:17 completa: cada um dá "segundo a bênção". O dízimo festivo de Dt 14 era comido justamente nas festas de Dt 16.
 
 ---
 
@@ -455,7 +442,6 @@ Quatro perguntas guiam o estudo:
 - **João Calvino** (*Sermões sobre Deuteronômio*; *Harmonia do Pentateuco*): as festas foram dadas para que o povo não se esquecesse da graça recebida; e Deus quis que a alegria fosse repartida com os pobres para que a ação de graças não fosse apenas de palavras. Sobre os juízes: Deus pede que o magistrado esqueça as pessoas e olhe só para a causa, porque o favor e o presente corrompem até os mais íntegros.
 - **Matthew Henry** (*Comentário Bíblico*): a alegria santa é dever, e a melhor maneira de nos alegrarmos em Deus é fazer outros se alegrarem conosco. Não devemos ir vazios à presença de Deus; o que levamos deve corresponder ao que recebemos.
 - **Charles Spurgeon** (sermões sobre "Cristo, nossa Páscoa"): o fermento deve ser buscado e lançado fora com diligência, porque o pecado tolerado em um canto leveda a vida inteira; e a festa do crente não dura sete dias, mas a vida toda, porque o Cordeiro já foi imolado.
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): a centralização das festas no santuário tinha o propósito de manter a unidade do povo e a pureza do culto; e a lei sobre os juízes abre a seção sobre as autoridades que deveriam conduzir o povo segundo a vontade de Deus.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): Deuteronômio transforma as festas em celebrações de toda a comunidade, e a alegria delas tem uma dimensão social: a alegria de uns não pode depender da exclusão de outros.
 - **Christopher J. H. Wright** (*Deuteronomy*; *Old Testament Ethics for the People of God*): a justiça no Antigo Testamento não é ideia abstrata, mas a prática concreta de proteger os vulneráveis; Dt 16 junta adoração e justiça porque as duas são expressões da mesma lealdade ao Deus que libertou escravos.
 - **Daniel I. Block** (*Deuteronomy*, NIV Application Commentary): as festas de Deuteronômio são banquetes na presença de Deus, nos quais o pacto é celebrado à mesa; a lista dos convidados revela o coração de um Deus que defende o órfão e a viúva (Dt 10:18).

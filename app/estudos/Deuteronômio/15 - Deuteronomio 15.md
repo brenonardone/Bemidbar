@@ -379,13 +379,12 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 1. Se a minha igreja fosse avaliada pelo v. 4, "não haja pobre entre ti", qual seria o resultado?
 2. Eu uso "sempre haverá pobres" como motivo para ajudar ou como desculpa para não ajudar?
 3. Quem é o "irmão pobre" que está "em alguma das minhas cidades", perto de mim, e que eu tenho evitado ver?
-5. Que "pensamento vil", que cálculo de prejuízo, já me impediu de ajudar alguém?
-6. Quando eu dou, o meu coração fica alegre ou ressentido?
-7. Que dívida, de dinheiro ou de mágoa, eu continuo cobrando de um irmão?
-8. Quando ajudo alguém, eu o deixo "ir vazio" ou lhe dou condições reais de recomeçar?
-9. Eu ainda me lembro da minha "terra do Egito", de quem eu era antes de Cristo me resgatar?
-10. A minha casa é um lugar onde as pessoas que me servem estão "bem"?
-12. O que é o "primogênito" da minha vida, o primeiro e melhor, que eu tenho usado para mim em vez de consagrar a Deus?
+4. Que "pensamento vil", que cálculo de prejuízo, já me impediu de ajudar alguém?
+5. Quando eu dou, o meu coração fica alegre ou ressentido?
+6. Que dívida, de dinheiro ou de mágoa, eu continuo cobrando de um irmão?
+7. Quando ajudo alguém, eu o deixo "ir vazio" ou lhe dou condições reais de recomeçar?
+8. Eu ainda me lembro da minha "terra do Egito", de quem eu era antes de Cristo me resgatar?
+9. O que é o "primogênito" da minha vida, o primeiro e melhor, que eu tenho usado para mim em vez de consagrar a Deus?
 
 ---
 
@@ -395,9 +394,8 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 
 1. **A igreja de Jerusalém (B, At 4:32-35).** Os que tinham terras vendiam e punham o dinheiro aos pés dos apóstolos, "e se distribuía a qualquer um à medida que alguém tinha necessidade". Lucas descreve o resultado com as palavras de Dt 15:4: "nenhum necessitado havia entre eles". O que a Lei pedia, a graça produziu.
 2. **Os nobres que voltaram atrás (B, Jr 34:8-22).** Com o inimigo à porta, os senhores de Jerusalém libertaram os seus escravos hebreus; quando o cerco aliviou, foram buscá-los de volta. Deus respondeu com ironia terrível: "eu vos proclamo a liberdade [...] para a espada". A remissão de fachada é pior do que nenhuma.
-4. **O servo impiedoso (B, Mt 18:23-35).** Perdoado de dez mil talentos, ele sai e agarra pelo pescoço quem lhe devia cem denários. É o retrato do israelita que esquece o Egito (v. 15) e do cristão que esquece a cruz.
-7. **Woodward e a mordomia (L).** Na aula sobre Dt 13-14, Dick Woodward lembra que Deus não precisa de 10%, mas quer o primeiro lugar, e que no NT tudo pertence a Deus e prestaremos contas ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 15 leva o princípio adiante: o primeiro bezerro, a dívida, o servo, tudo é de Deus. *(A aula não comenta Dt 15 diretamente.)*
-8. **A mão do bebê e a do idoso (C).** O bebê nasce com a mão fechada, agarrando o dedo de quem se aproxima. O homem morre com a mão aberta, porque não leva nada. A vida cristã é aprender, antes do fim, o que a morte ensina a todos.
+3. **O servo impiedoso (B, Mt 18:23-35).** Perdoado de dez mil talentos, ele sai e agarra pelo pescoço quem lhe devia cem denários. É o retrato do israelita que esquece o Egito (v. 15) e do cristão que esquece a cruz.
+4. **Woodward e a mordomia (L).** Na aula sobre Dt 13-14, Dick Woodward lembra que Deus não precisa de 10%, mas quer o primeiro lugar, e que no NT tudo pertence a Deus e prestaremos contas ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 15 leva o princípio adiante: o primeiro bezerro, a dívida, o servo, tudo é de Deus. *(A aula não comenta Dt 15 diretamente.)*
 
 ---
 
@@ -420,7 +418,6 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 2. **Separe uma parte fixa para os pobres:** não espere sobrar. A generosidade planejada vence o "pensamento vil" do v. 9.
 3. **Ajude de modo que restaure:** quando puder, ofereça não só socorro, mas meios de recomeço: trabalho, formação, contatos (vv. 13-14).
 4. **Lembre-se do seu Egito:** antes de ajudar alguém, lembre-se de quem você era quando Cristo o encontrou (v. 15).
-5. **Consagre o primeiro:** o primeiro salário do mês, a primeira hora do dia (vv. 19-20; Pv 3:9).
 
 **Para o pregador**
 1. **Não use Jo 12:8 sem Dt 15:11:** a frase de Jesus só se entende no texto que ele cita.
@@ -430,7 +427,6 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 **Para a igreja**
 1. **Busque que "não haja necessitado entre nós":** um fundo diaconal ativo, um levantamento das necessidades dos membros (At 4:34-35; Gl 6:10).
 2. **Crie caminhos de recomeço:** orientação financeira para endividados, apoio a quem busca emprego.
-3. **Pratique a hospitalidade que faz as pessoas estarem "bem" conosco** (v. 16).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Deuteronômio 14:** o dízimo do terceiro ano para o levita, o estrangeiro, o órfão e a viúva (14:28-29) prepara o sétimo ano de Dt 15. Dt 16 completará a sequência com as festas, onde o servo e o pobre se alegram à mesa.

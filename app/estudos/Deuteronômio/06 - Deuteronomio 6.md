@@ -153,7 +153,7 @@ Cinco perguntas guiam o estudo:
   - **"assentado em tua casa" e "andando pelo caminho":** dentro e fora, o lugar fixo e o movimento;
   - **"ao deitar-te" e "ao levantar-te":** o fim e o começo do dia.
   - É uma figura de totalidade: a palavra de Deus deve acompanhar a vida inteira, não ficar presa a um horário religioso. Woodward chamava isso de **relacionamento**: a Palavra interpretando a vida enquanto se vive junto ([08:37:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31020s)).
-- **v. 8, "na tua mão" e "entre os olhos":** a mão representa o que fazemos; os olhos, o que vemos e pensamos. A palavra deve dirigir a ação e a visão. A tradição judaica entendeu literalmente e criou os *tefilin* (filactérios), caixinhas de couro com textos da Lei amarradas no braço e na testa (cf. Mt 23:5). Muitos intérpretes cristãos e alguns judeus leem o verso como figura (cf. Êx 13:9, 16; Pv 3:3; 6:21; 7:3). Seja como for, o alvo é que a palavra marque a vida, e não só o corpo.
+- **v. 8, "na tua mão" e "entre os olhos":** a mão representa o que fazemos; os olhos, o que vemos e pensamos. A palavra deve dirigir a ação e a visão. A tradição judaica entendeu literalmente e criou os *tefilin* (filactérios), caixinhas de couro com textos da Lei amarradas no braço e na testa (cf. Mt 23:5). Muitos leem o verso como figura (cf. Êx 13:9; Pv 3:3; 7:3). Seja como for, o alvo é que a palavra marque a vida, e não só o corpo.
 - **v. 9, "nos umbrais de tua casa e nas tuas portas":** a casa e a cidade (as "portas" eram os portões, onde se faziam negócios e julgamentos). A palavra deve marcar a vida privada e a vida pública. Daí a *mezuzá*, o estojo com o *Shemá* que os judeus fixam no batente da porta. O eco com a Páscoa é forte: no Egito, o sangue nos umbrais protegeu as casas (Êx 12:7, 22); na terra, a palavra nos umbrais identifica as casas.
 
 ### 4.4 O perigo de esquecer na fartura (6:10-15)
@@ -208,7 +208,7 @@ Cinco perguntas guiam o estudo:
 - **Jesus e o v. 16:** no pináculo do templo, o diabo cita a Escritura (Sl 91:11-12) e sugere que Jesus se atire, para forçar Deus a mostrar o seu cuidado (Mt 4:5-6). Jesus responde: "Também está escrito". Atirar-se seria criar um perigo artificial para obrigar o Pai a agir. Confiança verdadeira não precisa de espetáculo; ela obedece e espera.
 - **"Também está escrito":** a lição de método é preciosa. Um texto isolado pode ser usado contra Deus; a Escritura se interpreta pela Escritura.
 - **v. 17, "diligentemente":** o contrário de tentar a Deus é obedecer a ele. Quem guarda os mandamentos não precisa de sinais para saber que Deus está presente.
-- **v. 18, "o que é reto e bom aos olhos do SENHOR":** o critério do bem não é o olhar do povo ("cada um fazia o que achava mais reto", Jz 21:25), mas o olhar de Deus.
+- **v. 18, "reto e bom aos olhos do SENHOR":** o critério é o olhar de Deus, não o do povo (Jz 21:25).
 - **v. 19, "lançando todos os teus inimigos":** a conquista é obra de Deus, "como o SENHOR tem dito". O tema será desenvolvido em Dt 7.
 
 ### 4.6 Quando teu filho te perguntar (6:20-25)
@@ -425,8 +425,8 @@ O capítulo começa e termina falando dos filhos (vv. 2, 20-25) e de "temer o SE
 1. **Timóteo (B, 2Tm 1:5; 3:15).** A fé "que primeiro habitou em tua avó Loide e em tua mãe Eunice", e as Escrituras que ele conhecia "desde a infância". Dt 6:2 em três gerações.
 2. **A geração que não conheceu (B, Jz 2:10).** Depois de Josué, "outra geração após eles se levantou, que não conhecia o SENHOR". Os pais viram os milagres; os filhos não ouviram falar deles.
 3. **Os quatro fundamentos de Woodward (L).** Na aula sobre Deuteronômio, Dick Woodward resume a educação espiritual dos filhos em revelação, responsabilidade, relacionamento e realidade. Sobre a realidade, conta do filho pequeno que corria para entregar o chapéu ao pai apressado e que, adulto, tinha enxaquecas como ele: "aprendi com você" ([08:41:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31260s)). E do desenho do filho caçula, cuja "melhor coisa da vida" era contar as voltas do pai correndo ([08:37:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31020s)).
-4. **Susanna Wesley (H).** Mãe de muitos filhos (entre eles John e Charles), ela reservava um tempo semanal para conversar a sós com cada um sobre a fé, e ensinava os pequenos a ler usando a Bíblia. John Wesley lembraria pela vida inteira a quinta-feira que era o "seu" dia com a mãe. Confira os detalhes numa biografia antes de citar.
-5. **O *Shemá* na hora da morte (H).** A tradição judaica (Talmude, *Berakhot* 61b) conta que o rabino Akiva, torturado pelos romanos no séc. II, recitou o *Shemá* até o fim, prolongando a palavra *echad*. Disse que a vida inteira se perguntara se seria capaz de amar a Deus "com toda a alma", mesmo quando lhe tirassem a vida. É relato tradicional; apresente como tal.
+4. **Susanna Wesley (H).** Mãe de John e Charles, ela reservava um tempo semanal a sós com cada filho para falar da fé, e ensinava os pequenos a ler pela Bíblia. Confira os detalhes numa biografia antes de citar.
+5. **O *Shemá* na hora da morte (H).** Segundo o Talmude (*Berakhot* 61b), o rabino Akiva, torturado pelos romanos no séc. II, morreu recitando o *Shemá*: a vida inteira se perguntara se amaria a Deus "com toda a alma" quando lhe tirassem a vida. É relato tradicional; apresente como tal.
 6. **A faca e a pedra (C).** Ninguém amola uma faca com uma passada só. *Shanan*, "inculcar", é passar a lâmina muitas vezes, com paciência. Ensinar filhos é igual: repetir, repetir, repetir.
 
 ---
