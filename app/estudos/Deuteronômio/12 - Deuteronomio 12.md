@@ -353,12 +353,6 @@ As pontas (A e A') falam do culto das nações; o centro (B e B'), do culto que 
 
 **Apelo:** que altar precisa cair na sua vida? Que "jeito das nações" entrou no seu culto, pessoal ou da igreja? Venha a Cristo, o lugar que Deus escolheu, e aprenda de novo a se alegrar diante do SENHOR com toda a sua casa.
 
-**Esboço alternativo (curto): "Os dois olhares" (vv. 8, 28)**
-1. **O olhar que engana:** "o que bem parece aos seus olhos" (v. 8)
-2. **O lugar que atrai os olhos:** "em todo lugar que vires" (v. 13)
-3. **O olhar que julga:** "o que é bom e reto aos olhos do SENHOR" (v. 28)
-4. **O olhar que salva:** "olhai para mim e sede salvos" (Is 45:22; Jo 3:14-15)
-
 **Esboço alternativo (curto): "A hora que já chegou" (Dt 12:5; Jo 4:20-24)**
 1. **A pergunta do lugar:** Gerizim ou Jerusalém?
 2. **A resposta da Pessoa:** "Eu o sou, eu que falo contigo" (Jo 4:26)
@@ -386,14 +380,12 @@ As pontas (A e A') falam do culto das nações; o centro (B e B'), do culto que 
 
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros e cursos que você acompanha.*
 
-1. **Mica e o seu santuário particular (B, Jz 17-18).** Um homem faz uma imagem com a prata da mãe, monta um oratório em casa, contrata um levita e diz: "Sei, agora, que o SENHOR me fará bem". O narrador comenta: "cada qual fazia o que achava mais reto". É Dt 12:8 encenado.
-2. **Jeroboão e os bezerros de Betel e Dã (B, 1Rs 12:26-33; 13).** Por cálculo político, o rei criou santuários alternativos, "uma festa [...] no mês que ele inventara de seu coração". O estudo de 1 Reis 13 mostra o profeta anunciando que um rei chamado Josias profanaria aquele altar: o cumprimento de Dt 12 séculos depois.
-3. **Nadabe e Abiú (B, Lv 10:1-3).** Ofereceram "fogo estranho, que lhes não ordenara". Deus respondeu: "Mostrarei a minha santidade naqueles que se cheguem a mim".
-4. **A samaritana (B, Jo 4:19-26).** Ela queria discutir geografia; Jesus quis falar de adoração. E terminou revelando-se: "Eu o sou".
-5. **Josias e o livro encontrado (B/H, 2Rs 22-23).** Ao ouvir a Lei, o rei rasgou as vestes e limpou o país dos altos, dos postes e do vale de Hinom. A reforma começou com uma leitura.
-6. **A Reforma e o culto (H).** Calvino, em *A necessidade de reformar a Igreja* (1543), põe a pureza do culto no topo das razões da Reforma, ao lado da doutrina da salvação: Deus rejeita o culto inventado pelos homens, por mais devoto que pareça.
-7. **O GPS (C).** O caminho que "parece mais curto aos meus olhos" muitas vezes termina num beco. O v. 8 é dirigir sem mapa; o v. 28 é seguir quem conhece a estrada.
-8. **Tozer e a adoração (L, Pregadores).** Tozer dizia que a adoração era "a joia que falta" na igreja evangélica: muita atividade e pouca reverência diante de Deus. Dt 12 une as duas coisas que ele pedia: temor e alegria.
+1. **Jeroboão e os bezerros de Betel e Dã (B, 1Rs 12:26-33; 13).** Por cálculo político, o rei criou santuários alternativos, "uma festa [...] no mês que ele inventara de seu coração". O estudo de 1 Reis 13 mostra o profeta anunciando que um rei chamado Josias profanaria aquele altar: o cumprimento de Dt 12 séculos depois.
+2. **Nadabe e Abiú (B, Lv 10:1-3).** Ofereceram "fogo estranho, que lhes não ordenara". Deus respondeu: "Mostrarei a minha santidade naqueles que se cheguem a mim".
+3. **A samaritana (B, Jo 4:19-26).** Ela queria discutir geografia; Jesus quis falar de adoração. E terminou revelando-se: "Eu o sou".
+4. **A Reforma e o culto (H).** Calvino, em *A necessidade de reformar a Igreja* (1543), põe a pureza do culto no topo das razões da Reforma, ao lado da doutrina da salvação: Deus rejeita o culto inventado pelos homens, por mais devoto que pareça.
+5. **O GPS (C).** O caminho que "parece mais curto aos meus olhos" muitas vezes termina num beco. O v. 8 é dirigir sem mapa; o v. 28 é seguir quem conhece a estrada.
+6. **Tozer e a adoração (L, Pregadores).** Tozer dizia que a adoração era "a joia que falta" na igreja evangélica: muita atividade e pouca reverência diante de Deus. Dt 12 une as duas coisas que ele pedia: temor e alegria.
 
 ---
 
@@ -402,7 +394,6 @@ As pontas (A e A') falam do culto das nações; o centro (B e B'), do culto que 
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
 - **João Calvino** (*Sermões sobre Deuteronômio*; *Institutas*): Deus não quer ser adorado segundo a fantasia humana; tudo o que inventamos no culto, por mais vistoso, é corrupção. A ordem de um só lugar ensinava a Israel que a religião depende da palavra de Deus e não do gosto dos homens.
-- **Matthew Henry** (*Comentário Bíblico*): o Deus que dá a terra tem o direito de dizer onde e como será honrado nela. A alegria diante do Senhor é parte do dever, e quem se alegra deve fazer os outros se alegrarem, sobretudo os que dependem da sua bondade.
 - **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): a unidade do santuário correspondia à unidade de Deus; muitos altares levariam a muitos deuses. A concessão do abate em casa mostra que a lei se adapta às novas circunstâncias sem abrir mão do princípio.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): o lugar único era uma proteção contra o sincretismo. Espalhado pelos santuários de Canaã, o culto de Israel seria absorvido pela religião da terra.
 - **Christopher J. H. Wright** (*Deuteronomy*): o capítulo é menos sobre geografia do que sobre lealdade. A centralização afirmava que o SENHOR é Deus de todo o povo, e a festa à mesa, com o levita, o servo e a família, fazia do culto um espelho da justiça.

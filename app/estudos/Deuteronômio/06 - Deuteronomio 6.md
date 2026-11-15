@@ -147,7 +147,6 @@ Cinco perguntas guiam o estudo:
 </details>
 
 - **v. 6, primeiro no coração do pai:** a ordem vem antes da ordem de ensinar. "Estas palavras [...] estarão no **teu** coração." Ninguém transmite o que não tem. A educação espiritual dos filhos começa na vida espiritual dos pais.
-- **"hoje":** a palavra de Deus é sempre para o presente; cada geração a recebe como se estivesse no Sinai (cf. 5:3).
 - **v. 7, "inculcarás":** o verbo *shanan*, na forma intensiva, significa "afiar", "amolar". A ideia é repetir até ficar gravado, como quem passa a lâmina na pedra muitas vezes. Não é uma aula; é um processo.
 - **"a teus filhos":** a responsabilidade é dos pais. Woodward insistia nisso: não é do Estado, nem da escola, nem da igreja, que tem a criança por umas poucas horas no ano; é da família, e de modo especial do pai, para que a fé não pareça "coisa de mulher e de criança" ([08:33:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=30780s)).
 - **"delas falarás":** além do ensino formal, a conversa. Os quatro momentos formam dois pares que abrangem tudo:
@@ -237,7 +236,6 @@ Cinco perguntas guiam o estudo:
 - **"que significam":** a criança não pergunta "o que temos de fazer", mas "o que isso quer dizer". Ela procura o sentido por trás da regra.
 - **v. 21, a resposta é uma história:** Moisés não manda o pai explicar a utilidade de cada lei nem dar uma aula de ética. Manda contar o evangelho do Antigo Testamento: "Éramos servos [...] o SENHOR nos tirou". A Lei só faz sentido depois da redenção. Primeiro a graça, depois os mandamentos, exatamente como no Decálogo: "Eu sou o SENHOR, teu Deus, que te tirei da terra do Egito" vem antes de "não terás outros deuses" (5:6-7).
 - **"éramos" e "nos tirou":** o pai fala na primeira pessoa do plural, mesmo que não estivesse no Egito. A história da redenção é dele também. Esta frase entrou na *Hagadá* de Páscoa judaica, recitada até hoje à mesa, depois das perguntas das crianças.
-- **v. 22, "aos nossos olhos":** a fé de Israel se apoia em fatos públicos, não em especulação.
 - **v. 23, "dali nos tirou, para nos levar":** a redenção tem duas pontas, saída e entrada. Deus não tira só para libertar; tira para dar.
 - **v. 24, "para o nosso perpétuo bem":** a terceira resposta à criança: a Lei não é peso; é proteção. "Para nos guardar em vida". Os mandamentos são a cerca do campo, não a grade da prisão.
 - **v. 25, "será por nós justiça":** o verso precisa ser lido com cuidado (ver a Hermenêutica). No contexto, ele vem depois de toda a história da graça (vv. 21-23). Israel não compra a redenção com a obediência; já foi redimido. A obediência é o modo correto de viver dentro da aliança, e Deus a reconhece como "justiça", isto é, como relação certa com ele. A Septuaginta, ao traduzir por "misericórdia", parece ter percebido que até essa justiça repousa sobre a bondade de Deus.
@@ -297,7 +295,7 @@ Cinco perguntas guiam o estudo:
 O capítulo começa e termina falando dos filhos (vv. 2, 20-25) e de "temer o SENHOR" (vv. 2, 24) "para que bem te suceda" (vv. 3, 18, 24). No centro estão a confissão e o amor (vv. 4-5). As duas advertências cobrem os dois extremos da vida: a mesa cheia (vv. 10-12) e o cantil vazio (v. 16, Massá foi uma crise de sede).
 
 **Observações exegéticas**
-1. **As letras grandes.** Nos manuscritos massoréticos, o *ayin* final de *shema* e o *dalet* final de *echad* são escritos em tamanho maior. Juntas, formam *ed*, "testemunha". A tradição judaica viu nisso a ideia de que quem recita o *Shemá* testemunha diante do mundo que Deus é um. É uma curiosidade de leitura, não um argumento exegético, mas mostra o cuidado com que o verso foi guardado.
+1. **As letras grandes.** No texto massorético, o *ayin* de *shema* e o *dalet* de *echad* são escritos maiores e formam *ed*, "testemunha": quem recita o *Shemá* testemunha que Deus é um. É curiosidade de leitura, não argumento exegético.
 2. ***Echad* e a Trindade.** Alguns intérpretes cristãos argumentam que *echad* indica uma "unidade composta" (como em Gn 2:24, "uma só carne"), em contraste com *yachid* ("único, solitário"), e veem nisso uma abertura para a Trindade. O argumento é frágil: *echad* é simplesmente o numeral "um" e pode ser usado tanto para unidades simples quanto compostas. O caminho mais seguro é o do Novo Testamento: Jesus confirma o *Shemá* (Mc 12:29), e Paulo o relê incluindo o Filho, "um só Deus, o Pai [...] e um só Senhor, Jesus Cristo" (1Co 8:6). A Trindade não nega o *Shemá*; ela o confessa.
 3. **"Coração, alma e força" nos Evangelhos.** Marcos tem quatro termos (coração, alma, entendimento, força); Mateus tem três (coração, alma, entendimento, Mt 22:37); Lucas tem quatro (Lc 10:27). A variação mostra que os termos não são compartimentos técnicos, mas uma forma de dizer "tudo". O acréscimo de "entendimento" (*dianoia*) explicita o que o *levav* hebraico já incluía: o pensamento.
 4. **O par "temer" e "amar".** O capítulo manda temer (vv. 2, 13, 24) e amar (v. 5). Em Deuteronômio, os dois não se opõem (cf. 10:12): o temor impede que o amor vire familiaridade barata; o amor impede que o temor vire pavor de escravo.
@@ -429,8 +427,7 @@ O capítulo começa e termina falando dos filhos (vv. 2, 20-25) e de "temer o SE
 3. **Os quatro fundamentos de Woodward (L).** Na aula sobre Deuteronômio, Dick Woodward resume a educação espiritual dos filhos em revelação, responsabilidade, relacionamento e realidade. Sobre a realidade, conta do filho pequeno que corria para entregar o chapéu ao pai apressado e que, adulto, tinha enxaquecas como ele: "aprendi com você" ([08:41:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31260s)). E do desenho do filho caçula, cuja "melhor coisa da vida" era contar as voltas do pai correndo ([08:37:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31020s)).
 4. **Susanna Wesley (H).** Mãe de muitos filhos (entre eles John e Charles), ela reservava um tempo semanal para conversar a sós com cada um sobre a fé, e ensinava os pequenos a ler usando a Bíblia. John Wesley lembraria pela vida inteira a quinta-feira que era o "seu" dia com a mãe. Confira os detalhes numa biografia antes de citar.
 5. **O *Shemá* na hora da morte (H).** A tradição judaica (Talmude, *Berakhot* 61b) conta que o rabino Akiva, torturado pelos romanos no séc. II, recitou o *Shemá* até o fim, prolongando a palavra *echad*. Disse que a vida inteira se perguntara se seria capaz de amar a Deus "com toda a alma", mesmo quando lhe tirassem a vida. É relato tradicional; apresente como tal.
-6. **A mezuzá na porta (C).** Em casas judaicas, quem entra toca o estojo no batente e leva os dedos aos lábios. Para o cristão, a pergunta é outra: quem entra na minha casa percebe, sem ver estojo nenhum, que ali Deus é amado?
-7. **A faca e a pedra (C).** Ninguém amola uma faca com uma passada só. *Shanan*, "inculcar", é passar a lâmina muitas vezes, com paciência. Ensinar filhos é igual: repetir, repetir, repetir.
+6. **A faca e a pedra (C).** Ninguém amola uma faca com uma passada só. *Shanan*, "inculcar", é passar a lâmina muitas vezes, com paciência. Ensinar filhos é igual: repetir, repetir, repetir.
 
 ---
 
@@ -441,7 +438,6 @@ O capítulo começa e termina falando dos filhos (vv. 2, 20-25) e de "temer o SE
 - **João Calvino** (*Sermões sobre Deuteronômio*; *Institutas*): o amor a Deus resume toda a primeira tábua da Lei; e Deus quer as suas palavras não só na cabeça, mas praticadas em casa, porque o pai que negligencia ensinar os filhos rouba deles a herança mais preciosa.
 - **Matthew Henry** (*Comentário Bíblico*): os que amam a Deus querem que os filhos também o amem; e o ensino deve ser constante e familiar, não um sermão ocasional, mas conversa que acompanha a vida.
 - **Charles Spurgeon** (sermões sobre a educação dos filhos e sobre Mt 4): as crianças podem ser salvas e ensinadas cedo; e Jesus, na tentação, mostrou que a melhor espada contra o diabo é o "está escrito".
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): o v. 4 afirma que o SENHOR é o único Deus absolutamente, e por isso exige um amor que envolva toda a pessoa, interior e exterior.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): o *Shemá* é ao mesmo tempo confissão e mandamento; o amor pedido é a resposta pessoal ao amor de Deus demonstrado no êxodo, e por isso a pergunta do filho é respondida com a história, não com a lei.
 - **A. W. Tozer** (*O conhecimento do Santo*): o que vem à nossa mente quando pensamos em Deus é o que há de mais importante em nós; uma família que perde a visão correta de Deus perde tudo o mais com ela.
 
@@ -459,10 +455,6 @@ O capítulo começa e termina falando dos filhos (vv. 2, 20-25) e de "temer o SE
 2. **Aproveite o caminho:** no carro, na caminhada, nas tarefas, fale de Deus com naturalidade (v. 7).
 3. **Acolha as perguntas:** quando o filho perguntar "por que fazemos isso?", não responda com "porque sim"; conte uma história (vv. 20-21).
 4. **Pai, assuma a liderança espiritual** sem transferi-la para a mãe, a escola ou a igreja (v. 7; Ef 6:4).
-
-**Para o pregador e a igreja**
-1. **Pregue Dt 6 ao lado de Mt 4 e Mc 12:** é o capítulo que Jesus usou.
-2. **Equipe os pais** em vez de apenas entreter as crianças; e, onde não há pai que ensine, a igreja vira a "casa" do v. 7.
 
 **Pontes com os outros estudos, sermões e livros**
 - **Deuteronômio 5, 7 e 8:** o primeiro mandamento (5:7) recebe aqui o seu lado positivo; os vv. 14-15 preparam Dt 7 (contra os deuses de Canaã); os vv. 10-12 anunciam Dt 8 (o perigo de esquecer na fartura) e o v. 16 se junta a Dt 8:3 nas respostas de Jesus. Dt 11:18-21 repete os vv. 6-9.

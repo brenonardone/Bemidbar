@@ -59,8 +59,6 @@ Quatro perguntas guiam o estudo:
 - Deuteronômio segue a forma dos **tratados de aliança** do antigo Oriente Próximo: preâmbulo (1:1-5), prólogo histórico (1:6-4:49), estipulações gerais (5-11) e específicas (12-26), bênçãos e maldições (27-28). Dt 15 está nas estipulações específicas.
 - Muitos estudiosos (S. Kaufman, J. Walton e outros) observam que **o código de Dt 12-26 segue, em linhas gerais, a ordem dos Dez Mandamentos**. Dt 14:22-16:17 corresponderia ao **quarto mandamento** (o sábado): tudo gira em torno do número sete e do descanso (o dízimo do terceiro ano, o sétimo ano, as sete semanas de Pentecostes, os sete dias das festas). Dt 15 é o sábado estendido aos anos: assim como o servo descansa no sétimo dia (Dt 5:14-15), o devedor descansa no sétimo ano.
 - **Dt 5:15 e 15:15 usam a mesma frase:** "lembra-te de que foste servo na terra do Egito". No mandamento do sábado, ela fundamenta o descanso do servo; aqui, a sua libertação.
-- **Na sinagoga**, Dt 15 pertence à porção *Re'eh* ("Vê", 11:26-16:17).
-- **Dt 31:10-13:** "ao fim de cada sete anos, no tempo determinado do ano da remissão, na Festa dos Tabernáculos", a Lei deveria ser lida a todo o povo. O ano do perdão das dívidas era também o ano da Palavra.
 
 **Contexto bíblico**
 - **Êx 21:2-11:** a primeira lei do servo hebreu, com a orelha furada (o estudo de **Êxodo 21** comenta a lei em detalhe e compara com Hamurabi).
@@ -68,10 +66,8 @@ Quatro perguntas guiam o estudo:
 - **Lv 25:8-55:** o Jubileu, a cada cinquenta anos; a terra volta à família e o israelita empobrecido sai livre "como jornaleiro e peregrino" (ver o estudo de **Levítico 25**).
 - **Is 58:6-7:** o jejum que Deus escolheu: "desfaças as ataduras da servidão, deixes livres os oprimidos [...] repartas o teu pão com o faminto" (ver o estudo de **Isaías 58**).
 - **Is 61:1-2; Lc 4:18-19:** o Ungido que proclama libertação (*aphesis*) e o ano aceitável do Senhor.
-- **Mt 6:12; 18:23-35:** "perdoa-nos as nossas dívidas"; o servo perdoado que não perdoa.
 - **Jo 12:8; Mc 14:7:** "os pobres, sempre os tendes convosco".
 - **At 4:32-35:** "não havia entre eles necessitado algum".
-- **2Co 8-9; 1Jo 3:17:** a generosidade cristã e o coração que não se fecha.
 
 ---
 
@@ -225,11 +221,9 @@ Quatro perguntas guiam o estudo:
 
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
-| 1 | קֵץ | *qets* | fim, término | "ao fim de cada sete anos" |
 | 1 | שְׁמִטָּה | *shemittah* | remissão, soltura | só em Dt 15 e 31:10; nome judaico do ano sabático |
 | 2 | שָׁמַט | *shamat* | soltar, largar, deixar cair | Êx 23:11 (a terra "deixada" no sétimo ano) |
 | 2 | בַּעַל מַשֵּׁה יָדוֹ | *ba'al masheh yado* | credor (lit. "dono do empréstimo da sua mão") | a mão que segura a dívida |
-| 2 | נָשָׁה | *nashah* | emprestar, ser credor | empréstimo com garantia |
 | 2 | נָגַשׂ | *nagas* | exigir, pressionar | o verbo dos feitores do Egito (Êx 3:7; 5:6) |
 | 2 | רֵעַ | *rea* | próximo | o mesmo de Lv 19:18, "amarás o teu próximo" |
 | 2 | אָח | *ach* | irmão | sete vezes no capítulo; o devedor e o servo são família |
@@ -237,10 +231,8 @@ Quatro perguntas guiam o estudo:
 | 4 | אֶבְיוֹן | *evyon* | necessitado, pobre | de *avah*, "desejar": o que vive do que lhe falta; vv. 4, 7, 9, 11 |
 | 4 | אֶפֶס כִּי | *efes ki* | contudo, para que não | lido como contraste (ESV) ou finalidade (ARA) |
 | 4 | בָּרַךְ | *barakh* | abençoar | vv. 4, 6, 10, 14, 18: a bênção responde ao medo |
-| 4 | נַחֲלָה | *nachalah* | herança | a terra como dom de família |
 | 5 | שָׁמוֹעַ תִּשְׁמַע | *shamoa tishma* | ouvindo, ouvirás | ouvir com atenção, obedecer |
 | 6 | עָבַט | *avat* | emprestar sob penhor | vv. 6, 8: o povo que empresta às nações |
-| 6 | מָשַׁל | *mashal* | dominar | "dominarás muitas nações" |
 | 7 | אָמֵץ | *amets* | endurecer, fortalecer | o verbo de "sê forte" (Js 1:6) usado contra o irmão |
 | 7 | לֵבָב | *levav* | coração | vv. 7, 9, 10: a generosidade começa dentro |
 | 7 | קָפַץ | *qafats* | fechar (a mão), cerrar | a mão fechada como punho (Jó 5:16; Sl 77:9) |
@@ -258,7 +250,6 @@ Quatro perguntas guiam o estudo:
 | 12 | שָׁלַח | *shalach* | despedir, deixar ir | o verbo de "deixa ir o meu povo" (Êx 5:1) |
 | 13 | רֵיקָם | *reqam* | vazio, de mãos vazias | "não saireis vazios" (Êx 3:21) |
 | 14 | עָנַק | *anaq* | carregar o pescoço, prover generosamente | de *anaq*, "colar" (Pv 1:9) |
-| 14 | גֹּרֶן / יֶקֶב | *goren / yeqev* | eira / lagar | o grão e o vinho do recomeço |
 | 15 | פָּדָה | *padah* | resgatar, remir | redenção com preço (Dt 7:8; 9:26) |
 | 16 | אָהַב | *ahav* | amar | "porquanto te ama": o serviço por amor |
 | 17 | מַרְצֵעַ | *martse'a* | sovela | só aqui e em Êx 21:6 |
@@ -296,7 +287,6 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 3. **Deuteronômio e Êxodo 21.** Dt 15:12-18 relê Êx 21:2-6 com três acréscimos: a mulher incluída (v. 12), as mãos cheias (vv. 13-14) e o motivo do Egito (v. 15). E com uma ausência: os juízes ou o santuário (Êx 21:6). Deuteronômio prega a lei antiga com o coração de pastor.
 4. **Deuteronômio e Levítico 25.** Lv 25 fala do Jubileu e do israelita que serve "como jornaleiro" até o quinquagésimo ano; Dt 15 fala de seis anos. As soluções variam: o Jubileu como teto máximo que interrompe qualquer contrato; casos diferentes (o que vendeu só o trabalho e o que perdeu a terra); ou leis de épocas diferentes. Os textos concordam no essencial: em Israel, a servidão do irmão é temporária e regulada (ver o estudo de Levítico 25).
 5. **O vocabulário do Êxodo.** "Exigir" (*nagas*, v. 2) é o verbo dos feitores egípcios; "despedir" (*shalach*, v. 12) é o "deixa ir o meu povo"; "vazio" (*reqam*, v. 13) é o "não saireis vazios"; "remiu" (*padah*, v. 15) é a redenção do Egito. O credor que cobra o irmão age como faraó; o patrão que solta e enche as mãos age como Deus no êxodo.
-6. **A remissão e a leitura da Lei.** Dt 31:10-13 manda ler a Lei no ano da remissão. O ano em que as dívidas eram perdoadas era o ano em que o povo ouvia de novo a Palavra que o tinha libertado.
 
 ---
 
@@ -382,12 +372,6 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 3. **A resposta de Deus:** "por isso, abrirás a mão" (Dt 15:11)
 4. **A igreja cheia de graça:** "nenhum necessitado havia entre eles" (At 4:34)
 
-**Esboço alternativo (curto): "Não sairei de ti" (vv. 16-17)**
-1. **Uma casa onde se está bem** (v. 16)
-2. **Uma escolha livre:** pode sair, mas fica (v. 16)
-3. **Uma marca de pertença:** a orelha na porta (v. 17)
-4. **O Servo que ficou:** "tendo amado os seus [...] amou-os até ao fim" (Jo 13:1; Mc 10:45)
-
 ---
 
 ## 8. Perguntas provocativas
@@ -395,14 +379,12 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 1. Se a minha igreja fosse avaliada pelo v. 4, "não haja pobre entre ti", qual seria o resultado?
 2. Eu uso "sempre haverá pobres" como motivo para ajudar ou como desculpa para não ajudar?
 3. Quem é o "irmão pobre" que está "em alguma das minhas cidades", perto de mim, e que eu tenho evitado ver?
-4. Minha generosidade é medida pela necessidade do outro ou pela minha sobra?
 5. Que "pensamento vil", que cálculo de prejuízo, já me impediu de ajudar alguém?
 6. Quando eu dou, o meu coração fica alegre ou ressentido?
 7. Que dívida, de dinheiro ou de mágoa, eu continuo cobrando de um irmão?
 8. Quando ajudo alguém, eu o deixo "ir vazio" ou lhe dou condições reais de recomeçar?
 9. Eu ainda me lembro da minha "terra do Egito", de quem eu era antes de Cristo me resgatar?
 10. A minha casa é um lugar onde as pessoas que me servem estão "bem"?
-11. Eu sirvo a Cristo por obrigação ou como o servo que diz "não sairei de ti, porque te amo"?
 12. O que é o "primogênito" da minha vida, o primeiro e melhor, que eu tenho usado para mim em vez de consagrar a Deus?
 
 ---
@@ -413,13 +395,9 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 
 1. **A igreja de Jerusalém (B, At 4:32-35).** Os que tinham terras vendiam e punham o dinheiro aos pés dos apóstolos, "e se distribuía a qualquer um à medida que alguém tinha necessidade". Lucas descreve o resultado com as palavras de Dt 15:4: "nenhum necessitado havia entre eles". O que a Lei pedia, a graça produziu.
 2. **Os nobres que voltaram atrás (B, Jr 34:8-22).** Com o inimigo à porta, os senhores de Jerusalém libertaram os seus escravos hebreus; quando o cerco aliviou, foram buscá-los de volta. Deus respondeu com ironia terrível: "eu vos proclamo a liberdade [...] para a espada". A remissão de fachada é pior do que nenhuma.
-3. **Neemias e os juros (B, Ne 5:1-13).** Depois do exílio, judeus ricos cobravam juros dos irmãos pobres, que penhoravam campos e filhos. Neemias convocou uma assembleia e exigiu: "restituí-lhes hoje os seus campos". E deu o exemplo, não comendo o pão do governador.
 4. **O servo impiedoso (B, Mt 18:23-35).** Perdoado de dez mil talentos, ele sai e agarra pelo pescoço quem lhe devia cem denários. É o retrato do israelita que esquece o Egito (v. 15) e do cristão que esquece a cruz.
-5. **O *prosbul* de Hillel (H).** Perto do ano sabático, ninguém emprestava aos pobres, exatamente o pecado do v. 9. O rabino Hillel criou um documento que entregava a dívida ao tribunal e a protegia da remissão. Resolveu um problema prático, mas mostrou como o coração humano procura saída para a generosidade. *(Mishná, Shevi'it 10; confira.)*
-6. **O Jubileu do ano 2000 (H).** Inspirada em Levítico 25 e Deuteronômio 15, a campanha "Jubileu 2000", com participação de igrejas do mundo inteiro, pediu o perdão das dívidas impagáveis dos países mais pobres, e parte delas foi efetivamente cancelada. *(Confira os dados antes de citar.)*
 7. **Woodward e a mordomia (L).** Na aula sobre Dt 13-14, Dick Woodward lembra que Deus não precisa de 10%, mas quer o primeiro lugar, e que no NT tudo pertence a Deus e prestaremos contas ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 15 leva o princípio adiante: o primeiro bezerro, a dívida, o servo, tudo é de Deus. *(A aula não comenta Dt 15 diretamente.)*
 8. **A mão do bebê e a do idoso (C).** O bebê nasce com a mão fechada, agarrando o dedo de quem se aproxima. O homem morre com a mão aberta, porque não leva nada. A vida cristã é aprender, antes do fim, o que a morte ensina a todos.
-9. **O cesto básico e o curso (C).** Um cesto básico mata a fome do mês; uma qualificação profissional muda o ano. O v. 14 pede as duas coisas: socorro e recomeço. "Não o deixarás ir vazio."
 
 ---
 
@@ -429,11 +407,9 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 
 - **João Calvino** (*Sermões sobre Deuteronômio* e *Harmonia da Lei*): Deus não manda apenas que não roubemos, mas que socorramos; quem fecha a mão ao pobre rouba-lhe o que Deus lhe destinou. E a desculpa de que sempre haverá pobres é, na verdade, a razão pela qual Deus nos exercita continuamente na caridade.
 - **Matthew Henry** (*Comentário Bíblico*): Deus deixa os pobres entre nós para provar a nossa caridade e dar ocasião à nossa obediência; não devemos dar como quem perde, mas como quem empresta ao Senhor, e ele é o melhor pagador.
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): o ano da remissão não anulava a dívida para sempre, mas suspendia a cobrança naquele ano, como a terra que descansava; a lei visava impedir que o pobre fosse esmagado. *(Muitos comentaristas modernos discordam e veem cancelamento.)*
 - **Peter C. Craigie** (*The Book of Deuteronomy*): o capítulo une o ideal e o real: o ideal de uma sociedade sem pobres e o realismo de que, num mundo de desobediência, a pobreza continuará; a resposta não é desistir do ideal, mas praticar a generosidade.
 - **Christopher J. H. Wright** (*Deuteronomy*; *Old Testament Ethics for the People of God*): Dt 15 é uma das leis mais radicais do mundo antigo; ela coloca limite à acumulação e à exploração e trata o servo como irmão. O motivo não é a eficiência econômica, mas a memória do êxodo: a teologia da redenção gera a ética da libertação.
 - **Charles Spurgeon** (sermões sobre a generosidade): a mão que dá nunca fica vazia; o Senhor, que é dono de todas as coisas, não deixa de recompensar quem se lembra dos seus pobres. E Cristo, o grande Servo, teve a orelha aberta para ouvir o Pai e as mãos abertas para salvar.
-- **Daniel I. Block** (*Deuteronomy*, NIV Application Commentary): a frase "foste servo no Egito" é o fundamento da ética social de Deuteronômio; Israel é chamado a ser, para os pobres, o que Deus foi para Israel.
 
 ---
 
@@ -461,12 +437,8 @@ Cada seção termina com bênção ou com o "lugar" de Deus (vv. 4-6, 10, 18, 20
 - **Êxodo 21:** a primeira lei do servo hebreu e da orelha furada; Dt 15 a relê acrescentando a mulher, as mãos cheias e a memória do Egito.
 - **Levítico 25:** o ano sabático e o Jubileu, o *deror* que Isaías 61 e Jesus em Nazaré retomam.
 - **Isaías 58:** "desfaças as ataduras da servidão [...] repartas o teu pão com o faminto" (Is 58:6-7). Isaías prega Dt 15 a um povo que jejuava e explorava os trabalhadores (Is 58:3).
-- **Êxodo 12-13:** a Páscoa e a consagração dos primogênitos (Êx 13:2), base dos vv. 19-23.
-- **Deuteronômio 8:** a bênção que confirma a aliança; o perigo de dizer "a minha força me adquiriu" volta aqui como o "olho mau" do v. 9.
-- **Hebreus 10:** o Salmo 40 citado em Hb 10:5-7, "eis aqui estou para fazer, ó Deus, a tua vontade": o Servo que veio por amor (com o cuidado de não confundir com a orelha furada).
 - **Lucas 7:** a mulher pecadora e a parábola dos dois devedores (Lc 7:41-43): "aquele a quem mais perdoou" ama mais. A remissão gera amor.
 - **Pregadores (Wesley; Woodward):** a regra de Wesley, "ganhe tudo o que puder, economize tudo o que puder, dê tudo o que puder"; e a mordomia em Woodward.
-- ***A Majestade de Cristo*:** o Rei que se fez servo (Fp 2:7) e a majestade que se revela na mão aberta.
 - ***Enchei-vos do Espírito*:** a igreja cheia do Espírito em Atos 4 é a que cumpre Dt 15:4; a plenitude do Espírito se vê também no bolso.
 
 ---

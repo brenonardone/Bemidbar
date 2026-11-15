@@ -37,8 +37,6 @@ O mais surpreendente é a lei do rei. Em todo o antigo Oriente Próximo, o rei e
 
 A história mostra que esta página foi ignorada no momento de maior glória de Israel. Salomão multiplicou exatamente as três coisas proibidas: cavalos trazidos do Egito, ouro e prata "como pedras" e setecentas mulheres que "lhe perverteram o coração" (1Rs 10-11). O reino se dividiu logo depois da sua morte. E o Novo Testamento mostra o Rei que cumpriu este capítulo: entrou em Jerusalém montado num jumento, "manso e humilde de coração" (Mt 11:29; 21:5), trazia a lei de Deus no coração (Sl 40:8) e chamou de irmãos aqueles sobre quem reina (Hb 2:11).
 
-Woodward, na aula sobre Deuteronômio, comentou que o rei deveria copiar a lei de próprio punho e lê-la todos os dias, ligou isso a Davi e ao Salmo 1, e perguntou se não seria maravilhoso que cada governante copiasse o Pentateuco ([09:22:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33720s)).
-
 Cinco perguntas guiam o estudo:
 1. Por que a oferta sem defeito aparece no começo de um capítulo sobre justiça? (v. 1)
 2. Como Deus protege o acusado de uma condenação injusta? (vv. 2-7)
@@ -68,7 +66,6 @@ Cinco perguntas guiam o estudo:
 - **Lv 22:17-25; Ml 1:6-14:** a oferta sem defeito e a denúncia dos sacerdotes que ofereciam o animal cego, coxo e doente ("oferece-o, agora, ao teu governador", Ml 1:8). Ver o estudo de Levítico 22.
 - **Nm 35:30; Dt 19:15; Mt 18:16; Jo 8:17; 2Co 13:1; 1Tm 5:19; Hb 10:28:** a regra das testemunhas, do Pentateuco à disciplina da igreja.
 - **1Sm 8; 10:25:** o pedido de um rei "como todas as nações" e o "direito do reino" escrito por Samuel.
-- **2Sm 7; Sl 2; Sl 72; Sl 89:** o rei davídico, filho de Deus por adoção, e a promessa do trono eterno.
 - **1Rs 3:9-14; 4:26; 10:14-29; 11:1-13:** Salomão, o rei sábio que multiplicou cavalos, ouro e mulheres.
 - **2Rs 11:12; 22-23:** o jovem Joás recebe "o Testemunho" na coroação; o rei Josias ouve o livro da Lei e se humilha.
 - **Sl 20:7; Is 31:1; Os 14:3:** a confiança em cavalos contra a confiança no SENHOR (ver o estudo de Salmos 20).
@@ -182,7 +179,6 @@ Cinco perguntas guiam o estudo:
 - **"Nem fará voltar o povo ao Egito":** os cavalos de qualidade vinham do Egito (1Rs 10:28-29). Comprar cavalos ali era refazer, em sentido econômico e político, o caminho da escravidão. Talvez a frase inclua até o comércio de pessoas (trocar soldados ou trabalhadores por cavalos). "Nunca mais voltareis por este caminho" (cf. Êx 14:13; Dt 28:68). O rei não pode desfazer o êxodo.
 - **v. 17, as mulheres:** "para que o seu coração se não desvie". A razão dada não é só moral (a poligamia), mas espiritual: as mulheres estrangeiras, casadas por alianças políticas, traziam os seus deuses. O harém era diplomacia; a diplomacia virou idolatria.
 - **"Nem multiplicará muito para si prata ou ouro":** o texto não proíbe o rei de ter recursos para governar; proíbe o acúmulo excessivo "para si". O ouro em excesso produz o coração elevado de Dt 8:13-14 e exige impostos pesados sobre os irmãos (1Rs 12:4).
-- **O verbo repetido:** "multiplicar" (*ravah*) aparece três vezes (vv. 16, 16, 17). É o mesmo verbo de Dt 8:13, onde o gado, a prata e o ouro "se multiplicam" e o coração se eleva. Força militar, prazer e alianças, dinheiro: as três tentações clássicas do poder. O rei de Israel deveria ser definido pelo que ele **não** acumula.
 
 ### 4.5 O rei com a Lei na mão (17:18-20)
 
@@ -419,9 +415,8 @@ O narrador de 1 Reis parece escrever com Dt 17 aberto: os três itens aparecem e
 2. **Josias e o livro achado (B, 2Rs 22:8-20).** O livro da Lei foi encontrado no templo, esquecido. Quando o rei o ouviu, rasgou as vestes e se humilhou. Deus disse: "porque o teu coração se enterneceu e te humilhaste perante o SENHOR [...] também eu te ouvi". É o v. 20 acontecendo.
 3. **A mulher apanhada em adultério (B, Jo 8:1-11).** "Seja o primeiro que lhe atire pedra." Jesus aplicou o v. 7 com exatidão e devolveu a responsabilidade aos acusadores.
 4. **A Bíblia da coroação britânica (H).** Na coroação dos monarcas britânicos, o arcebispo entrega uma Bíblia ao soberano com palavras que a apresentam como "a coisa mais valiosa que este mundo oferece", a lei real e os oráculos vivos de Deus (confira a redação exata da liturgia). É um eco distante de Dt 17:18.
-5. ***Lex, Rex* (H).** Em 1644, o escocês Samuel Rutherford publicou *Lex, Rex* ("a lei é rei"), contra a ideia de que o rei estava acima da lei. Dt 17 era um dos seus textos. O livro foi queimado publicamente depois da restauração da monarquia.
-6. **Woodward e o rei que copia a Lei (L).** Na aula sobre Deuteronômio, Woodward lembra que o rei deveria copiar a lei de próprio punho e lê-la todos os dias, liga isso ao Sl 1 e pergunta como seria se cada presidente copiasse o Pentateuco ([09:22:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33720s)). Entre as aplicações do fichamento: ler a Bíblia todos os dias "como o rei", de preferência escrevendo trechos à mão.
-7. **Andrew Murray, *Humildade* (L).** No capítulo 1 da leitura em andamento, Murray define a humildade como o lugar certo da criatura diante do Criador, e o orgulho como a raiz de todo pecado. O rei de Dt 17 lê todos os dias para não perder esse lugar.
+5. **Woodward e o rei que copia a Lei (L).** Na aula sobre Deuteronômio, Woodward lembra que o rei deveria copiar a lei de próprio punho e lê-la todos os dias, liga isso ao Sl 1 e pergunta como seria se cada presidente copiasse o Pentateuco ([09:22:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33720s)). Entre as aplicações do fichamento: ler a Bíblia todos os dias "como o rei", de preferência escrevendo trechos à mão.
+6. **Andrew Murray, *Humildade* (L).** No capítulo 1 da leitura em andamento, Murray define a humildade como o lugar certo da criatura diante do Criador, e o orgulho como a raiz de todo pecado. O rei de Dt 17 lê todos os dias para não perder esse lugar.
 ---
 
 ## 10. Comentários famosos
@@ -453,7 +448,6 @@ O narrador de 1 Reis parece escrever com Dt 17 aberto: os três itens aparecem e
 **Para a igreja**
 1. **Discipline com justiça:** siga Mt 18:15-17, com testemunhas e com o objetivo de restaurar, nunca de humilhar.
 2. **Ponha limites ao poder dos líderes:** prestação de contas, colegiado e transparência financeira são aplicação de Dt 17.
-3. **Escolha líderes pelo caráter e pela relação com a Palavra,** não pelo carisma "como todas as nações" (1Tm 3:1-7).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Deuteronômio 8:** "se eleve o teu coração" (8:14) e "não se eleve o seu coração" (17:20); o mesmo verbo, o mesmo perigo, para o povo e para o rei. O mesmo verbo "multiplicar" (8:13; 17:16-17).
@@ -464,7 +458,6 @@ O narrador de 1 Reis parece escrever com Dt 17 aberto: os três itens aparecem e
 - **Zacarias 14:** o SENHOR será Rei sobre toda a terra (Zc 14:9); e, poucos capítulos antes, o Rei humilde montado num jumento (Zc 9:9).
 - ***A Majestade de Cristo*:** no capítulo "O Senhor de Todas as Coisas" (Cl 1:15-20), o livro mostra o Cristo que tem a primazia em tudo. Dt 17 acrescenta um contraste: a majestade de Cristo não é a de Salomão. O Senhor de todas as coisas reina sem multiplicar cavalos, mulheres nem ouro, e o capítulo "Reconciliados pela Morte de Cristo" mostra onde está o seu trono mais glorioso: na cruz. O esboço "A resposta certa ao chamado é gratidão, nunca vanglória" combina com o v. 20.
 - ***Humildade* (Andrew Murray):** a humildade como o lugar da criatura diante do Criador e o orgulho como raiz de todo pecado (cap. 1). Dt 17:20 aplica isso ao poder: o rei humilde é o que permanece no seu lugar de criatura e irmão.
-- **Pregadores (Spurgeon; Tozer):** Spurgeon sobre a leitura diária e a Palavra que humilha; Tozer, em *Em busca de Deus*, sobre "a bem-aventurança de nada possuir", a liberdade de quem não precisa multiplicar para si.
 - ***Enchei-vos do Espírito*:** a vida cheia do Espírito é vida sob a Palavra (Ef 5:18-21; Cl 3:16) e se expressa em sujeição mútua, "no temor de Cristo", o oposto do coração que se eleva sobre os irmãos.
 
 ---
