@@ -54,17 +54,14 @@ Quatro perguntas guiam o estudo:
 - **Duas cenas, quarenta anos de distância.** A cena narrada é Horebe (nome que Deuteronômio prefere para o Sinai), por volta do terceiro mês depois do êxodo (Êx 19:1). A cena em que o texto é pregado é Moabe, no fim do deserto. Entre uma e outra, uma geração inteira foi sepultada (Nm 14:29; Dt 2:14).
 - **Os ouvintes.** Os que tinham menos de vinte anos no episódio de Cades (Nm 14:29-31) ouviram o trovão do Sinai como crianças, ou nasceram depois. Josué e Calebe são os únicos adultos daquela época ainda vivos (Nm 26:64-65).
 - **Tratados do antigo Oriente Próximo.** Os tratados hititas e assírios eram lidos periodicamente diante dos vassalos e renovados quando um novo rei ou uma nova geração assumia. Deuteronômio faz isso com a aliança de Deus: é uma **renovação** diante da nova geração. Dt 5 corresponde ao início das "estipulações", com as cláusulas básicas (as Dez Palavras) antes das detalhadas (Dt 12-26).
-- **Escravidão no antigo Oriente.** Servos domésticos e trabalhadores dependentes eram comuns. Nenhum código conhecido da época (Hamurabi, por exemplo) dá ao escravo um dia de descanso semanal garantido por lei. O sábado de Israel é uma novidade social.
 
 **Contexto literário**
 - **Dt 4:44-49 é a introdução** do segundo e mais longo discurso de Moisés (Dt 5-26 e 28). Dt 5 abre a seção das estipulações gerais (Dt 5-11), que é uma longa pregação sobre o primeiro mandamento, com o *Shemá* logo em seguida (Dt 6:4-5).
 - **Dt 4 preparou o terreno:** "não vistes aparência nenhuma no dia em que o SENHOR vos falou em Horebe, do meio do fogo" (Dt 4:15). Dt 4 explica o segundo mandamento; Dt 5 cita o Decálogo inteiro.
 - **Dt 5:31 é a ponte para o resto do livro:** "eu te direi todos os mandamentos, e estatutos, e juízos que tu lhes hás de ensinar". Tudo o que vem depois (Dt 6-26) se apresenta como o que Moisés ouviu na montanha enquanto o povo voltava às tendas.
-- **Na sinagoga**, Dt 5 pertence à porção *Vaetchanan* (Dt 3:23-7:11), lida no sábado depois de *Tishá beAv*, o dia de luto pela destruição do templo. A leitura que segue o luto começa com os Dez Mandamentos e o *Shemá*.
 
 **Contexto bíblico**
 - **Êx 19-20; 24:** a teofania, as Dez Palavras e a ratificação da aliança ("tudo o que falou o SENHOR faremos e obedeceremos", Êx 24:7). O estudo de Êxodo 20 é o companheiro direto deste.
-- **Êx 32-34:** o bezerro de ouro, as tábuas quebradas e as segundas tábuas. Dt 9-10 contará esta história de novo.
 - **Dt 18:15-19:** "o SENHOR, teu Deus, te suscitará um profeta [...] segundo tudo o que pediste ao SENHOR, teu Deus, em Horebe [...] Bem falaram naquilo que disseram". A promessa nasce da cena de Dt 5:23-28.
 - **Dt 30:6:** "O SENHOR, teu Deus, circuncidará o teu coração". A resposta ao "quem dera" de 5:29.
 - **Is 58:3-14:** o jejum dos que oprimem os trabalhadores e o sábado que se torna deleite.
@@ -148,17 +145,7 @@ Os vv. 6-11 são praticamente idênticos a Êx 20:2-7. A exposição de cada man
 **Grego (Septuaginta, v. 15a):** *kai mnēsthēsē hoti oiketēs ēsthа en gē Aigyptō kai exēgagen se kyrios ho theos sou ekeithen en cheiri krataia kai en brachioni hypsēlō*, "e te lembrarás de que eras servo na terra do Egito, e o Senhor, teu Deus, te tirou de lá com mão forte e braço elevado".
 </details>
 
-Esta é a perícope em que Deuteronômio mais se afasta de Êxodo. O quadro abaixo mostra as diferenças:
-
-| | Êxodo 20:8-11 | Deuteronômio 5:12-15 |
-|---|---|---|
-| Verbo inicial | "Lembra-te" (*zakhor*) | "Guarda" (*shamor*) |
-| Fórmula | — | "como te ordenou o SENHOR" (vv. 12, 15) |
-| Quem descansa | filhos, servos, animal, estrangeiro | o mesmo, mas com "boi", "jumento" e "animal algum teu" nomeados |
-| Propósito social | — | "para que o teu servo e a tua serva descansem como tu" |
-| Motivo | a criação: "em seis dias fez o SENHOR" e "ao sétimo dia descansou" | a redenção: "foste servo na terra do Egito" e "o SENHOR te tirou dali" |
-
-- **v. 12, "guarda":** em Êxodo, "lembra-te"; aqui, "guarda" (*shamor*). Não há contradição. "Lembra-te" põe o acento na memória; "guarda" põe o acento na vigilância e na prática. A tradição judaica resolveu a diferença com uma imagem bonita: Deus disse as duas palavras "num só sopro". E o v. 15 traz o verbo "lembrar" para dentro do mandamento: guarda-se o sábado **lembrando**.
+- **v. 12, "guarda":** é a perícope em que Deuteronômio mais se afasta de Êxodo (ver o quadro na Exegese). Em Êxodo, "lembra-te"; aqui, "guarda" (*shamor*). Não há contradição. "Lembra-te" põe o acento na memória; "guarda" põe o acento na vigilância e na prática. A tradição judaica resolveu a diferença com uma imagem bonita: Deus disse as duas palavras "num só sopro". E o v. 15 traz o verbo "lembrar" para dentro do mandamento: guarda-se o sábado **lembrando**.
 - **v. 12, "como te ordenou o SENHOR, teu Deus":** a frase só aparece no sábado e no mandamento dos pais (v. 16). Moisés está **citando** o que Deus já havia falado em Horebe. Ela mostra que Dt 5 é uma pregação do Decálogo, não uma nova legislação.
 - **v. 13, seis dias de trabalho:** o sábado não despreza o trabalho; ele o pressupõe. Seis dias de trabalho também são mandamento.
 - **v. 14, a lista dos que descansam:** ninguém fica de fora. O chefe da casa não pode descansar terceirizando o trabalho para os filhos, os escravos, os animais ou o imigrante. A lista começa por "tu" e vai descendo até o mais frágil.
@@ -271,15 +258,10 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 | 1 | שְׁמַע | *shema* | ouve | abre o discurso como abrirá o *Shemá* (6:4) |
 | 1 | לָמַד | *lamad* | aprender | verbo de escola; dele vem *talmid*, "discípulo" |
 | 2 | בְּרִית | *berit* | aliança | "cortar uma aliança" (*karat berit*) |
-| 2 | חֹרֵב | *Chorev* | Horebe | nome do Sinai preferido em Deuteronômio |
-| 3 | אָבוֹת | *avot* | pais | a geração que morreu no deserto |
 | 3 | הַיּוֹם | *hayyom* | hoje | a aliança no presente de cada geração |
-| 3 | חַיִּים | *chayyim* | vivos | "todos nós vivos": os que sobreviveram ao deserto |
 | 4 | פָּנִים בְּפָנִים | *panim befanim* | face a face | comunicação direta, não visão da forma de Deus |
 | 5 | עֹמֵד בֵּין | *omed bein* | estar de pé entre | a posição do mediador |
 | 6 | בֵּית עֲבָדִים | *bet avadim* | casa de escravos | o Egito; volta no v. 15 |
-| 9 | קַנָּא | *qanna* | zeloso | o amor exclusivo da aliança |
-| 10 | חֶסֶד | *chesed* | misericórdia, amor leal | "até mil gerações" |
 | 11 | שָׁוְא | *shav* | vão, vazio | no terceiro mandamento e no nono (v. 20) |
 | 12 | שָׁמוֹר | *shamor* | guarda | em Êx 20:8, *zakhor*, "lembra-te" |
 | 12 | שַׁבָּת | *shabbat* | sábado, cessação | de *shavat*, "parar" |
@@ -294,18 +276,13 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 | 15 | זְרֹעַ נְטוּיָה | *zeroa netuyah* | braço estendido | fórmula do êxodo (4:34; 26:8) |
 | 16 | כָּבֵד | *kabbed* | honrar | dar peso; da raiz de *kavod*, "glória" |
 | 16 | יִיטַב | *yitav* | ir bem | "para que te vá bem": acréscimo de Deuteronômio |
-| 17 | רָצַח | *ratsach* | matar (assassinar) | o homicídio ilegítimo |
-| 18 | נָאַף | *na'af* | adulterar | a partir daqui, cada mandamento começa com "e" |
 | 20 | עֵד שָׁוְא | *ed shav* | testemunha vazia | em Êx 20:16, *ed shaqer*, "testemunha mentirosa" |
 | 21 | חָמַד | *chamad* | cobiçar | usado para a mulher do próximo |
 | 21 | הִתְאַוָּה | *hitavvah* | desejar ardentemente | usado para os bens; cf. Nm 11:4 |
 | 21 | שָׂדֶה | *sadeh* | campo | acréscimo de Deuteronômio: a tentação da terra |
 | 22 | קוֹל גָּדוֹל | *qol gadol* | grande voz | a voz ouvida por toda a congregação |
-| 22 | עֲרָפֶל | *arafel* | escuridão densa | a nuvem espessa da presença (Êx 20:21) |
 | 22 | וְלֹא יָסָף | *velo yasaf* | e não acrescentou | as Dez Palavras como unidade completa |
-| 22 | לֻחֹת אֲבָנִים | *luchot avanim* | tábuas de pedra | as duas cópias da aliança |
 | 26 | אֱלֹהִים חַיִּים | *Elohim chayyim* | Deus vivo | contra os ídolos mudos |
-| 27 | קְרַב | *qerav* | aproxima-te | o pedido do mediador |
 | 28 | הֵיטִיבוּ | *heitivu* | falaram bem | aprovação divina, repetida em 18:17 |
 | 29 | מִי־יִתֵּן | *mi-yitten* | quem dera (quem dará?) | o suspiro de Deus |
 | 29 | לֵבָב | *levav* | coração | o que falta ao povo |
@@ -361,7 +338,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 **Cuidados de leitura**
 - **O cristão e o sábado.** O sábado era o sinal da aliança com Israel (Êx 31:13-17). O Novo Testamento não impõe o sétimo dia aos gentios convertidos (At 15:28-29; Cl 2:16-17; Rm 14:5-6), e a igreja passou a se reunir no primeiro dia, o dia da ressurreição (At 20:7; 1Co 16:2; Ap 1:10). Isso não torna Dt 5:12-15 letra morta: o princípio do ritmo de trabalho e descanso, o tempo dedicado a Deus e, sobretudo, o descanso garantido ao trabalhador continuam como sabedoria e justiça de Deus. Evite os dois extremos: o legalismo que transforma o domingo em sábado judaico com regras novas, e o descaso que faz do dia do Senhor um dia como outro qualquer (e às vezes o dia em que os outros trabalham mais para que nós descansemos).
 - **"Não com nossos pais" não é desprezo pelos pais nem negação da história.** O próprio capítulo manda honrar os pais (v. 16). A frase destaca a responsabilidade presente, como Dt 29:14-15 deixa claro.
-- **"Face a face" (v. 4) não contradiz "não vistes aparência nenhuma"** (Dt 4:12). É linguagem de comunicação direta, não de visão.
 - **As diferenças entre Êxodo 20 e Deuteronômio 5 não são erro.** As tábuas tinham um texto; Deuteronômio apresenta Moisés pregando esse texto, com explicações. O próprio v. 12 ("como te ordenou") avisa que ele está citando. Não é preciso harmonizar à força nem tirar conclusões céticas.
 - **O sábado de Dt 5 não é um programa político pronto.** Ele não resolve sozinho as questões trabalhistas de hoje. Mas dá um critério que nenhum cristão pode ignorar: o trabalho existe para o ser humano, e não o ser humano para o trabalho (cf. Mc 2:27).
 - **"Para que te vá bem" não é teologia da prosperidade.** A promessa pertence à aliança de Israel com a terra (v. 16: "na terra que [...] te dá"). Paulo a aplica em Ef 6:3 como princípio de sabedoria, não como garantia de riqueza a cada filho obediente.
@@ -372,7 +348,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 - **Em Cristo, não chegamos ao monte que arde, mas a Sião** (Hb 12:18-24). O povo do v. 25 dizia "este grande fogo nos consumiria". Em Cristo, nos aproximamos "com intrepidez" (Hb 4:16; 10:19-22), porque o fogo do juízo caiu sobre ele.
 - **Cristo é o Senhor do sábado e o descanso do servo.** Jesus curou em dia de sábado a mulher encurvada "que Satanás trazia presa há dezoito anos" e perguntou: "não devia ser solta desta prisão em dia de sábado?" (Lc 13:16). É Dt 5:15 em ação: o sábado como dia da libertação. E ele convida: "Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei" (Mt 11:28; Hb 4:9-10).
 - **Cristo é a resposta ao "quem dera".** A nova aliança, inaugurada no sangue de Jesus (Lc 22:20), é exatamente a promessa de um coração novo e da lei escrita por dentro (Jr 31:33; Hb 10:16). O Espírito realiza o que Dt 5:29 desejava: "a fim de que o preceito da lei se cumprisse em nós, que não andamos segundo a carne, mas segundo o Espírito" (Rm 8:4).
-- **Cristo diz "conosco" de um modo novo.** Moisés disse "não com nossos pais, mas conosco"; Jesus diz "Eis que estou convosco todos os dias" (Mt 28:20). A aliança alcança cada geração porque o Mediador vive.
 
 ---
 
@@ -420,11 +395,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 5. **O faraó que voltou:** o jejum que oprime os trabalhadores (Is 58:3)
 6. **O Senhor do sábado:** "não devia ser solta desta prisão em dia de sábado?" (Lc 13:16)
 
-**Esboço alternativo (curto): "Não com nossos pais, mas conosco" (vv. 1-3)**
-1. **A fé não se herda:** cada geração ouve no seu "hoje"
-2. **O fracasso dos pais não fecha a porta:** a misericórdia "até mil gerações" (v. 10)
-3. **Estar vivo é estar convocado:** "todos os que, hoje, aqui estamos vivos"
-
 ---
 
 ## 8. Perguntas provocativas
@@ -437,11 +407,8 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 6. Eu me lembro de que "fui servo"? Como essa memória muda o meu trato com quem está abaixo de mim no trabalho?
 7. Eu já repassei um comentário sobre alguém que não era mentira, mas era "vazio", sem fundamento?
 8. Que "campo do próximo" o meu coração tem desejado?
-9. Eu tenho uma reverência pelo Deus santo, ou trato a presença dele com familiaridade descuidada?
-10. Em que área da minha vida eu prometo "ouvirei e cumprirei", mas sei que falta o coração?
-11. Eu tenho pedido a Deus um coração novo, ou só força de vontade?
-12. Para que lado eu costumo me desviar: para a direita do legalismo ou para a esquerda da frouxidão?
-
+9. Em que área da minha vida eu prometo "ouvirei e cumprirei", mas sei que falta o coração?
+10. Eu tenho pedido a Deus um coração novo, ou só força de vontade?
 ---
 
 ## 9. Ilustrações
@@ -455,9 +422,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 5. **Woodward e o "quem dera" (L).** Na aula sobre Deuteronômio, Dick Woodward resume Dt 5 como os Dez Mandamentos repetidos com aplicação e destaca a frase de Deus: "quem dera que eles tivessem tal coração" ([08:53:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31980s)). Para ele, o livro inteiro é a lei aplicada à segunda geração, os filhos dos que morreram no deserto ([08:19:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=29940s)).
 6. **Eric Liddell, 1924 (H).** O corredor escocês, cristão, recusou-se a correr a eliminatória dos 100 metros nas Olimpíadas de Paris porque era num domingo, e ganhou o ouro nos 400 metros, sua prova mais fraca. A história (contada no filme *Carruagens de Fogo*) pode ilustrar a seriedade do dia do Senhor, desde que se cuide para não transformar o exemplo em regra legalista.
 7. **O almoço de domingo (C).** A família vai ao culto, volta e senta à mesa, enquanto a empregada passou a manhã na cozinha e não tem horário para a sua própria igreja. Dt 5:14 coloca o dedo nessa cena: "para que o teu servo e a tua serva descansem como tu".
-8. **O filho que lê a carta do avô (C).** Uma carta escrita por um avô para "os meus netos" é lida por um neto que ele nunca conheceu. Ela foi escrita para os pais, mas é endereçada a ele. Assim é a Palavra: escrita "aos pais", dirigida a "nós, hoje".
-9. **O piloto e a torre de controle (C).** Nenhum avião pousa direto conversando com cada passageiro; há uma voz que fica no meio e transmite. O povo pediu a Moisés que fosse essa voz. A imagem é limitada (Cristo é muito mais do que um transmissor), mas ajuda a mostrar a necessidade de mediação.
-
 ---
 
 ## 10. Comentários famosos
@@ -469,7 +433,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 - **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): as diferenças entre Êxodo e Deuteronômio vêm do caráter de discurso de Deuteronômio; Moisés reproduz as palavras com a liberdade de quem as explica, mantendo intacto o conteúdo.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): o "hoje" do v. 3 transforma a história em presente; cada geração está, em sentido real, diante do Sinai e precisa decidir.
 - **Christopher J. H. Wright** (*Deuteronomy*): o sábado de Deuteronômio é o mandamento mais "humanitário" do Decálogo; a redenção do Egito se torna o motivo de uma ética social em que até o servo e o jumento têm direito ao descanso.
-- **Patrick D. Miller** (*Deuteronomy*, série *Interpretation*): o mandamento do sábado funciona como ponte entre as duas partes do Decálogo, porque honra a Deus e protege o próximo ao mesmo tempo.
 - **Charles Spurgeon** (sermões sobre o desejo de Deus): o "quem dera" de Deus é uma das expressões mais ternas da Escritura; mostra um coração divino que anseia pelo bem do seu povo, e convida o pecador a pedir o coração novo que só Deus dá.
 
 ---
@@ -499,14 +462,10 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 - **Isaías 58:** o sábado e o jejum verdadeiro; os capatazes que voltaram (Is 58:3); o deleite no Senhor (Is 58:13-14).
 - **Hebreus 10:** "porei as minhas leis no seu coração" (Hb 10:16), a resposta ao v. 29; e o novo e vivo caminho até a presença de Deus pelo Mediador (Hb 10:19-22).
 - **Deuteronômio 4, 6, 18 e 30:** Dt 4 explica a proibição de imagens; Dt 6 traz o *Shemá* e a educação dos filhos; Dt 18 promete o Profeta nascido desta cena; Dt 30:6 responde ao "quem dera". Dt 9-10 recontam as tábuas quebradas e as segundas tábuas.
-- **Números 14:** a geração que morreu no deserto e os filhos que entraram; o pano de fundo do v. 3.
-- **Levítico 19 e 25:** o "como a ti mesmo" (Lv 19:18) e o ano sabático e do jubileu (Lv 25), que estendem o sábado à terra e à libertação dos escravos.
 - **Estudos temáticos:** *Redimidos* (o v. 15: "foste servo [...] e o SENHOR te tirou") e *Escolhidos* (a aliança feita "conosco").
 - **Encontro com a Palavra (Woodward, Parte 01):** Deuteronômio como lei aplicada à segunda geração e o destaque a Dt 5:29.
 - **"Vivo por fora, morto por dentro":** o povo que disse as palavras certas sem ter o coração (vv. 27-29).
 - ***Enchei-vos do Espírito*:** o Espírito é quem dá o coração que Dt 5:29 deseja e cumpre em nós o preceito da lei (Rm 8:4).
-- ***A Majestade de Cristo*:** Cristo como o Profeta maior que Moisés e o Mediador da nova aliança (Hb 3:1-6; 12:24).
-
 ---
 
 ## 12. O caminho para a cruz

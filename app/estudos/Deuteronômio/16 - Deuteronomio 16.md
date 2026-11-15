@@ -65,7 +65,6 @@ Quatro perguntas guiam o estudo:
 **Contexto bíblico**
 - **Êx 12-13; 23:14-17; 34:18-26:** as primeiras instruções sobre a Páscoa e as três festas ("três vezes no ano todo varão aparecerá perante o SENHOR Deus", Êx 23:17; "ninguém aparecerá diante de mim de mãos vazias", Êx 23:15; 34:20).
 - **Lv 23; Nm 28-29:** o calendário e os sacrifícios das festas.
-- **Js 5:10-12; 2Cr 30; 35; Ed 6:19-22:** Páscoas marcantes da história de Israel (a primeira na terra, a de Ezequias, a de Josias, a da volta do exílio).
 - **Ne 8:13-18:** a Festa dos Tabernáculos depois do exílio, com "mui grande alegria".
 - **Êx 23:6-8; Lv 19:15:** justiça sem acepção e sem suborno.
 - **1Sm 8:1-3:** os filhos de Samuel "aceitavam subornos e perverteram o direito", e o povo pediu um rei.
@@ -101,7 +100,7 @@ Quatro perguntas guiam o estudo:
 - **v. 2, "do rebanho e do gado":** em Êx 12:5 o animal pascal era um cordeiro ou cabrito. Aqui o termo "Páscoa" parece abranger também os sacrifícios festivos dos sete dias, que podiam incluir bois (2Cr 35:7-9 distingue "para a Páscoa" ovelhas e "bois"). Ver os Cuidados de leitura.
 - **"no lugar que o SENHOR escolher para ali fazer habitar o seu nome":** a grande novidade de Deuteronômio. No Egito, a Páscoa foi celebrada em cada casa, com sangue nos umbrais (Êx 12:7). Na terra, ela será celebrada no santuário, diante de Deus, pelo povo reunido. O "nome" é a presença de Deus revelada e acessível: Deus não mora preso num prédio (1Rs 8:27), mas escolhe um lugar para ser encontrado.
 - **v. 3, "pão de aflição":** os pães sem fermento lembram a pressa (*chippazon*, a mesma palavra de Êx 12:11, "comê-lo-eis à pressa") e a miséria da escravidão. Não houve tempo para a massa crescer. Todo ano, o israelita livre mastiga o pão do escravo para não esquecer de onde veio.
-- **"para que te lembres, todos os dias da tua vida":** a festa dura sete dias, mas a memória deve durar a vida inteira. A tradição judaica tirou deste verso a prática de mencionar o êxodo todos os dias, de manhã e à noite (a discussão está na *Hagadá* de Páscoa, em nome do rabi Eleazar ben Azarias: síntese, confira).
+- **"para que te lembres, todos os dias da tua vida":** a festa dura sete dias, mas a memória deve durar a vida inteira.
 - **v. 4, "fermento não se achará contigo":** não basta não comer fermento; ele não pode estar em casa, em "todo o teu território". É daí que nasce a busca do fermento na véspera da Páscoa, e é daí que Paulo tira a imagem de 1Co 5:7, "lançai fora o velho fermento". **"Nada ficará até pela manhã"**: a refeição pascal é um ato completo, sem sobras para o dia seguinte (Êx 12:10).
 - **vv. 5-6, a proibição de sacrificar "em nenhuma das tuas cidades":** a centralização protege contra os cultos locais misturados com Canaã (Dt 12:2-5, 13-14). **"À tarde, ao pôr do sol, ao tempo em que saíste"**: o relógio da festa reproduz a hora da libertação.
 - **v. 7, "a cozerás e comerás":** o verbo *bashal* costuma ser "cozinhar em água", e Êx 12:9 proíbe comer o cordeiro cozido, só assado. Mas *bashal* também pode significar "preparar ao fogo" em geral; 2Cr 35:13 diz literalmente que "cozeram a Páscoa no fogo" (a ARA traduz "assaram"). **"Sairás pela manhã e voltarás às tuas tendas"**: depois da noite da Páscoa, o peregrino volta ao seu alojamento (ou, segundo alguns, para casa, completando em casa os sete dias).
@@ -309,7 +308,6 @@ Quatro perguntas guiam o estudo:
 3. **"Lembrar" duas vezes.** A Páscoa lembra a libertação (v. 3); as Semanas lembram a escravidão (v. 12). A primeira memória produz gratidão; a segunda, compaixão.
 4. **Os dois "somente".** *Akh sameach*, "somente alegre" (v. 15), e *tsedeq tsedeq*, "justiça, justiça" (v. 20). Ao culto pede-se alegria sem mistura; à sociedade, justiça sem mistura. E aos vv. 21-22, altar sem mistura.
 5. **"Diante do SENHOR" e "diante da face" (vv. 11, 16).** O capítulo começa com o povo diante de Deus e termina com o juiz que não deve "reconhecer rostos" (v. 19). Quem vive diante da face de Deus não se impressiona com a face dos homens.
-6. **O verbo "dar".** O SENHOR "dá" as cidades e a terra (vv. 5, 18, 20); o homem dá "segundo a bênção que o SENHOR [...] lhe houver concedido" (v. 17). Até a oferta é resposta a um dom.
 
 ---
 
@@ -411,13 +409,11 @@ Quatro perguntas guiam o estudo:
 3. Que "fermento velho" ainda está escondido em algum canto da minha casa?
 4. Eu me alegro diante de Deus, ou trato o culto como obrigação a cumprir?
 5. Quem estaria sentado à minha mesa se eu seguisse a lista de convidados do v. 11?
-6. Os "servos" da minha vida (quem trabalha para mim) já foram tratados como convidados?
-7. Como a minha igreja recebe o estrangeiro, o órfão e a viúva nos dias de festa?
-8. Com que mãos eu tenho me apresentado diante de Deus: cheias, vazias ou fechadas?
-9. A minha oferta acompanha a bênção que recebi, ou ficou parada enquanto a renda cresceu?
-10. Em que situação eu já "reconheci rostos", tratando alguém melhor por causa de quem ele é?
-11. Que presente, favor ou vantagem tem cegado meus olhos sem que eu perceba?
-12. Que "poste" eu plantei ao lado do altar: alguma coisa que eu busco junto com Deus, por garantia?
+6. Com que mãos eu tenho me apresentado diante de Deus: cheias, vazias ou fechadas?
+7. A minha oferta acompanha a bênção que recebi, ou ficou parada enquanto a renda cresceu?
+8. Em que situação eu já "reconheci rostos", tratando alguém melhor por causa de quem ele é?
+9. Que presente, favor ou vantagem tem cegado meus olhos sem que eu perceba?
+10. Que "poste" eu plantei ao lado do altar: alguma coisa que eu busco junto com Deus, por garantia?
 
 ---
 
@@ -429,9 +425,8 @@ Quatro perguntas guiam o estudo:
 2. **Os filhos de Samuel (B, 1Sm 8:1-5).** Samuel constituiu seus filhos como juízes; eles "se inclinaram à avareza, aceitavam subornos e perverteram o direito". A consequência foi política: o povo pediu um rei. A corrupção de um tribunal pode mudar a história de uma nação.
 3. **Pentecostes em Jerusalém (B, At 2:5-11, 41-47).** Partos, medos, elamitas, cretenses e árabes estavam ali porque Dt 16:16 mandava subir para a Festa das Semanas. Deus usou a peregrinação da Lei para inaugurar a colheita do evangelho. E a igreja nascida naquele dia comia "com alegria e singeleza de coração", repartindo "com todos, segundo a necessidade de cada um" (At 2:45-46): a festa de Dt 16:11 com nova força.
 4. **O eunuco que voltava de Jerusalém (B, At 8:27; L, O Comum Extraordinário).** No sermão "O Que Te Impede?" (Atos 8), o canal mostra um estrangeiro que tinha ido "adorar em Jerusalém" e voltava com perguntas. Dt 16:11 já convidava o estrangeiro para a festa; em Atos 8, ele finalmente encontra o Cordeiro (Is 53:7) e volta "jubiloso" (At 8:39).
-5. **A estátua da Justiça (H).** A figura da Justiça com os olhos vendados vem da arte europeia do séc. XVI. A venda quer dizer exatamente "não farás acepção de pessoas". Dt 16:19 acrescenta um detalhe que a estátua não mostra: há uma coisa que tira a visão até de quem enxerga bem, o suborno.
-6. **A ceia de Natal com cadeira extra (C).** Algumas famílias põem um prato a mais na mesa de festa para alguém que estaria sozinho naquele dia: o vizinho viúvo, o estudante longe de casa, o porteiro que trabalha no feriado. É Dt 16:14 em linguagem brasileira.
-7. **O dízimo e a primeira parte (L, Woodward).** Na aula sobre Deuteronômio, Dick Woodward observa que o dízimo ensina a pôr Deus em primeiro lugar, e que o sacrifício é o que custa ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 16:17 completa: cada um dá "segundo a bênção". O dízimo festivo de Dt 14 era comido justamente nas festas de Dt 16.
+5. **A ceia de Natal com cadeira extra (C).** Algumas famílias põem um prato a mais na mesa de festa para alguém que estaria sozinho naquele dia: o vizinho viúvo, o estudante longe de casa, o porteiro que trabalha no feriado. É Dt 16:14 em linguagem brasileira.
+6. **O dízimo e a primeira parte (L, Woodward).** Na aula sobre Deuteronômio, Dick Woodward observa que o dízimo ensina a pôr Deus em primeiro lugar, e que o sacrifício é o que custa ([09:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=33480s)). Dt 16:17 completa: cada um dá "segundo a bênção". O dízimo festivo de Dt 14 era comido justamente nas festas de Dt 16.
 
 ---
 
@@ -442,7 +437,6 @@ Quatro perguntas guiam o estudo:
 - **João Calvino** (*Sermões sobre Deuteronômio*; *Harmonia do Pentateuco*): as festas foram dadas para que o povo não se esquecesse da graça recebida; e Deus quis que a alegria fosse repartida com os pobres para que a ação de graças não fosse apenas de palavras. Sobre os juízes: Deus pede que o magistrado esqueça as pessoas e olhe só para a causa, porque o favor e o presente corrompem até os mais íntegros.
 - **Matthew Henry** (*Comentário Bíblico*): a alegria santa é dever, e a melhor maneira de nos alegrarmos em Deus é fazer outros se alegrarem conosco. Não devemos ir vazios à presença de Deus; o que levamos deve corresponder ao que recebemos.
 - **Charles Spurgeon** (sermões sobre "Cristo, nossa Páscoa"): o fermento deve ser buscado e lançado fora com diligência, porque o pecado tolerado em um canto leveda a vida inteira; e a festa do crente não dura sete dias, mas a vida toda, porque o Cordeiro já foi imolado.
-- **Peter C. Craigie** (*The Book of Deuteronomy*): Deuteronômio transforma as festas em celebrações de toda a comunidade, e a alegria delas tem uma dimensão social: a alegria de uns não pode depender da exclusão de outros.
 - **Christopher J. H. Wright** (*Deuteronomy*; *Old Testament Ethics for the People of God*): a justiça no Antigo Testamento não é ideia abstrata, mas a prática concreta de proteger os vulneráveis; Dt 16 junta adoração e justiça porque as duas são expressões da mesma lealdade ao Deus que libertou escravos.
 - **Daniel I. Block** (*Deuteronomy*, NIV Application Commentary): as festas de Deuteronômio são banquetes na presença de Deus, nos quais o pacto é celebrado à mesa; a lista dos convidados revela o coração de um Deus que defende o órfão e a viúva (Dt 10:18).
 
@@ -464,8 +458,7 @@ Quatro perguntas guiam o estudo:
 
 **Para a igreja**
 1. **Celebre a Ceia como festa:** com gravidade, mas também com alegria; e com os pobres por perto.
-2. **Cuide para que as festas da igreja incluam os que não têm família:** viúvas, solteiros, estrangeiros, moradores de rua.
-3. **Tenha processos justos:** na disciplina, nas finanças e nas decisões, sem acepção de pessoas (1Tm 5:21; Tg 2:1).
+2. **Tenha processos justos:** na disciplina, nas finanças e nas decisões, sem acepção de pessoas (1Tm 5:21; Tg 2:1).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Levítico 23 e Números 28-29:** o calendário completo e os sacrifícios das festas; aqui, o lugar, a alegria e os convidados.
@@ -475,11 +468,9 @@ Quatro perguntas guiam o estudo:
 - **Deuteronômio 26 e 31:** a festa das primícias "alegrar-te-ás [...] tu, e o levita, e o estrangeiro" (26:11); a leitura da Lei na Festa dos Tabernáculos (31:10-13).
 - **Isaías 58:** o jejum que Deus escolheu é soltar as ligaduras da impiedade e repartir o pão; a mesma crítica ao culto sem justiça.
 - **Zacarias 14:** todas as nações subindo para a Festa dos Tabernáculos.
-- **Atos 3:** o que aconteceu logo depois de Pentecostes, à porta do templo; e Lucas 7, a viúva de Naim, a viúva que Jesus não deixou de fora.
 - **O Comum Extraordinário, "O Que Te Impede?" (Atos 8):** o estrangeiro que foi adorar em Jerusalém e encontrou o Cordeiro.
 - ***A Majestade de Cristo*:** Cristo, o Cordeiro pascal e o Juiz justo.
 - ***Enchei-vos do Espírito*:** o Espírito derramado no dia da Festa das Semanas (At 2:1-4); a plenitude do Espírito produz "alegria" (Gl 5:22) e uma comunidade que reparte (At 2:44-47).
-- **Encontro com a Palavra (Woodward, Parte 01):** o dízimo como "primeira parte" e a mordomia de tudo, que iluminam Dt 16:16-17.
 
 ---
 
