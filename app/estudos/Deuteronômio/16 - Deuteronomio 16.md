@@ -207,7 +207,7 @@ Quatro perguntas guiam o estudo:
   - **"não farás acepção de pessoas"**: literalmente "não reconhecerás rostos"; o juiz não deve olhar para quem é a parte, mas para o que foi feito. Vale para os dois lados: nem favorecer o poderoso (Lv 19:15) nem o pobre por pena (Êx 23:3);
   - **"nem tomarás suborno"** (*shochad*): o presente que compra a sentença.
 - **"o suborno cega os olhos dos sábios":** quase as mesmas palavras de Êx 23:8. O texto não diz que o suborno cega os tolos, mas os **sábios**. Ninguém é inteligente demais para ser comprado; o presente não convence a razão, apenas a desvia sem que o juiz perceba. **"Subverte a causa dos justos"**: torce as palavras do justo, fazendo o inocente parecer culpado.
-- **v. 20, "a justiça, somente a justiça":** em hebraico, *tsedeq tsedeq*, a palavra repetida. A repetição é o superlativo do hebraico: justiça e nada mais, justiça pura, justiça de verdade. O verbo é forte: *radaf*, "perseguir", "correr atrás", o verbo usado para quem persegue um inimigo em fuga. A justiça não vem sozinha; precisa ser buscada com empenho. Alguns rabinos notaram que a repetição pede também **meios justos para fins justos** (síntese de uma leitura rabínica comum; confira).
+- **v. 20, "a justiça, somente a justiça":** em hebraico, *tsedeq tsedeq*, a palavra repetida. A repetição é o superlativo do hebraico: justiça e nada mais, justiça pura, justiça de verdade. O verbo é forte: *radaf*, "perseguir", "correr atrás", o verbo usado para quem persegue um inimigo em fuga. A justiça não vem sozinha; precisa ser buscada com empenho.
 - **"para que vivas e possuas em herança a terra":** a justiça é condição de vida na terra. Uma sociedade em que o tribunal se vende perde o chão. A história de Israel provou a frase: os profetas ligaram o exílio à corrupção dos juízes (Is 1:21-23; Mq 3:9-12).
 
 ### 4.6 Nem poste-ídolo, nem coluna junto ao altar (16:21-22)
@@ -228,7 +228,6 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 21, "junto ao altar do SENHOR":** o perigo descrito não é trocar Deus por outro deus, mas **acrescentar** algo ao culto de Deus. A Asherah ficaria ao lado do altar verdadeiro. É o sincretismo: adorar o SENHOR "e também" a deusa da fertilidade, para garantir a colheita pelos dois lados. Depois de três festas de colheita, a advertência faz sentido: a tentação de quem depende da chuva é buscar a ajuda de quem promete fertilidade.
-- **"que fizeres para ti":** literalmente "para ti". O culto inventado é sempre "para mim": serve ao meu gosto e ao meu medo.
 - **v. 22, "coluna, a qual o SENHOR [...] odeia":** a *matsevah* tinha um passado limpo: Jacó ergueu uma em Betel (Gn 28:18; 35:14) e Moisés ergueu doze ao pé do Sinai (Êx 24:4). Mas em Canaã as colunas tinham virado parte dos cultos pagãos, e Dt 7:5 e 12:3 mandam quebrá-las. Um símbolo inocente pode se tornar abominável quando passa a significar outra coisa.
 - **"odeia":** linguagem forte de amor ciumento (Dt 4:24; 5:9). Deus não é indiferente à maneira como é adorado.
 - **O lugar destes versos:** eles caem entre a justiça (vv. 18-20) e o animal defeituoso (17:1), e antes da lei contra o idólatra (17:2-7). O juiz que torce a sentença e o adorador que planta um poste ao lado do altar fazem a mesma coisa: põem outra coisa ao lado de Deus. Um põe o dinheiro; o outro, a deusa.
@@ -326,8 +325,7 @@ Quatro perguntas guiam o estudo:
 6. **A oferta é proporcional à bênção, não à vaidade** (v. 17; 2Co 8:12; 9:7).
 7. **Culto sem justiça é culto que Deus rejeita** (vv. 18-20; Am 5:21-24; Is 58; Mt 23:23).
 8. **A justiça exige imparcialidade e incorruptibilidade** (v. 19; Tg 2:1-9).
-9. **Ninguém é sábio demais para ser cegado por interesse** (v. 19).
-10. **Deus não aceita "acréscimos" ao seu culto que o misturem com outros deuses** (vv. 21-22; 2Co 6:16; 1Jo 5:21).
+9. **Deus não aceita "acréscimos" ao seu culto que o misturem com outros deuses** (vv. 21-22; 2Co 6:16; 1Jo 5:21).
 
 **Cuidados de leitura**
 - **O cristão não está obrigado às festas de Israel.** "Ninguém, pois, vos julgue por causa de comida e bebida, ou dia de festa [...] porque tudo isso tem sido sombra das coisas que haviam de vir; porém o corpo é de Cristo" (Cl 2:16-17). As festas se cumpriram em Cristo. Celebrar uma Páscoa judaica como ensino histórico pode ser útil; transformá-la em obrigação ou em marca de espiritualidade superior contradiz Gálatas 4:9-11. O que permanece é o princípio: memória, alegria, generosidade e justiça.

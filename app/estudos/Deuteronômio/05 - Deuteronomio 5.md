@@ -99,7 +99,7 @@ Quatro perguntas guiam o estudo:
   - **a aliança não é herança morta.** Ela não ficou no passado com a geração que a ouviu; cada geração está diante dela "hoje";
   - **a geração dos pais quebrou a aliança e caiu no deserto.** Moisés diz aos filhos: a promessa não morreu com eles; é de vocês.
   - Os cinco termos de presença se acumulam: "nós", "estes", "aqui", "hoje", "todos vivos". É impossível ouvir o v. 3 e se sentir espectador.
-- **v. 4, "face a face":** não quer dizer que viram a forma de Deus (Dt 4:12, 15 diz o contrário: "nenhuma figura vistes"). Quer dizer comunicação direta, sem intermediário: Deus falou ao povo, e não só a Moisés. A expressão é diferente da usada para Moisés em Nm 12:8 ("boca a boca") e Dt 34:10 ("face a face", com o verbo "conhecer").
+- **v. 4, "face a face":** não quer dizer que viram a forma de Deus ("nenhuma figura vistes", Dt 4:12, 15); quer dizer comunicação direta: Deus falou ao povo, e não só a Moisés.
 - **v. 5, o parêntese do mediador:** logo depois de "face a face", Moisés acrescenta "eu estava em pé entre". As duas coisas são verdadeiras: as Dez Palavras foram ouvidas por todos (v. 22), mas o povo, com medo, recuou e Moisés ficou no meio para o restante. O parêntese antecipa os vv. 23-27.
   - **"temestes o fogo":** o medo não é condenado aqui (Deus vai aprová-lo no v. 28); é a reação natural de pecadores diante do Santo.
 
@@ -121,7 +121,6 @@ Os vv. 6-11 são praticamente idênticos a Êx 20:2-7. A exposição de cada man
 
 - **v. 6, a mesma porta de entrada:** "que te tirei". A geração de Moabe não lembrava do Egito, mas Moisés diz "te" tirei. Assim como no v. 3, a salvação dos pais é contada como dos filhos. É o que a Páscoa judaica ensina até hoje: "em cada geração, cada um deve se ver como se ele mesmo tivesse saído do Egito".
 - **"casa da servidão" (*bet avadim*):** a expressão vai voltar com força no v. 15. O Decálogo de Deuteronômio começa e passa pelo seu centro com a memória da escravidão.
-- **vv. 7-10, o primeiro e o segundo mandamentos:** depois de Dt 4:15-24, que dedicou um sermão inteiro ao perigo das imagens, a geração do Jordão ouve estas palavras com um peso novo: ela está prestes a entrar na terra dos ídolos de Canaã (Dt 7:5, 25).
 - **vv. 9-10, "pais nos filhos":** num capítulo que começa dizendo "não com nossos pais, mas conosco", a frase tem eco direto. Os filhos de Moabe são a prova viva do v. 10: a geração dos pais caiu no deserto, mas a misericórdia alcançou os filhos. O "até mil gerações" é maior que o "terceira e quarta". Deuteronômio mesmo esclarece que ninguém morre pelo pecado do pai (Dt 24:16); a "visita" vale para os filhos "que me aborrecem", isto é, que repetem o pecado dos pais.
 - **v. 11, o nome:** o terceiro mandamento será retomado com uma palavra-chave no v. 20 (ver abaixo, *shav*, "vão").
 
@@ -147,7 +146,6 @@ Os vv. 6-11 são praticamente idênticos a Êx 20:2-7. A exposição de cada man
 
 - **v. 12, "guarda":** é a perícope em que Deuteronômio mais se afasta de Êxodo (ver o quadro na Exegese). Em Êxodo, "lembra-te"; aqui, "guarda" (*shamor*). Não há contradição. "Lembra-te" põe o acento na memória; "guarda" põe o acento na vigilância e na prática. A tradição judaica resolveu a diferença com uma imagem bonita: Deus disse as duas palavras "num só sopro". E o v. 15 traz o verbo "lembrar" para dentro do mandamento: guarda-se o sábado **lembrando**.
 - **v. 12, "como te ordenou o SENHOR, teu Deus":** a frase só aparece no sábado e no mandamento dos pais (v. 16). Moisés está **citando** o que Deus já havia falado em Horebe. Ela mostra que Dt 5 é uma pregação do Decálogo, não uma nova legislação.
-- **v. 13, seis dias de trabalho:** o sábado não despreza o trabalho; ele o pressupõe. Seis dias de trabalho também são mandamento.
 - **v. 14, a lista dos que descansam:** ninguém fica de fora. O chefe da casa não pode descansar terceirizando o trabalho para os filhos, os escravos, os animais ou o imigrante. A lista começa por "tu" e vai descendo até o mais frágil.
   - **"o teu boi, nem o teu jumento":** os animais de carga são nomeados. Deus se importa até com o cansaço do jumento (cf. Dt 25:4; Pv 12:10).
   - **"o estrangeiro das tuas portas para dentro":** o imigrante que trabalha em Israel tem o mesmo direito ao descanso que o israelita.
@@ -185,7 +183,7 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 - **v. 21, a ordem invertida:** em Êxodo, "não cobiçarás a casa" vem primeiro, e a mulher aparece na lista dos bens (Êx 20:17). Em Deuteronômio, a mulher vem primeiro, numa frase separada, e só depois vem a casa. A esposa do próximo não é item de inventário; é pessoa.
 - **v. 21, dois verbos:** para a mulher, *chamad* (cobiçar); para os bens, *ta'avah* (desejar ardentemente, ansiar). O segundo verbo é o do desejo que consome, o mesmo de Nm 11:4 ("o populacho [...] veio a ter grande desejo"), quando o povo enjoou do maná. Deuteronômio deixa ainda mais claro que o último mandamento atinge o desejo interior, não só o ato.
 - **v. 21, "nem o seu campo":** a novidade da lista. No deserto ninguém tinha campo. Em Moabe, o povo está prestes a receber terra. A lei antecipa a tentação nova: cobiçar a terra do vizinho (cf. Acabe e a vinha de Nabote, 1Rs 21; Mq 2:2).
-- **A numeração.** A separação de "mulher" e "casa" com dois verbos em Dt 5:21 é uma das razões por que a tradição católica e a luterana, seguindo Agostinho, contam dois mandamentos aqui (e juntam "outros deuses" e "imagem" num só). A tradição judaica, a ortodoxa e a reformada contam diferente. O número é sempre dez (Dt 4:13; 10:4: "as dez palavras").
+- **A numeração.** Os dois verbos separados em Dt 5:21 levaram a tradição católica e a luterana (seguindo Agostinho) a contar aqui dois mandamentos, juntando "outros deuses" e "imagem". A judaica e a reformada contam diferente. O número é sempre dez (Dt 4:13; 10:4).
 
 ### 4.5 Fogo, trevas e o pedido de um mediador (5:22-27)
 
@@ -205,13 +203,9 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 </details>
 
 - **v. 22, "a toda a vossa congregação":** as Dez Palavras foram ouvidas por todos, sem mediador. Isso as distingue de todas as outras leis, que vieram por meio de Moisés.
-- **"fogo, nuvem e escuridade":** três imagens da presença santa que revela e ao mesmo tempo esconde. Deus fala, mas não se deixa ver (Dt 4:11-12).
 - **"e nada acrescentou" (*velo yasaf*):** as Dez Palavras formam uma unidade fechada. Deus as falou e parou. Elas têm um lugar à parte: escritas pelo dedo de Deus, guardadas na arca (Dt 10:1-5). Ao mesmo tempo, Deuteronômio avisa o povo para também "nada acrescentar" e "nada diminuir" (Dt 4:2; 12:32). Há uma ironia sadia: o Deus que "não acrescentou" pede ao povo que também não acrescente.
-- **"escrito em duas tábuas":** cópias do tratado, uma para cada parte, como nos tratados antigos; as duas ficam na arca, porque a casa de Deus e a casa do povo são a mesma tenda.
-- **v. 23, quem vem a Moisés:** os "cabeças das tribos" e os "anciãos", a liderança representativa do povo.
 - **v. 24, a descoberta:** "Deus fala com o homem, e este permanece vivo". O espanto é duplo: Deus falou, e eles sobreviveram. A glória e a grandeza não destruíram ninguém, mas mostraram que poderiam.
 - **v. 25, a conclusão lógica:** "por que morreremos?". Sobreviver uma vez foi graça; continuar ouvindo parecia abusar dela. O medo é o medo de pecadores diante do fogo que consome (Dt 4:24: "o SENHOR, teu Deus, é fogo que consome").
-- **v. 26, "Deus vivo":** contraste com os ídolos mortos dos vv. 7-9. O Deus vivo fala; os ídolos "têm boca e não falam" (Sl 115:5).
 - **v. 27, o pedido do mediador:** três partes:
   - **"chega-te, e ouve":** que Moisés vá aonde o povo não consegue ir;
   - **"tu nos dirás":** que ele traga a palavra numa voz humana;
@@ -311,8 +305,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 3. **"Hoje" e "vivos"** amarram o v. 3 ao v. 33 ("para que vivais"). Os que estão vivos hoje recebem a lei para continuar vivos.
 4. **"Coração" aparece uma vez, no lugar decisivo** (v. 29). O capítulo está cheio de palavras, de voz e de tábuas; o que falta é o coração.
 5. **O "temor" muda de sentido no capítulo.** No v. 5, "temestes o fogo" é pavor; no v. 29, "que me temessem" é reverência obediente. Deus quer transformar o pavor do monte em temor de todos os dias (cf. Êx 20:20).
-6. **O mediador fica de pé.** O verbo *amad* aparece no v. 5 ("estava em pé entre") e no v. 31 ("fica-te aqui comigo"). Moisés começa e termina o capítulo de pé, entre Deus e o povo.
-7. **Dois verbos de memória: "lembra-te" e "lembrar-te-ás".** Em Êxodo, a memória é da criação; em Deuteronômio, da escravidão. A Bíblia une os dois motivos em Dt 4:32-34: o Deus que "criou o homem sobre a terra" é o mesmo que tirou um povo "do meio de outra nação".
 
 ---
 
@@ -328,12 +320,10 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 4. **O descanso é dom de Deus e direito do próximo** (vv. 12-14): o crente não pode descansar às custas do cansaço de outro.
 5. **A memória da própria escravidão gera misericórdia** (v. 15; Dt 15:15; 24:18): quem lembra de onde Deus o tirou trata melhor quem está embaixo.
 6. **A lei é uma unidade** (o "e" dos vv. 18-21; Tg 2:10).
-7. **A palavra leviana sobre o próximo é pecado** (v. 20; Mt 12:36).
-8. **Deus olha o desejo, não só o ato** (v. 21; Mt 5:28; Rm 7:7).
-9. **Pecadores precisam de um mediador para se aproximar do Deus santo** (vv. 5, 23-28; 1Tm 2:5).
-10. **Prometer obediência não é o mesmo que ter coração para obedecer** (vv. 27-29).
-11. **Deus deseja o bem do seu povo quando ordena** (vv. 29, 33; Dt 10:13).
-12. **A obediência é caminho estreito, sem desvio para nenhum lado** (v. 32).
+7. **Deus olha o desejo, não só o ato** (v. 21; Mt 5:28; Rm 7:7).
+8. **Pecadores precisam de um mediador para se aproximar do Deus santo** (vv. 5, 23-28; 1Tm 2:5).
+9. **Prometer obediência não é o mesmo que ter coração para obedecer** (vv. 27-29).
+10. **Deus deseja o bem do seu povo quando ordena** (vv. 29, 33; Dt 10:13).
 
 **Cuidados de leitura**
 - **O cristão e o sábado.** O sábado era o sinal da aliança com Israel (Êx 31:13-17). O Novo Testamento não impõe o sétimo dia aos gentios convertidos (At 15:28-29; Cl 2:16-17; Rm 14:5-6), e a igreja passou a se reunir no primeiro dia, o dia da ressurreição (At 20:7; 1Co 16:2; Ap 1:10). Isso não torna Dt 5:12-15 letra morta: o princípio do ritmo de trabalho e descanso, o tempo dedicado a Deus e, sobretudo, o descanso garantido ao trabalhador continuam como sabedoria e justiça de Deus. Evite os dois extremos: o legalismo que transforma o domingo em sábado judaico com regras novas, e o descaso que faz do dia do Senhor um dia como outro qualquer (e às vezes o dia em que os outros trabalham mais para que nós descansemos).
@@ -405,10 +395,8 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 4. Quem trabalha mais para que eu possa descansar? Essa pessoa também descansa "como eu"?
 5. No meu domingo, alguém está servindo a minha mesa sem tempo para o próprio culto?
 6. Eu me lembro de que "fui servo"? Como essa memória muda o meu trato com quem está abaixo de mim no trabalho?
-7. Eu já repassei um comentário sobre alguém que não era mentira, mas era "vazio", sem fundamento?
-8. Que "campo do próximo" o meu coração tem desejado?
-9. Em que área da minha vida eu prometo "ouvirei e cumprirei", mas sei que falta o coração?
-10. Eu tenho pedido a Deus um coração novo, ou só força de vontade?
+7. Em que área da minha vida eu prometo "ouvirei e cumprirei", mas sei que falta o coração?
+8. Eu tenho pedido a Deus um coração novo, ou só força de vontade?
 ---
 
 ## 9. Ilustrações
@@ -420,8 +408,7 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 3. **O bezerro de ouro (B, Êx 24:7; 32:1-6).** O povo disse duas vezes "tudo o que falou o SENHOR faremos". Poucas semanas depois dançava diante de um bezerro. Ilustra o intervalo entre o v. 27 e o v. 29.
 4. **"Shamor ve-zakhor" (H).** Toda sexta-feira à noite, nas sinagogas, canta-se o hino *Lekhá Dodi* (séc. XVI), que começa dizendo que "guarda" e "lembra-te" foram ditos por Deus "numa só palavra". A tradição judaica viu nas duas versões do mandamento não uma contradição, mas as duas faces do mesmo dia.
 5. **Woodward e o "quem dera" (L).** Na aula sobre Deuteronômio, Dick Woodward resume Dt 5 como os Dez Mandamentos repetidos com aplicação e destaca a frase de Deus: "quem dera que eles tivessem tal coração" ([08:53:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31980s)). Para ele, o livro inteiro é a lei aplicada à segunda geração, os filhos dos que morreram no deserto ([08:19:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=29940s)).
-6. **Eric Liddell, 1924 (H).** O corredor escocês, cristão, recusou-se a correr a eliminatória dos 100 metros nas Olimpíadas de Paris porque era num domingo, e ganhou o ouro nos 400 metros, sua prova mais fraca. A história (contada no filme *Carruagens de Fogo*) pode ilustrar a seriedade do dia do Senhor, desde que se cuide para não transformar o exemplo em regra legalista.
-7. **O almoço de domingo (C).** A família vai ao culto, volta e senta à mesa, enquanto a empregada passou a manhã na cozinha e não tem horário para a sua própria igreja. Dt 5:14 coloca o dedo nessa cena: "para que o teu servo e a tua serva descansem como tu".
+6. **O almoço de domingo (C).** A família vai ao culto, volta e senta à mesa, enquanto a empregada passou a manhã na cozinha e não tem horário para a sua própria igreja. Dt 5:14 coloca o dedo nessa cena: "para que o teu servo e a tua serva descansem como tu".
 ---
 
 ## 10. Comentários famosos
@@ -430,7 +417,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 
 - **João Calvino** (*Sermões sobre Deuteronômio* e *Institutas*, II.8): Deus repete a lei para que cada geração saiba que ela não foi dada só aos antigos; e o sábado tem também uma razão de equidade, para que os que vivem sob a autoridade de outros tenham alívio do trabalho.
 - **Matthew Henry** (*Comentário Bíblico*): a aliança não é uma relíquia de família, mas um compromisso pessoal; e o desejo de Deus no v. 29 mostra que ele não tem prazer na ruína do pecador, mas deseja que obedeça e viva.
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): as diferenças entre Êxodo e Deuteronômio vêm do caráter de discurso de Deuteronômio; Moisés reproduz as palavras com a liberdade de quem as explica, mantendo intacto o conteúdo.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): o "hoje" do v. 3 transforma a história em presente; cada geração está, em sentido real, diante do Sinai e precisa decidir.
 - **Christopher J. H. Wright** (*Deuteronomy*): o sábado de Deuteronômio é o mandamento mais "humanitário" do Decálogo; a redenção do Egito se torna o motivo de uma ética social em que até o servo e o jumento têm direito ao descanso.
 - **Charles Spurgeon** (sermões sobre o desejo de Deus): o "quem dera" de Deus é uma das expressões mais ternas da Escritura; mostra um coração divino que anseia pelo bem do seu povo, e convida o pecador a pedir o coração novo que só Deus dá.
@@ -455,7 +441,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 **Para a igreja**
 1. **Revise as escalas de serviço:** os voluntários que trabalham todo domingo também precisam de culto e descanso.
 2. **Seja uma igreja em que patrão e empregado se sentam lado a lado** como iguais diante de Deus (v. 14; Gl 3:28; Fm 16).
-3. **Passe a fé à nova geração como sua, não como herança dos pais** (v. 3; Dt 6:7).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Êxodo 20:** o Decálogo no Sinai; este estudo completa aquele com as diferenças de Deuteronômio. Veja também Êxodo 19 (a teofania), Êxodo 24 ("faremos e obedeceremos") e Êxodo 32 (o bezerro).
