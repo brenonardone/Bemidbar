@@ -33,7 +33,7 @@ Josué 6 é uma das histórias mais conhecidas da Bíblia e uma das mais mal con
 
 A cena é simples. Uma cidade murada está "rigorosamente fechada" (v. 1). Diante dela está um povo que acabou de atravessar o Jordão a pé enxuto, de se circuncidar e de celebrar a Páscoa (Js 3-5), mas que não tem máquinas de cerco nem experiência em tomar cidades. Quarenta anos antes, a geração dos pais olhou para cidades assim, "grandes e muradas até aos céus" (Dt 1:28), e desistiu (Nm 13:28-33). Agora, a nova geração está no mesmo lugar, diante do mesmo tipo de muro.
 
-E Deus dá um plano que nenhum general daria: andar em volta da cidade uma vez por dia, durante seis dias, em silêncio, com sacerdotes tocando chifres de carneiro na frente da arca; no sétimo dia, sete voltas, e depois um grito. É um plano que não deixa espaço para a glória humana. Ninguém poderia dizer depois: "a minha força e o poder do meu braço" (Dt 8:17).
+E Deus dá um plano que nenhum general daria: voltas em silêncio, chifres de carneiro, a arca e um grito no sétimo dia. Ninguém poderia dizer depois: "a minha força e o poder do meu braço" (Dt 8:17).
 
 Mas o capítulo não termina no muro caído. Ele termina numa casa que ficou de pé, na parede da mesma muralha (Js 2:15), onde uma mulher cananeia, prostituta, havia pendurado um cordão de fio escarlata. Enquanto a cidade é entregue ao juízo, a palavra jurada a Raabe é cumprida à risca. O mesmo Deus que julga é o Deus que salva quem se refugia nele.
 
@@ -59,13 +59,11 @@ Cinco perguntas guiam o estudo:
 - **Js 5:13-15 e 6:2 formam uma única cena.** A divisão em capítulos é posterior. O "príncipe do exército do SENHOR", diante de quem Josué tira as sandálias, está junto de Jericó (5:13); o v. 1 do cap. 6 é um parêntese sobre a cidade fechada, e o v. 2 continua o encontro: "Então, disse o SENHOR a Josué". O plano de Jericó vem do Comandante celeste, não da estratégia de Josué.
 - **Js 1-12 é a conquista**; Js 13-21, a partilha; Js 22-24, a renovação da aliança. Js 6 é a primeira vitória dentro da terra e funciona como modelo: Deus luta, Israel obedece, o despojo é de Deus.
 - **Js 6 e Js 7 são um par.** Jericó termina com "era o SENHOR com Josué" (6:27); Ai começa com "prevaricaram os filhos de Israel nas coisas condenadas" (7:1). As palavras de 6:18 ("guardai-vos das coisas condenadas [...] e assim torneis maldito o arraial de Israel e o confundais") são o anúncio exato do que Acã fará. Raabe, a cananeia, entra no povo; Acã, o israelita da tribo de Judá, é excluído. O *herem* não segue a linha do sangue, mas a da fé e da obediência.
-- **Js 2 e Js 6 se emolduram.** A promessa feita a Raabe pelos espias (2:12-21) é cumprida em 6:22-25. O cordão escarlata não volta a ser mencionado, mas a casa marcada é exatamente a que é poupada.
 
 **Contexto bíblico**
 - **Gn 15:16:** "a medida da iniquidade dos amorreus ainda não se encheu". Deus esperou mais de quatrocentos anos antes do juízo.
 - **Lv 18:24-28; Dt 9:4-5:** a terra "vomita" os seus habitantes por causa das abominações; e Israel não a recebe "por causa da tua justiça".
 - **Dt 7:1-5; 20:16-18:** a ordem do *herem* para as cidades de Canaã, com a razão explícita: "para que não vos ensinem a fazer segundo todas as suas abominações".
-- **Lv 27:28-29:** o que é *herem* é "coisa santíssima ao SENHOR" e não pode ser resgatado.
 - **1Rs 16:34:** Hiel, o betelita, reconstrói Jericó nos dias de Acabe, ao preço de Abirão, o primogênito, e de Segube, o mais novo, "segundo a palavra do SENHOR, que falara por intermédio de Josué".
 - **Hb 11:30-31:** "Pela fé, ruíram as muralhas de Jericó, depois de rodeadas por sete dias. Pela fé, Raabe, a meretriz, não foi destruída com os desobedientes".
 - **Tg 2:25; Mt 1:5:** Raabe justificada por obras que mostraram a fé, e Raabe na genealogia de Jesus, mãe de Boaz.
@@ -97,11 +95,11 @@ Cinco perguntas guiam o estudo:
 </details>
 
 - **v. 1, o parêntese:** a narrativa para e mostra a cidade antes de mostrar o plano. A forma hebraica dobrada (*sogeret umsuggeret*, "fechando e fechada") dá a ideia de trancas sobre trancas. Jericó não está atacando; está se escondendo. Raabe já tinha contado o motivo: "o pavor que infundis caiu sobre nós" (Js 2:9-11). O medo que Israel teve dos muros, quarenta anos antes, agora está do lado de dentro deles.
-- **v. 2, "Olha":** o verbo *re'eh* é um convite a ver com os olhos da promessa. Josué olha e vê muro; Deus manda olhar e ver a cidade já entregue.
+- **v. 2, "Olha":** Josué vê muro; Deus manda ver a cidade já entregue.
 - **"entreguei":** o verbo está no perfeito hebraico (*natatti*), como fato consumado. É o chamado "perfeito profético": a vitória é anunciada como passada antes de a primeira volta começar. O mesmo verbo aparece em Js 1:3 ("vo-lo tenho dado") e volta no grito do v. 16. A conquista começa como **dom**, não como façanha.
 - **v. 4, sete sacerdotes e sete trombetas:** as trombetas são de chifre de carneiro (*shofrot hayyovelim*). Não são as trombetas de prata de Nm 10, mas o *shofar*, o instrumento do Sinai (Êx 19:16, 19), do Dia da Expiação e do jubileu (Lv 25:9). A guerra de Jericó começa como um culto.
 - **"adiante da arca":** a arca é o centro de tudo. Ela aparece dez vezes no capítulo. A arca era o trono do Deus invisível; a marcha é o próprio SENHOR rodeando a cidade com o seu povo.
-- **"no sétimo dia [...] sete vezes":** são treze voltas ao todo. O sete marca a obra completa de Deus, como a criação em sete dias. Quem soma os dias percebe que um deles foi um sábado: a tradição judaica discutiu isso e concluiu que a guerra ordenada por Deus não violava o descanso. O texto não comenta.
+- **"no sétimo dia [...] sete vezes":** são treze voltas ao todo. O sete marca a obra completa de Deus, como a criação em sete dias.
 - **v. 5, o toque longo e o grande grito:** o *shofar* dá o sinal; o povo grita; o muro cai. "Cairá abaixo" é, literalmente, "cairá debaixo de si", "no seu lugar": a muralha desaba onde está, sem aríete nem túnel. E o povo sobe "cada qual em frente de si", isto é, em linha reta, sem precisar procurar brecha.
 
 ### 4.2 Seis dias de marcha em silêncio (6:6-14)
@@ -127,7 +125,7 @@ Cinco perguntas guiam o estudo:
   - silêncio **concentra o ouvido** na única voz que importa: a ordem de "Gritai!" só vale quando vier.
 - **"até ao dia em que eu vos diga":** o povo não sabia, pelo plano dado, quanto teria de esperar; sabia apenas que a palavra viria. Obediência é andar sem calendário completo.
 - **v. 11, uma volta e de volta ao arraial:** o dia termina sem nada visível. O povo dorme com o muro intacto. A fé de Jericó inclui noites assim.
-- **v. 12, "de madrugada":** Josué se levanta cedo, como Abraão no monte Moriá (Gn 22:3) e como ele mesmo no Jordão (Js 3:1). Obediência que não adia.
+- **v. 12, "de madrugada":** como Abraão (Gn 22:3) e como no Jordão (Js 3:1): obediência que não adia.
 - **vv. 13-14, a repetição:** o narrador repete quase palavra por palavra o dia anterior. A monotonia é intencional. Seis dias iguais. A fé muitas vezes é feita mais de constância do que de clímax.
 
 ### 4.3 O sétimo dia: o grito e a queda do muro (6:15-21)
@@ -144,19 +142,16 @@ Cinco perguntas guiam o estudo:
 **Hebraico (v. 17a):** וְהָיְתָה הָעִיר חֵרֶם הִיא וְכָל־אֲשֶׁר־בָּהּ לַיהוָה רַק רָחָב הַזּוֹנָה תִּחְיֶה
 *Vehayetah ha'ir cherem hi vekhol-asher-bah la'Adonai; raq Rachav hazzonah tichyeh*, "e a cidade será *herem*, ela e tudo o que nela há, ao SENHOR; somente Raabe, a prostituta, viverá".
 
-**Hebraico (v. 20b):** וַתִּפֹּל הַחוֹמָה תַּחְתֶּיהָ
-*Vattippol hachomah tachteiha*, "e caiu o muro no seu lugar".
-
 **Grego (Septuaginta, v. 17):** *kai estai hē polis anathema, autē kai panta hosa estin en autē, kyriō sabaōth; plēn Raab tēn pornēn peripoiēsasthe autēn*, "e a cidade será anátema, ela e tudo o que nela há, ao Senhor dos Exércitos; somente Raabe, a prostituta, preservai-a". A Septuaginta traduz *herem* por *anathema*, palavra que Paulo usará em Rm 9:3, 1Co 16:22 e Gl 1:8-9.
 </details>
 
 - **v. 15, "ao subir da alva":** o último dia exige mais. Sete voltas significam uma longa caminhada, e o texto enfatiza: "somente naquele dia". O sétimo dia é o dia da plenitude, quando a obra se completa.
 - **v. 16, "Gritai, porque o SENHOR vos entregou a cidade!":** o grito não derruba o muro; o grito **anuncia** o que Deus já fez. A razão está na conjunção "porque" (*ki*). O povo não grita para que Deus entregue; grita porque Deus entregou. É um grito de fé, não uma técnica.
-- **v. 17, "a cidade será condenada ao SENHOR":** a palavra é *herem*. Ela designa aquilo que é retirado do uso humano e entregue inteiramente a Deus, seja para o tesouro do santuário (v. 19), seja para a destruição (v. 21). Jericó é tratada como as primícias da terra: o primeiro fruto pertence inteiro ao SENHOR. Woodward faz essa ligação e a aproxima do princípio do dízimo como "primeira parte" ([00:50:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3000s)).
+- **v. 17, "a cidade será condenada ao SENHOR":** a palavra é *herem*. Ela designa aquilo que é retirado do uso humano e entregue inteiramente a Deus, seja para o tesouro do santuário (v. 19), seja para a destruição (v. 21). Jericó é tratada como as primícias da terra: o primeiro fruto pertence inteiro ao SENHOR. Woodward liga isso ao dízimo como "primeira parte" ([00:50:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3000s)).
 - **"somente viverá Raabe":** no meio da sentença mais dura do capítulo aparece a exceção. A frase "somente viverá" (*raq [...] tichyeh*) é uma ilha de vida dentro do *herem*. E a razão é dada: "porquanto escondeu os mensageiros". Raabe não é poupada por ser boa, mas por ter se colocado do lado do Deus de Israel quando isso custava a sua vida (Js 2:9-13; Hb 11:31).
 - **v. 18, a advertência:** "guardai-vos". O *herem* é contagioso: quem toma o que foi condenado torna-se, ele mesmo, condenado, e contamina o arraial. O verbo "confundir" (*akhar*, "perturbar, trazer desgraça") será o nome do vale onde Acã será julgado, o vale de Acor (Js 7:25-26). O v. 18 é a semente do cap. 7.
 - **v. 19, "consagrados ao SENHOR":** prata, ouro, bronze e ferro são *qodesh la'Adonai*, "santidade ao SENHOR", a mesma expressão gravada na lâmina de ouro do sumo sacerdote (Êx 28:36). Não são destruídos; vão para o tesouro. O *herem* não é saque: Israel não enriquece com Jericó.
-- **v. 20, a ordem dos fatos:** o povo grita, os sacerdotes tocam, o povo ouve, grita mais forte, e "ruíram as muralhas". O hebraico repete a expressão do v. 5: "caiu o muro no seu lugar". O que Deus prometeu aconteceu exatamente como foi dito. A palavra de Deus é o único aríete do capítulo.
+- **v. 20, a ordem dos fatos:** o povo grita, os sacerdotes tocam, o povo ouve, grita mais forte, e "ruíram as muralhas". O hebraico repete a expressão do v. 5 (*vattippol hachomah tachteiha*, "caiu o muro no seu lugar"). O que Deus prometeu aconteceu exatamente como foi dito. A palavra de Deus é o único aríete do capítulo.
 - **v. 21, a destruição total:** o verbo é *haḥarim*, executar o *herem*. A lista ("homens e mulheres, meninos e velhos, bois, ovelhas e jumentos") é a fórmula padrão de totalidade. É o verso mais difícil do capítulo e não deve ser lido às pressas nem explicado com leveza. Ver a Hermenêutica (parte 6), onde o tema é tratado com cuidado.
 
 ### 4.4 Raabe e a sua casa salvas (6:22-25)
@@ -177,12 +172,11 @@ Cinco perguntas guiam o estudo:
 </details>
 
 - **v. 22, "como lhe jurastes":** em meio ao juízo, Josué se lembra de um juramento feito por dois espias a uma mulher estrangeira. A palavra empenhada é cumprida antes mesmo de a cidade ser queimada (v. 24). O Deus de Israel é fiel às suas promessas; o seu povo deve ser fiel às suas.
-- **"a casa da mulher prostituta":** a casa estava "sobre o muro da cidade" (Js 2:15). O texto não explica como ela ficou de pé enquanto a muralha caía; alguns supõem que só parte do muro desabou, outros que a casa foi preservada por milagre. O ponto é que a casa marcada pelo cordão escarlata (Js 2:18-21) não caiu com o resto.
-- **"Raabe, a prostituta":** o título é repetido (vv. 17, 22, 25) sem disfarce. A tradição judaica tentou suavizar (Josefo e o Targum a chamam de "estalajadeira"), mas o hebraico *zonah* e o grego *pornē* (Hb 11:31; Tg 2:25) são claros. A graça não precisa maquiar o passado de ninguém para salvar.
-- **v. 23, a família inteira:** pai, mãe, irmãos, "toda a sua parentela". A fé de uma mulher abriu a porta para toda a casa, como ela mesma tinha pedido (Js 2:13). Compare: "Crê no Senhor Jesus e serás salvo, tu e tua casa" (At 16:31).
+- **"Raabe, a prostituta":** o título é repetido (vv. 17, 22, 25) sem disfarce. O hebraico *zonah* e o grego *pornē* (Hb 11:31; Tg 2:25) são claros, embora Josefo e o Targum tenham preferido "estalajadeira". A graça não precisa maquiar o passado de ninguém para salvar.
+- **v. 23, a família inteira:** pai, mãe, irmãos, "toda a sua parentela". A fé de uma mulher abriu a porta para toda a casa, como ela mesma tinha pedido (Js 2:13). Cf. At 16:31.
 - **"fora do arraial":** a princípio, ficam do lado de fora. Eram gentios, impuros segundo a Lei, e precisavam de um tempo de purificação e integração (cf. Nm 31:19; Dt 21:10-13). A salvação é imediata; a integração é um processo.
 - **v. 24, o fogo e o tesouro:** a cidade é queimada; os metais vão para o tesouro "da Casa do SENHOR" (expressão que, na época, indica o santuário, o tabernáculo). Não há despojo para os soldados em Jericó, ao contrário do que acontecerá em Ai (Js 8:2, 27).
-- **v. 25, "habitou no meio de Israel até ao dia de hoje":** de "fora do arraial" (v. 23) para "no meio de Israel" (v. 25). A estrangeira passou a morar dentro. Mateus registra que ela se casou com Salmom, foi mãe de Boaz e entrou na linhagem de Davi e de Jesus (Mt 1:5).
+- **v. 25, "habitou no meio de Israel até ao dia de hoje":** de "fora do arraial" (v. 23) para "no meio de Israel" (v. 25). A estrangeira passou a morar dentro. Mateus a põe como mãe de Boaz, na linhagem de Davi e de Jesus (Mt 1:5).
 - **"Josué conservou com vida":** o verbo é *hecheyah*, "fez viver". No livro, quem condena Jericó e quem faz viver Raabe é o mesmo Josué, *Yehoshua*, "o SENHOR salva". Na Septuaginta, a frase diz literalmente: "Iēsous a conservou viva".
 
 ### 4.5 A maldição sobre quem reconstruir e a fama de Josué (6:26-27)
@@ -261,7 +255,7 @@ Cinco perguntas guiam o estudo:
 O capítulo começa e termina com Jericó e com Deus agindo por meio de Josué. No centro, juízo e graça acontecem no mesmo dia: a cidade cai, e uma casa da muralha fica de pé.
 
 **Observações exegéticas**
-1. **O *herem*.** A raiz *ch-r-m* indica separação radical. Algo *herem* é "santíssimo ao SENHOR" (Lv 27:28) e não pode ser resgatado nem usado pelo homem. Em Js 6 o termo cobre duas destinações: os metais vão para o tesouro (v. 19) e o restante é destruído (vv. 21, 24). A Septuaginta traduz por *anathema*, termo que no Novo Testamento indica o que está sob a maldição de Deus (Gl 1:8-9; 1Co 16:22).
+1. **O *herem*.** A raiz *ch-r-m* indica separação radical. Algo *herem* é "santíssimo ao SENHOR" (Lv 27:28) e não pode ser resgatado nem usado pelo homem. Em Js 6 o termo cobre duas destinações: os metais vão para o tesouro (v. 19) e o restante é destruído (vv. 21, 24). A Septuaginta traduz por *anathema* (cf. Gl 1:8-9).
 2. **O *herem* é contagioso (v. 18).** Quem toma algo *herem* se torna *herem*. Por isso Acã e a sua casa serão tratados como Jericó (Js 7:15, 24-25). O princípio vale para Israel tanto quanto para Canaã (Dt 13:12-18).
 3. **Raabe e Acã, espelhados.** Raabe, cananeia e prostituta, esconde os espias (*chava*, 2:4; 6:17) e é salva com a sua casa. Acã, de Judá, esconde o despojo (*taman*, 7:21) e perece com a sua casa. A fronteira do povo de Deus é traçada pela fé e pela obediência, não pela etnia.
 4. **O *shofar* do jubileu.** A palavra *yovel* designa o carneiro, o seu chifre e, por extensão, o ano do jubileu, anunciado com o *shofar* (Lv 25:9-10). Em Jericó, o mesmo som que anuncia liberdade para Israel anuncia juízo para a cidade.
@@ -403,7 +397,7 @@ O capítulo começa e termina com Jericó e com Deus agindo por meio de Josué. 
 
 **Pontes com os outros estudos, sermões e livros**
 - **Josué 2:** a fé de Raabe, os espias e o cordão escarlata, cumpridos aqui.
-- **Josué 5:** a circuncisão, a Páscoa e o Comandante do exército do SENHOR, que dá o plano de Jericó.
+- **Josué 5:** o Comandante do exército do SENHOR, que dá o plano de Jericó.
 - **Josué 7:** Acã e Ai, a queda anunciada pelo v. 18.
 - **Números 13 e 14:** a geração que viu as cidades muradas e voltou; e o pecado da murmuração que explica o silêncio do v. 10.
 - **Levítico 25 e 27:** o *shofar* do jubileu e a lei do *herem* (Lv 27:28-29).
@@ -413,7 +407,7 @@ O capítulo começa e termina com Jericó e com Deus agindo por meio de Josué. 
 - **Lucas 7:** a mulher pecadora que ama muito porque foi muito perdoada, irmã de Raabe na graça.
 - **Hebreus 10:** "guardemos firme a confissão da esperança, sem vacilar, pois quem fez a promessa é fiel" (Hb 10:23), a lógica das sete voltas; Hb 11:30-31 vem logo em seguida.
 - **Encontro com a Palavra (Woodward, Parte 02):** Jericó como "capítulo-chave"; "a fé que caminha é a fé que funciona"; "crer para ver"; Jericó, Ai e os gibeonitas como o mundo, a carne e o diabo.
-- **Pregadores (Spurgeon; Tozer):** os sermões de Spurgeon sobre o cordão escarlata; a ênfase de Tozer na fé que obedece.
+- **Pregadores (Spurgeon; Tozer):** o cordão escarlata em Spurgeon; a fé que obedece em Tozer.
 - ***A Majestade de Cristo*:** o Comandante do exército do SENHOR, diante de quem Josué tira as sandálias, é o pano de fundo de todo o capítulo: a vitória é do Rei, não do exército.
 - ***Enchei-vos do Espírito*:** "não por força, nem por poder, mas pelo meu Espírito" (Zc 4:6): a vida cheia do Espírito vence os muros sem as armas da carne (2Co 10:3-5).
 
