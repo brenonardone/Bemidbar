@@ -51,7 +51,6 @@ Quatro perguntas guiam o estudo:
 - **O rio cheio:** a travessia aconteceu no tempo da colheita, quando "o Jordão transborda sobre todas as suas ribanceiras" (3:15; 4:18). Na primavera, com o degelo do Hermom e as chuvas tardias, o rio enche a sua faixa de mata baixa (o *zor*) e fica perigoso, barrento e rápido. Ninguém atravessaria ali com mulheres, crianças e rebanhos.
 - **Adã e Zaretã** (3:16): as águas pararam "mui longe", na cidade de Adã, cerca de 25 a 30 km rio acima, onde hoje fica a ponte de Damiya. Há relatos históricos de desmoronamentos das margens de barro naquela região que bloquearam o rio por horas (fala-se de 1267 e de 1927). Se Deus usou um meio assim, o milagre está no momento exato, no lugar exato e no aviso dado antes (3:13). *Os detalhes desses relatos são citados de segunda mão; confira numa boa obra de referência antes de usar no púlpito.*
 - **Gilgal** (v. 19): "do lado oriental de Jericó", entre o Jordão e a cidade. A localização exata é discutida (há propostas em Khirbet el-Mafjar e arredores). O nome será explicado em 5:9 com o verbo *galal*, "rolar": "hoje revolvi de sobre vós o opróbrio do Egito". Gilgal será a base de Israel durante a conquista (Js 9:6; 10:6) e, séculos depois, lugar de culto, de Samuel (1Sm 7:16; 11:14-15) e, infelizmente, de culto corrompido (Os 4:15; Am 4:4).
-- **Pedras-memorial** eram comuns no antigo Oriente Próximo: estelas de vitória, marcos de fronteira, pedras de testemunho de tratados. Israel as conhecia desde os patriarcas (Gn 28:18; 31:45-48; 35:14). A diferença aqui é o que a pilha celebra: não a vitória de um rei, mas o que o SENHOR fez.
 
 **Contexto literário**
 - **Josué 3:1-5:1 é uma única unidade.** O capítulo 3 prepara e narra a travessia; o capítulo 4 narra o memorial e a saída do rio; 5:1 conta o efeito sobre os reis de Canaã ("desmaiou-lhes o coração"). Ler Js 4 sem Js 3 é como ler o fim de uma frase.
@@ -68,7 +67,6 @@ Quatro perguntas guiam o estudo:
 - **Sl 66:6; Sl 78:3-7:** "converteu o mar em terra seca; atravessaram o rio a pé"; "não o encobriremos a seus filhos; contaremos à vindoura geração".
 - **1Sm 7:12:** Ebenézer, "até aqui nos ajudou o SENHOR", outra pedra erguida para lembrar.
 - **1Rs 18:31:** Elias toma "doze pedras, segundo o número das tribos dos filhos de Jacó" para reconstruir o altar no Carmelo, num tempo em que o reino estava dividido.
-- **Mt 3:9, 13-17:** João Batista, à beira do mesmo Jordão, diz que "destas pedras Deus pode suscitar filhos a Abraão"; Jesus é batizado nesse rio.
 - **1Co 10:1-2; 1Co 11:24-26; 1Pe 2:4-5:** a travessia como figura do batismo, a Ceia como memorial e os crentes como "pedras que vivem".
 
 ---
@@ -123,7 +121,7 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 9, um segundo memorial?** O texto diz que Josué "levantou também doze pedras no meio do Jordão". Há duas leituras:
-  - **Dois memoriais** (a leitura mais natural do hebraico e a explícita da Septuaginta e da Vulgata): um em Gilgal, à vista de todos, e outro no leito do rio, onde a arca esteve, visível talvez só quando as águas baixavam. Um diz "passamos"; o outro marca "aqui Deus estava".
+  - **Dois memoriais** (a leitura mais natural do hebraico e a da Septuaginta): um em Gilgal, à vista de todos, e outro no leito do rio, onde a arca esteve, visível talvez só quando as águas baixavam. Um diz "passamos"; o outro marca "aqui Deus estava".
   - **Um só memorial**, com o v. 9 traduzido como "Josué levantou as doze pedras [tiradas do] meio do Jordão" (algumas versões modernas, como a NVI em nota, seguem essa linha). A gramática hebraica permite com dificuldade.
   - Calvino, Keil e Delitzsch e a maioria dos comentaristas preferem os dois memoriais. O ponto pastoral não muda: Deus quer marcas do que fez.
 - **v. 9, "e ali estão até ao dia de hoje":** fórmula comum em Josué (5:9; 7:26; 8:28-29; 10:27). É a voz do narrador, falando a leitores de uma época posterior: "se duvidam, vão ver". Ela não diminui a historicidade do relato; ao contrário, apela para testemunhas visíveis.
@@ -262,12 +260,10 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 | o cântico de Moisés (Êx 15) | as pedras de Gilgal (Js 4) |
 
 **Observações exegéticas**
-1. **A repetição é intencional.** O narrador volta várias vezes ao mesmo momento (vv. 1, 10-11) porque quer que o leitor "fique" no meio do rio. A técnica lembra a de Gn 1-2 (visão geral e detalhe) e serve à pregação: o centro é o que se repete.
-2. **"O meio do Jordão" aparece cinco vezes** (vv. 3, 5, 8, 9, 10; e "do meio do Jordão", v. 18). A memória é tirada do ponto mais fundo. O que é lembrado não é a margem segura, mas o lugar onde só Deus podia segurar as águas.
-3. **A arca é o verdadeiro protagonista** (vv. 5, 7, 9, 10, 11, 16, 18). O nome de Josué aparece muito, mas a arca abre e fecha a travessia, e o rio obedece aos passos de quem a carrega.
-4. **A dupla finalidade do v. 24** ("todos os povos" e "vós") é programática para o livro. Israel não entra na terra apenas para possuí-la, mas para ser testemunha do SENHOR diante das nações. Raabe (Js 2) e, depois, os gibeonitas (Js 9) mostram que o testemunho chegou.
-5. **O texto do v. 24b** apresenta uma pequena dificuldade: a forma *yere'tem* ("temeis") é irregular, e alguns propõem ler "para que eles [os povos] temam". A tradução tradicional ("a fim de que temais") é bem defensável e dá o sentido de duas plateias.
-6. **"Até ao dia de hoje"** (v. 9) supõe leitores posteriores. Isso combina com a ideia de que o livro foi composto a partir de registros antigos (cf. 10:13, o "Livro do Justo") e editado depois, sem tirar dele o caráter de testemunho.
+1. **"O meio do Jordão" aparece cinco vezes** (vv. 3, 5, 8, 9, 10; e "do meio do Jordão", v. 18). A memória é tirada do ponto mais fundo. O que é lembrado não é a margem segura, mas o lugar onde só Deus podia segurar as águas.
+2. **A arca é o verdadeiro protagonista** (vv. 5, 7, 9, 10, 11, 16, 18). O nome de Josué aparece muito, mas a arca abre e fecha a travessia, e o rio obedece aos passos de quem a carrega.
+3. **A dupla finalidade do v. 24** ("todos os povos" e "vós") é programática para o livro. Israel não entra na terra apenas para possuí-la, mas para ser testemunha do SENHOR diante das nações. Raabe (Js 2) e, depois, os gibeonitas (Js 9) mostram que o testemunho chegou.
+4. **O texto do v. 24b** apresenta uma pequena dificuldade: a forma *yere'tem* ("temeis") é irregular, e alguns propõem ler "para que eles [os povos] temam". A tradução tradicional ("a fim de que temais") é bem defensável e dá o sentido de duas plateias.
 
 ---
 
@@ -292,7 +288,7 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 **Cuidados de leitura**
 - **O Jordão não é figura da morte, no texto.** Muitos hinos e o *Peregrino* de John Bunyan (1678) usam "atravessar o Jordão" como imagem da morte e "Canaã" como imagem do céu. É uma aplicação poética legítima, mas não é o sentido do texto: do outro lado do Jordão havia Jericó, Ai, guerras, pecado (Js 7) e trabalho. Canaã em Josué é mais parecida com a vida cristã de luta e posse do que com o descanso final. Hebreus 4:8 confirma: "se Josué lhes houvesse dado descanso, não falaria, posteriormente, a respeito de outro dia". Woodward segue essa linha: a terra corresponde às "regiões celestiais em Cristo" que podemos possuir agora pela fé (Ef 1:3), não apenas ao céu depois da morte.
 - **As pedras não eram objeto de culto.** Elas não tinham poder, não eram altar e não recebiam sacrifício. O perigo de transformar memorial em ídolo é real (2Rs 18:4, a serpente de bronze destruída por Ezequias; Os 4:15 e Am 4:4, Gilgal virando lugar de culto corrompido). Lembrar o que Deus fez é diferente de venerar o lugar onde ele fez.
-- **O milagre não precisa ser "explicado" para ser crido, nem negado para ser estudado.** Se Deus usou um desmoronamento em Adã (3:16), o milagre continua: aconteceu na hora em que os pés tocaram a água, depois de anunciado, e acabou quando os pés saíram. Se não usou, também não muda nada. O texto não está interessado no mecanismo, mas no Agente.
+- **O milagre não depende do mecanismo.** Com ou sem um desmoronamento em Adã (3:16), ele aconteceu na hora anunciada e acabou quando os pés saíram da água. O texto se interessa pelo Agente, não pelo mecanismo.
 - **O v. 14 não é texto para líderes reclamarem respeito.** Josué não pediu para ser engrandecido; foi Deus quem o fez, por meio de uma obra que não era de Josué. Usar o verso para exigir submissão a si mesmo é inverter o texto. O líder que precisa se autopromover ainda não esperou Deus agir.
 - **A conquista que começa aqui** (v. 13, "para a batalha") deve ser lida no contexto de todo o livro: guerra única, ligada ao juízo de Deus sobre culturas maduras na iniquidade (Gn 15:16), limitada no tempo e no lugar, e não modelo para a igreja (2Co 10:3-5; Ef 6:12). Os estudos de Js 6-11 tratam disso com mais detalhe.
 - **Não alegorize as doze pedras em tudo.** Há quem veja nelas os doze apóstolos, os doze artigos de fé, os doze meses. O texto diz o que são: "segundo o número das tribos dos filhos de Israel" (vv. 5, 8). A ligação legítima com o Novo Testamento passa pela ideia de povo completo e unido (cf. Ap 21:12-14), não por correspondências mecânicas.
@@ -352,13 +348,6 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 4. **Uma história que se liga:** o mar e o rio (v. 23)
 5. **Um temor que se cultiva:** "todos os dias" (v. 24)
 
-**Esboço alternativo (curto): "Até que todos passem" (vv. 10-11)**
-1. **Onde a arca parou:** no meio do rio, no lugar mais fundo
-2. **Quanto tempo ficou:** "até que se executou tudo"
-3. **Quem passou:** "todo o povo", sem exceção
-4. **Quando saiu:** por último, à vista de todos
-5. **O que isso aponta:** o Salvador que não perde nenhum dos seus (Jo 6:39)
-
 ---
 
 ## 8. Perguntas provocativas
@@ -369,12 +358,10 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 4. Quando conto a minha história, o herói é Deus ou sou eu?
 5. Eu estou disposto a carregar no ombro o peso de construir memória, ou só quero viver o milagre?
 6. Há alguma "pedra" na minha vida que deixou de apontar para Deus e virou ídolo, tradição vazia ou paisagem?
-7. Quem estou ajudando a "passar", mesmo já tendo a minha herança garantida (vv. 12-13)?
-8. Eu confio que a presença de Deus fica no lugar do perigo até que eu passe?
-9. Se sou líder, estou esperando Deus me engrandecer ou estou tentando me engrandecer?
-10. Que caminho de volta ao deserto Deus já fechou na minha vida, e eu ainda olho para trás?
-11. As obras de Deus na minha vida estão fazendo "os povos da terra" conhecerem a mão dele?
-12. O milagre de ontem ainda me leva ao temor do SENHOR hoje?
+7. Eu confio que a presença de Deus fica no lugar do perigo até que eu passe?
+8. Se sou líder, estou esperando Deus me engrandecer ou estou tentando me engrandecer?
+9. As obras de Deus na minha vida estão fazendo "os povos da terra" conhecerem a mão dele?
+10. O milagre de ontem ainda me leva ao temor do SENHOR hoje?
 
 ---
 
@@ -385,12 +372,9 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 1. **Ebenézer (B, 1Sm 7:12).** Depois da vitória sobre os filisteus, Samuel ergueu uma pedra entre Mispa e Sem e lhe chamou Ebenézer: "Até aqui nos ajudou o SENHOR". É Gilgal em miniatura, numa geração que tinha esquecido Gilgal.
 2. **A geração que não sabia (B, Jz 2:10).** Logo depois da morte de Josué, "outra geração após eles se levantou, que não conhecia o SENHOR, nem tampouco as obras que fizera a Israel". As pedras ainda estavam lá. Faltou quem respondesse à pergunta.
 3. **"Que rito é este?" (B, Êx 12:26-27).** A Páscoa judaica preserva até hoje a tradição das perguntas da criança (o *Ma nishtanah*, "o que torna esta noite diferente?"). A fé foi passada por séculos a partir de perguntas de criança à mesa. *Confira os detalhes da liturgia do Sêder numa fonte judaica.*
-4. **Coluna da fé (L, Woodward).** No *Encontro com a Palavra*, Dick Woodward lê Js 4 como a "coluna da fé": as pedras do Jordão como memorial para que os filhos perguntem ([00:35:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=2100s)). Logo antes, ele fala da "prova da fé" no capítulo 3: Deus confirma os passos de quem anda em fé (Sl 37:23) ([00:34:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=2040s)).
+4. **Coluna da fé (L, Woodward).** No *Encontro com a Palavra*, Dick Woodward lê Js 4 como a "coluna da fé": as pedras do Jordão como memorial para que os filhos perguntem ([00:35:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=2100s)).
 5. **O diário de Wesley (H).** John Wesley manteve por mais de cinquenta anos o seu *Diário*, registrando as obras de Deus nas pregações e nas viagens. É um "Gilgal de papel": não para a sua glória, mas para que outros vissem o que Deus fizera.
 6. **"Até aqui nos ajudou o Senhor" (H).** O hino de Robert Robinson, *Come, Thou Fount of Every Blessing* (1758), canta: "Here I raise my Ebenezer" ("Aqui ergo o meu Ebenézer"). Uma geração inteira aprendeu a erguer pedras de memória cantando.
-7. **O álbum da família (C).** Ninguém pergunta "quem é esta?" diante de uma foto que nunca é mostrada. A memória da família vive porque alguém abre o álbum e conta. A fé também.
-8. **A aliança no dedo (C).** Uma criança pergunta: "por que você usa esse anel?". A resposta não é "porque é bonito", mas uma história de promessa. Todo sinal pede uma história.
-9. **A ponte que caiu (C).** Imagine um viajante que atravessa um rio por uma ponte e, logo depois, a ponte desaba atrás dele. Não há volta: é seguir em frente. Assim o Jordão voltou "como dantes" (v. 18).
 
 ---
 
@@ -404,7 +388,6 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 - **Charles Spurgeon** (sermões sobre memoriais e sobre Ebenézer): o crente deve erguer pedras de memória ao longo da estrada, para que, nos dias escuros, possa olhar para trás e dizer "até aqui nos ajudou o Senhor"; e quem esquece os livramentos passados logo duvida do Deus presente.
 - **Francis Schaeffer** (*Joshua and the Flow of Biblical History*): o "até ao dia de hoje" ancora a fé de Israel na história real, verificável. A fé bíblica não é um salto no escuro, mas confiança no Deus que agiu no espaço e no tempo, com pedras que podiam ser visitadas.
 - **Dale Ralph Davis** (*Josué: Nenhuma Palavra Falhou*): o capítulo ensina que o povo de Deus precisa de memória tanto quanto de milagres; o problema de Israel raramente foi falta de obras de Deus, e sim falta de lembrança delas.
-- **Marten Woudstra** (*The Book of Joshua*, NICOT): a ênfase do texto está na arca como sinal da presença do SENHOR, o verdadeiro condutor de Israel; e o v. 24 dá à travessia um horizonte universal: o Deus de Israel quer ser conhecido por todos os povos.
 
 ---
 
@@ -415,7 +398,6 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 2. **Conte uma história por semana:** à mesa, no carro, na hora de dormir, conte aos mais jovens algo que Deus fez. Responda antes que perguntem (vv. 21-22).
 3. **Corrija o herói da história:** ao testemunhar, use frases como "Deus fez" e "Deus abriu", não "eu consegui" (v. 23).
 4. **Não volte ao deserto:** identifique o que Deus já fechou atrás de você (um pecado, um vício, um relacionamento) e não reabra (v. 18).
-5. **Ajude alguém a passar:** pergunte a quem você está servindo enquanto a sua herança já está garantida (vv. 12-13).
 
 **Para o pregador**
 1. **Pregue Js 3 e 4 juntos,** ou deixe claro que o capítulo 4 é a segunda metade de um mesmo acontecimento.
@@ -424,8 +406,7 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 
 **Para a igreja**
 1. **Conte a história da igreja local** aos novos membros e às crianças: onde Deus a abriu caminho.
-2. **Crie momentos de testemunho intergeracional:** os mais velhos contando as suas "travessias" aos jovens (Sl 78:4; Sl 145:4).
-3. **Lembre que o memorial é missionário:** as obras de Deus na igreja são para que "todos os povos da terra" o conheçam (v. 24).
+2. **Lembre que o memorial é missionário:** as obras de Deus na igreja são para que "todos os povos da terra" o conheçam (v. 24).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Josué 3 e Josué 5:** a travessia do Jordão (cap. 3), e depois a circuncisão, a primeira Páscoa em Gilgal e o fim do maná (cap. 5). O capítulo 4 é a ponte entre o milagre e a consagração.
@@ -434,13 +415,9 @@ A moldura (A e A') repete a pergunta dos filhos; o miolo (B e B') gira em torno 
 - **Números 32:** o compromisso de Rúben, Gade e Manassés cumprido nos vv. 12-13.
 - **Deuteronômio 6 e 8:** "quando teu filho te perguntar" (Dt 6:20-25) e "lembra-te de todo o caminho" (Dt 8:2). Js 4 é Deuteronômio posto em prática no primeiro dia na terra.
 - **Deuteronômio 27, 31 e 34:** as pedras ordenadas por Moisés para depois do Jordão (Dt 27:2-4); a passagem da liderança a Josué (Dt 31:7-8, 23); "não se levantou mais profeta em Israel como Moisés" (Dt 34:10), a sombra que torna o v. 14 tão necessário.
-- **Gênesis 28 e 31:** as pedras de Betel e de Galeede, memoriais dos patriarcas.
 - **Salmos 80:** "trouxeste uma videira do Egito, expulsaste as nações e a plantaste" (Sl 80:8): a travessia do Jordão é o momento em que a videira foi plantada.
-- **Salmos 37:** "o SENHOR firma os passos do homem bom" (Sl 37:23), o verso que Woodward usa para a "prova da fé" no Jordão.
 - **Hebreus 10:** "lembrai-vos, porém, dos dias anteriores" (Hb 10:32): a memória das obras de Deus como força para não retroceder (Hb 10:38-39), como o rio que voltou e fechou o caminho de volta.
-- **Lucas 7:** "Não chores" e o jovem de Naim; o estudo temático **"Não chores"** e o de **"Redimidos"** podem ser lidos como Gilgais do Novo Testamento: Deus agindo onde as águas da morte pareciam fechadas.
 - **Encontro com a Palavra (Woodward, Parte 02, Josué):** a "coluna da fé" (cap. 4) e a leitura da terra como as "regiões celestiais em Cristo" (Ef 1:3).
-- **Pregadores (Spurgeon; Wesley):** os Ebenézeres de Spurgeon e o *Diário* de Wesley como memoriais escritos.
 - ***A Majestade de Cristo*:** o Josué maior, exaltado pelo Pai depois de atravessar a morte (Fp 2:9-11).
 - ***Enchei-vos do Espírito*:** o Espírito que nos "faz lembrar" tudo o que Jesus disse (Jo 14:26). A memória da fé é obra do Espírito, não apenas esforço humano.
 
