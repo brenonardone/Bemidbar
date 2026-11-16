@@ -35,7 +35,7 @@ O capítulo tem duas metades bem diferentes. Na primeira (vv. 1-15), uma narrati
 
 O capítulo não é fácil de pregar. Ele traz a linguagem do *herem*, a "destruição total" (vv. 11, 12, 20, 21), e uma frase que incomoda: "do SENHOR vinha o endurecimento do seu coração [...] a fim de que fossem totalmente destruídos" (v. 20). O pregador honesto não pode pular esses versos nem pregá-los como se fossem um manual de guerra para hoje. Precisa lê-los à luz de toda a Escritura: a paciência de Deus com os cananeus (Gn 15:16), o caráter único da conquista, a misericórdia oferecida a Raabe (Js 2) e aos gibeonitas (Js 9; 11:19), e a cruz, onde o juízo de Deus contra o pecado caiu sobre o próprio Filho.
 
-Ao mesmo tempo, o capítulo é rico em consolo. Ele responde a três medos que todo crente conhece: o medo do inimigo maior que nós (vv. 1-5), o medo de abrir mão das nossas seguranças (os carros e cavalos, vv. 6-9) e o medo dos "gigantes" que fizeram a geração anterior desistir (os anaquins, vv. 21-22). E termina com a palavra que o livro inteiro estava esperando: descanso.
+Ao mesmo tempo, o capítulo responde a três medos que todo crente conhece: o inimigo maior que nós (vv. 1-5), abrir mão das nossas seguranças (vv. 6-9) e os "gigantes" que fizeram a geração anterior desistir (vv. 21-22). E termina com a palavra que o livro esperava: descanso.
 
 Quatro perguntas guiam o estudo:
 1. Como o povo de Deus deve encarar um inimigo maior do que ele? (vv. 1-9)
@@ -50,7 +50,7 @@ Quatro perguntas guiam o estudo:
 **Contexto histórico**
 - **Hazor** era a maior cidade de Canaã. O sítio, Tel Hazor, ao norte do mar da Galileia, tem uma acrópole e uma cidade baixa que somam cerca de 80 hectares, muito maior que Jericó ou Jerusalém daquela época. Hazor aparece nos arquivos de Mari (séc. XVIII a.C.) e nas cartas de Amarna (séc. XIV a.C.), sempre como centro de poder. O texto diz isso com as suas palavras: "Hazor, dantes, era a capital de todos estes reinos" (v. 10).
 - **A arqueologia de Hazor:** as escavações de Yigael Yadin (anos 1950) e de Amnon Ben-Tor (a partir de 1990) encontraram uma grossa camada de destruição por fogo no fim da Idade do Bronze Recente, com estátuas de deuses e de reis mutiladas. Ben-Tor atribui essa destruição aos israelitas; outros estudiosos discordam, e a data (séc. XIII a.C.) entra no debate sobre a data do êxodo. O dado arqueológico não prova o texto, mas combina com o detalhe de que só Hazor foi queimada (v. 13).
-- **"Jabim"** (v. 1) volta como rei de Hazor em Juízes 4:2, mais de um século depois. Provavelmente era um nome dinástico (como "Faraó" ou "Abimeleque"); um rei de Hazor chamado *Ibni-Addu* nos textos de Mari tem nome parecido.
+- **"Jabim"** (v. 1) volta como rei de Hazor em Juízes 4:2, mais de um século depois. Provavelmente era um nome dinástico (como "Faraó" ou "Abimeleque").
 - **Cavalos e carros** (vv. 4, 6, 9): o carro de guerra era a arma de elite da Idade do Bronze, o "tanque" daquele tempo, eficiente nas planícies. Israel era um exército de infantaria, vindo do deserto, sem cavalaria.
 - **As águas de Merom** (vv. 5, 7): lugar de localização incerta, provavelmente uma fonte ou riacho na alta Galileia, perto da aldeia árabe de Meirun ou de Marun er-Ras. Era terreno acidentado, onde os carros não manobravam bem: atacar ali, "de repente" (v. 7), antes de a coalizão descer para a planície, foi também uma decisão militar sábia.
 - **Geografia:** o v. 2 cobre o norte de ponta a ponta: as montanhas da Galileia, a Arabá ao sul de Quinerete (o mar da Galileia), a planície costeira até Dor e o Hermom (v. 3). Os vv. 16-17 vão do "monte Halaque, que sobe a Seir" (no sul, rumo a Edom) até "Baal-Gade, no vale do Líbano" (no extremo norte).
@@ -63,11 +63,9 @@ Quatro perguntas guiam o estudo:
 
 **Contexto bíblico**
 - **Gn 15:16-21:** a promessa da terra a Abraão, "porque não se encheu ainda a medida da iniquidade dos amorreus". O juízo esperou mais de quatrocentos anos.
-- **Lv 18:24-28:** a terra "vomitou" os seus moradores por causa das suas abominações; e Israel é advertido de que o mesmo lhe aconteceria.
 - **Nm 13:28-33; 14:9:** os anaquins, os "gigantes" que fizeram a geração anterior desistir. Josué e Calebe disseram: "não temais o povo dessa terra [...] o SENHOR é conosco".
 - **Dt 7:1-2; 20:16-18:** a ordem da destruição total dos povos de Canaã, "para que não vos ensinem a fazer segundo todas as suas abominações".
 - **Dt 9:1-5:** "quem poderá resistir aos filhos de Anaque?" e "não é por causa da tua justiça [...] mas pela perversidade destas nações".
-- **Dt 17:16; Sl 20:7; Is 31:1:** a advertência contra multiplicar cavalos e confiar em carros.
 - **Hb 4:8-10:** "Ora, se Josué lhes houvesse dado descanso, não falaria, posteriormente, a respeito de outro dia". O descanso de 11:23 era real, mas não final.
 
 ---
@@ -91,12 +89,12 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 1, "tendo ouvido isso":** "isso" é a campanha do sul (Js 10). Jabim não ignora o que Deus fez; ele ouve as mesmas notícias que ouviu Raabe (Js 2:10-11). Mas a notícia que levou Raabe a crer levou Jabim a se armar. A informação sobre Deus não salva ninguém; o que importa é a resposta.
-- **vv. 1-3, a convocação:** quatro reis com nome ou cidade (Hazor, Madom, Sinrom, Acsafe), depois regiões inteiras (montanhas, Arabá, planícies, Dor) e por fim seis povos (cananeus, amorreus, heteus, ferezeus, jebuseus, heveus). A lista vai crescendo de propósito: é o norte inteiro contra Israel. Os mesmos seis povos aparecem na promessa de Êx 3:8.
-- **v. 2, a geografia:** as quatro regiões descrevem um território completo: montanha, vale do Jordão, planície e litoral. Nenhum canto do norte ficou de fora.
+- **vv. 1-3, a convocação:** quatro reis com nome ou cidade (Hazor, Madom, Sinrom, Acsafe), depois regiões inteiras (montanhas, Arabá, planícies, Dor) e por fim seis povos (cananeus, amorreus, heteus, ferezeus, jebuseus, heveus). A lista vai crescendo de propósito: é o norte inteiro contra Israel.
+- **v. 2, a geografia:** as quatro regiões descrevem um território completo: montanha, vale do Jordão, planície e litoral.
 - **v. 3, "os heveus ao pé do Hermom":** heveus também eram os gibeonitas (9:7). Os heveus do sul fizeram paz; os do norte vieram para a guerra (cf. v. 19).
 - **v. 4, "como a areia":** a expressão lembra a promessa a Abraão: "a tua descendência [...] como a areia que está na praia do mar" (Gn 22:17). Há uma ironia: quem tem a promessa da areia é Israel, mas quem aparece como areia, agora, é o inimigo. A multidão do inimigo não anula a promessa feita ao povo pequeno.
 - **v. 4, "muitíssimos cavalos e carros":** a primeira menção de carros de guerra em Josué. O inimigo agora tem tecnologia que Israel não tem. A ameaça não é só numérica; é de qualidade.
-- **v. 5, "se ajuntaram [...] para pelejarem contra Israel":** o verbo *ya'ad* indica um encontro marcado. A coalizão é organizada, não improvisada. O salmista parece ecoar a cena: "Os reis da terra se levantam, e os príncipes conspiram contra o SENHOR e contra o seu Ungido" (Sl 2:2).
+- **v. 5, "se ajuntaram [...] para pelejarem contra Israel":** o verbo *ya'ad* indica um encontro marcado. A coalizão é organizada, não improvisada.
 
 ### 4.2 "Não temas": a vitória junto às águas de Merom (11:6-9)
 
@@ -138,7 +136,7 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 10, "voltou Josué":** depois da perseguição, Josué volta para o centro do poder. Vencer o exército não bastava; era preciso tomar a capital. "Hazor [...] era a capital (*rosh*, "cabeça") de todos estes reinos": quem derruba a cabeça desmonta o corpo.
-- **v. 11, "ninguém sobreviveu" (literalmente "não restou quem respirasse"):** é a linguagem do *herem*, a consagração à destruição, conforme Dt 20:16 ("nenhuma coisa que tem fôlego deixarás com vida"). Ver a seção 6 para a leitura cuidadosa dessa linguagem.
+- **v. 11, "ninguém sobreviveu" (literalmente "não restou quem respirasse"):** é a linguagem do *herem*, a consagração à destruição, conforme Dt 20:16 ("nenhuma coisa que tem fôlego deixarás com vida").
 - **"e a Hazor queimou":** só três cidades são queimadas em Josué: Jericó (6:24), Ai (8:28) e Hazor. Jericó era a primeira cidade, as primícias; Hazor, a cabeça do norte. A queima marca que aquele centro de poder e de culto pagão acabou.
 - **v. 12, "como ordenara Moisés":** Josué não inventou a guerra; executou uma ordem anterior (Dt 7:1-2; 20:16-17). O texto insiste que ele não agiu por crueldade pessoal nem por ambição territorial, mas sob ordem.
 - **v. 13, as cidades sobre os outeiros:** as cidades sobre os *tel* (montes formados pelas camadas de cidades antigas) não foram queimadas. Israel iria morar nelas, como Dt 6:10-11 prometera: "cidades grandes e boas, que tu não edificaste". A exceção é Hazor, de propósito.
@@ -183,7 +181,7 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 21, os anaquins:** os "filhos de Anaque" eram o povo alto que apavorou os espias: "também vimos ali gigantes [...] e éramos, aos nossos próprios olhos, como gafanhotos" (Nm 13:33). Por causa deles a geração anterior morreu no deserto. Agora, quarenta anos depois, os mesmos gigantes caem diante da geração seguinte, liderada por um dos dois espias que creram. O que derrotou os pais foi vencido pelos filhos.
-- **"Hebrom, Debir":** Hebrom é a cidade dos patriarcas (Gn 23; 35:27), onde Abraão, Isaque e Jacó foram sepultados. Os gigantes moravam justamente no túmulo das promessas. Js 14:12-15 e 15:13-17 contam, com mais detalhe, que Calebe e Otniel tomaram Hebrom e Debir: o v. 21 atribui a vitória a Josué como comandante geral, os capítulos seguintes mostram quem lutou em cada lugar. A cronologia de Hebrom também aparece em 10:36-39: o livro trabalha com resumos que se sobrepõem.
+- **"Hebrom, Debir":** Hebrom é a cidade dos patriarcas (Gn 23; 35:27), onde Abraão, Isaque e Jacó foram sepultados. Os gigantes moravam justamente no túmulo das promessas. Js 14:12-15 e 15:13-17 contam, com mais detalhe, que Calebe e Otniel tomaram Hebrom e Debir: o v. 21 atribui a vitória a Josué como comandante geral, os capítulos seguintes mostram quem lutou em cada lugar.
 - **v. 22, "somente em Gaza, em Gate e em Asdode":** três cidades da costa, que depois seriam filisteias. Um detalhe pequeno com longa história: de Gate sairá Golias (1Sm 17:4) e outros descendentes dos gigantes (2Sm 21:15-22). O que fica sem conquistar volta, gerações depois, para desafiar o povo de Deus.
 - **v. 23, "Josué tomou toda esta terra":** a frase convive com 13:1 ("ainda muitíssima terra ficou para se possuir") e com Juízes 1. Não é contradição: Josué quebrou o poder organizado de Canaã (os reis, as coalizões, as capitais) e entregou a terra; a ocupação de cada lote dependeria de cada tribo (17:12-18; 18:3). "Toda" descreve a vitória decisiva; não diz que não sobrou nenhum cananeu.
 - **"segundo tudo o que o SENHOR tinha dito a Moisés":** o capítulo termina como começou a vida de Josué (1:3, "como eu prometi a Moisés"). A promessa feita aos patriarcas, renovada a Moisés, foi cumprida por meio de Josué.
@@ -270,21 +268,19 @@ Quatro perguntas guiam o estudo:
 1. **O tamanho do inimigo não anula a promessa de Deus** (vv. 4-6; Rm 8:31).
 2. **A palavra de Deus vem antes da vitória**, e o intervalo entre as duas é o espaço da fé (v. 6).
 3. **Deus não quer que confiemos nas seguranças que ele mandou desmontar** (vv. 6, 9; Sl 20:7; Zc 4:6).
-4. **Fé não dispensa estratégia** (v. 7; Pv 21:31: "o cavalo prepara-se para o dia da batalha, mas a vitória vem do SENHOR").
-5. **Obediência integral é o padrão bíblico do servo** (v. 15; Jo 14:15).
-6. **As vitórias de Deus na história às vezes levam "muito tempo"** (v. 18; Gl 6:9).
-7. **A misericórdia de Deus fica aberta até no tempo do juízo** (v. 19; Js 2; 9).
-8. **O coração que rejeita a Deus pode ser entregue à própria dureza** (v. 20; Rm 1:24-28; Hb 3:12-13).
-9. **Os gigantes que derrotaram uma geração podem ser vencidos pela fé da seguinte** (v. 21; Nm 13:33).
-10. **O que fica sem conquistar volta para nos desafiar** (v. 22; 1Sm 17).
-11. **O descanso de Deus é dom, recebido como herança** (v. 23; Hb 4:9-10).
+4. **Obediência integral é o padrão bíblico do servo** (v. 15; Jo 14:15).
+5. **As vitórias de Deus na história às vezes levam "muito tempo"** (v. 18; Gl 6:9).
+6. **A misericórdia de Deus fica aberta até no tempo do juízo** (v. 19; Js 2; 9).
+7. **O coração que rejeita a Deus pode ser entregue à própria dureza** (v. 20; Rm 1:24-28; Hb 3:12-13).
+8. **Os gigantes que derrotaram uma geração podem ser vencidos pela fé da seguinte** (v. 21; Nm 13:33).
+9. **O descanso de Deus é dom, recebido como herança** (v. 23; Hb 4:9-10).
 
 **Cuidados de leitura**
 - **O *herem* não é modelo para a igreja nem para nenhuma nação hoje.** A ordem foi dada a Israel, num momento específico, contra povos específicos, como juízo sobre pecados acumulados por séculos (Gn 15:16; Lv 18:24-25; Dt 9:4-5). Ela nunca foi repetida como mandamento permanente. A igreja de Cristo não tem território a conquistar à força: "as armas da nossa milícia não são carnais" (2Co 10:4), e a nossa luta "não é contra o sangue e a carne" (Ef 6:12). Usar Josué 11 para justificar violência religiosa, como já se fez nas cruzadas e em conquistas coloniais, é uma traição ao texto e ao evangelho.
 - **Não era genocídio étnico.** O critério não era a raça, mas a idolatria e a iniquidade: Raabe, cananeia, entrou para o povo e para a genealogia de Jesus (Mt 1:5); os gibeonitas, heveus, foram poupados (v. 19). E o mesmo juízo foi anunciado contra Israel se ele vivesse como Canaã (Lv 18:28; Dt 8:19-20), e de fato caiu sobre Israel no exílio (2Rs 17:7-18).
 - **A linguagem totalizante deve ser lida conforme o gênero** (ver Exegese, obs. 3). Alguns estudiosos evangélicos (como Paul Copan e Nicholas Wolterstorff) argumentam que expressões como "não restou quem respirasse" descrevem a vitória decisiva sobre as cidades-fortaleza, onde ficavam os reis e os soldados, mais do que um extermínio literal de cada pessoa. Outros preferem uma leitura mais literal. O pregador pode apresentar a questão com honestidade, sem esconder a dureza do texto nem a amenizar além do que o próprio livro permite.
 - **"Do SENHOR vinha o endurecimento" (v. 20) não transforma Deus em autor do pecado.** O texto mostra Deus usando a hostilidade já escolhida pelos reis (v. 1) para executar um juízo justo. Não se deve tirar daqui um fatalismo ("Deus quis que eles se perdessem e eles não tinham escolha"), nem negar a soberania de Deus. A mesma tensão aparece em Êx 9:12 e 9:34, em Rm 9:17-18 e em At 2:23.
-- **Jarretar os cavalos não é lição sobre maus-tratos a animais.** O objetivo era militar e espiritual: inutilizar uma arma para que Israel não confiasse nela. O texto não trata da questão animal; não se deve usá-lo nem para justificar crueldade nem para condenar a Bíblia por ela.
+- **Jarretar os cavalos não é lição sobre maus-tratos a animais.** O objetivo era militar e espiritual: inutilizar uma arma para que Israel não confiasse nela.
 - **Cuidado com a alegoria dos "gigantes".** É legítimo aplicar a coragem de Js 11:21 aos medos do crente, como faz Woodward com Calebe. Mas os anaquins eram pessoas reais, num juízo real. Ao aplicar, diga que é aplicação, não o sentido do texto.
 
 **Leitura cristocêntrica**
@@ -352,14 +348,12 @@ Quatro perguntas guiam o estudo:
 2. Qual é hoje a "coalizão" que parece grande demais para mim?
 3. Eu consigo dormir uma noite inteira com uma promessa de Deus para "amanhã, a esta mesma hora"?
 4. Quais são os meus "carros e cavalos": as seguranças que eu mantenho "só por precaução"?
-5. A minha fé dispensa planejamento, ou o meu planejamento dispensa a fé?
-6. Em que área da minha vida eu obedeço "quase tudo", mas deixo uma palavra de lado?
-7. Estou disposto a lutar "por muito tempo", ou desisto quando a vitória não vem num dia?
-8. Já vi alguém endurecer o coração a ponto de não pedir mais misericórdia? O que me protege disso? (Hb 3:13)
-9. Que "gigante" derrotou a geração anterior da minha família ou da minha igreja e precisa ser enfrentado agora?
-10. O que eu deixei "em Gate" que pode voltar, anos depois, como Golias?
-11. Eu trato o que Deus me deu como conquista minha ou como herança recebida?
-12. Eu tenho descanso em Cristo, ou só intervalos entre uma guerra e outra?
+5. Em que área da minha vida eu obedeço "quase tudo", mas deixo uma palavra de lado?
+6. Estou disposto a lutar "por muito tempo", ou desisto quando a vitória não vem num dia?
+7. Já vi alguém endurecer o coração a ponto de não pedir mais misericórdia? O que me protege disso? (Hb 3:13)
+8. Que "gigante" derrotou a geração anterior da minha família ou da minha igreja e precisa ser enfrentado agora?
+9. O que eu deixei "em Gate" que pode voltar, anos depois, como Golias?
+10. Eu tenho descanso em Cristo, ou só intervalos entre uma guerra e outra?
 
 ---
 
@@ -367,12 +361,11 @@ Quatro perguntas guiam o estudo:
 
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros e cursos que você acompanha.*
 
-1. **Gideão e os 300 (B, Jz 7:2).** "Demais é o povo que está contigo [...] para que Israel não se glorie contra mim". Deus reduziu o exército para que ninguém atribuísse a vitória à força humana: o mesmo princípio dos carros queimados.
-2. **Davi e Golias (B, 1Sm 17:4, 45).** O gigante de Gate era descendente dos anaquins que sobraram (Js 11:22). Davi respondeu: "Tu vens contra mim com espada [...] eu, porém, vou contra ti em nome do SENHOR dos Exércitos".
-3. **Eliseu e os carros de fogo (B, 2Rs 6:15-17).** O servo viu os cavalos e carros do inimigo; Eliseu orou, e ele viu que "os montes estavam cheios de cavalos e carros de fogo". Os que estão conosco são mais.
-4. **A camada de cinzas de Hazor (H).** Os arqueólogos encontraram em Tel Hazor uma camada de destruição por fogo, com estátuas quebradas de reis e deuses. É uma boa imagem de Js 11:11: o centro do poder e da idolatria de Canaã virou cinza.
-5. **"Todos viram os gigantes, mas Calebe viu o Senhor" (L, Woodward).** Dick Woodward cita o refrão de um hino antigo sobre Calebe, o espia que nunca perdeu de vista as uvas de Hebrom ([01:11:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4260s)). Josué 11:21 mostra os anaquins de Hebrom vencidos. *(Legenda automática; confira no vídeo.)*
-6. **"Ainda tenho muita Canaã para conquistar" (L, Woodward).** Na mesma aula, Woodward fala da conquista parcial e conta a história de um pastor com doença terminal que falava dos pecados que ainda precisava vencer ([01:10:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4200s)). É o v. 22: o que não é conquistado volta depois.
+1. **Davi e Golias (B, 1Sm 17:4, 45).** O gigante de Gate era descendente dos anaquins que sobraram (Js 11:22). Davi respondeu: "Tu vens contra mim com espada [...] eu, porém, vou contra ti em nome do SENHOR dos Exércitos".
+2. **Eliseu e os carros de fogo (B, 2Rs 6:15-17).** O servo viu os cavalos e carros do inimigo; Eliseu orou, e ele viu que "os montes estavam cheios de cavalos e carros de fogo". Os que estão conosco são mais.
+3. **A camada de cinzas de Hazor (H).** Os arqueólogos encontraram em Tel Hazor uma camada de destruição por fogo, com estátuas quebradas de reis e deuses. É uma boa imagem de Js 11:11: o centro do poder e da idolatria de Canaã virou cinza.
+4. **"Todos viram os gigantes, mas Calebe viu o Senhor" (L, Woodward).** Dick Woodward cita o refrão de um hino antigo sobre Calebe, o espia que nunca perdeu de vista as uvas de Hebrom ([01:11:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4260s)). Josué 11:21 mostra os anaquins de Hebrom vencidos. *(Legenda automática; confira no vídeo.)*
+5. **"Ainda tenho muita Canaã para conquistar" (L, Woodward).** Na mesma aula, Woodward fala da conquista parcial e conta a história de um pastor com doença terminal que falava dos pecados que ainda precisava vencer ([01:10:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4200s)). É o v. 22: o que não é conquistado volta depois.
 
 ---
 
@@ -381,8 +374,7 @@ Quatro perguntas guiam o estudo:
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
 - **João Calvino** (*Comentário sobre Josué*): a ordem de jarretar os cavalos ensinava Israel a não pôr a sua confiança em recursos humanos. Quanto ao endurecimento (v. 20), Deus não é autor do mal, mas executa o seu justo juízo cegando os que já se tinham entregado à impiedade.
-- **Matthew Henry** (*Comentário Bíblico*): quanto maior a coalizão do inimigo, mais gloriosa a vitória de Deus. Os que se ajuntam contra o povo de Deus se ajuntam para a própria queda. E a obediência de Josué é o seu maior louvor: fez tudo o que lhe foi mandado, e nada mais.
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): o "muito tempo" do v. 18 mostra que a narrativa resume uma guerra longa em episódios representativos; a destruição dos cananeus é apresentada como juízo divino, não como crueldade de Israel.
+- **Matthew Henry** (*Comentário Bíblico*): quanto maior a coalizão do inimigo, mais gloriosa a vitória de Deus. Os que se ajuntam contra o povo de Deus se ajuntam para a própria queda.
 - **Francis Schaeffer** (*Josué e o fluxo da história bíblica*): o juízo sobre Canaã veio depois de séculos de paciência e de testemunho (a notícia do Mar Vermelho tinha chegado até eles, Js 2:10). A destruição não foi arbitrária: a misericórdia esteve disponível, e Raabe e Gibeão provam isso.
 - **David M. Howard Jr.** (*Joshua*, NAC): os resumos de Js 10-11 seguem o estilo das narrativas de conquista do antigo Oriente Próximo; "toda a terra" e "ainda muita terra" se completam, não se contradizem.
 - **Dale Ralph Davis** (*Josué: Nenhuma palavra falhou*): Js 11 ensina que Deus não só dá a vitória, mas regula a forma da vitória; ele quer um povo que não se apoie nas armas do mundo. E o v. 15 é a contrapartida humana de 21:45: nenhuma palavra de Deus falhou, e Josué não deixou cair nenhuma.
@@ -399,8 +391,7 @@ Quatro perguntas guiam o estudo:
 
 **Para o pregador**
 1. **Não pule o v. 20 nem o *herem*.** Explique o contexto em poucas frases e mostre a misericórdia que o próprio texto deixa aberta (v. 19).
-2. **Pregue Js 11 com Js 10 ao lado:** os dois capítulos se explicam.
-3. **Termine em Hebreus 4:** o descanso de Josué é o trampolim para o descanso em Cristo.
+2. **Termine em Hebreus 4:** o descanso de Josué é o trampolim para o descanso em Cristo.
 
 **Pontes com os outros estudos, sermões e livros**
 - **Números 13-14:** os anaquins que apavoraram os espias; aqui, vencidos pela geração seguinte.
@@ -408,7 +399,6 @@ Quatro perguntas guiam o estudo:
 - **Deuteronômio 7 e 20:** a base do *herem* e da proibição de alianças (Dt 7:1-5; 20:16-18). **Deuteronômio 9:** "quem poderá resistir aos filhos de Anaque?" e "não por causa da tua justiça".
 - **Josué 1, 6, 9, 10 e 14:** "dela não te desvies" (1:7), cumprido em 11:15; as cidades queimadas (Jericó e Ai); a exceção de Gibeão (11:19); a campanha do sul que Js 11 espelha; e Calebe em Hebrom (14:6-15).
 - **Salmos 20:** "uns confiam em carros, outros em cavalos" é o comentário poético de Js 11:6, 9.
-- **Zacarias 14:** o Senhor que luta pelo seu povo e reina sobre toda a terra; e Zc 9:9-10, o rei que tira os carros e os cavalos.
 - **Hebreus 10:** Cristo assentado, "aguardando, daí em diante, até que os seus inimigos sejam postos por estrado dos seus pés" (Hb 10:12-13): a conquista completa que Josué antecipou.
 - **Encontro com a Palavra (Woodward, Parte 02):** a "perspectiva positiva" de Calebe e a "perspectiva negativa" da conquista parcial; e, na aula de Juízes, a discussão sobre a guerra de extermínio, que o fichamento sugere completar com Gn 15:16 e Dt 7; 20, como fazemos aqui.
 - ***A Majestade de Cristo*:** o Rei dos reis diante de quem as coalizões se desfazem (Sl 2; Ap 19:16).
