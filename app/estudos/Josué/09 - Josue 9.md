@@ -50,7 +50,6 @@ Quatro perguntas guiam o estudo:
 - **Gibeão** é a atual el-Jib, cerca de 9 km a noroeste de Jerusalém, no planalto de Benjamim. As escavações de James Pritchard (1956-1962) encontraram alças de jarros com o nome *gb'n* e um grande poço cilíndrico talhado na rocha, com escada em espiral, provavelmente o "açude de Gibeão" de 2Sm 2:13. Os vestígios do Bronze Tardio (a época de Josué) são escassos no próprio monte, o que é uma das questões debatidas pelos arqueólogos; há túmulos dessa época, mas pouca construção identificada.
 - **Uma cidade sem rei.** Gibeão aparece governada por "anciãos" (v. 11), à frente de uma pequena liga de quatro cidades (v. 17). Js 10:2 diz que era "cidade grande, como uma das cidades reais [...] e todos os seus homens eram valentes". Não era uma aldeia assustada; era uma potência regional que preferiu negociar.
 - **Os heveus** (v. 7) são um dos povos de Canaã listados desde Gn 10:17. Alguns estudiosos os aproximam dos horeus (hurritas). Em Gn 34, Hamor, o príncipe de Siquém, também é heveu.
-- **Geografia da manobra.** Gibeão fica a uns 30 km de Gilgal, subindo do vale do Jordão para a serra. Fica no caminho natural de quem sobe de Jericó e Ai em direção ao centro da serra. Era a próxima da fila. Por isso o disfarce de "terra mui distante" era tão necessário.
 - **A lei que os gibeonitas conheciam.** Dt 20:10-18 distinguia as cidades "mui longe de ti" (com quem Israel podia fazer paz e tomar como tributárias) das cidades "destes povos" de Canaã (que estavam sob o *herem*, a consagração ao juízo). O v. 24 mostra que os gibeonitas sabiam que Moisés mandara destruir os moradores da terra. Fingir ser de longe era a única porta jurídica que lhes restava.
 
 **Contexto literário**
@@ -92,8 +91,7 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 1, "ouvindo isto":** o verbo "ouvir" (*shama*) costura o livro. Raabe ouviu (2:10), os reis ouviram (5:1), agora todos os reis ouvem (9:1), e logo os gibeonitas ouvem (9:3). A mesma notícia produz respostas diferentes: Raabe se rende pela fé, os reis se armam, Gibeão se disfarça.
-- **v. 1, o mapa:** "montanhas" (a serra central), "campinas" (a *Shefelá*, as colinas baixas a oeste) e "a costa do mar Grande" (o Mediterrâneo) até o Líbano. É Canaã inteira.
-- **v. 1, os seis povos:** a lista lembra Êx 3:8, 17 e Dt 7:1 (que tem sete, com os girgaseus). Os inimigos prometidos estão todos ali.
+- **v. 1, o mapa e os seis povos:** serra, *Shefelá* e costa até o Líbano: Canaã inteira. A lista lembra Êx 3:8, 17 e Dt 7:1 (que tem sete, com os girgaseus). Os inimigos prometidos estão todos ali.
 - **v. 2, "de comum acordo":** literalmente "com uma só boca" (*peh echad*). Povos que viviam em rivalidade se unem contra o povo de Deus (cf. Sl 2:1-2; 83:5).
 - **A função dos vv. 1-2:** é um anúncio que só se cumpre em Js 10-11. O narrador abre o capítulo com o ataque frontal para contrastar com o que vem a seguir. Contra o inimigo declarado, Israel sabia o que fazer. Contra o inimigo amigável, não soube.
 
@@ -270,7 +268,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 3. **O juramento obriga mesmo obtido por fraude?** No antigo Oriente Próximo, um juramento sob o nome de um deus era sagrado. A Bíblia não discute o caso como problema jurídico; trata-o como questão de honra do Nome. Israel jurou "pelo SENHOR" (vv. 18-19); quebrar seria profanar o nome de Deus diante das nações (cf. Lv 19:12; Nm 30:2; Ez 17:13-19, onde Zedequias é punido por quebrar um juramento feito a Babilônia).
 4. **A repetição de "servos".** Os gibeonitas se chamam "teus servos" quatro vezes como fórmula diplomática (vv. 8, 9, 11, 24). Josué toma a palavra ao pé da letra: "nunca deixará de haver escravos" (*eved*, v. 23). A cortesia mentirosa vira verdade literal.
 5. **Gibeão e Raabe.** Os dois relatos usam o vocabulário do "ouvir" e do "temor", e os dois terminam com cananeus vivendo "no meio de Israel" (6:25; 9:16, 22). O *herem* não era uma questão étnica: a cananeia que crê é poupada, e o israelita que rouba o anátema é destruído (Acã, Js 7).
-6. **"Até ao dia de hoje" (v. 27).** A fórmula (Js 4:9; 5:9; 6:25; 7:26; 8:28-29) indica um narrador que olha para trás e vê as marcas da história ainda visíveis no seu tempo.
 
 ---
 
@@ -295,7 +292,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 - **O texto não aprova a mentira dos gibeonitas.** Josué a chama de engano (v. 22) e ela traz maldição (v. 23). O que o texto reconhece é o temor de Deus que estava por trás dela (v. 24). O mesmo vale para a mentira de Raabe (Js 2:4-6): Hb 11:31 e Tg 2:25 elogiam a fé e a ação dela, não a mentira.
 - **O texto não ensina que todo voto tolo deve ser cumprido.** Jefté (Jz 11:30-39) cumpriu um voto que envolvia algo que a Lei proíbe. A Lei previa a anulação de alguns votos (Nm 30) e oferta pela palavra impensada (Lv 5:4-6). O caso de Gibeão é cumprível e justo: poupar vidas. Um juramento que obrigasse a pecar não obriga. O princípio é a seriedade da palavra dada, não a obediência a uma promessa que exige o mal.
 - **O herem, a guerra e os povos de Canaã.** O pano de fundo do capítulo é a ordem de Dt 7 e 20 de destruir as nações de Canaã. É preciso dizer com honestidade: a ordem foi histórica e específica, ligada ao juízo sobre um pecado que "chegou ao seu limite" (Gn 15:16; Lv 18:24-25) e à proteção do culto de Israel contra a idolatria (Dt 20:18). Não é modelo para guerras religiosas, nem vale para hoje: na nova aliança, a igreja não tem território a conquistar à espada (Jo 18:36; 2Co 10:3-5). E o próprio capítulo mostra que a porta da misericórdia estava aberta para quem se rendesse (cf. Js 11:19-20).
-- **Não transforme os gibeonitas em vilões absolutos nem em heróis.** Eles mentiram, e também temeram a Deus. O texto é mais complexo do que um "bons contra maus".
 - **"Rachadores de lenha" não justifica escravidão étnica.** A expressão já foi usada, no passado, para defender a servidão de povos inteiros, assim como a "maldição de Cam" (Gn 9:25). É abuso do texto. A sentença de Js 9 é um caso histórico específico, e o próprio Antigo Testamento mostra os gibeonitas protegidos, integrados e servindo no culto.
 - **A consulta ao Urim não é modelo para buscar "sinais".** O mecanismo pertencia ao sacerdócio de Israel. Hoje Deus nos guia pela Escritura, pela oração, pela comunhão da igreja e pela sabedoria que ele dá (Sl 119:105; Tg 1:5; At 15:28). O princípio permanece; o meio mudou.
 
@@ -371,10 +367,9 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 6. Que pressa estão me impondo hoje? Quem ganha com a minha decisão rápida?
 7. Há alguma promessa que fiz e que hoje estou tentado a quebrar porque ficou cara?
 8. Eu sou conhecido como alguém que "jura com dano próprio e não se retrata"?
-9. Que erros meus ainda produzem consequências, e eu os entreguei a Deus ou fico tentando apagá-los?
-10. Eu murmuro contra líderes que tomam decisões impopulares por fidelidade à palavra dada?
-11. Consigo enxergar no serviço humilde (rachar lenha, tirar água) um lugar perto do altar, ou só um castigo?
-12. Já me rendi a Deus dizendo "estou na tua mão; faze o que for bom e reto"?
+9. Eu murmuro contra líderes que tomam decisões impopulares por fidelidade à palavra dada?
+10. Consigo enxergar no serviço humilde (rachar lenha, tirar água) um lugar perto do altar, ou só um castigo?
+11. Já me rendi a Deus dizendo "estou na tua mão; faze o que for bom e reto"?
 
 ---
 
@@ -388,7 +383,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 4. **O sol que parou por Gibeão (B, Js 10:6-14).** Logo depois do engano, os gibeonitas são atacados por cinco reis e pedem socorro. Josué sobe a noite toda, e Deus faz o sol parar. Israel poderia ter deixado os enganadores morrerem; em vez disso, lutou por eles, e Deus lutou junto.
 5. **Os gibeonitas no tempo de Woodward (L).** No Encontro com a Palavra, Dick Woodward chama Js 9 de "a percepção da fé": a fé exige discernimento, porque Satanás engana e imita, apresentando-se como anjo de luz. Na sua leitura devocional, Jericó é o mundo, Ai é a carne e os gibeonitas são o diabo, e a estratégia do inimigo é "não faça o melhor, faça o bom" ([01:03:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3780s)–[01:10:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4200s)). No mesmo trecho, ele contrasta a fidelidade de Israel ao tratado com o desprezo de Lenin pelas promessas, que comparava a cascas de ovo feitas para serem quebradas ([01:07:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4020s)) *(legenda automática; confira no vídeo)*.
 6. **O golpe do WhatsApp (C).** A mensagem chega com a foto do seu filho, o jeito de ele escrever e um pedido urgente de dinheiro. Tudo é convincente, e tudo tem pressa. A defesa é simples: antes de transferir, ligue para a pessoa. Js 9:14 é exatamente isso: antes de assinar, ligue para Deus.
-7. **O contrato assinado no capô do carro (C).** Quem já comprou carro usado sabe: o vendedor apressado, o carro lavado, o motor quente para não mostrar o defeito da partida a frio. O que parece velho e honesto pode ter sido preparado para parecer assim.
 
 ---
 
@@ -402,7 +396,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 - **Charles Spurgeon** (sermões sobre a oração e a direção divina): o crente deve levar a Deus não só as grandes crises, mas as decisões que parecem simples. Os israelitas não erraram numa batalha difícil; erraram num caso que parecia tão claro que nem acharam necessário orar.
 - **Marten H. Woudstra** (*The Book of Joshua*, NICOT): o centro do capítulo é a omissão do v. 14; Israel aplicou a sabedoria humana a uma questão que pertencia à revelação, e a fidelidade ao juramento posterior mostra que a aliança de Deus não é manipulável nem pelos inimigos nem pela conveniência de Israel.
 - **Dale Ralph Davis** (*Josué: Nenhuma palavra falhou*): o capítulo mostra que o povo de Deus é mais vulnerável no comum do que no extraordinário; perto de Jericó, todos oravam; diante de um pão mofado, ninguém achou que fosse preciso.
-- **David M. Howard Jr.** (*Joshua*, NAC): Raabe e os gibeonitas mostram que o critério do livro não é étnico, mas a resposta ao Deus de Israel; quem se submete é incorporado, ainda que de modo imperfeito.
 
 ---
 
@@ -412,7 +405,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 1. **Crie o hábito do "v. 14":** antes de assinar contrato, aceitar proposta ou firmar compromisso, pare e ore especificamente sobre aquilo. Se tiver pressa, desconfie dobrado.
 2. **Desconfie da pressa alheia:** "fazei agora" é sinal de alerta. Peça tempo, consulte pessoas sábias (Pv 15:22).
 3. **Cumpra a palavra dada,** mesmo que ela tenha ficado cara, desde que não exija pecado (Sl 15:4; Mt 5:37).
-4. **Entregue a Deus as consequências dos seus erros** em vez de tentar apagá-los com outro erro.
 
 **Para o pregador**
 1. **Pregue o v. 14 sem moralismo:** o problema não é falta de inteligência, é autossuficiência. A oração não substitui a investigação, mas a investigação não substitui a oração.
@@ -422,7 +414,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 **Para a igreja**
 1. **Lideranças consultam a Deus antes de alianças:** parcerias, contratações, construções, alianças políticas. O nome da igreja fica empenhado.
 2. **Igreja cumpre o que promete:** compromissos com fornecedores, missionários e comunidade são testemunho público (Mt 5:16).
-3. **Abra espaço de serviço a quem chega com uma história torta:** quem se rende a Cristo, mesmo depois de muitos enganos, tem lugar junto ao altar.
 
 **Pontes com os outros estudos, sermões e livros**
 - **Números 27:** a ordenação de Josué com a condição de consultar a Deus por meio de Eleazar e do Urim (Nm 27:21); Js 9 é o dia em que isso foi esquecido.
@@ -431,7 +422,6 @@ No centro (D) está a omissão. Tudo o que vem antes conduz até ela, e tudo o q
 - **Gênesis 9, 27 e 34:** a maldição de Canaã, o engano de Jacó com roupas e comida, e o engano dos filhos de Jacó contra os heveus de Siquém.
 - **Josué 2, 7-8 e 10:** Raabe, a outra cananeia poupada; a derrota de Ai, também por agir sem buscar a Deus (7:2-4); a leitura da Lei no Ebal (8:30-35); e o sol que para em defesa de Gibeão.
 - **Hebreus 10:** "fiel é o que prometeu" (Hb 10:23): o Deus que não quebra a palavra é o modelo dos príncipes de Js 9.
-- **Salmos 37:** "entrega o teu caminho ao SENHOR, confia nele, e o mais ele fará" (Sl 37:5), o oposto de Js 9:14.
 - **Encontro com a Palavra (Woodward, Parte 02):** "a percepção da fé" e os três inimigos da fé (mundo, carne, diabo), lidos como esquema devocional, não como intenção do autor bíblico.
 - **O Comum Extraordinário, "Vós sois" (Mt 5:13-16):** um povo que cumpre a palavra com prejuízo é luz diante das nações; Mt 5:37 completa: "seja o vosso falar: Sim, sim; não, não".
 - ***Enchei-vos do Espírito*:** a vida guiada pelo Espírito (Gl 5:25; Rm 8:14) é a forma da nova aliança de "consultar a boca do SENHOR"; a oração antes da decisão é marca de quem anda no Espírito.
