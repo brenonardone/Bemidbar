@@ -256,37 +256,28 @@ Os versos 28 a 39 seguem uma fórmula fixa, repetida sete vezes, com pequenas va
 | 1 | חָרַם | *charam* | consagrar à destruição | o *herem*; vv. 1, 28, 35, 37, 39, 40 |
 | 1 | שָׁלַם (hifil) | *hishlim* | fazer paz, render-se | Gibeão "fez paz" com Israel (vv. 1, 4) |
 | 2 | יָרֵא | *yare* | temer | os reis "temeram muito"; Israel ouve "não temas" (vv. 8, 25) |
-| 2 | גִּבּוֹר | *gibbor* | valente, guerreiro | os homens de Gibeão e "os valentes" de Josué (v. 7) |
 | 4 | עָזַר | *azar* | ajudar, socorrer | "ajudai-me" (v. 4), "ajuda-nos" (v. 6); dele vem *Eben-Ezer* |
 | 5 | אֱמֹרִי | *Emori* | amorreu | os povos da montanha; Gn 15:16 |
 | 6 | רָפָה | *rafah* | afrouxar, retirar | "não retires (afrouxes) as tuas mãos" |
 | 6 | יָשַׁע | *yasha* | salvar, livrar | raiz de *Yehoshua* (Josué) e *Yeshua* (Jesus) |
 | 8 | נָתַן בְּיָד | *natan beyad* | entregar na mão | fórmula da guerra santa; vv. 8, 12, 19, 30, 32 |
-| 8 | עָמַד | *amad* | ficar de pé, resistir; parar | "ninguém resistirá" (v. 8); a lua "parou" (v. 13) |
-| 9 | פִּתְאֹם | *pit'om* | de repente | a chegada surpresa depois da marcha noturna |
 | 10 | הָמַם | *hamam* | conturbar, lançar em pânico | pânico divino (Êx 14:24; Jz 4:15; 1Sm 7:10) |
-| 10 | מַכָּה גְדוֹלָה | *makkah gedolah* | grande golpe, grande matança | vv. 10, 20 |
 | 11 | אֲבָנִים גְּדֹלוֹת | *avanim gedolot* | grandes pedras | as pedras do céu (v. 11) e as pedras da cova (vv. 18, 27) |
 | 11 | בָּרָד | *barad* | granizo, saraiva | como na sétima praga (Êx 9:23-26) |
 | 12 | שֶׁמֶשׁ | *shemesh* | sol | adorado como divindade em Canaã; aqui obedece |
 | 12 | יָרֵחַ | *yareach* | lua | também divinizada no mundo antigo (cf. a cidade de Jericó, *Yericho*) |
 | 12 | דָּמַם | *damam* (imperativo *dom*) | ficar quieto, calar, parar | Sl 4:4; 37:7; base das interpretações do "dia longo" |
-| 12 | עֵמֶק אַיָּלוֹן | *emeq Ayyalon* | vale de Aijalom | "vale das gazelas"; a oeste de Gibeão |
 | 13 | נָקַם | *naqam* | vingar, retribuir, executar justiça | juízo de Deus, não rancor pessoal |
 | 13 | סֵפֶר הַיָּשָׁר | *Sefer haYashar* | Livro do Reto (dos Justos) | coleção poética perdida; 2Sm 1:18 |
-| 13 | חֲצִי הַשָּׁמַיִם | *chatsi hashshamayim* | meio do céu | o sol "no meio do céu" |
-| 13 | אוּץ | *uts* | apressar-se | o sol "não se apressou a pôr-se" |
 | 14 | קוֹל אִישׁ | *qol ish* | voz de um homem | o espanto do v. 14 |
 | 14 | לָחַם (nifal) | *nilcham* | pelejar, combater | "o SENHOR pelejava por Israel" (vv. 14, 42; Êx 14:14) |
 | 16 | מְעָרָה | *me'arah* | cova, caverna | esconderijo que vira sepultura (vv. 16-27) |
 | 18 | גָּלַל | *galal* | rolar | "rolai grandes pedras"; mesma raiz de Gilgal (Js 5:9) |
 | 21 | חָרַץ לָשׁוֹן | *charats lashon* | afiar (mover) a língua | ninguém ousou ameaçar (Êx 11:7) |
 | 24 | צַוָּאר | *tsavvar* | pescoço | os pés sobre o pescoço: domínio completo |
-| 24 | קְצִינִים | *qetsinim* | chefes, capitães | os comandantes chamados a tocar a vitória |
 | 25 | חָזַק וֶאֱמָץ | *chazaq ve'emats* | ser forte e corajoso | o refrão de Js 1:6, 7, 9, 18 |
 | 26 | תָּלָה | *talah* | pendurar | Dt 21:22-23; Gl 3:13 |
 | 26 | עֵץ | *ets* | árvore, madeiro | os "cinco madeiros"; LXX *xylon* |
-| 27 | בּוֹא הַשֶּׁמֶשׁ | *bo hashshemesh* | o pôr do sol | o sol que demorou a se pôr (v. 13) marca o fim do dia de juízo |
 | 28 | שָׂרִיד | *sarid* | sobrevivente | "não deixou sobrevivente"; fórmula de guerra |
 | 40 | נְשָׁמָה | *neshamah* | fôlego | "tudo quanto tinha fôlego" (Dt 20:16; Gn 2:7) |
 | 42 | פַּעַם אֶחָת | *pa'am achat* | de uma vez | numa só campanha |
@@ -410,12 +401,6 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 3. **A garantia do céu:** "não os temas, nas tuas mãos os entreguei"
 4. **A marcha da noite:** a fé que sobe no escuro
 
-**Esboço alternativo (curto): "Tocando a vitória" (vv. 22-25)**
-1. **A cova aberta:** o inimigo que parecia forte se escondeu
-2. **O pé no pescoço:** os capitães tocam a vitória
-3. **A palavra repassada:** "sede fortes e corajosos"
-4. **A profecia:** "assim fará o SENHOR a todos os vossos inimigos"
-
 ---
 
 ## 8. Perguntas provocativas
@@ -426,12 +411,9 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 4. Eu uso as promessas de Deus como travesseiro ou como combustível para a marcha da noite?
 5. Quais vitórias da minha vida eu ainda credito à minha "espada", quando foram pedras do céu?
 6. Quando foi a última vez que orei uma oração ousada, em público, que me deixaria exposto se Deus não respondesse?
-7. As minhas orações ousadas são pela causa de Deus ou pelos meus caprichos?
-8. Que "sol e lua" (forças, pessoas, situações) eu trato como se fossem deuses, esquecendo que obedecem ao Criador?
-9. Que inimigo espiritual eu temo, que Cristo já pôs debaixo dos pés?
-10. Eu passo adiante o encorajamento que recebi, como Josué fez com os capitães?
-11. Como eu leio os textos de juízo do Antigo Testamento: com desconforto, com frieza ou à luz da cruz?
-12. Depois das minhas vitórias, eu volto a "Gilgal", ao lugar da memória e da aliança?
+7. Que inimigo espiritual eu temo, que Cristo já pôs debaixo dos pés?
+8. Eu passo adiante o encorajamento que recebi, como Josué fez com os capitães?
+9. Como eu leio os textos de juízo do Antigo Testamento: com desconforto, com frieza ou à luz da cruz?
 
 ---
 
@@ -439,14 +421,11 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros e cursos que você acompanha.*
 
-1. **Ezequias e o relógio de Acaz (B, 2Rs 20:8-11; Is 38:7-8).** O outro texto em que o sol "anda para trás" na Bíblia. Também ali o sinal vem em resposta à oração de um homem, e também ali é sinal de que Deus cumpre a palavra.
-2. **Elias e a chuva (B, Tg 5:17-18; 1Rs 18:41-45).** "Elias era homem semelhante a nós [...] e orou." Tiago usa Elias como Josué 10 pode ser usado: não para ensinar a dar ordens ao céu, mas para mostrar que Deus ouve a voz de homens comuns.
-3. **Saul e os gibeonitas (B, 2Sm 21:1-14).** Séculos depois, Saul quis "acabar" com os gibeonitas por zelo nacionalista, quebrando o juramento de Josué. Deus mandou três anos de fome. O contraste com Js 10 é forte: Josué honrou o juramento e viu pedras do céu; Saul o quebrou e viu o céu fechado.
-4. **A ladeira de Bete-Horom (H).** A mesma descida viu Judas Macabeu derrotar o exército sírio de Seron (1Mc 3:16-24) e, no ano 66 d.C., viu a legião romana de Céstio Galo ser desbaratada pelos judeus em fuga desordenada. Quem conhece a geografia entende por que um exército em fuga, naquela descida estreita, é presa fácil.
-5. **Galileu e Josué 10 (H).** No séc. XVII, opositores de Galileu citaram Js 10 para provar que o sol gira em torno da terra. Galileu respondeu, em carta, que a Escritura fala na linguagem do povo e que ela nos ensina "como se vai para o céu, e não como vai o céu" (frase que ele atribuiu ao cardeal Barônio). Ótimo exemplo de como respeitar o texto sem lhe pedir o que ele não quer dar.
-6. **Josué e os gibeonitas (L, Woodward).** Na aula sobre Josué, Dick Woodward vê nos gibeonitas a estratégia do diabo, que engana e imita, e insiste que a fé exige discernimento: Israel "não consultou o Senhor" ([01:03:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3780s)). Js 10 mostra o outro lado: mesmo depois do erro, Deus não abandona quem decide andar com integridade a partir dali.
-7. **O pé no pescoço (C).** Um treinador de criança com medo de cachorro às vezes a leva para pôr a mão na cabeça de um cão manso e preso. O medo não se vai com explicação, mas com contato. Josué fez os capitães **tocarem** a vitória para que nunca mais tremessem diante de um rei.
-8. **A palavra empenhada (C).** O empresário que fechou um contrato ruim, assinado sem ler direito, e mesmo assim o cumpre até o fim, ganha algo que o contrato não previa: crédito. Josué cumpriu o "contrato" de Gibeão e ganhou o dia mais famoso da sua vida.
+1. **Elias e a chuva (B, Tg 5:17-18; 1Rs 18:41-45).** "Elias era homem semelhante a nós [...] e orou." Tiago usa Elias como Josué 10 pode ser usado: não para ensinar a dar ordens ao céu, mas para mostrar que Deus ouve a voz de homens comuns.
+2. **Saul e os gibeonitas (B, 2Sm 21:1-14).** Séculos depois, Saul quis "acabar" com os gibeonitas por zelo nacionalista, quebrando o juramento de Josué. Deus mandou três anos de fome. O contraste com Js 10 é forte: Josué honrou o juramento e viu pedras do céu; Saul o quebrou e viu o céu fechado.
+3. **Galileu e Josué 10 (H).** No séc. XVII, opositores de Galileu citaram Js 10 para provar que o sol gira em torno da terra. Galileu respondeu, em carta, que a Escritura fala na linguagem do povo e que ela nos ensina "como se vai para o céu, e não como vai o céu" (frase que ele atribuiu ao cardeal Barônio). Ótimo exemplo de como respeitar o texto sem lhe pedir o que ele não quer dar.
+4. **Josué e os gibeonitas (L, Woodward).** Na aula sobre Josué, Dick Woodward vê nos gibeonitas a estratégia do diabo, que engana e imita, e insiste que a fé exige discernimento: Israel "não consultou o Senhor" ([01:03:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3780s)). Js 10 mostra o outro lado: mesmo depois do erro, Deus não abandona quem decide andar com integridade a partir dali.
+5. **O pé no pescoço (C).** Um treinador de criança com medo de cachorro às vezes a leva para pôr a mão na cabeça de um cão manso e preso. O medo não se vai com explicação, mas com contato. Josué fez os capitães **tocarem** a vitória para que nunca mais tremessem diante de um rei.
 
 ---
 
@@ -458,8 +437,6 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 - **Matthew Henry** (*Comentário Bíblico*): os gibeonitas, que pediram a paz, encontraram em Israel não só paz mas proteção; assim, quem se rende a Cristo descobre nele um defensor. Os reis que se esconderam na cova acharam ali o seu túmulo: não há esconderijo contra o juízo de Deus.
 - **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): o v. 12b é citação poética do Livro dos Justos e deve ser lido como poesia; o essencial é que Deus prolongou o dia de modo milagroso, mas o texto não exige que se explique o fenômeno pela parada da terra, pois descreve o que os olhos viram.
 - **Charles Spurgeon** (sermões): a oração que move o céu nasce de uma promessa recebida; Josué orou ousadamente porque Deus já tinha dito "nas tuas mãos os entreguei". A fé não inventa vitórias; reivindica as que Deus prometeu.
-- **Francis Schaeffer** (*Josué e o fluxo da história bíblica*): Josué cumpriu o pacto com os gibeonitas porque Deus leva a sério a palavra empenhada, mesmo quando conseguida por engano; e a história de Saul (2Sm 21) mostra que esse pacto continuou valendo séculos depois.
-- **David M. Howard Jr.** (*Joshua*, New American Commentary): o ponto teológico central do episódio é o v. 14: o SENHOR ouviu a voz de um homem e pelejou por Israel. O mecanismo do milagre é secundário diante da ênfase no Deus guerreiro que responde à oração.
 - **Christopher J. H. Wright** (*O Deus que eu não entendo*): os textos de conquista devem ser lidos como juízo de Deus sobre uma sociedade corrompida, dentro de uma narrativa em que o mesmo Deus julgará Israel quando agir igual; e a última palavra sobre o juízo é a cruz, onde Deus o tomou sobre si.
 
 ---
@@ -490,7 +467,6 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 - **Deuteronômio 21:** o pendurado no madeiro, "maldito de Deus" (Dt 21:22-23), cumprido em Js 10:26-27 e em Gl 3:13.
 - **Hebreus 10:** Cristo assentado, "aguardando, daí em diante, até que os seus inimigos sejam postos por estrado dos seus pés" (Hb 10:12-13): a cena de Js 10:24 elevada ao trono.
 - **Salmos 20:** "uns confiam em carros, outros, em cavalos; nós, porém, nos gloriaremos em o nome do SENHOR" (Sl 20:7): a teologia de Js 10:11.
-- **Salmos 37:** "descansa no SENHOR" (Sl 37:7) usa a mesma raiz do "sol, detém-te" (*damam*): o sol ficou quieto porque Josué confiou.
 - **Encontro com a Palavra (Woodward, Parte 02):** os gibeonitas como a estratégia do diabo e a necessidade de discernimento ([01:03:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=3780s)); e Josué como figura de Cristo, o Senhor que nos leva à terra ([00:01:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=60s)).
 - ***A Majestade de Cristo*:** o Cristo que tem os inimigos debaixo dos pés é o mesmo diante de quem toda criação se curva; sol e lua, em Gibeão, já davam essa lição.
 - ***Enchei-vos do Espírito*:** a guerra do crente não é contra carne e sangue (Ef 6:12); a vitória vem do céu, como as pedras de Bete-Horom, e não da força humana (Zc 4:6).
