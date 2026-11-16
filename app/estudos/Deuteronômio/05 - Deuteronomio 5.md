@@ -57,17 +57,13 @@ Quatro perguntas guiam o estudo:
 
 **Contexto literário**
 - **Dt 4:44-49 é a introdução** do segundo e mais longo discurso de Moisés (Dt 5-26 e 28). Dt 5 abre a seção das estipulações gerais (Dt 5-11), que é uma longa pregação sobre o primeiro mandamento, com o *Shemá* logo em seguida (Dt 6:4-5).
-- **Dt 4 preparou o terreno:** "não vistes aparência nenhuma no dia em que o SENHOR vos falou em Horebe, do meio do fogo" (Dt 4:15). Dt 4 explica o segundo mandamento; Dt 5 cita o Decálogo inteiro.
-- **Dt 5:31 é a ponte para o resto do livro:** "eu te direi todos os mandamentos, e estatutos, e juízos que tu lhes hás de ensinar". Tudo o que vem depois (Dt 6-26) se apresenta como o que Moisés ouviu na montanha enquanto o povo voltava às tendas.
 
 **Contexto bíblico**
 - **Êx 19-20; 24:** a teofania, as Dez Palavras e a ratificação da aliança ("tudo o que falou o SENHOR faremos e obedeceremos", Êx 24:7). O estudo de Êxodo 20 é o companheiro direto deste.
 - **Dt 18:15-19:** "o SENHOR, teu Deus, te suscitará um profeta [...] segundo tudo o que pediste ao SENHOR, teu Deus, em Horebe [...] Bem falaram naquilo que disseram". A promessa nasce da cena de Dt 5:23-28.
 - **Dt 30:6:** "O SENHOR, teu Deus, circuncidará o teu coração". A resposta ao "quem dera" de 5:29.
 - **Is 58:3-14:** o jejum dos que oprimem os trabalhadores e o sábado que se torna deleite.
-- **Jr 31:31-34; Ez 36:26-27; Hb 8:8-12; 10:16:** a lei escrita no coração.
 - **Hb 12:18-24:** "não tendes chegado ao fogo palpável [...] mas tendes chegado ao monte Sião [...] e a Jesus, o Mediador da nova aliança".
-- **Mc 2:27; Lc 13:10-17:** o sábado feito por causa do homem; a mulher "solta" da prisão em dia de sábado.
 
 ---
 
@@ -146,10 +142,9 @@ Os vv. 6-11 são praticamente idênticos a Êx 20:2-7. A exposição de cada man
 
 - **v. 12, "guarda":** é a perícope em que Deuteronômio mais se afasta de Êxodo (ver o quadro na Exegese). Em Êxodo, "lembra-te"; aqui, "guarda" (*shamor*). Não há contradição. "Lembra-te" põe o acento na memória; "guarda" põe o acento na vigilância e na prática. A tradição judaica resolveu a diferença com uma imagem bonita: Deus disse as duas palavras "num só sopro". E o v. 15 traz o verbo "lembrar" para dentro do mandamento: guarda-se o sábado **lembrando**.
 - **v. 12, "como te ordenou o SENHOR, teu Deus":** a frase só aparece no sábado e no mandamento dos pais (v. 16). Moisés está **citando** o que Deus já havia falado em Horebe. Ela mostra que Dt 5 é uma pregação do Decálogo, não uma nova legislação.
-- **v. 14, a lista dos que descansam:** ninguém fica de fora. O chefe da casa não pode descansar terceirizando o trabalho para os filhos, os escravos, os animais ou o imigrante. A lista começa por "tu" e vai descendo até o mais frágil.
+- **v. 14, a lista dos que descansam:** ninguém fica de fora. O chefe da casa não pode descansar terceirizando o trabalho para os filhos, os escravos, os animais ou o imigrante.
   - **"o teu boi, nem o teu jumento":** os animais de carga são nomeados. Deus se importa até com o cansaço do jumento (cf. Dt 25:4; Pv 12:10).
-  - **"o estrangeiro das tuas portas para dentro":** o imigrante que trabalha em Israel tem o mesmo direito ao descanso que o israelita.
-- **v. 14b, "descansem como tu":** é o centro social do mandamento. O sábado é o dia em que patrão e empregado ficam iguais. Durante seis dias, um manda e o outro obedece; no sétimo, os dois param, porque os dois pertencem a Deus. É o "amarás o teu próximo como a ti mesmo" aplicado ao calendário.
+  - **v. 14b, "descansem como tu":** é o centro social do mandamento. O sábado é o dia em que patrão e empregado ficam iguais. Durante seis dias, um manda e o outro obedece; no sétimo, os dois param, porque os dois pertencem a Deus. É o "amarás o teu próximo como a ti mesmo" aplicado ao calendário.
 - **v. 15, "te lembrarás que foste servo":** aqui está a mudança decisiva. Em Êxodo, o sábado olha para trás até a criação; aqui, olha para trás até o Egito. As duas razões se completam: Deus é **Criador** (e por isso o tempo é dele) e é **Redentor** (e por isso ninguém deve voltar à escravidão).
   - No Egito, Israel não tinha descanso. Faraó dizia: "o povo está ocioso" e aumentava a carga (Êx 5:4-9, 17). Os capatazes (*nogesim*, Êx 3:7; 5:6) apertavam o trabalho todos os dias. O sábado é o anti-Egito: um dia por semana em que ninguém é tratado como máquina.
   - **A lógica é de gratidão e de imitação:** Deus me tirou da escravidão; então eu não serei faraó para ninguém. A mesma lógica aparece na libertação do escravo hebreu no sétimo ano: "lembrar-te-ás de que foste servo na terra do Egito [...] pelo que, hoje, te ordeno isso" (Dt 15:15), e no cuidado com o estrangeiro, o órfão e a viúva (Dt 24:18, 22).
@@ -234,7 +229,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
   - **"tal coração":** um coração que **teme** e **guarda**, "em todo o tempo" (*kol hayyamim*, "todos os dias"), e não só no dia do fogo. O temor do monte passa; Deus quer um temor que dure na planície.
   - **"para que bem lhes fosse a eles e a seus filhos, para sempre":** o desejo de Deus não é ser obedecido por vaidade; é o bem do povo e dos filhos. O mandamento é expressão de amor de pai (Dt 6:24: "para o nosso perpétuo bem").
 - **O "quem dera" e o resto da Bíblia.** O verso deixa uma pergunta no ar: quem dará esse coração? O próprio Deuteronômio responde, já no horizonte do exílio: "O SENHOR, teu Deus, circuncidará o teu coração e o coração de tua descendência, para amares o SENHOR, teu Deus, de todo o coração" (Dt 30:6). Jeremias e Ezequiel prometem o mesmo (Jr 31:33; 32:39-40; Ez 36:26-27). Moisés mesmo admite, no fim da caminhada: "o SENHOR não vos deu coração para entender [...] até ao dia de hoje" (Dt 29:4).
-- **v. 30, "tornai-vos às vossas tendas":** o povo volta para a vida comum. A lei é para ser vivida nas tendas, na cozinha e no trabalho, não só no pé do monte.
 - **v. 31, "fica-te aqui comigo":** o mediador fica. Enquanto o povo vai embora, Moisés permanece de pé ao lado de Deus. Ele vai receber "todos os mandamentos" e "ensinar". O mediador é também mestre.
 - **vv. 32-33, a conclusão do sermão:** duas imagens de caminho:
   - **"não vos desviareis, nem para a direita, nem para a esquerda":** a estrada estreita, com precipício dos dois lados: o legalismo e a licenciosidade, o acrescentar e o diminuir (Dt 4:2; Js 1:7; Pv 4:27);
@@ -405,10 +399,9 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 
 1. **A mulher encurvada (B, Lc 13:10-17).** O chefe da sinagoga ficou indignado porque Jesus curou em dia de sábado. Jesus respondeu que cada um solta o boi e o jumento para beber no sábado; por que não soltar "esta filha de Abraão"? É Dt 5:14-15 completo: o boi, o jumento e a libertação.
 2. **Josias e o livro achado (B, 2Rs 22-23).** Quando o livro da Lei foi encontrado no templo e lido, o rei rasgou as vestes, porque percebeu que a aliança antiga falava com ele, "hoje". É o v. 3 vivido séculos depois.
-3. **O bezerro de ouro (B, Êx 24:7; 32:1-6).** O povo disse duas vezes "tudo o que falou o SENHOR faremos". Poucas semanas depois dançava diante de um bezerro. Ilustra o intervalo entre o v. 27 e o v. 29.
-4. **"Shamor ve-zakhor" (H).** Toda sexta-feira à noite, nas sinagogas, canta-se o hino *Lekhá Dodi* (séc. XVI), que começa dizendo que "guarda" e "lembra-te" foram ditos por Deus "numa só palavra". A tradição judaica viu nas duas versões do mandamento não uma contradição, mas as duas faces do mesmo dia.
-5. **Woodward e o "quem dera" (L).** Na aula sobre Deuteronômio, Dick Woodward resume Dt 5 como os Dez Mandamentos repetidos com aplicação e destaca a frase de Deus: "quem dera que eles tivessem tal coração" ([08:53:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31980s)). Para ele, o livro inteiro é a lei aplicada à segunda geração, os filhos dos que morreram no deserto ([08:19:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=29940s)).
-6. **O almoço de domingo (C).** A família vai ao culto, volta e senta à mesa, enquanto a empregada passou a manhã na cozinha e não tem horário para a sua própria igreja. Dt 5:14 coloca o dedo nessa cena: "para que o teu servo e a tua serva descansem como tu".
+3. **"Shamor ve-zakhor" (H).** Toda sexta-feira à noite, nas sinagogas, canta-se o hino *Lekhá Dodi* (séc. XVI), que começa dizendo que "guarda" e "lembra-te" foram ditos por Deus "numa só palavra". A tradição judaica viu nas duas versões do mandamento não uma contradição, mas as duas faces do mesmo dia.
+4. **Woodward e o "quem dera" (L).** Na aula sobre Deuteronômio, Dick Woodward resume Dt 5 como os Dez Mandamentos repetidos com aplicação e destaca a frase de Deus: "quem dera que eles tivessem tal coração" ([08:53:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=31980s)). Para ele, o livro inteiro é a lei aplicada à segunda geração, os filhos dos que morreram no deserto ([08:19:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=29940s)).
+5. **O almoço de domingo (C).** A família vai ao culto, volta e senta à mesa, enquanto a empregada passou a manhã na cozinha e não tem horário para a sua própria igreja. Dt 5:14 coloca o dedo nessa cena: "para que o teu servo e a tua serva descansem como tu".
 ---
 
 ## 10. Comentários famosos
@@ -436,7 +429,6 @@ Mais uma vez, a exposição de cada mandamento está no estudo de Êxodo 20 (per
 1. **Pregue a lei depois do evangelho do v. 6:** o Decálogo começa com "eu te tirei".
 2. **Siga o exemplo de Moisés:** fiel ao texto, atento ao ouvinte; repita a verdade com aplicação nova para cada geração.
 3. **Não deixe o sábado virar só debate de calendário:** mostre o seu coração social (vv. 14-15; Is 58).
-4. **Termine no "quem dera":** a lei não basta; aponte para o Mediador e para o Espírito.
 
 **Para a igreja**
 1. **Revise as escalas de serviço:** os voluntários que trabalham todo domingo também precisam de culto e descanso.

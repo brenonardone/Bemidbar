@@ -54,7 +54,7 @@ Quatro perguntas guiam o estudo:
 - **Os escravos fugitivos** eram assunto de tratados internacionais. Os tratados da época previam a devolução de fugitivos, e o Código de Hamurabi (§§ 15-16) punia com a morte quem escondesse um escravo fugido. Os vv. 15-16 vão na direção contrária. *(Dado histórico citado de memória: confira numa obra de referência antes de usar no púlpito.)*
 
 **Contexto literário**
-- Dt 23 está nas **estipulações específicas** da aliança (Dt 12-26). Muitos estudiosos (Stephen Kaufman, seguido por John Walton e outros) notaram que Dt 12-26 acompanha, mais ou menos, a ordem dos Dez Mandamentos. Nessa proposta, Dt 22:9-23:18 desenvolve o espírito do sétimo mandamento (pureza, limites, o que não se mistura), e Dt 23:19-24:7, o do oitavo (não furtar: juros, votos, a vinha do próximo). A proposta ajuda a ver unidade num capítulo que parece colcha de retalhos, mas não deve ser forçada.
+- Dt 23 está nas **estipulações específicas** da aliança (Dt 12-26). Segundo uma proposta conhecida (Stephen Kaufman), Dt 12-26 acompanha, mais ou menos, a ordem dos Dez Mandamentos: Dt 22:9-23:18 desenvolveria o sétimo (pureza, limites) e Dt 23:19-24:7, o oitavo (não furtar: juros, votos, a vinha do próximo). Ajuda a ver unidade, mas não deve ser forçada.
 - O capítulo continua **Dt 22**, que trata de misturas proibidas, de sexualidade e casamento, e termina com 22:30 (no hebraico, 23:1). A transição para "quem entra na assembleia" é natural: depois das uniões ilícitas, a pergunta pelos filhos dessas uniões (v. 2).
 - Os vv. 9-14 retomam o ambiente de guerra de **Dt 20** e antecipam **Dt 24:1**, onde reaparece a expressão "coisa indecente" (*ervat davar*).
 
@@ -132,7 +132,7 @@ Quatro perguntas guiam o estudo:
   - **"para te livrar e para entregar-te os teus inimigos":** a presença de Deus é a força do exército. A santidade do acampamento não é detalhe de etiqueta; é questão de vitória ou derrota (cf. Js 7, Acã).
   - **"coisa indecente"** (*ervat davar*): literalmente, "nudez de coisa", algo vergonhoso exposto. A mesma expressão aparece em Dt 24:1 para o motivo do divórcio.
   - **"e se aparte de ti":** o risco não é Deus ficar ofendido com o cheiro; é Deus **ir embora**. A pior coisa que pode acontecer ao povo de Deus é ele continuar marchando sem Deus no meio.
-- **A lição de conjunto:** Deus se importa com o corpo, com o lugar e com o detalhe. A santidade de Israel incluía a disciplina de cavar e cobrir. Nada é pequeno demais quando o Rei mora no acampamento.
+- **A lição de conjunto:** nada é pequeno demais quando o Rei mora no acampamento.
 
 ### 4.3 O fugitivo acolhido e o dinheiro que Deus recusa (23:15-18)
 
@@ -202,16 +202,13 @@ Quatro perguntas guiam o estudo:
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
 | 1 | קְהַל יְהוָה | *qehal YHWH* | assembleia do SENHOR | sete vezes nos vv. 1-8; na Septuaginta, *ekklēsia kyriou* |
-| 1 | בּוֹא | *bo* | entrar | o verbo das portas: "não entrará" (vv. 1-3), "entrará" (v. 8), "entrares na vinha" (vv. 24-25) |
 | 1 | פְּצוּעַ דַּכָּא | *petsua dakka* | ferido por esmagamento | os testículos esmagados; termo raro |
 | 1 | כְּרוּת שָׁפְכָה | *kerut shofkhah* | cortado do membro | a amputação; *shofkhah* só aparece aqui |
 | 2 | מַמְזֵר | *mamzer* | bastardo, filho de união proibida | só aqui e em Zc 9:6; não é qualquer filho ilegítimo (cf. Jz 11:1) |
 | 2 | דּוֹר עֲשִׂירִי | *dor asiri* | décima geração | expressão de totalidade, explicada por "eternamente" (v. 3) |
 | 3 | עַמּוֹנִי | *ammoni* | amonita | descendente de Ben-Ami, filho de Ló (Gn 19:38) |
 | 3 | מוֹאָבִי | *mo'avi* | moabita | descendente de Moabe, filho de Ló (Gn 19:37); a forma masculina deu base à leitura rabínica sobre Rute |
-| 4 | קִדֵּם | *qiddem* | ir ao encontro | ir adiante para receber; a hospitalidade negada |
 | 4 | שָׂכַר | *sakhar* | alugar, contratar | Balaão como mercenário da maldição |
-| 4 | קָלַל | *qalal* | amaldiçoar | *qelalah*, "maldição", no v. 5 |
 | 5 | הָפַךְ | *hafakh* | virar, transformar | Deus virou a maldição em bênção (Ne 13:2) |
 | 5 | בְּרָכָה | *berakhah* | bênção | o contrário de *qelalah* |
 | 5 | אָהֵב | *ahev* | amar | o motivo é o amor de Deus, não o mérito de Israel (Dt 7:8) |
@@ -221,8 +218,6 @@ Quatro perguntas guiam o estudo:
 | 7 | גֵּר | *ger* | peregrino, estrangeiro residente | "estrangeiro foste na sua terra" (Êx 22:21; 23:9) |
 | 9 | מַחֲנֶה | *machaneh* | acampamento | vv. 9, 10, 11, 14; o lugar onde Deus anda |
 | 10 | מִקְרֵה לָיְלָה | *miqreh laylah* | acontecimento da noite | a polução noturna (Lv 15:16) |
-| 10 | טָהוֹר | *tahor* | puro, limpo | a pureza ritual, recuperada com água e pôr do sol |
-| 13 | יָתֵד | *yated* | estaca, pá | a ferramenta para cavar e cobrir |
 | 14 | הִתְהַלֵּךְ | *hithallekh* | andar de um lado a outro | Deus andando no jardim (Gn 3:8) e no meio do povo (Lv 26:12) |
 | 14 | קָדוֹשׁ | *qadosh* | santo | "o teu acampamento será santo" |
 | 14 | עֶרְוַת דָּבָר | *ervat davar* | coisa indecente, "nudez de coisa" | reaparece em Dt 24:1 |
@@ -233,13 +228,10 @@ Quatro perguntas guiam o estudo:
 | 17 | קְדֵשָׁה / קָדֵשׁ | *qedeshah / qadesh* | "consagrada(o)", prostituta(o) cultual | ironia: da raiz de "santo" (Gn 38:21) |
 | 18 | אֶתְנַן זוֹנָה | *etnan zonah* | salário de prostituta | não pode pagar voto (Mq 1:7) |
 | 18 | מְחִיר כֶּלֶב | *mechir kelev* | preço de cão | provavelmente o ganho do prostituto masculino |
-| 18 | תּוֹעֵבָה | *to'evah* | abominação | o que Deus detesta |
 | 19 | נֶשֶׁךְ | *neshekh* | juro, "mordida" | da raiz *nashakh*, "morder" (Êx 22:25; Sl 15:5) |
 | 20 | נָכְרִי | *nokhri* | estrangeiro de fora | diferente do *ger*; em geral, o comerciante |
 | 21 | נֶדֶר | *neder* | voto | promessa voluntária a Deus (Nm 30) |
-| 21 | אִחֵר | *icher* | tardar, adiar | "não tardarás" (Ec 5:4) |
 | 23 | מוֹצָא שְׂפָתֶיךָ | *motsa sefateikha* | o que sai dos teus lábios | eco de Dt 8:3, "o que sai da boca do SENHOR" |
-| 23 | נְדָבָה | *nedavah* | oferta voluntária | "votaste livremente" |
 | 24 | כֶּרֶם | *kerem* | vinha | "a vinha do teu próximo" |
 | 24 | רֵעַ | *rea* | próximo, vizinho | o mesmo de Lv 19:18, "amarás o teu próximo" |
 | 25 | מְלִילָה | *melilah* | espiga | colhida com a mão (Mt 12:1) |
@@ -385,12 +377,9 @@ Quatro perguntas guiam o estudo:
 1. **O eunuco na estrada de Gaza (B e L, At 8:26-40).** No seu sermão "O que te impede?" ([assistir no YouTube](https://www.youtube.com/watch?v=IKhyH9RCLjg)), o eunuco aparece como o homem "cheio de impedimentos": estrangeiro, eunuco, excluído por Dt 23:1. Filipe abre o rolo de Isaías e lhe anuncia Jesus. "Pela Lei, tudo o impedia. Por causa do Cordeiro, nada o impede." Deuteronômio 23 é a porta fechada que torna essa frase tão poderosa.
 2. **Rute nos campos de Boaz (B, Rt 2).** Uma moabita, de um povo excluído "eternamente", respiga atrás dos segadores, apoiada nas leis que deixavam o pobre comer do campo. Boaz a abençoa: "o SENHOR [...] sob cujas asas vieste buscar refúgio" (Rt 2:12). Ela termina na genealogia de Davi e de Jesus (Mt 1:5).
 3. **Balaão e a jumenta (B, Nm 22-24).** O homem contratado para amaldiçoar abriu a boca três vezes e três vezes saiu bênção: "Como posso amaldiçoar a quem Deus não amaldiçoou?" (Nm 23:8). É o v. 5 em forma de narrativa.
-4. **Acã no acampamento (B, Js 7).** Israel perdeu em Ai porque havia coisa escondida no acampamento. A presença de Deus e a santidade do acampamento andam juntas (v. 14).
-5. **Urias, o soldado (B, 2Sm 11:11).** Urias se recusou a ir para casa e dormir com a mulher enquanto a arca e o exército estavam no campo. Ele, um heteu, entendia a santidade do acampamento melhor do que o rei Davi.
-6. **A Ferrovia Subterrânea (H).** No século XIX, nos Estados Unidos, cristãos, especialmente quacres e metodistas, abrigavam escravos fugitivos e os ajudavam a chegar ao Norte e ao Canadá, mesmo contra a Lei do Escravo Fugitivo de 1850. Muitos apelavam a Dt 23:15-16. Harriet Tubman, ela mesma fugitiva, voltou várias vezes para conduzir outros. *(Confira os detalhes numa obra de história antes de usar.)*
-7. **O hospital de campanha (C).** Num hospital de campanha, a limpeza não é luxo: um descuido mata mais do que a bala. Os vv. 12-13 são, ao mesmo tempo, saúde pública e teologia: Deus está aqui, e o lugar onde ele está não pode ser tratado de qualquer jeito.
-8. **A promessa feita na UTI (C).** Muita gente promete a Deus no corredor do hospital e esquece na saída. O v. 22 é pastoral: você não precisa prometer. O v. 23 é sério: se prometeu, cumpra.
-9. **A fruteira na calçada (C).** Em muitas cidades do interior, ninguém acha estranho alguém pegar uma manga da árvore que pende sobre a calçada; mas todos achariam estranho alguém chegar de caminhão para encher caixas. Os vv. 24-25 traçam essa mesma linha.
+4. **Acã no acampamento (B, Js 7).** Israel perdeu em Ai por causa da coisa escondida no acampamento (v. 14).
+5. **A Ferrovia Subterrânea (H).** No século XIX, nos Estados Unidos, cristãos, especialmente quacres e metodistas, abrigavam escravos fugitivos e os ajudavam a chegar ao Norte e ao Canadá, mesmo contra a Lei do Escravo Fugitivo de 1850. Muitos apelavam a Dt 23:15-16. Harriet Tubman, ela mesma fugitiva, voltou várias vezes para conduzir outros. *(Confira os detalhes numa obra de história antes de usar.)*
+6. **A promessa feita na UTI (C).** Muita gente promete a Deus no corredor do hospital e esquece na saída. O v. 22 é pastoral: você não precisa prometer. O v. 23 é sério: se prometeu, cumpra.
 
 ---
 
@@ -401,7 +390,6 @@ Quatro perguntas guiam o estudo:
 - **João Calvino** (*Sermões sobre Deuteronômio* e *Harmonia da Lei*): as exclusões da assembleia eram uma disciplina temporária, para que Israel aprendesse a estimar a honra de pertencer ao povo de Deus; a graça que depois se estendeu aos gentios não anulou a Lei, mas mostrou o seu fim.
 - **Matthew Henry** (*Comentário Bíblico*): Deus lembra o bem e o mal que outros fizeram ao seu povo; até o Egito, que oprimiu Israel, deve ser lembrado pela hospitalidade antiga. Devemos ser gratos até aos que depois nos feriram.
 - **Charles Spurgeon** (sermões sobre a presença de Deus no meio do povo): a maior riqueza de uma igreja não é o seu número nem a sua eloquência, mas o Senhor andando no meio dela; e a coisa mais terrível seria ele se retirar sem que ninguém percebesse.
-- **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): a assembleia do SENHOR era a congregação constituída diante de Deus; as exclusões protegiam o caráter santo do povo, e a lei do escravo fugitivo mostra que Israel devia ser terra de liberdade para o oprimido.
 - **Peter C. Craigie** (*The Book of Deuteronomy*): a pureza do acampamento não era uma questão de higiene apenas, mas de teologia: a guerra de Israel era guerra do SENHOR, e a presença dele exigia um acampamento digno.
 - **Christopher J. H. Wright** (*Deuteronomy*): a lei do escravo fugitivo é provavelmente única no mundo antigo; ela inverte o direito do senhor e dá ao escravo o poder de escolher. É o êxodo transformado em política social.
 - **Daniel I. Block** (*Deuteronomy*, NIV Application Commentary): as leis sobre a assembleia não tratam da salvação pessoal, mas da participação na comunidade de culto; Isaías 56 e o Novo Testamento mostram que Deus sempre teve em vista uma assembleia maior.
@@ -429,19 +417,16 @@ Quatro perguntas guiam o estudo:
 **Pontes com os outros estudos, sermões e livros**
 - **O Comum Extraordinário, "O que te impede?" (Atos 8):** o sermão já liga Dt 23:1, Is 53 e Is 56:3-5. Este estudo fornece o pano de fundo da Lei: por que o eunuco ficava de fora e qual o peso da pergunta "que impede?". Pode servir de série: Dt 23, Is 56, At 8.
 - **Efésios 2:** "vós, que antes estáveis longe, fostes aproximados pelo sangue de Cristo" (Ef 2:13); o muro de separação caiu, e os estrangeiros são "concidadãos dos santos" (Ef 2:19). É a resposta do Novo Testamento a Dt 23:1-8.
-- **Atos 3:** o coxo à porta Formosa, que não entrava no templo, entra "andando, saltando e louvando a Deus" (At 3:8). Outra porta aberta pelo nome de Jesus.
+- **Atos 3:** o coxo da porta Formosa entra no templo "andando, saltando e louvando a Deus" (At 3:8).
 - **Hebreus 10:** "tendo ousadia para entrar no Santo dos Santos, pelo sangue de Jesus" (Hb 10:19). A pergunta "quem entra?" tem resposta definitiva.
-- **Lucas 7:** o centurião gentio que se acha indigno de receber Jesus em casa, e a pecadora que entra na casa do fariseu sem ser convidada; nos dois casos, quem estava "de fora" é acolhido.
 - **Gênesis 16, 19 e 38:** Agar, a escrava fugitiva que Deus vê no deserto (o Deus que acolhe o fugitivo, vv. 15-16); a origem de Amom e Moabe (v. 3); Tamar, chamada *qedeshah* (v. 17).
 - **Números 20 e 22-25:** Edom que nega passagem e continua "irmão" (v. 7); Balaão, cuja maldição virou bênção (vv. 4-5); Baal-Peor e as moabitas.
 - **Levítico 15, 21, 25 e 27:** a impureza noturna (vv. 10-11), o sacerdote com defeito (v. 1), os juros (vv. 19-20) e os votos (vv. 21-23).
-- **Êxodo 21-23:** a lei dos escravos e a proteção do estrangeiro, "pois vós conheceis o coração do estrangeiro" (Êx 23:9).
 - **Deuteronômio 7 e 21:** o amor eletivo que explica o v. 5 (Dt 7:7-8); e o "maldito o que for pendurado no madeiro" (Dt 21:23), caminho para Gl 3:13-14.
 - **Isaías 58:** o mesmo livro que promete casa ao eunuco (Is 56) chama de jejum verdadeiro "deixar livres os oprimidos" e "recolher em casa os pobres desabrigados" (Is 58:6-7), o espírito dos vv. 15-16.
-- **Temas, "Escolhidos" e "Redimidos":** o v. 5 ("porquanto te amava") é eleição pura; e a porta aberta ao estrangeiro é redenção.
 - **"Vivo por fora, morto por dentro":** o acampamento pode estar limpo por fora e ter Acã escondido. A santidade que Deus pede chega ao que ninguém vê.
 - ***Enchei-vos do Espírito*:** foi o Espírito quem disse a Filipe "aproxima-te desse carro" (At 8:29). A igreja cheia do Espírito vai até os que estavam do lado de fora.
-- ***A Majestade de Cristo*:** o Rei que anda no meio dos candeeiros (Ap 2:1) é o mesmo SENHOR que andava no meio do acampamento. A majestade dele exige santidade e, ao mesmo tempo, abre a porta ao humilde.
+- ***A Majestade de Cristo*:** o Rei que anda no meio dos candeeiros (Ap 2:1) é o SENHOR que andava no meio do acampamento.
 - **Encontro com a Palavra (Woodward, Parte 01):** a aula sobre Deuteronômio vai só até o capítulo 20 e não comenta este texto; o seu lembrete de que o livro é a Lei aplicada a uma nova geração ajuda a ler estas leis como pastoreio de um povo prestes a viver na terra.
 
 ---

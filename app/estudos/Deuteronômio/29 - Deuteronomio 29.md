@@ -66,9 +66,7 @@ Cinco perguntas guiam o estudo:
 - **Mt 13:13-15; Jo 12:37-40; At 28:26-27:** Jesus e Paulo aplicam essa cegueira aos que viram os sinais do Messias e não creram.
 - **Rm 11:7-8:** "os mais foram endurecidos, como está escrito: Deus lhes deu espírito de entorpecimento, olhos para não ver e ouvidos para não ouvir, até ao dia de hoje" (Dt 29:4 com Is 29:10).
 - **2Co 3:14-16:** "até ao dia de hoje, quando é lido Moisés, o véu está posto sobre o coração deles. Quando, porém, algum deles se converte ao Senhor, o véu lhe é retirado."
-- **Dt 8:4; Ne 9:21:** as vestes que não envelheceram.
 - **Hb 12:15:** "nem haja alguma raiz de amargura que, brotando, vos perturbe" (eco de Dt 29:18 na Septuaginta).
-- **1Rs 9:8-9; Jr 22:8-9:** as nações perguntam "por que fez o SENHOR assim?", e a resposta é a mesma de Dt 29:25-26.
 - **At 2:39:** "para vós outros é a promessa, para vossos filhos e para todos os que ainda estão longe", a lógica do v. 15 no Pentecostes.
 
 ---
@@ -117,9 +115,6 @@ Cinco perguntas guiam o estudo:
 
 **Hebraico (v. 10a; hebr. 29:9):** אַתֶּם נִצָּבִים הַיּוֹם כֻּלְּכֶם לִפְנֵי יְהוָה אֱלֹהֵיכֶם
 *Attem nitsavim hayyom kullekhem lifnei Adonai Eloheikhem*, "vós estais de pé hoje, todos vós, diante do SENHOR, vosso Deus".
-
-**Hebraico (v. 11b):** מֵחֹטֵב עֵצֶיךָ עַד שֹׁאֵב מֵימֶיךָ
-*Mechotev etseikha ad sho'ev meimeikha*, "desde o que racha a tua lenha até o que tira a tua água".
 
 **Hebraico (v. 15; hebr. 29:14):** כִּי אֶת־אֲשֶׁר יֶשְׁנוֹ פֹּה עִמָּנוּ עֹמֵד הַיּוֹם לִפְנֵי יְהוָה אֱלֹהֵינוּ וְאֵת אֲשֶׁר אֵינֶנּוּ פֹּה עִמָּנוּ הַיּוֹם
 *Ki et-asher yeshno poh immanu omed hayyom lifnei Adonai Eloheinu, ve'et asher einennu poh immanu hayyom*, "mas com quem está aqui conosco, de pé hoje diante do SENHOR, nosso Deus, e com quem não está aqui conosco hoje".
@@ -226,43 +221,30 @@ Cinco perguntas guiam o estudo:
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
 | 1 | בְּרִית | *berit* | aliança | a mesma de Horebe, renovada em Moabe; vv. 1, 9, 12, 14, 21, 25 |
-| 1 | חֹרֵב | *Chorev* | Horebe | nome do Sinai preferido em Deuteronômio |
-| 3 | מַסָּה | *massah* | prova | "as grandes provas": as pragas que testaram o Egito e Israel |
 | 3 | אוֹת | *ot* | sinal | sinais do êxodo (Dt 4:34; 6:22) |
-| 3 | מוֹפֵת | *mofet* | maravilha, prodígio | par fixo com *ot* |
 | 4 | לֵב | *lev* | coração | sede do entendimento e da decisão; vv. 4, 18, 19 |
 | 4 | יָדַע | *yada* | conhecer, entender | conhecimento de experiência e relação; vv. 4, 6, 16 |
 | 4 | עַד הַיּוֹם הַזֶּה | *ad hayyom hazzeh* | até este dia | citado em Rm 11:8; ecoa em 2Co 3:14-15 |
 | 5 | בָּלָה | *balah* | gastar-se, envelhecer | as vestes e a sandália que não se gastaram (Dt 8:4) |
-| 5 | שַׂלְמָה | *salmah* | manto, roupa | a veste exterior |
 | 5 | נַעַל | *na'al* | sandália | detalhe novo em relação a Dt 8:4 |
-| 6 | שֵׁכָר | *shekhar* | bebida forte | bebida fermentada de cereais ou frutas |
 | 9 | שָׂכַל | *sakhal* | prosperar, agir com sabedoria | êxito que vem do entendimento (Js 1:7-8) |
 | 10 | נִצָּב | *nitsav* | estar de pé, apresentar-se | dá nome à porção *Nitsavim* |
-| 10 | שֹׁטֵר | *shoter* | oficial | escriba ou administrador das tribos (Dt 1:15) |
 | 11 | טַף | *taf* | crianças pequenas | os meninos também entram na aliança |
 | 11 | גֵּר | *ger* | estrangeiro residente | o imigrante incluído na cerimônia |
 | 11 | חֹטֵב עֵצִים | *chotev etsim* | rachador de lenha | trabalho mais humilde (Js 9:21-27) |
 | 11 | שֹׁאֵב מַיִם | *sho'ev mayim* | tirador de água | par fixo com o rachador de lenha |
 | 12 | עָבַר | *avar* | passar, atravessar | "entrar" na aliança é "passar" nela (Gn 15:17; Jr 34:18) |
 | 12 | אָלָה | *alah* | juramento com imprecação, maldição | vv. 12, 14, 19, 20, 21: o juramento que traz maldição à quebra |
-| 13 | עַם | *am* | povo | "te estabeleça por seu povo" |
-| 15 | יֶשְׁנוֹ / אֵינֶנּוּ | *yeshno / einennu* | ele está / ele não está | o presente e o ausente na mesma aliança |
-| 17 | שִׁקּוּץ | *shiqquts* | abominação | o ídolo como coisa repugnante |
 | 17 | גִּלּוּלִים | *gillulim* | ídolos | termo depreciativo, talvez de *gelel*, "esterco"; frequente em Ezequiel |
-| 18 | פָּנָה | *panah* | desviar-se, virar-se | o coração que se vira "hoje" |
 | 18 | שֹׁרֶשׁ | *shoresh* | raiz | o pecado escondido que dá fruto (Hb 12:15) |
 | 18 | רֹאשׁ | *rosh* | veneno, planta venenosa | a mesma palavra para "cabeça"; "fel" na ARC |
 | 18 | לַעֲנָה | *la'anah* | absinto, losna | erva amarga (Am 5:7; Ap 8:11, *apsinthos*) |
 | 19 | בָּרַךְ (hitpael) | *hitbarekh* | abençoar-se a si mesmo | a falsa bênção de quem se absolve |
 | 19 | שָׁלוֹם | *shalom* | paz, bem-estar | "terei paz": a paz falsa (Jr 6:14) |
 | 19 | שְׁרִרוּת | *sherirut* | teimosia, dureza | "a dureza do coração" (Jr 7:24) |
-| 19 | רָוֶה / צָמֵא | *raveh / tsame* | regado / sedento | a expressão difícil "o úmido com o seco" |
 | 20 | סָלַח | *salach* | perdoar | verbo cujo sujeito é sempre Deus no AT |
 | 20 | קִנְאָה | *qin'ah* | zelo, ciúme | o ciúme do Deus da aliança (Dt 4:24; 5:9) |
-| 20 | רָבַץ | *ravats* | deitar-se sobre | a maldição "jaz" sobre ele como um animal sobre a presa |
 | 20 | מָחָה | *machah* | apagar | "apagará o nome" (Êx 32:32-33) |
-| 23 | גָּפְרִית וָמֶלַח | *gofrit vamelach* | enxofre e sal | a terra como Sodoma (Gn 19:24) |
 | 26 | חָלַק | *chalaq* | repartir, designar | os deuses "que ele não lhes havia designado" (Dt 4:19) |
 | 28 | נָתַשׁ | *natash* | arrancar | arrancar como planta (Jr 1:10; 12:14) |
 | 28 | שָׁלַךְ | *shalakh* | lançar, jogar fora | com *lamed* grande no texto massorético |
@@ -291,12 +273,10 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 
 **Observações exegéticas**
 1. **"Hoje" seis vezes nos vv. 10-18** (vv. 10, 12, 13, 15 [duas], 18), e outra vez no v. 28 ("como hoje se vê"). A cerimônia acontece num dia concreto, mas a palavra torna cada leitura um novo "hoje" (cf. Sl 95:7; Hb 3:7-15).
-2. **Ver e não entender.** O capítulo começa com o que o povo viu (vv. 2-3), passa pelo que viu entre as nações (v. 17) e termina com o que as gerações futuras verão (v. 22). Mas ver não basta: falta o "coração para entender" (v. 4). O fim do capítulo distingue o que se pode ver (o revelado) do que não se vê (o encoberto).
-3. **O coração em três estados.** O coração que não recebeu entendimento (v. 4), o coração que se desvia (v. 18) e o coração teimoso que se promete paz (v. 19). Dt 30:6 trará o quarto: o coração circuncidado por Deus.
-4. ***Alah*, o juramento que é maldição.** A mesma palavra significa o juramento da aliança (vv. 12, 14) e a maldição que ela traz (vv. 19, 20, 21). Entrar na aliança com Deus é sério: não há neutralidade.
-5. **A raiz e o arrancar.** O v. 18 fala da raiz que brota no meio do povo; o v. 28, do povo arrancado da terra. A imagem agrícola fecha um círculo: quem deixa crescer a raiz errada acaba sem raiz.
-6. **Dt 29:18 em Hebreus 12:15.** A Septuaginta diz *en cholē*, "com fel"; Hebreus tem *enochlē*, "perturbe". As letras gregas são quase as mesmas. O autor de Hebreus pode ter usado um manuscrito com essa forma ou feito um jogo de palavras consciente. O sentido é o mesmo: o pecado oculto de um contamina muitos.
-7. **Dt 29:4 em Romanos 11:8.** Paulo junta Dt 29:4 com Is 29:10 ("espírito de profundo sono") e cria uma citação composta. O "até ao dia de hoje" de Moisés vira o "até ao dia de hoje" de Paulo: o endurecimento de Israel continua, mas Paulo dirá que é parcial e temporário (Rm 11:25-26).
+2. **O coração em três estados.** O coração que não recebeu entendimento (v. 4), o coração que se desvia (v. 18) e o coração teimoso que se promete paz (v. 19). Dt 30:6 trará o quarto: o coração circuncidado por Deus.
+3. ***Alah*, o juramento que é maldição.** A mesma palavra significa o juramento da aliança (vv. 12, 14) e a maldição que ela traz (vv. 19, 20, 21). Entrar na aliança com Deus é sério: não há neutralidade.
+4. **Dt 29:18 em Hebreus 12:15.** A Septuaginta diz *en cholē*, "com fel"; Hebreus tem *enochlē*, "perturbe". As letras gregas são quase as mesmas. O autor de Hebreus pode ter usado um manuscrito com essa forma ou feito um jogo de palavras consciente. O sentido é o mesmo: o pecado oculto de um contamina muitos.
+5. **Dt 29:4 em Romanos 11:8.** Paulo junta Dt 29:4 com Is 29:10 ("espírito de profundo sono") e cria uma citação composta. O "até ao dia de hoje" de Moisés vira o "até ao dia de hoje" de Paulo: o endurecimento de Israel continua, mas Paulo dirá que é parcial e temporário (Rm 11:25-26).
 
 ---
 
@@ -325,7 +305,6 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 - **Os vv. 22-28 não autorizam ler toda tragédia nacional como castigo específico de Deus.** O texto fala de Israel sob a aliança do Sinai, com uma terra prometida e maldições explícitas. Jesus proíbe a conta simples entre desastre e culpa (Lc 13:1-5), embora use o desastre para chamar ao arrependimento.
 - **Dt 29:29 não é desculpa para preguiça teológica.** O verso não diz que tudo o que é difícil é "encoberto". As coisas reveladas incluem doutrinas profundas, que devemos estudar (At 17:11). O encoberto é o que Deus **não** disse, não o que nós ainda não estudamos.
 - **Dt 29:29 também não autoriza buscar o encoberto por outros caminhos.** Quem quer saber o futuro por adivinhação, por "revelações particulares" sem base na Escritura, ou por especulação sobre datas, está invadindo o que pertence ao SENHOR (cf. Dt 18:9-14; At 1:7).
-- **A expressão difícil do v. 19 ("acrescentar à sede a bebedice") não deve ser a base de um sermão inteiro.** As traduções divergem; use-a com cautela.
 
 **Leitura cristocêntrica**
 - **Cristo é quem dá o coração que entende.** O que quarenta anos de sinais não produziram, o Ressuscitado produz: "abriu-lhes o entendimento para compreenderem as Escrituras" (Lc 24:45). Em Cristo o véu é tirado (2Co 3:14-16).
@@ -381,12 +360,6 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 
 **Apelo:** fique de pé hoje diante de Deus. Peça o coração que entende. Se há uma raiz escondida, entregue-a antes que dê fruto. E pare de gastar a vida com o que Deus guardou para si: obedeça ao que ele já mostrou.
 
-**Esboço alternativo (curto): "Todos de pé" (vv. 10-15)**
-1. **Ninguém é grande demais:** os cabeças das tribos também precisam da aliança
-2. **Ninguém é pequeno demais:** o rachador de lenha tem o mesmo lugar
-3. **Ninguém é estrangeiro demais:** o *ger* está na fila
-4. **Ninguém está longe demais:** "aquele que não está aqui, hoje"
-
 **Esboço alternativo (curto): "A porta entreaberta" (v. 29; Rm 11:33-36)**
 1. **Há coisas encobertas:** pertencem a Deus; diante delas, adore
 2. **Há coisas reveladas:** pertencem a nós; diante delas, obedeça
@@ -400,14 +373,11 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 2. Eu peço a Deus olhos para ver, ou acho que basta frequentar os lugares onde ele age?
 3. Quais são as minhas "sandálias que não se gastaram", os cuidados de Deus que só percebo olhando para trás?
 4. Na minha igreja, o rachador de lenha tem o mesmo lugar que o líder? E na minha cabeça?
-5. Eu penso nos que "não estão aqui, hoje", meus filhos, netos e os que ainda vão crer, quando tomo decisões espirituais?
-6. Existe alguma raiz escondida em mim que ainda não deu fruto visível, mas está crescendo?
-7. Em que área eu tenho dito "terei paz, ainda que ande na teimosia do meu coração"?
-8. A minha amargura contra alguém está contaminando outras pessoas à minha volta?
-9. Se a minha vida fosse vista pelos de fora, ela faria as pessoas perguntarem pela fidelidade de Deus ou pela minha infidelidade?
-10. Eu gasto mais tempo tentando descobrir o que Deus não revelou ou obedecendo ao que ele revelou?
-11. Que verdade revelada eu conheço há anos e ainda não pratiquei?
-12. Estou passando as "coisas reveladas" para os meus filhos?
+5. Existe alguma raiz escondida em mim que ainda não deu fruto visível, mas está crescendo?
+6. Em que área eu tenho dito "terei paz, ainda que ande na teimosia do meu coração"?
+7. Eu gasto mais tempo tentando descobrir o que Deus não revelou ou obedecendo ao que ele revelou?
+8. Que verdade revelada eu conheço há anos e ainda não pratiquei?
+9. Estou passando as "coisas reveladas" para os meus filhos?
 
 ---
 
@@ -417,11 +387,8 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 
 1. **Os discípulos e os pães (B, Mc 8:17-21).** Depois de duas multiplicações de pães, os discípulos discutem por falta de pão no barco. Jesus pergunta: "Tendo olhos, não vedes? E, tendo ouvidos, não ouvis? [...] Ainda não compreendeis?". É Dt 29:4 no barco.
 2. **Acã no meio das tribos (B, Js 7).** Um homem esconde uma capa babilônica, prata e ouro debaixo da tenda. Ninguém vê. Mas Israel inteiro perde em Ai, e Deus o separa, tribo por tribo, família por família, até ele. É a raiz do v. 18 e a separação do v. 21.
-3. **Os gibeonitas (B, Js 9:21-27).** Os que enganaram Israel acabam como "rachadores de lenha e tiradores de água" da casa de Deus. Os mais humildes servos do tabernáculo; e, séculos depois, ainda servindo no templo (os netineus, Ed 2:43). Até o último da fila foi alcançado.
-4. **A porta da cabine (L, Woodward).** Na aula sobre Romanos 9-11, Woodward conta que não entende os botões do painel de um avião, mas não precisa entender para voar: a tripulação entende. A eleição é como a porta da cabine entreaberta: espiamos, sem entender tudo, e confiamos no Piloto ([00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)).
-5. **O ipê e o cupim (C).** Uma árvore bonita por fora pode estar oca por dentro. O cupim começa na raiz e não faz barulho. Quando a árvore cai no primeiro vento, todos se espantam; o estrago vinha de anos.
-6. **O contrato de aluguel e o fiador (C).** Quem assina um contrato como fiador compromete o próprio nome com a dívida de outro. Na aliança com Deus, quem assinou como fiador do nosso lado foi Cristo, e ele pagou a dívida inteira (Hb 7:22, "fiador de superior aliança").
-7. **A carta guardada para os netos (C).** Há avós que escrevem cartas para netos que ainda vão nascer. Moisés fez isso com uma aliança: incluiu "aquele que não está aqui, hoje".
+3. **A porta da cabine (L, Woodward).** Na aula sobre Romanos 9-11, Woodward conta que não entende os botões do painel de um avião, mas não precisa entender para voar: a tripulação entende. A eleição é como a porta da cabine entreaberta: espiamos, sem entender tudo, e confiamos no Piloto ([00:49:00](https://www.youtube.com/watch?v=nO6qNU1kIHU&t=2940s)).
+4. **O contrato de aluguel e o fiador (C).** Quem assina um contrato como fiador compromete o próprio nome com a dívida de outro. Na aliança com Deus, quem assinou como fiador do nosso lado foi Cristo, e ele pagou a dívida inteira (Hb 7:22, "fiador de superior aliança").
 
 ---
 
@@ -433,9 +400,7 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 - **Matthew Henry** (*Comentário Bíblico*): Deus não deve contas a nós dos seus segredos, mas nós devemos contas a ele das suas revelações. Seremos julgados não pelo que não sabíamos, mas pelo que sabíamos e não fizemos.
 - **Charles Spurgeon** (sermões): o homem que diz "terei paz" enquanto anda no pecado está dormindo à beira de um precipício; o primeiro ato da graça é acordá-lo, ainda que com o barulho do trovão da lei.
 - **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): o v. 4 não desculpa o povo; mostra que o entendimento verdadeiro das obras de Deus é um dom da graça, que Israel ainda não tinha recebido porque não o havia buscado de coração.
-- **Peter C. Craigie** (*The Book of Deuteronomy*): o capítulo tem a forma de uma cerimônia de aliança, e a inclusão dos ausentes faz de cada leitura futura uma renovação; Deuteronômio foi escrito para ser ouvido sempre "hoje".
 - **Christopher J. H. Wright** (*Deuteronomy*): o v. 29 não é um convite ao agnosticismo, mas uma declaração de suficiência: Deus revelou o que precisamos para viver em aliança com ele. O texto desloca a pergunta de "o que vai acontecer?" para "o que devo fazer?".
-- **Dick Woodward** (*Encontro com a Palavra*, introdução e Romanos 9-11): admitir o que não se entende é uma regra de estudo bíblico; as coisas reveladas são para obedecer, as encobertas são para adorar ([00:52:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=3120s)).
 
 ---
 
@@ -457,19 +422,14 @@ Quem consulta um comentário em hebraico ou certos comentários judaicos deve de
 1. **Cultive uma comunidade sem degraus:** que o "rachador de lenha" e o "cabeça da tribo" estejam na mesma fila (vv. 10-11; Tg 2:1-9).
 2. **Inclua as crianças no culto e no ensino:** elas estavam de pé na cerimônia (v. 11).
 3. **Pense nas próximas gerações:** a igreja de hoje decide coisas para "aquele que não está aqui" (v. 15).
-4. **Trate a amargura cedo,** porque uma raiz contamina muitos (Hb 12:15).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Deuteronômio 8:** as vestes que não envelheceram (8:4) e "não só de pão viverá o homem" (8:3), que o v. 6 retoma.
 - **Deuteronômio 27 e 28:** as bênçãos e as maldições "escritas neste livro", às quais o capítulo se refere três vezes; e o juramento de Ebal e Gerizim.
 - **Deuteronômio 30:** a resposta ao v. 4: "o SENHOR, teu Deus, circuncidará o teu coração" (30:6); e a volta depois da terra arrasada (30:1-5).
-- **Deuteronômio 31 e 32:** Moisés prevê a queda do povo (31:16-29), e o cântico fala da vingança que pertence ao Senhor (32:35).
-- **Gênesis 15 e 19:** a aliança em que se "passa" entre os animais (Gn 15:17) e Sodoma com enxofre e sal (Gn 19:24).
-- **Êxodo 16 e Números 21:** o maná e Seom e Ogue.
 - **Hebreus 10:** o pecado deliberado e a "expectação horrível de juízo" (Hb 10:26-31), com a mesma seriedade do v. 20; e Hb 12:15, a raiz de amargura.
 - **Temas, "Morte espiritual":** o coração que não entende (v. 4) e o Deus que dá vida e entendimento (Ef 2:1-5).
 - **Encontro com a Palavra (Woodward):** Dt 29:29 na introdução ao curso (Parte 00) e na aula de Romanos 9-11 (Parte 12), com a ilustração da cabine.
-- **Pregadores (Spurgeon):** a pregação que acorda a falsa paz; **(Wesley):** a "certeza" do perdão, que é o contrário da falsa segurança do v. 19.
 - **"Vivo por fora, morto por dentro":** o homem do v. 19 está na cerimônia, de pé, com a boca no juramento e o coração na teimosia.
 - ***Enchei-vos do Espírito*:** o entendimento que o v. 4 diz faltar é obra do Espírito (1Co 2:10-14); a vida cheia do Espírito é a vida que recebeu olhos para ver.
 
