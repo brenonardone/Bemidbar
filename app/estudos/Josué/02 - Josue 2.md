@@ -51,11 +51,9 @@ Quatro perguntas guiam o estudo:
 **Contexto histórico**
 - **Sitim** (*Shittim*, "acácias"), também chamada Abel-Sitim (Nm 33:49), era o último acampamento antes do Jordão, nas campinas de Moabe. Foi ali que Israel se prostituiu com as filhas de Moabe e se juntou a Baal-Peor (Nm 25:1-3), como vimos no estudo de Números 25. Há uma ironia no capítulo: do lugar onde Israel caiu com mulheres estrangeiras sai a missão que vai encontrar uma mulher estrangeira convertida.
 - **Jericó** (*Yericho*), a "cidade das palmeiras" (Dt 34:3), ficava num oásis a cerca de 8 km a oeste do Jordão e uns 250 m abaixo do nível do mar, junto a uma fonte abundante. Era a porta de entrada da região montanhosa de Canaã: quem a dominasse abria caminho para Ai, Betel e o interior. O sítio arqueológico é *Tell es-Sultan*.
-- **A arqueologia de Jericó** é discutida. John Garstang (anos 1930) datou muros caídos na época de Josué; Kathleen Kenyon (anos 1950) concluiu que a cidade estava quase desabitada no séc. XIII a.C. e que a destruição maior era mais antiga; Bryant Wood (1990) reavaliou a cerâmica e defendeu uma destruição por volta de 1400 a.C. A questão depende da data do êxodo e da leitura dos dados. O pregador pode dizer que o tema é debatido sem precisar resolver o debate do púlpito.
-- **A casa no muro** (v. 15): muitas cidades da Idade do Bronze tinham muralha dupla ou casas construídas encostadas ao muro, com janelas abertas para fora. Em Jericó, as escavações alemãs (Sellin e Watzinger, 1907-1909) encontraram casas junto ao muro de arrimo na parte norte do tell; alguns associam esse trecho ao relato de Js 6:22-23. Trate como possibilidade, não como prova.
-- **O linho no eirado** (v. 6): os telhados eram planos e serviam de área de trabalho. O linho era colhido na primavera (março-abril), arrancado com a raiz e posto para secar ao sol antes de ser macerado. Isso combina com Js 3:15 (o Jordão cheio "todos os dias da sega") e Js 5:10 (a Páscoa no dia 14 do primeiro mês). O Calendário de Gezer (séc. X a.C.) menciona "o mês de arrancar o linho".
+- **A arqueologia de Jericó** é discutida (Garstang, Kenyon e Bryant Wood chegaram a datas diferentes para a destruição da cidade), e a questão depende da data do êxodo. O tema fica para o estudo de Josué 6.
+- **O linho no eirado** (v. 6): os telhados eram planos e serviam de área de trabalho. O linho era colhido na primavera (março-abril), arrancado com a raiz e posto para secar ao sol antes de ser macerado. Isso combina com Js 3:15 (o Jordão cheio "todos os dias da sega") e Js 5:10 (a Páscoa no dia 14 do primeiro mês).
 - **A casa de uma prostituta** era lugar natural para estrangeiros pernoitarem sem chamar atenção: em muitas cidades, prostituição e hospedaria andavam juntas. O Targum chama Raabe de *pundeqita*, "estalajadeira", e alguns intérpretes judeus e cristãos seguiram essa linha para suavizar o texto. O hebraico, porém, diz *zonah* (prostituta), e o Novo Testamento a chama de *pornē* (Hb 11:31; Tg 2:25).
-- **O rei de Jericó** (v. 2): as cidades de Canaã eram cidades-estado, cada uma com o seu rei. As cartas de Amarna (séc. XIV a.C.) mostram reis cananeus vigiando-se uns aos outros, pedindo socorro ao faraó e temendo grupos invasores chamados *habiru*.
 
 **Contexto literário**
 - **Josué 1-12** narra a entrada e a conquista da terra; **13-21**, a divisão; **22-24**, as despedidas e a renovação da aliança. O capítulo 2 está no bloco da entrada (1-5): a ordem de passar (1), o reconhecimento (2), a travessia (3-4), a circuncisão e a Páscoa em Gilgal (5).
@@ -68,7 +66,6 @@ Quatro perguntas guiam o estudo:
 - **Números 13-14:** os doze espias; o relatório de medo; Josué e Calebe, os dois que confiaram. Josué, que foi espia, agora envia espias, e escolhe dois.
 - **Deuteronômio 1:22-36:** Moisés relembra que o envio dos espias em Cades nasceu de um pedido do povo e terminou em incredulidade.
 - **Êxodo 15:14-16:** o Cântico do Mar profetiza: "os moradores de Canaã se derreterão. Sobre eles cairá espanto e pavor". Raabe repete as mesmas palavras (vv. 9, 11) como quem conta o cumprimento.
-- **Deuteronômio 2:25; 11:25:** Deus promete pôr o "terror" de Israel sobre os povos.
 - **Deuteronômio 4:39:** "o SENHOR é Deus em cima no céu e embaixo na terra; nenhum outro há". A confissão de Raabe ecoa este verso.
 - **Gênesis 19:** dois mensageiros chegam a uma cidade condenada, entram numa casa, os homens da cidade exigem "traze-os para fora", e a família de quem os acolheu é salva antes da destruição. Ló hesita; Raabe age.
 - **Êxodo 12:** o sinal na porta, a ordem de não sair de casa (Êx 12:22), a família protegida dentro.
@@ -97,9 +94,8 @@ Quatro perguntas guiam o estudo:
 - **v. 1, "enviou Josué":** o homem que, quarenta anos antes, tinha sido um dos doze espias (Nm 13:8, 16) agora é quem envia. Ele não pede licença ao povo, como em Dt 1:22, nem faz alarde: envia "secretamente" (*cheresh*). A missão de Cades tinha virado assembleia pública e espalhado medo; esta vai ser discreta e vai trazer coragem.
   - **Espiar não é falta de fé.** Deus tinha prometido a terra (Js 1:3), e Josué, mesmo assim, faz o reconhecimento. Fé não dispensa prudência. Moisés também mandou espiar Jazer (Nm 21:32).
   - **"dois homens":** em Nm 13 foram doze, e só dois creram. Agora são só dois. O número também é o mínimo de testemunhas da Lei (Dt 19:15): eles voltarão como testemunhas do que viram.
-  - **"a terra e Jericó":** a ordem é ampla (a terra) e específica (Jericó). A ESV traduz "especially Jericho".
 - **"entraram na casa de uma mulher prostituta":** o narrador não esconde nada. Não diz "estalajadeira", não dá desculpa. A primeira cananeia salva é apresentada pela sua vergonha.
-  - **"e pousaram ali"** (*vayyishkevu*, "se deitaram"): o verbo pode ter sentido sexual em outros textos, e alguns leitores o exploraram. O contexto não sugere isso: a casa de Raabe era o lugar onde estrangeiros podiam passar a noite sem levantar suspeita, e o v. 8 diz que eles ainda não tinham ido se deitar quando ela subiu ao eirado. O narrador conta o lugar, não insinua pecado.
+  - **"e pousaram ali"** (*vayyishkevu*, "se deitaram"): o contexto indica hospedagem, não pecado; o v. 8 diz que eles ainda não tinham ido se deitar quando ela subiu ao eirado.
   - **"cujo nome era Raabe":** os espias ficam anônimos; a prostituta tem nome. Na Bíblia, quem tem nome é quem importa para a história. *Rachav* quer dizer "largo, amplo", talvez forma abreviada de um nome teofórico cananeu ("[o deus] alargou").
 - **v. 2, "se deu notícia ao rei":** o disfarce não funcionou. Jericó vigiava. Os espias são descobertos já na primeira noite. Do ponto de vista militar, a missão parecia ter fracassado; do ponto de vista de Deus, estava exatamente onde devia estar.
 - **v. 3, "Faze sair os homens":** a mesma situação de Gn 19:5 ("traze-os fora a nós"). Os homens da cidade exigem que a dona da casa entregue os hóspedes. A casa de Raabe vira o centro de uma decisão: entregar os israelitas e ficar do lado de Jericó, ou protegê-los e passar para o lado do Deus de Israel.
@@ -111,7 +107,7 @@ Quatro perguntas guiam o estudo:
   - falso: "não sei para onde foram";
   - conselho enganoso: "ide após eles depressa".
   O narrador relata a mentira sem comentário. Não a elogia nem a condena aqui. A discussão vai para a parte 6.
-- **v. 6, o linho no eirado:** os feixes de linho secando no telhado eram esconderijo perfeito, altos e espalhados. O detalhe mostra uma mulher que trabalhava com as mãos (o linho virava tecido e, talvez, a própria corda do v. 15) e que pensou rápido.
+- **v. 6, o linho no eirado:** os feixes secando no telhado eram esconderijo perfeito. O detalhe mostra uma mulher que trabalhava com as mãos e pensou rápido.
 - **v. 7, a porta que se fecha:** os perseguidores saem "pelo caminho do Jordão até aos vaus", na direção certa, mas atrás de quem não está lá. E a porta da cidade se fecha logo depois. Os espias estão agora presos dentro de Jericó, numa cidade em alerta, dependendo inteiramente de uma prostituta cananeia. É ali que a história vira.
 
 ### 4.2 A confissão de Raabe e o juramento (2:8-14)
@@ -175,9 +171,8 @@ Quatro perguntas guiam o estudo:
 **Grego (Septuaginta, v. 18):** *to spartion to kokkinon touto ekdēseis eis tēn thyrida*, "este cordão escarlate atarás na janela".
 </details>
 
-- **v. 15, "por uma corda pela janela":** a casa estava "sobre o muro" (literalmente, "na parede do muro, e no muro ela morava"). A janela dava para fora da cidade. A mesma janela que serviu de fuga para os espias vai servir de sinal para Raabe. Paulo também escapou de Damasco descido num cesto "por uma janela, muralha abaixo" (2Co 11:33).
-  - Há uma discussão sobre a ordem: a conversa dos vv. 16-21 aconteceu antes da descida ou com os espias já do lado de fora, gritando para cima? O mais provável é que o narrador tenha contado primeiro a ação (v. 15) e depois a conversa que a acompanhou. Não muda o sentido.
-- **v. 16, "Ide-vos ao monte":** os perseguidores foram para o leste, rumo ao Jordão; Raabe manda os espias para o oeste, para os montes acima de Jericó, cheios de cavernas (a tradição associa a região ao monte da Quarentena, o lugar tradicional da tentação de Jesus). "Três dias": tempo para a busca esfriar. Raabe conhece a terra e conhece os seus perseguidores; quem estava em perigo é agora guiado por ela.
+- **v. 15, "por uma corda pela janela":** a casa estava "sobre o muro" (literalmente, "na parede do muro, e no muro ela morava"). A janela dava para fora da cidade. A mesma janela que serviu de fuga para os espias vai servir de sinal para Raabe.
+- **v. 16, "Ide-vos ao monte":** os perseguidores foram para o leste, rumo ao Jordão; Raabe manda os espias para o oeste, para os montes acima de Jericó, cheios de cavernas. "Três dias": tempo para a busca esfriar. Raabe conhece a terra e conhece os seus perseguidores; quem estava em perigo é agora guiado por ela.
 - **vv. 17-20, três condições:** os espias precisam definir os limites do juramento, porque eles não estarão sozinhos no dia do ataque. As condições são:
   1. **o sinal:** o cordão de escarlata atado à mesma janela (v. 18a);
   2. **a casa:** a família reunida dentro da casa de Raabe (vv. 18b-19);
@@ -286,9 +281,8 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 1. **Raabe fala mais do que todos.** É o discurso mais longo do capítulo (vv. 9-13, 16) e a única confissão teológica dele. Os espias quase só respondem. O narrador põe a teologia do capítulo na boca de uma estrangeira.
 2. ***Chesed* na boca de uma cananeia.** A palavra que define a aliança aparece três vezes nos vv. 12-14. Raabe faz *chesed* (protege), pede *chesed* (para a família) e recebe a promessa de *chesed ve'emet*. É a mesma palavra do livro de Rute, que contará outra estrangeira acolhida em Israel, nora da família de Boaz, que era filho de Raabe (Mt 1:5).
 3. **O verbo "dar" amarra o capítulo.** "O SENHOR vos deu" (v. 9), "dando-nos o SENHOR" (v. 14), "o SENHOR nos deu" (v. 24). A conquista começa como recebimento.
-4. **"Ouvir" (*shama*) no v. 10 e no v. 11.** Jericó ouviu; Raabe ouviu. O mesmo ouvir produziu reações opostas, como acontecerá com o faraó e os magos (Êx 8:19), ou com os ouvintes de Paulo em Atenas (At 17:32-34).
-5. **"Dentro" e "fora".** O v. 19 organiza a salvação em dois espaços: dentro da casa marcada (vida) e fora dela (responsabilidade própria). O mesmo vocabulário espacial aparece em Gn 7:16 (a porta da arca fechada pelo SENHOR) e em Êx 12:22-23.
-6. **Js 6:25 fecha o arco.** "Raabe [...] habitou no meio de Israel até ao dia de hoje, porquanto escondera os mensageiros". O verbo (*chava*, "esconder") é o mesmo do v. 16 ("escondei-vos"), e o motivo da salvação é o do v. 4: ela acolheu e escondeu os mensageiros de Deus.
+4. **"Dentro" e "fora".** O v. 19 organiza a salvação em dois espaços: dentro da casa marcada (vida) e fora dela (responsabilidade própria). O mesmo vocabulário espacial aparece em Gn 7:16 (a porta da arca fechada pelo SENHOR) e em Êx 12:22-23.
+5. **Js 6:25 fecha o arco.** "Raabe [...] habitou no meio de Israel até ao dia de hoje, porquanto escondera os mensageiros". O verbo (*chava*, "esconder") é o mesmo do v. 16 ("escondei-vos"), e o motivo da salvação é o do v. 4: ela acolheu e escondeu os mensageiros de Deus.
 
 ---
 
@@ -302,13 +296,11 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 2. **Deus prepara o caminho antes de nós.** Os espias encontram uma casa aberta e um coração crente que eles não semearam (Jo 4:38).
 3. **A graça alcança os desqualificados.** A primeira salva em Canaã é uma prostituta cananeia (Mt 21:31; 1Co 6:9-11).
 4. **A fé nasce do ouvir sobre o que Deus fez** (vv. 10-11; Rm 10:17).
-5. **A mesma notícia produz fé ou endurecimento** (vv. 3, 9-11; 2Co 2:15-16).
-6. **A fé verdadeira confessa um Deus soberano**, "em cima nos céus e embaixo na terra" (v. 11).
-7. **A fé verdadeira age e assume riscos** (vv. 4, 6, 15; Tg 2:25).
-8. **A fé verdadeira muda de lado:** Raabe deixa de ser leal a Jericó para ser leal ao Deus de Israel (Hb 11:31).
-9. **A fé intercede pela família** (vv. 12-13, 18; At 16:31).
-10. **A salvação tem um sinal e uma condição:** ficar debaixo do sinal combinado, dentro da casa (vv. 18-19).
-11. **Deus usa histórias pequenas para dar certezas grandes:** uma casa no muro vira convicção sobre "toda esta terra" (v. 24).
+5. **A fé verdadeira confessa um Deus soberano**, "em cima nos céus e embaixo na terra" (v. 11).
+6. **A fé verdadeira age e assume riscos** (vv. 4, 6, 15; Tg 2:25).
+7. **A fé verdadeira muda de lado:** Raabe deixa de ser leal a Jericó para ser leal ao Deus de Israel (Hb 11:31).
+8. **A fé intercede pela família** (vv. 12-13, 18; At 16:31).
+9. **A salvação tem um sinal e uma condição:** ficar debaixo do sinal combinado, dentro da casa (vv. 18-19).
 
 **Cuidados de leitura**
 - **A mentira de Raabe.** É a questão mais discutida do capítulo. Três posições:
@@ -321,14 +313,12 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 - **O cordão de escarlata não é amuleto.** Não tinha poder em si. Valia porque era o sinal de um juramento feito "pelo SENHOR". Quem transformar o cordão em objeto de proteção ("faça um cordão vermelho") perde o ponto e cai na superstição que o texto combate.
 - **Tipologia com medida.** Ler o cordão como figura do sangue de Cristo é antigo (1 Clemente 12, fim do séc. I) e tem apoio no paralelo com a Páscoa (Êx 12). Mas o texto não diz isso de forma explícita. Apresente como eco e analogia, não como o "sentido escondido" do capítulo. O mesmo vale para os "três dias" nos montes: não force uma figura da ressurreição.
 - **O herem e Jericó.** O v. 10 lembra que Seom e Ogue foram "destruídos" (consagrados ao herem), e Jericó será o próximo (Js 6:17-21). O próprio capítulo, porém, mostra que o juízo sobre Canaã não era étnico: uma cananeia que creu foi poupada com a sua família, e um israelita que desobedeceu será tratado como Jericó (Js 7). O juízo veio sobre uma cultura amadurecida em iniquidade (Gn 15:16; Lv 18:24-25; Dt 9:4-5), e a porta da misericórdia ficou aberta para quem se voltou ao SENHOR. O tema é tratado com mais detalhe nos estudos de Js 6 e de Dt 7 e 20.
-- **Não use o capítulo como manual de espionagem nem de estratégia de evangelismo** ("procure a pessoa de má fama na cidade"). Os espias não foram a Jericó evangelizar; foi Deus quem preparou Raabe.
 
 **Leitura cristocêntrica**
 - **Josué é *Iēsous* na Septuaginta.** O homem que envia os mensageiros que levam salvação a Raabe tem o nome de Jesus. Hebreus lembra que esse Josué não deu o descanso definitivo (Hb 4:8); o Josué maior envia os seus mensageiros a todas as "Jericós" do mundo.
 - **Raabe na genealogia de Jesus** (Mt 1:5). Mateus inclui quatro mulheres antes de Maria: Tamar, Raabe, Rute e "a que fora mulher de Urias". Três estrangeiras e quase todas com histórias vergonhosas. O Messias veio de uma família onde a graça abriu espaço para gente de fora. Pela lista de Mateus, Raabe é tataravó de Davi (a lista provavelmente resume gerações, pois há séculos entre Josué e Davi), e Jesus é "filho de Davi".
 - **O cordão e o sangue.** O paralelo mais seguro é com a Páscoa: um sinal vermelho, uma casa, a família reunida, a morte que passa por fora. O Novo Testamento chama Cristo de "nosso Cordeiro pascal" (1Co 5:7). Assim como a casa de Raabe, a salvação não está na força dos nossos muros, mas no sinal que Deus aceita.
 - **"A nossa vida no lugar da vossa"** (v. 14). Os espias juram com a própria vida, mas não precisaram morrer. Jesus disse a mesma coisa e cumpriu até o fim: "o Filho do Homem [...] veio para dar a sua vida em resgate por muitos" (Mc 10:45).
-- **Jesus e as prostitutas.** "Os publicanos e as meretrizes vos precedem no reino de Deus" (Mt 21:31). A mulher pecadora de Lucas 7, como Raabe, foi acolhida porque creu ("a tua fé te salvou", Lc 7:50).
 
 ---
 
@@ -378,12 +368,6 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 2. **Fé que arrisca:** escondeu os mensageiros e os despediu por outro caminho (vv. 4, 15-16)
 3. **Fé que espera:** atou o cordão antes de ver o exército (v. 21)
 
-**Esboço alternativo (curto): "Dentro ou fora?" (2:18-19; Êx 12:22)**
-1. **A casa marcada:** o lugar que Deus prometeu proteger
-2. **A porta da casa:** a fronteira entre a vida e a responsabilidade própria
-3. **A família reunida:** ninguém precisa ficar do lado de fora
-4. **O sinal vermelho:** de Raabe à Páscoa, da Páscoa à cruz
-
 ---
 
 ## 8. Perguntas provocativas
@@ -393,13 +377,10 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 3. A minha fé se parece mais com a de Raabe (crer antes de ver) ou com a dos espias de Cades (ver gigantes e esquecer a promessa)?
 4. Em que área da minha vida eu ainda estou do lado de Jericó, leal ao que vai cair?
 5. Eu já pus a minha fé em risco por causa de alguém que pertence a Deus?
-6. Como eu lido com as "misturas" da minha própria fé, com o que ainda está imperfeito no meu jeito de obedecer?
-7. Por quem da minha família eu estou pedindo "livra a vida da morte"?
-8. Existe algum "cordão vermelho" visível na janela da minha casa, algo que mostre de que lado eu estou?
-9. Eu confio mais nos meus muros (salário, saúde, reputação) do que no sinal que Deus deu?
-10. Quando conto o que Deus fez na minha vida, o meu relatório fala de mim ou de "o SENHOR nos deu"?
-11. Eu trato o sangue de Cristo como um sinal de aliança ou como um amuleto?
-12. Se a minha igreja recebesse hoje uma "Raabe", ela encontraria uma casa aberta ou uma porta fechada?
+6. Por quem da minha família eu estou pedindo "livra a vida da morte"?
+7. Existe algum "cordão vermelho" visível na janela da minha casa, algo que mostre de que lado eu estou?
+8. Quando conto o que Deus fez na minha vida, o meu relatório fala de mim ou de "o SENHOR nos deu"?
+9. Se a minha igreja recebesse hoje uma "Raabe", ela encontraria uma casa aberta ou uma porta fechada?
 
 ---
 
@@ -408,14 +389,12 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros e cursos que você acompanha.*
 
 1. **A Páscoa no Egito (B, Êx 12:13, 22-23).** "Vendo eu o sangue, passarei por vós." Ninguém em Gósen era salvo por ser mais santo que o vizinho, mas por estar dentro de uma casa marcada. A casa de Raabe é a Páscoa vivida por uma cananeia.
-2. **Ló em Sodoma (B, Gn 19:12-16).** Dois mensageiros, uma cidade condenada, uma família avisada. Os genros de Ló acharam que ele "gracejava"; a mulher olhou para trás. Raabe, ao contrário, reuniu a família e ficou dentro de casa.
-3. **A mulher pecadora (B, Lc 7:36-50).** O fariseu viu "uma pecadora"; Jesus viu uma mulher que amava muito porque fora muito perdoada. "A tua fé te salvou; vai-te em paz." É a mesma graça que chamou Raabe pelo nome.
-4. **Corrie ten Boom (L, Woodward).** Na aula sobre Josué, Dick Woodward usa a família ten Boom, que escondeu judeus na Holanda ocupada, para ajudar o ouvinte a sentir o dilema de Raabe ([00:28:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1680s)). Use com o cuidado da parte 6: o ponto é a coragem de proteger, não a defesa da mentira.
-5. **O cordão vermelho como figura (L, Woodward).** Na mesma aula, Woodward chama o cordão na janela de "figura da fé", ao lado da arca de Noé: um único lugar seguro quando o juízo chega ([00:32:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1920s)).
-6. **Clemente de Roma (H).** Na carta aos Coríntios (c. 95 d.C.), um dos escritos cristãos mais antigos fora do NT, Clemente diz que Raabe foi salva "pela fé e pela hospitalidade" e que o cordão escarlate mostrava de antemão que haveria redenção pelo sangue do Senhor para todos os que creem e esperam em Deus (1 Clemente 12; síntese, confira o texto).
-7. **A linha da genealogia (B, Mt 1:5-6).** "Salmom gerou de Raabe a Boaz; Boaz gerou de Rute a Obede; Obede gerou a Jessé; Jessé gerou ao rei Davi." Uma cananeia e uma moabita, duas estrangeiras seguidas, na árvore do rei e do Messias.
-8. **O porteiro da festa (C).** Numa festa fechada, quem tem a pulseira entra, e o segurança não pergunta pelo sobrenome nem pela roupa. Ele só olha o pulso. No dia de Jericó, o soldado não perguntou quem morava na casa; olhou a janela.
-9. **A casa na encosta (C).** Na enchente, as casas mais bonitas da avenida foram levadas, e a casinha simples no alto do morro ficou de pé. Não pela qualidade da construção, mas pelo lugar onde estava. A casa de Raabe ficava no muro que ia cair; o que a salvou não foi a posição, foi a promessa.
+2. **A mulher pecadora (B, Lc 7:36-50).** O fariseu viu "uma pecadora"; Jesus viu uma mulher que amava muito porque fora muito perdoada. "A tua fé te salvou; vai-te em paz." É a mesma graça que chamou Raabe pelo nome.
+3. **Corrie ten Boom (L, Woodward).** Na aula sobre Josué, Dick Woodward usa a família ten Boom, que escondeu judeus na Holanda ocupada, para ajudar o ouvinte a sentir o dilema de Raabe ([00:28:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1680s)). Use com o cuidado da parte 6: o ponto é a coragem de proteger, não a defesa da mentira.
+4. **O cordão vermelho como figura (L, Woodward).** Na mesma aula, Woodward chama o cordão na janela de "figura da fé", ao lado da arca de Noé: um único lugar seguro quando o juízo chega ([00:32:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1920s)).
+5. **Clemente de Roma (H).** Na carta aos Coríntios (c. 95 d.C.), um dos escritos cristãos mais antigos fora do NT, Clemente diz que Raabe foi salva "pela fé e pela hospitalidade" e que o cordão escarlate mostrava de antemão que haveria redenção pelo sangue do Senhor para todos os que creem e esperam em Deus (1 Clemente 12; síntese, confira o texto).
+6. **A linha da genealogia (B, Mt 1:5-6).** "Salmom gerou de Raabe a Boaz; Boaz gerou de Rute a Obede; Obede gerou a Jessé; Jessé gerou ao rei Davi." Uma cananeia e uma moabita, duas estrangeiras seguidas, na árvore do rei e do Messias.
+7. **O porteiro da festa (C).** Numa festa fechada, quem tem a pulseira entra, e o segurança não pergunta pelo sobrenome nem pela roupa. Ele só olha o pulso. No dia de Jericó, o soldado não perguntou quem morava na casa; olhou a janela.
 
 ---
 
@@ -424,11 +403,9 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
 - **João Calvino** (*Comentário a Josué*): a fé de Raabe foi verdadeira, embora fraca e misturada; Deus aceitou o seu acolhimento aos espias por causa da fé, mas a mentira não deve ser desculpada, porque não se pode proteger a vida de alguém pecando contra a verdade. Deus perdoou o que havia de errado e coroou o que havia de bom.
-- **Agostinho** (*Contra a mentira*): Raabe foi recompensada pela misericórdia e pela fé, não pela falsidade; Deus perdoou a mentira por causa da bondade, assim como fez com as parteiras do Egito.
 - **Matthew Henry** (*Comentário Bíblico*): a graça de Deus muitas vezes alcança os piores pecadores e os coloca à frente de muitos que pareciam melhores. Raabe creu no relato do que Deus tinha feito e tirou dele a conclusão certa, enquanto os seus vizinhos apenas tremeram.
 - **Charles Spurgeon** (sermões sobre Raabe e o cordão escarlate): o cordão vermelho na janela é uma figura da confiança no sangue de Cristo; não era bonito nem caro aos olhos dos vizinhos, mas era o sinal combinado, e por isso salvou a casa. O pecador não precisa de nada além de estar debaixo do sinal que Deus aceita.
 - **Keil e Delitzsch** (*Comentário ao Antigo Testamento*): a confissão de Raabe (v. 11) mostra que ela tinha chegado ao reconhecimento do Deus de Israel como o Deus verdadeiro; a sua salvação é a primeira amostra de que a graça alcançaria também os gentios.
-- **Marten H. Woudstra** (*The Book of Joshua*, NICOT): a posição do relato logo no início do livro mostra que a conquista é obra de Deus e que, mesmo no juízo, Deus está disposto a poupar quem se volta para ele.
 - **Dale Ralph Davis** (*Joshua: No Falling Words*): o capítulo é uma pequena "história de salvação" dentro da história da conquista; os espias quase não fazem nada heroico, e é justamente isso que o narrador quer mostrar: Deus age e eles apenas testemunham.
 
 ---
@@ -449,7 +426,6 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 **Para a igreja**
 1. **Seja uma casa aberta para as "Raabes":** pessoas com passado de vergonha devem encontrar na igreja nome, família e lugar (Js 6:25).
 2. **Conte os relatórios de fé:** reserve espaço no culto para testemunhos que digam "o SENHOR nos deu", não "nós conseguimos".
-3. **Leve a sério a salvação das famílias:** ministérios que alcancem pai, mãe, irmãos e irmãs dos novos convertidos.
 
 **Pontes com os outros estudos, sermões e livros**
 - **Números 13-14 e Deuteronômio 1:** os doze espias e o relatório de medo; Josué 2 é a cura daquela ferida.
@@ -457,12 +433,10 @@ Raabe vive dentro do cumprimento de uma profecia cantada quarenta anos antes. O 
 - **Êxodo 12 e 15:** o sinal na porta e o Cântico do Mar que profetizou o pavor de Canaã.
 - **Gênesis 19 e 38:** os mensageiros em Sodoma; o fio escarlate de Tamar, outra mulher da genealogia.
 - **Deuteronômio 4, 7 e 20:** a confissão "em cima nos céus e embaixo na terra"; o herem e a misericórdia.
-- **Josué 1, 3, 6 e 7:** a promessa "vo-lo tenho dado"; a travessia; a queda de Jericó e o resgate de Raabe; o contraste com Acã.
 - **Lucas 7:** a pecadora perdoada que muito amou.
 - **Hebreus 10:** "temos ousadia para entrar no Santo dos Santos, pelo sangue de Jesus" (Hb 10:19): a casa segura do novo pacto. E Hb 11:31, logo depois.
 - **Estudos temáticos "Escolhidos" e "Redimidos":** Raabe como exemplo de eleição pela graça e de resgate de quem estava condenado.
 - **Encontro com a Palavra (Woodward, Parte 02):** "perplexidades da fé" e "figura da fé" ([00:28:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1680s); [00:32:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=1920s)).
-- **Pregadores (Spurgeon):** a pregação simples sobre "olhar e viver", "estar debaixo do sangue", combina com o cordão na janela.
 - ***A Majestade de Cristo*:** o Deus "em cima nos céus e embaixo na terra" é o Cristo a quem "foi dada toda a autoridade no céu e na terra" (Mt 28:18).
 
 ---
