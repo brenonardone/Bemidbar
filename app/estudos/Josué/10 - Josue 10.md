@@ -34,7 +34,7 @@ Josué 10 é o capítulo do "dia mais longo" da Bíblia. Quase todo leitor chega
 
 O capítulo começa com uma ironia. Em Josué 9, os gibeonitas enganaram Israel com pão bolorento e sandálias remendadas, e Israel fez aliança com eles "sem consultar o SENHOR" (Js 9:14). Foi um erro. Agora, essa aliança feita no erro é posta à prova: os reis do sul atacam Gibeão justamente "porquanto fez paz com Josué" (v. 4). Josué poderia ter pensado: "eles nos enganaram; que se virem". Em vez disso, marcha a noite inteira para defendê-los. E é exatamente nessa batalha, travada para cumprir um juramento, que Deus faz o que nunca tinha feito. Deus honrou a fidelidade de Josué a uma promessa mal feita.
 
-O capítulo também é o primeiro grande relato de campanha militar do livro. Jericó (Js 6) e Ai (Js 7-8) foram cidades isoladas. Aqui, uma coligação inteira cai em um dia, e depois sete cidades em sequência. A estrutura é repetitiva de propósito, como um tambor: "tomou [...] feriu a fio de espada [...] não deixou nenhum [...] como fizera a [...]". É aqui que o leitor moderno encontra de frente o problema do *herem*, a destruição total, e precisa lê-lo com honestidade, contexto e cuidado pastoral.
+O capítulo também é o primeiro grande relato de campanha militar do livro. Jericó (Js 6) e Ai (Js 7-8) foram cidades isoladas. Aqui, uma coligação inteira cai em um dia, e depois sete cidades em sequência. É aqui que o leitor moderno encontra de frente o problema do *herem*, a destruição total, e precisa lê-lo com honestidade, contexto e cuidado pastoral.
 
 Por fim, Josué 10 tem uma cena que o Novo Testamento ilumina de modo impressionante: cinco reis tirados de uma cova, pés de Israel sobre o pescoço deles, os corpos pendurados em madeiros até o pôr do sol e depois sepultados numa cova fechada com grandes pedras. Quem conhece Gálatas 3:13 e Hebreus 10:12-13 não lê esses versos do mesmo jeito.
 
@@ -50,11 +50,11 @@ Quatro perguntas guiam o estudo:
 
 **Contexto histórico**
 - **Adoni-Zedeque**, "meu senhor é justiça" (ou "o meu senhor é Tsedeq", talvez o nome de uma divindade), é rei de **Jerusalém**, então cidade jebusita. O nome lembra Melquisedeque, "rei de justiça", rei de Salém (Gn 14:18; Sl 76:2; Hb 7:2). Séculos antes, um rei de Salém abençoou Abraão; agora, um rei de Jerusalém se levanta contra os filhos de Abraão.
-- **As cartas de Amarna** (séc. XIV a.C.), correspondência de reis de Canaã com o faraó, mostram uma Canaã dividida em pequenas cidades-estado, com reis que se aliavam e se traíam. Uma delas é de Abdi-Heba, rei de Jerusalém, que se queixa de grupos chamados *habiru* tomando as terras do rei. A relação entre os *habiru* e os hebreus é debatida; mas o quadro político de Js 10 (reis locais formando coligações) combina com o que essas cartas descrevem.
-- **Gibeão** (*el-Jib*) era "cidade grande como uma das cidades reais" (v. 2), centro de uma pequena federação de quatro cidades (Js 9:17) e, ao que parece, sem rei. Escavações ali encontraram um grande poço cavado na rocha e alças de jarros com o nome *gb'n*. Ficava num cruzamento estratégico: quem controlasse Gibeão controlava a subida do vale do Jordão para o planalto e a descida para a planície costeira.
+- **As cartas de Amarna** (séc. XIV a.C.) mostram uma Canaã de pequenas cidades-estado, com reis que se aliavam e se traíam; numa delas, Abdi-Heba, rei de Jerusalém, se queixa ao faraó de grupos chamados *habiru*. A relação destes com os hebreus é debatida, mas o quadro político combina com Js 10.
+- **Gibeão** (*el-Jib*) era "cidade grande como uma das cidades reais" (v. 2), centro de uma pequena federação de quatro cidades (Js 9:17) e, ao que parece, sem rei. Ficava num cruzamento estratégico entre o vale do Jordão, o planalto e a planície costeira.
 - **A marcha noturna** (v. 9): de Gilgal, perto de Jericó, até Gibeão são uns 30 a 40 km, subindo mais de mil metros desde o vale do Jordão. É uma subida dura, feita de noite, com homens armados.
-- **Bete-Horom** (vv. 10-11): duas aldeias, a Superior e a Inferior, na crista que desce de Gibeão para o oeste, até o **vale de Aijalom**. Essa ladeira foi palco de batalhas em toda a história do país: Saul contra os filisteus (1Sm 14:31), Judas Macabeu contra os sírios (1Mc 3:16-24) e a derrota romana de Céstio Galo no ano 66 d.C.
-- **Azeca, Maquedá, Libna, Laquis, Eglom** ficam na **Sefelá**, a faixa de colinas entre a serra de Judá e a planície filisteia. **Hebrom** e **Debir** estão na serra de Judá, ao sul de Jerusalém. **Laquis** era uma das cidades mais fortes da região (séculos depois, Senaqueribe a sitiou e mandou esculpir o cerco nas paredes do seu palácio).
+- **Bete-Horom** (vv. 10-11): duas aldeias, a Superior e a Inferior, na crista que desce de Gibeão para o oeste, até o **vale de Aijalom**. A mesma ladeira viu outras batalhas: Saul (1Sm 14:31), Judas Macabeu (1Mc 3:16-24) e a derrota romana de Céstio Galo (66 d.C.).
+- **Azeca, Maquedá, Libna, Laquis, Eglom** ficam na **Sefelá**, a faixa de colinas entre a serra de Judá e a planície filisteia. **Hebrom** e **Debir** estão na serra de Judá, ao sul de Jerusalém. **Laquis** era uma das cidades mais fortes da região.
 
 **Contexto literário**
 - **Josué 9 e 10 formam uma unidade.** Js 9:1-2 anuncia que os reis "se ajuntaram [...] para pelejar contra Josué"; Js 9 mostra a reação dos gibeonitas (o engano); Js 10 mostra a reação dos reis do sul (a guerra). Js 11 repetirá o padrão com os reis do norte, liderados por Jabim de Hazor.
@@ -144,10 +144,10 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 12, "Josué falou ao SENHOR":** o pedido começa como oração (falou **ao SENHOR**) e termina como ordem dirigida à criação (falou **ao sol**). Não é magia nem ousadia vazia: Josué fala ao sol porque primeiro falou com o dono do sol. E fala "na presença dos israelitas": é uma oração pública, que expõe o líder ao ridículo se Deus não responder.
-- **"Sol, detém-te em Gibeão, e tu, lua, no vale de Aijalom":** a frase tem forma de poesia (paralelismo de dois membros) e, segundo o v. 13, vem do Livro dos Justos. O sol está sobre Gibeão, a leste; a lua, sobre Aijalom, a oeste. Isso sugere manhã cedo, com o sol nascente e a lua se pondo, o que combina com a chegada de Josué depois da marcha noturna (v. 9).
-- **O verbo *dom*:** quer dizer "ficar quieto, calar-se, parar". Em Sl 4:4 ("calai-vos") e Sl 37:7 ("descansa no SENHOR") aparece a mesma raiz. Esse sentido de "ficar quieto" está por trás das várias interpretações do episódio (ver a Exegese).
+- **"Sol, detém-te em Gibeão, e tu, lua, no vale de Aijalom":** a frase tem forma de poesia (paralelismo de dois membros) e, segundo o v. 13, vem do Livro dos Justos. O sol está sobre Gibeão, a leste; a lua, sobre Aijalom, a oeste. Isso sugere manhã cedo, depois da marcha noturna (v. 9).
+- **O verbo *dom*:** "ficar quieto, calar-se, parar" (a mesma raiz de Sl 4:4 e 37:7). Ver as interpretações na Exegese.
 - **v. 13a, "até que o povo se vingou":** o termo é *naqam*, "fazer justiça, retribuir". Não é vingança pessoal de Josué, mas a execução do juízo de Deus sobre os amorreus (Gn 15:16).
-- **"Não está isto escrito no Livro dos Justos?":** o narrador cita uma fonte que os seus leitores conheciam. É como dizer: "isto não é invenção minha; está nos cânticos do povo".
+- **"Não está isto escrito no Livro dos Justos?":** o narrador cita uma fonte que os leitores conheciam, os cânticos do povo.
 - **v. 13b, "no meio do céu [...] quase um dia inteiro":** a prosa explica o poema. O sol "não se apressou a pôr-se". O texto descreve o que se viu da terra, em linguagem de observador, como nós ainda dizemos "o sol nasceu".
 - **v. 14, o comentário do narrador:** é o centro do capítulo. Três afirmações:
   - **"Não houve dia semelhante a este, nem antes nem depois":** o milagre é único. O texto não ensina que podemos ordenar ao sol todas as manhãs;
@@ -213,11 +213,10 @@ Os versos 28 a 39 seguem uma fórmula fixa, repetida sete vezes, com pequenas va
 | 36-37 | Hebrom | serra de Judá | sobem da Sefelá para a montanha; "e a todas as suas cidades" |
 | 38-39 | Debir | serra de Judá, ao sul | "como fizera a Hebrom [...] e a Libna" |
 
-- **A fórmula:** "tomou", "feriu a fio de espada", "destruiu totalmente", "não deixou ninguém", "fez ao rei como fizera ao rei de...". A repetição dá o ritmo de uma marcha. O leitor sente a velocidade: uma cidade depois da outra, sem pausa.
+- **A fórmula:** "tomou", "feriu a fio de espada", "destruiu totalmente", "não deixou ninguém". A repetição dá ritmo de marcha: uma cidade depois da outra.
 - **"o SENHOR a deu" (vv. 30, 32):** mesmo na parte "rotineira", o narrador não deixa esquecer quem dá a vitória.
 - **Laquis "ao segundo dia" (v. 32):** é o único detalhe de resistência. A cidade mais fortificada precisou de cerco; mesmo assim caiu.
 - **Gezer (v. 33):** o rei de Gezer vem de fora socorrer Laquis e perde o exército. Mas a cidade de Gezer não é tomada; Js 16:10 diz que os cananeus continuaram lá, e só no tempo de Salomão ela passa a Israel (1Rs 9:16).
-- **O percurso:** de Maquedá para o sul pela Sefelá (Libna, Laquis, Eglom), depois uma subida para a serra (Hebrom) e uma curva para o sudoeste (Debir). É um arco que corta a região que os cinco reis controlavam.
 - **Jerusalém e Jarmute não aparecem na lista.** Os seus reis morreram em Maquedá, mas as cidades não foram tomadas. Jerusalém só será conquistada de fato por Davi (Js 15:63; 2Sm 5:6-9).
 
 ### 4.6 Resumo: o SENHOR pelejava por Israel (10:40-43)
@@ -297,15 +296,12 @@ O capítulo se conta duas vezes: primeiro com o foco no milagre, depois com o fo
 
 **Como entender o "dia longo" (vv. 12-14)**
 
-Os intérpretes fiéis à Escritura não estão de acordo quanto ao **como**; todos concordam quanto ao **quem**: foi Deus quem agiu, de modo extraordinário, em resposta à oração. As principais leituras são:
-
-| Leitura | O que propõe | Força | Dificuldade |
-|---|---|---|---|
-| **1. O sol (a terra) parou** | Deus interrompeu ou retardou a rotação da terra, e a luz do dia se prolongou | lê "não se apressou a pôr-se, quase um dia inteiro" (v. 13b) no sentido mais direto | Deus pode fazê-lo, mas o texto não exige a mecânica cósmica; o narrador descreve o que se viu |
-| **2. A luz se prolongou** | sem parar a terra, Deus prolongou a claridade (por refração ou outro meio) | preserva o "dia" a mais | também é especulação sobre o mecanismo |
-| **3. O sol "se calou"** | *dom* = "fica quieto, cessa": Josué pediu que o calor do sol cessasse, e as nuvens do granizo (v. 11) cobriram o céu, refrescando o exército depois da marcha noturna | respeita o sentido básico de *damam* e liga os vv. 11 e 12 | tem de ler o v. 13b ("não se apressou a pôr-se") de modo menos literal |
-| **4. Um sinal (presságio)** | no mundo antigo, a posição do sol e da lua no céu era lida como presságio; Josué pede que sol e lua fiquem na posição que significava derrota para os amorreus (John Walton e outros) | encaixa o texto no mundo cultural de Canaã, que adorava sol e lua | soa estranho ao leitor moderno; também precisa ler o v. 13b com flexibilidade |
-| **5. Linguagem poética** | o v. 12b vem de um poema (Livro dos Justos), e a poesia de guerra fala do céu lutando (Jz 5:20: "desde os céus pelejaram as estrelas") | leva a sério o gênero da citação | não explica o comentário em prosa dos vv. 13b-14, que trata o fato como único |
+Os intérpretes fiéis à Escritura divergem quanto ao **como**; todos concordam quanto ao **quem**: Deus agiu de modo extraordinário, em resposta à oração. As principais leituras:
+1. **A terra parou (ou retardou a rotação):** a leitura mais direta do v. 13b ("não se apressou a pôr-se, quase um dia inteiro"). Deus pode fazê-lo; mas o texto descreve o que se viu, sem explicar a mecânica.
+2. **A luz se prolongou:** sem parar a terra, Deus prolongou a claridade. Também é especulação sobre o mecanismo.
+3. **O sol "se calou":** *dom* = "fica quieto, cessa". Josué teria pedido que o calor cessasse, e as nuvens do granizo (v. 11) cobriram o céu. Respeita o sentido de *damam*, mas lê o v. 13b com menos literalidade.
+4. **Um presságio:** no mundo antigo, a posição do sol e da lua era lida como sinal; Josué pede que fiquem na posição que significava derrota para os amorreus (John Walton e outros). Encaixa o texto na cultura de Canaã, que adorava sol e lua.
+5. **Linguagem poética:** o v. 12b vem de um poema, e a poesia de guerra fala do céu lutando (Jz 5:20). Não explica, porém, o comentário em prosa dos vv. 13b-14, que trata o fato como único.
 
 Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o Criador atendeu à oração de um homem para dar ao seu povo a vitória.
 
@@ -338,13 +334,13 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 10. **Depois da vitória, volta-se ao lugar da aliança** (vv. 15, 43).
 
 **Cuidados de leitura**
-- **O texto não autoriza guerra santa hoje.** O *herem* foi uma ordem específica, limitada no tempo (a entrada em Canaã), no lugar (as cidades das nações de Canaã, Dt 20:16-17) e no propósito (juízo sobre uma cultura que Deus esperou por séculos, Gn 15:16; Lv 18:24-28; Dt 9:4-5). Fora disso, as próprias leis de Israel mandavam oferecer paz (Dt 20:10-15). Jesus repreendeu os discípulos que queriam fogo do céu sobre uma aldeia (Lc 9:54-55). A igreja luta "não contra o sangue e a carne" (Ef 6:12), com armas "não carnais" (2Co 10:4). Usar Js 10 para justificar violência religiosa, como já se fez nas cruzadas e em conquistas coloniais, é trair o texto.
+- **O texto não autoriza guerra santa hoje.** O *herem* foi uma ordem específica, limitada no tempo (a entrada em Canaã), no lugar (as cidades das nações de Canaã, Dt 20:16-17) e no propósito (juízo sobre uma cultura que Deus esperou por séculos, Gn 15:16; Lv 18:24-28; Dt 9:4-5). Fora disso, as próprias leis de Israel mandavam oferecer paz (Dt 20:10-15). Jesus repreendeu os discípulos que queriam fogo do céu sobre uma aldeia (Lc 9:54-55). A igreja luta "não contra o sangue e a carne" (Ef 6:12), com armas "não carnais" (2Co 10:4). Usar Js 10 para justificar violência religiosa é trair o texto.
 - **O *herem* não é limpeza étnica arbitrária.** Os próprios textos mostram que estrangeiros que se voltaram para o Deus de Israel foram poupados: Raabe (Js 2; 6), os gibeonitas (Js 9-10). E Israel não tinha imunidade: Acã foi tratado como Jericó (Js 7), e o povo seria expulso da terra pelos mesmos pecados (Lv 18:28; Dt 8:19-20). O critério é moral e religioso, não racial.
 - **A linguagem de "não deixou ninguém" é, ao menos em parte, linguagem de convenção.** Os relatos de guerra antigos (egípcios, assírios, moabitas) dizem que o inimigo foi "aniquilado" mesmo quando ele continua existindo (a estela de Mesa, de Moabe, diz que "Israel pereceu para sempre"). O próprio livro de Josué registra sobreviventes (Js 10:20; 11:22; 13:1-6; 15:63; 16:10; 17:12-13), e Juízes 1 mostra cidades a reconquistar. Isso não elimina o peso moral do texto, mas impede leituras ingênuas.
-- **Mesmo assim, não suavize o texto até ele dizer nada.** O capítulo descreve juízo real, com mortos reais, e o atribui a Deus. O pregador não precisa pedir desculpas por Deus, nem precisa tratar o assunto com frieza. O juízo de Deus é terrível, e por isso a cruz é necessária (ver a parte 12).
+- **Mesmo assim, não suavize o texto até ele dizer nada.** O capítulo descreve juízo real, com mortos reais, e o atribui a Deus. O juízo de Deus é terrível, e por isso a cruz é necessária (ver a parte 12).
 - **O "dia longo" não é base para teoria científica.** No séc. XVII, Js 10 foi usado contra Copérnico e Galileu, como se ensinasse que o sol gira em torno da terra. O texto usa linguagem de observador ("o sol se deteve"), como nós ainda falamos de "nascer do sol". Também é preciso evitar a lenda, que circula desde os anos 1960, de que cientistas da NASA teriam "encontrado o dia perdido de Josué" em cálculos de computador. A própria NASA desmentiu; não use isso no púlpito.
 - **Não transforme o v. 14 em técnica.** "Deus atendeu à voz de um homem" não ensina que o crente pode dar ordens à natureza ou "decretar" o que quer. Josué orou em uma batalha que Deus mesmo mandou travar, depois de ouvir "nas tuas mãos os entreguei" (v. 8). O texto diz que o dia foi único: "nem antes nem depois".
-- **Cuidado com alegorias.** Não é preciso fazer de cada uma das sete cidades um pecado a ser vencido, nem dos cinco reis "cinco sentidos". A aplicação espiritual da conquista é legítima (o próprio Woodward e muitos pregadores a fazem), mas deve partir do sentido histórico e seguir as pontes que o Novo Testamento constrói.
+- **Cuidado com alegorias:** as sete cidades não são sete pecados, nem os cinco reis "cinco sentidos". A aplicação espiritual da conquista é legítima, mas parte do sentido histórico e segue as pontes do Novo Testamento.
 
 **Leitura cristocêntrica**
 - **Josué e Jesus têm o mesmo nome.** *Yehoshua* em hebraico e *Iēsous* na Septuaginta: "o SENHOR salva". Hebreus 4:8 lembra que Josué não deu o descanso definitivo; o verdadeiro Josué é Jesus.
@@ -456,7 +452,7 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 
 **Para a igreja**
 1. **Defenda quem chega:** novos convertidos que "fizeram paz" com Cristo muitas vezes sofrem oposição em casa e no trabalho. A igreja deve "subir depressa" em socorro deles.
-2. **Celebre as vitórias em comunidade:** como os capitães que tocaram a vitória, a igreja precisa ouvir testemunhos para crescer em coragem (v. 25).
+2. **Celebre as vitórias em comunidade:** testemunhos fazem crescer a coragem (v. 25).
 
 **Pontes com os outros estudos, sermões e livros**
 - **Josué 1:** "ninguém te poderá resistir" (1:5) e "sê forte e corajoso" (1:6-9): Js 10:8 e 25 mostram as duas promessas cumpridas e repassadas.
@@ -482,7 +478,7 @@ Para o púlpito, o essencial é o que o v. 14 sublinha: um dia único, em que o 
 **O caminho até a cruz:**
 1. **Um Salvador com o nome de Josué.** "Lhe porás o nome de Jesus, porque ele salvará o seu povo dos pecados deles" (Mt 1:21). O nome que os gibeonitas invocaram com "livra-nos" (*hoshi'enu*) é o nome do Messias.
 2. **Ele recebe estrangeiros na aliança.** Como os gibeonitas, nós éramos "estranhos às alianças da promessa" (Ef 2:12), e chegamos a ele sem nada de bom para oferecer. Ele não nos lançou fora (Jo 6:37).
-3. **O dia sem igual.** Em Gibeão, o sol não se apressou a pôr-se. No Calvário, "houve trevas sobre toda a terra" desde o meio-dia até as três horas (Mt 27:45; Lc 23:44-45). No primeiro dia, Deus ouviu a voz de um homem e pelejou contra os inimigos de Israel. No segundo, o Filho clamou "Deus meu, Deus meu, por que me desamparaste?" (Mt 27:46), e o Pai não poupou o próprio Filho (Rm 8:32).
+3. **O dia sem igual.** Em Gibeão, o sol não se apressou a pôr-se. No Calvário, "houve trevas sobre toda a terra" desde o meio-dia até as três horas (Mt 27:45; Lc 23:44-45). No primeiro, Deus ouviu a voz de um homem; no segundo, o Filho clamou "Deus meu, Deus meu, por que me desamparaste?" (Mt 27:46), e o Pai não poupou o próprio Filho (Rm 8:32).
 4. **O madeiro.** Os reis inimigos foram pendurados "em cinco madeiros [...] até à tarde" e retirados ao pôr do sol, porque Dt 21:23 o exigia. Jesus foi pendurado num madeiro, e os seus corpos foram retirados antes do pôr do sol pelo mesmo motivo (Jo 19:31). Ele ocupou o lugar dos inimigos de Deus: "Cristo nos resgatou da maldição da lei, fazendo-se ele próprio maldição em nosso lugar" (Gl 3:13).
 5. **A cova e a pedra.** Os reis foram lançados na cova e grandes pedras foram postas à boca dela, "até ao dia de hoje". Jesus também foi posto num sepulcro cavado na rocha, e uma grande pedra foi rolada à porta (Mt 27:60). A diferença: a pedra dos reis está lá até hoje; a de Jesus foi removida ao terceiro dia (Mt 28:2).
 6. **Os inimigos debaixo dos pés.** Ressuscitado, Cristo "despojou os principados e as potestades [...] triunfando deles na cruz" (Cl 2:15), e está assentado aguardando "até que os seus inimigos sejam postos por estrado dos seus pés" (Hb 10:13). O que os capitães de Josué viram com cinco reis, a igreja verá com o pecado, o diabo e a morte (1Co 15:25-26).
