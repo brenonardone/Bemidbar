@@ -53,7 +53,7 @@ Cinco perguntas guiam o estudo:
 - **A promessa cumprida.** No início do livro, Josué lembrou o acordo e eles responderam: "Tudo quanto nos ordenaste faremos" (Js 1:16). Quarenta mil homens armados atravessaram (4:12-13). Josué 22 fecha esse parêntese: a promessa foi cumprida até o fim.
 - **Siló.** Depois de Gilgal, o tabernáculo foi armado em Siló, no território de Efraim (18:1). Ali se fez o sorteio das últimas tribos (18-19) e ali o povo se reúne agora (22:9, 12). Siló será o centro de culto até os dias de Eli e Samuel (1Sm 1-4).
 - **O Jordão como fronteira.** O vale do Jordão é uma fenda profunda, o ponto mais baixo da terra. Na prática, separava as tribos do leste das do oeste: geografia, economia e, com o tempo, costumes diferentes. A terra prometida em sentido estrito era Canaã, a oeste do rio (Nm 34:1-12); a Transjordânia foi uma concessão. Daí o receio dos vv. 24-25.
-- **"Gelilot" (v. 10).** A expressão *gelilot hayYarden* pode ser um nome de lugar (Gelilote, cf. 18:17) ou "os distritos, a região" do Jordão. O local exato do altar é incerto. O v. 11 ("defronte da terra de Canaã [...] do lado dos filhos de Israel") sugere a margem ocidental, o que tornava o gesto ainda mais provocador aos olhos de Siló; alguns intérpretes o põem na margem oriental. O texto não resolve.
+- **"Gelilot" (v. 10).** Pode ser nome de lugar (Gelilote, cf. 18:17) ou "a região" do Jordão. O v. 11 sugere que o altar ficava na margem ocidental, o que o tornava mais provocador; alguns o põem na oriental. O texto não resolve.
 
 **Contexto literário**
 - Josué tem duas grandes metades: a **conquista** (caps. 1-12) e a **repartição** (caps. 13-21). Josué 21 terminou com o resumo glorioso: "Nenhuma promessa falhou de todas as boas palavras que o SENHOR falara à casa de Israel; tudo se cumpriu" (21:45). Os caps. 22-24 formam o **epílogo**: a volta das tribos do oriente (22), o discurso de despedida de Josué (23) e a renovação da aliança em Siquém (24).
@@ -171,7 +171,7 @@ Cinco perguntas guiam o estudo:
 **Grego (Septuaginta, v. 22a):** *Ho theos theos estin kyrios, kai ho theos theos kyrios autos oiden, kai Israēl autos gnōsetai*, "o Deus dos deuses é o Senhor, sim, o Deus dos deuses, o Senhor, ele sabe, e Israel mesmo saberá".
 </details>
 
-- **v. 21, a resposta:** os acusados não contra-atacam, não reclamam do tom, não lembram os anos de guerra em favor dos irmãos (que seriam um bom argumento). Respondem à pergunta.
+- **v. 21, a resposta:** os acusados não contra-atacam nem lembram os anos de guerra pelos irmãos. Respondem à pergunta.
 - **v. 22, um juramento duplo:** "O Poderoso, Deus, o SENHOR" (*El, Elohim, YHWH*), duas vezes. São três nomes de Deus empilhados, repetidos como um grito. É a confissão mais solene possível: eles chamam Deus por inteiro como testemunha. A mesma tríade aparece no Sl 50:1 ("o Poderoso, o SENHOR Deus, fala").
   - **"ele o sabe, e Israel mesmo o saberá":** o primeiro tribunal é Deus, que vê o coração; o segundo é o povo, que verá os frutos. Eles se submetem aos dois.
   - **"hoje, não nos preserves":** é uma autoimprecação. Se mentimos, que Deus não nos poupe. Ninguém fala assim com a consciência pesada.
@@ -362,14 +362,13 @@ Cinco perguntas guiam o estudo:
 
 1. Eu cumpro a palavra até o fim, mesmo quando já recebi a minha parte e o resto interessa só aos outros?
 2. Quando a batalha termina, o meu amor por Deus continua o mesmo, ou eu só sei ser fiel em tempo de guerra?
-3. Com quem eu tenho repartido as bênçãos que recebi?
-4. Que "altares" eu já julguei de longe, sem nunca perguntar o que significavam?
-5. O meu zelo pela verdade vem acompanhado de generosidade, ou só de acusação?
-6. Quando sou acusado injustamente, eu respondo com verdade e mansidão, ou com contra-ataque?
-7. Há pessoas na minha igreja que se sentem "do outro lado do Jordão", como se não tivessem parte no Senhor?
-8. O que estou construindo hoje para que os meus netos saibam que pertencem ao povo de Deus?
-9. Quando descubro que um irmão era inocente, eu me alegro e encerro o assunto, ou continuo comentando?
-10. A minha unidade com outros cristãos gira em torno de Cristo crucificado ou de preferências, margens e estilos?
+3. Que "altares" eu já julguei de longe, sem nunca perguntar o que significavam?
+4. O meu zelo pela verdade vem acompanhado de generosidade, ou só de acusação?
+5. Quando sou acusado injustamente, eu respondo com verdade e mansidão, ou com contra-ataque?
+6. Há pessoas na minha igreja que se sentem "do outro lado do Jordão", como se não tivessem parte no Senhor?
+7. O que estou construindo hoje para que os meus netos saibam que pertencem ao povo de Deus?
+8. Quando descubro que um irmão era inocente, eu me alegro e encerro o assunto, ou continuo comentando?
+9. A minha unidade com outros cristãos gira em torno de Cristo crucificado ou de preferências, margens e estilos?
 
 ---
 
@@ -378,11 +377,9 @@ Cinco perguntas guiam o estudo:
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros e cursos que você acompanha.*
 
 1. **Jefté e os efraimitas (B, Jz 12:1-6).** Gerações depois, em Gileade, outra crise entre as margens do Jordão terminou de outro jeito: sem conversa, com insultos ("fugitivos de Efraim") e com a senha "Chibolete" nos vaus do rio. Quarenta e dois mil morreram. É Josué 22 sem a delegação de Fineias.
-2. **Paulo e Barnabé em Jerusalém (B, At 15).** Uma controvérsia que podia dividir judeus e gentios foi levada a uma reunião, com debate franco, escuta e uma carta que "pareceu bem ao Espírito Santo e a nós". O resultado foi alegria (At 15:31).
-3. **John Wesley e o "espírito católico" (H).** No sermão "O espírito católico", baseado em 2Rs 10:15 ("é o teu coração reto para com o meu?"), Wesley defendeu que cristãos podem discordar em formas de culto e de governo sem deixar de se amar e cooperar, desde que concordem no essencial: Cristo, a fé que opera pelo amor. Era, em outra linguagem, o espírito de Josué 22.
-4. **A aliança no dedo (C).** Uma aliança de casamento não é o casamento; é um sinal dele. Ninguém sensato acha que o anel compete com o cônjuge. O altar de testemunho era isso: uma aliança no dedo de Gileade, dizendo "pertenço".
-5. **Woodward e "muita Canaã para conquistar" (L).** No curso *Encontro com a Palavra*, Dick Woodward mostra que os capítulos 14 a 23 de Josué têm um lado negativo: as tribos não terminaram de expulsar os cananeus ([01:10:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4200s)). Josué 22 mostra que, além dos inimigos de fora, há a ameaça de dentro: a divisão entre irmãos.
-6. **Francis Schaeffer e "a marca do cristão" (H).** No livreto *A marca do cristão*, Schaeffer, comentando Jo 13:35 e Jo 17:21, defendeu que o mundo tem o direito de julgar se somos discípulos de Cristo pelo amor visível entre nós. Em *Josué e o fluxo da história bíblica*, ele usa este capítulo como modelo: pureza e amor juntos, nenhum dos dois sacrificado.
+2. **John Wesley e o "espírito católico" (H).** No sermão "O espírito católico", baseado em 2Rs 10:15 ("é o teu coração reto para com o meu?"), Wesley defendeu que cristãos podem discordar em formas de culto e de governo sem deixar de se amar e cooperar, desde que concordem no essencial: Cristo, a fé que opera pelo amor. Era, em outra linguagem, o espírito de Josué 22.
+3. **A aliança no dedo (C).** Uma aliança de casamento não é o casamento; é um sinal dele. Ninguém sensato acha que o anel compete com o cônjuge. O altar de Gileade era isso: um sinal que dizia "pertenço".
+4. **Woodward e "muita Canaã para conquistar" (L).** No curso *Encontro com a Palavra*, Dick Woodward mostra que os capítulos 14 a 23 de Josué têm um lado negativo: as tribos não terminaram de expulsar os cananeus ([01:10:00](https://www.youtube.com/watch?v=EbTg_zNoebs&t=4200s)). Josué 22 mostra que, além dos inimigos de fora, há a ameaça de dentro: a divisão entre irmãos.
 
 ---
 
