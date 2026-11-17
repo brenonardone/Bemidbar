@@ -21,7 +21,7 @@ const TITULOS: Record<string, string> = {
   "05": "Jó a Cantares", "06": "Isaías a Daniel", "07": "Oseias a Malaquias", "08": "Evangelho de Mateus",
   "09": "Evangelho de Lucas", "10": "Evangelho de João", "11": "Atos dos Apóstolos", "12": "Romanos",
   "13": "1 Coríntios", "14": "2 Coríntios", "15": "Gálatas", "16": "Efésios", "17": "Tessalonicenses",
-  "18": "Timóteo", "19": "Hebreus", "20": "Tiago", "21": "Pedro", "22": "Parte 22", "23": "Apocalipse",
+  "18": "Timóteo", "19": "Hebreus", "20": "Tiago", "21": "Pedro", "22": "Cartas de João", "23": "Apocalipse",
 };
 
 type Livro = { titulo: string; ini: number; fich?: string };
