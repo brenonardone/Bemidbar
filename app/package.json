@@ -5,6 +5,7 @@
   "description": "Painel de estudos bíblicos e livros em escrita — gera um único dist/index.html",
   "scripts": {
     "build": "node scripts/build.ts",
+    "build:encontro": "node scripts/build-encontro.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
