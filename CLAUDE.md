@@ -16,6 +16,7 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
   5. Evangelhos e Atos (`evangelhos`): https://claude.ai/artifact/XXR3AdqYgkukvSgbeVWvZS
   6. Cartas e Apocalipse (`cartas`): https://claude.ai/artifact/VCAijMfZ9CRsKYZtdDZa2C
   7. Livros e sermões (`livros`: manuscritos, estudos de livros, O Comum Extraordinário, pregadores, Encontro com a Palavra, estudos temáticos): https://claude.ai/artifact/2cFCCJY2UeocurmLwBK46t
+  8. Encontro com a Palavra, transcrições completas (`encontro`, privado, só para leitura pessoal): https://claude.ai/artifact/EUzvp7tue38sMr19JKnbDT. Gerado com `npm run build:encontro` a partir dos .txt que o usuário envia, guardados em `app/encontro-transcricoes/` (ignorada pelo git, como o `app/dist/encontro.html`). As transcrições nunca vão para o repositório.
   Cada painel tem só o seu conteúdo (estudos, esboços e glossário dos seus livros) e links para os outros. Os novos levam `capabilities: {"downloads": true}` (Exportar PDF).
 - Não abrir PR sem pedido.
 - Livros próprios (`livros/*.docx`): estilo literário; referências bíblicas só nos apêndices/glossários.
