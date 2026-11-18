@@ -1,4 +1,4 @@
-import type { Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
+import type { Cenario, Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
 import { exportarPdf } from "./pdf.ts";
 import { apresentar } from "./apresentacao.ts";
@@ -87,6 +87,7 @@ function abas(rota: string): void {
     ["esbocos", "Esboços Homiléticos"],
     ["leituras", "Estudos de Livros"],
     ["glossario", "Glossário"],
+    ["cenarios", "Cenários"],
     ["sermoes", "O Comum Extraordinário"],
     ["pregadores", "Pregadores"],
     ["encontro", "Encontro com a Palavra"],
@@ -98,6 +99,7 @@ function abas(rota: string): void {
     esbocos: dados.esbocos.length,
     leituras: dados.leituras.length,
     glossario: dados.glossario.length,
+    cenarios: dados.cenarios.length,
     sermoes: dados.sermoes.length,
     pregadores: dados.pregadores.length,
     encontro: dados.encontro.length,
@@ -112,6 +114,7 @@ function abas(rota: string): void {
           (h === "estudos" && rota.startsWith("estudo-")) ||
           (h === "esbocos" && rota.startsWith("esboco-")) ||
           (h === "leituras" && rota.startsWith("leitura-")) ||
+          (h === "cenarios" && rota.startsWith("cenario-")) ||
           (h === "sermoes" && rota.startsWith("sermao-")) ||
           (h === "pregadores" && rota.startsWith("pregador-")) ||
           (h === "encontro" && rota.startsWith("encontro-")) ||
@@ -561,6 +564,73 @@ function vEncontro(): void {
   }`;
 }
 
+/** Cenários em 3D (Blender): galeria de cartões com a primeira imagem como capa. */
+function vCenarios(): void {
+  app.innerHTML = `${secao("Cenários", "maquetes em 3D, nas medidas do texto")}
+    <div class="resultados cenarios">${dados.cenarios
+      .map(
+        (c) => `<a class="card res cenario-card" href="#cenario-${c.id}">
+          ${c.imagens[0] ? `<img src="${c.imagens[0].src}" alt="" loading="lazy">` : ""}
+          <span class="rotulo">${escapeHtml([NOME_LIVRO[c.livro], `${c.imagens.length} vistas`].filter(Boolean).join(" · "))}</span>
+          <strong>${escapeHtml(c.titulo)}</strong>
+          ${c.textos ? `<span class="res-trecho">${escapeHtml(c.textos)}</span>` : ""}
+        </a>`,
+      )
+      .join("")}</div>`;
+}
+
+function vCenario(id: string): void {
+  const c: Cenario | undefined = dados.cenarios.find((x) => x.id === id);
+  if (!c) return vCenarios();
+  const refs = refsUnicas(c.refs);
+  app.innerHTML = `
+    <a href="#cenarios" class="voltar">← Cenários</a>
+    <header class="leitor-cab card">
+      <span class="rotulo">${escapeHtml(["Cenário", NOME_LIVRO[c.livro]].filter(Boolean).join(" · "))}</span>
+      <h1>${escapeHtml(c.titulo)}</h1>
+      ${c.textos ? `<p class="hero-sub">${escapeHtml(c.textos)}</p>` : ""}
+      ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
+    </header>
+    <div class="galeria">${c.imagens
+      .map(
+        (im, n) => `<figure class="card vista">
+          <button type="button" class="vista-img" data-vista="${n}" aria-label="Ampliar a vista ${n + 1}"><img src="${im.src}" alt="${escapeHtml(im.legenda)}" loading="lazy"></button>
+          <figcaption>${escapeHtml(im.legenda)}</figcaption>
+        </figure>`,
+      )
+      .join("")}</div>
+    <article class="card prose">${c.html}</article>`;
+  ligarRefs();
+  app.querySelectorAll<HTMLButtonElement>("[data-vista]").forEach((b) =>
+    b.addEventListener("click", () => ampliar(c, Number(b.dataset.vista))),
+  );
+}
+
+/** Mostra uma vista em tela cheia; setas trocam de vista, Esc ou clique fecham. */
+function ampliar(c: Cenario, n: number): void {
+  const caixa = document.createElement("div");
+  caixa.className = "lupa";
+  caixa.setAttribute("role", "dialog");
+  caixa.setAttribute("aria-modal", "true");
+  const mostrar = () => {
+    const im = c.imagens[n];
+    caixa.innerHTML = `<img src="${im.src}" alt="${escapeHtml(im.legenda)}"><p>${escapeHtml(im.legenda)} <small>(${n + 1}/${c.imagens.length})</small></p>`;
+  };
+  const fechar = () => {
+    caixa.remove();
+    document.removeEventListener("keydown", teclas);
+  };
+  const teclas = (ev: KeyboardEvent) => {
+    if (ev.key === "Escape") fechar();
+    else if (ev.key === "ArrowRight") (n = (n + 1) % c.imagens.length), mostrar();
+    else if (ev.key === "ArrowLeft") (n = (n - 1 + c.imagens.length) % c.imagens.length), mostrar();
+  };
+  caixa.addEventListener("click", fechar);
+  document.addEventListener("keydown", teclas);
+  mostrar();
+  document.body.appendChild(caixa);
+}
+
 function vPregadores(): void {
   app.innerHTML = `${secao("Pregadores", "vida, teologia e pregação")}${
     dados.pregadores.length
@@ -843,6 +913,8 @@ function render(): void {
   if (rota === "leituras") return vLeituras();
   if (rota === "sermoes") return vSermoes();
   if (rota === "pregadores") return vPregadores();
+  if (rota === "cenarios") return vCenarios();
+  if (rota.startsWith("cenario-")) return vCenario(rota.slice(8));
   if (rota === "encontro") return vEncontro();
   for (const l of dados.encontro) {
     const nome = [l.titulo, l.autor].filter(Boolean).join(" · ");

@@ -12,7 +12,7 @@ import { unzipSync, strFromU8 } from "fflate";
 import { marked } from "marked";
 import { NOME_LIVRO, extrairRefs } from "../src/refs.ts";
 import { textoPlano } from "../src/texto.ts";
-import type { Bloco, Capitulo, Dados, Estudo, Leitura, Livro, Painel, Termo } from "../src/types.ts";
+import type { Bloco, Capitulo, Cenario, Dados, Estudo, Leitura, Livro, Painel, Termo } from "../src/types.ts";
 import { ORDEM_LIVRO } from "../src/refs.ts";
 
 const APP = path.resolve(import.meta.dirname, "..");
@@ -23,6 +23,7 @@ const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
 const PASTA_PREGADORES = path.join(APP, "pregadores");
 const PASTA_ENCONTRO = path.join(APP, "encontro");
+const PASTA_CENARIOS = path.join(APP, "cenarios");
 const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
 const PASTA_LIVROS = path.join(RAIZ, "livros");
 const TITULOS_LIVROS: Record<string, string> = {
@@ -275,6 +276,49 @@ function lerSermoes(): Estudo[] {
     });
 }
 
+/**
+ * Cenários em 3D: uma pasta por cenário em app/cenarios/, com cenario.md e as imagens (.jpg/.png).
+ * As linhas "![legenda](arquivo.jpg)" viram a galeria (imagens embutidas no painel); "**Livro:**" decide o painel.
+ */
+function lerCenarios(): Cenario[] {
+  let pastas: string[] = [];
+  try {
+    pastas = readdirSync(PASTA_CENARIOS).filter((n) => statSync(path.join(PASTA_CENARIOS, n)).isDirectory());
+  } catch {
+    return [];
+  }
+  const tipos: Record<string, string> = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
+  return pastas.flatMap((pasta) => {
+    const dir = path.join(PASTA_CENARIOS, pasta);
+    let md = "";
+    try {
+      md = readFileSync(path.join(dir, "cenario.md"), "utf8");
+    } catch {
+      return [];
+    }
+    const imagens: Cenario["imagens"] = [];
+    const corpo = md.replace(/^!\[([^\]]*)\]\(([^)]+)\)\s*$/gm, (_m, legenda: string, arq: string) => {
+      const tipo = tipos[path.extname(arq).toLowerCase()];
+      if (tipo) imagens.push({ legenda, src: `data:${tipo};base64,${readFileSync(path.join(dir, arq)).toString("base64")}` });
+      return "";
+    });
+    const limpo = corpo.replace(/^##\s+Vistas\s*\n(\s*\n)*/m, "");
+    const texto = textoPlano(limpo);
+    return [
+      {
+        id: slug(pasta).slice(-60),
+        titulo: /^#\s+(.+)$/m.exec(md)?.[1].trim() ?? pasta,
+        livro: ABREV_DE[slug(campo(md, "Livro") ?? "")] ?? "",
+        textos: campo(md, "Textos") ?? "",
+        imagens,
+        html: marked.parse(limpo.replace(/^#\s+.+\n/m, ""), { async: false, gfm: true, breaks: true }),
+        texto,
+        refs: extrairRefs(texto),
+      },
+    ];
+  });
+}
+
 const decodificar = (s: string) =>
   s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
 
@@ -363,6 +407,7 @@ function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, str
     encontro: biblico ? [] : d.encontro,
     sermoes: biblico ? [] : d.sermoes,
     livros: biblico ? [] : d.livros,
+    cenarios: d.cenarios.filter((c) => (biblico ? livros.includes(c.livro) : !c.livro)),
   };
 }
 
@@ -378,6 +423,7 @@ async function main(): Promise<void> {
     encontro: [],
     sermoes: lerSermoes(),
     livros: lerLivros(),
+    cenarios: lerCenarios(),
   };
   const leituras = lerLeituras();
   dados.esbocos = lerEsbocos(dados.estudos, leituras);
@@ -402,7 +448,9 @@ async function main(): Promise<void> {
     // estudos e esboços vão só com o markdown (o navegador monta o HTML e o texto de busca): o painel fica bem menor
     const enxuto = { ...d, estudos: d.estudos.map(compactar), esbocos: d.esbocos.map(compactar) };
     const json = gzipSync(Buffer.from(JSON.stringify(enxuto)), { level: 9 }).toString("base64");
-    const html = `<title>Bemidbar · ${p.nome}</title>
+    const html = `<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bemidbar · ${p.nome}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Bemidbar · ${p.nome}: estudos bíblicos, esboços e glossário">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -426,7 +474,7 @@ async function main(): Promise<void> {
     const kb = (Buffer.byteLength(html) / 1024).toFixed(0);
     console.log(
       `dist/${p.id}.html`.padEnd(24) +
-        `${kb.padStart(6)} KB · ${d.estudos.length} estudos · ${d.esbocos.length} esboços · ${d.glossario.length} termos` +
+        `${kb.padStart(6)} KB · ${d.estudos.length} estudos · ${d.esbocos.length} esboços · ${d.glossario.length} termos · ${d.cenarios.length} cenários` +
         (p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
     );
   }
