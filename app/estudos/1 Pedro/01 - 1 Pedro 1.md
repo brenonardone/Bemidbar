@@ -46,11 +46,12 @@ Quatro perguntas guiam o estudo:
 
 ## 3. Panorama e contexto
 
-### Introdução ao livro de 1 Pedro
+**Introdução ao livro de 1 Pedro**
 
 **Autor**
-- A carta se apresenta como de "Pedro, apóstolo de Jesus Cristo" (1:1), que se chama também "presbítero como eles, e testemunha dos sofrimentos de Cristo" (5:1). A tradição da igreja antiga é unânime: a carta é citada ou ecoada muito cedo (2 Pedro 3:1 a pressupõe; Policarpo de Esmirna a usa no começo do século II; Ireneu a cita com o nome de Pedro).
-- **A questão do grego:** o grego de 1 Pedro é bom, mais elegante do que se esperaria de um pescador da Galileia (At 4:13, "iletrados e incultos", quer dizer, sem formação rabínica, não analfabetos). Muitos estudiosos críticos atribuem a carta a um discípulo de Pedro, depois da sua morte. A explicação mais simples, e a que a própria carta oferece, é o secretário: "Por meio de Silvano, que para vós outros é fiel irmão, como também o considero, vos escrevo resumidamente" (5:12). Silvano (o Silas de Atos) era cidadão romano, companheiro de Paulo, coautor de 1 e 2 Tessalonicenses, e teria dado forma grega ao pensamento de Pedro. Há quem entenda que Silvano foi só o portador da carta; mesmo assim, uma pessoa que viveu trinta anos no mundo greco-romano podia melhorar muito o seu grego.
+- A carta se apresenta como de "Pedro, apóstolo de Jesus Cristo" (1:1), que se chama também "presbítero como eles, e testemunha dos sofrimentos de Cristo" (5:1). A tradição da igreja antiga é unânime: a carta é citada ou ecoada muito cedo (2 Pedro 3:1 a pressupõe; Policarpo de Esmirna a usa na primeira metade do século II; Ireneu a cita com o nome de Pedro).
+- **A questão do grego:** o grego de 1 Pedro é bom, mais elegante do que se esperaria de um pescador da Galileia (At 4:13, "iletrados e incultos", quer dizer, sem formação rabínica, não analfabetos). Muitos estudiosos críticos atribuem a carta a um discípulo de Pedro, depois da sua morte. A explicação mais simples, e a que a própria carta oferece, é o secretário: "Por meio de Silvano, que para vós outros é fiel irmão, como também o considero, vos escrevo resumidamente" (5:12). Silvano (o Silas de Atos), companheiro de Paulo e cidadão romano, teria dado forma grega ao pensamento de Pedro. Há quem entenda que ele foi só o portador da carta.
+
 **Data e local**
 - "Aquela que se encontra em Babilônia, também eleita, vos saúda, como igualmente meu filho Marcos" (5:13). "Babilônia" era um nome cristão para Roma, a capital do império que, como a antiga Babilônia, mantinha o povo de Deus no exílio (cf. Ap 17-18). A tradição põe Pedro e Marcos em Roma no fim da vida do apóstolo.
 - A data mais provável é **c. 62-64 d.C.**, antes da morte de Pedro sob Nero (c. 64-68). A carta ainda manda "honrai o rei" (2:17) e fala de uma hostilidade mais social do que oficial, mas já sente "o fogo ardente" que vem (4:12).
@@ -58,6 +59,7 @@ Quatro perguntas guiam o estudo:
 **Destinatários**
 - "Os eleitos que são forasteiros da Dispersão no Ponto, Galácia, Capadócia, Ásia e Bitínia" (1:1): cinco regiões da Ásia Menor (atual Turquia), ao norte dos montes Tauro. A ordem parece descrever a rota de um mensageiro que desembarcaria no Ponto, faria um circuito pelas províncias e voltaria à Bitínia.
 - **Judeus ou gentios?** A linguagem é toda de Israel ("Dispersão", "eleitos", "sacerdócio real", "nação santa"), mas os leitores são, na maioria, gentios: viviam antes "na vossa ignorância" (1:14), receberam um "fútil procedimento que vossos pais vos legaram" (1:18) e no passado faziam "a vontade dos gentios" (4:3). Pedro aplica à igreja de gentios e judeus os títulos de Israel. Ser cristão é ser o povo de Deus em diáspora.
+
 **Propósito**
 - O próprio Pedro o resume: "vos escrevo resumidamente, exortando e testificando, de novo, que esta é a genuína graça de Deus; nela estai firmes" (5:12). A carta quer:
   1. **consolar** cristãos que sofrem, mostrando que o sofrimento não é sinal de abandono, mas parte do caminho de Cristo (4:12-13);
@@ -75,15 +77,16 @@ Quatro perguntas guiam o estudo:
 | III | 4:12-5:11 | o sofrimento e a glória: participar dos sofrimentos de Cristo; os presbíteros e o rebanho; resistir ao diabo |
 | Conclusão | 5:12-14 | Silvano, Marcos, a "genuína graça de Deus" |
 
-### Contexto histórico
+**Contexto histórico**
 - **O exílio social:** os cristãos não participavam das refeições nos templos, das festas cívicas em honra aos deuses e ao imperador, nem da vida moral livre da cidade. Isso os tornava suspeitos: "estranham que não concorrais com eles ao mesmo excesso de devassidão, difamando-vos" (4:4). Eram chamados de ateus (não tinham ídolos), odiadores da humanidade e malfeitores.
-### Contexto literário
+
+**Contexto literário**
 - **1:1-2** é a saudação mais trinitária do NT: o Pai elege, o Espírito santifica, o Filho asperge com o seu sangue.
 - **1:3-12** é uma única frase longa no grego (como Ef 1:3-14), uma bênção (*berakah*) ao estilo das orações judaicas: "Bendito o Deus...".
-- **1:13-2:10** tira as consequências: santidade (1:13-21), amor (1:22-25), crescimento pela Palavra (2:1-3), identidade de povo de Deus (2:4-10). O estudo de **1 Pedro 2** continua exatamente daqui: "Despojando-vos, portanto..." (2:1) é a sequência de 1:22-25, e "o leite genuíno" (2:2) é a "palavra" de 1:23-25.
-### Contexto bíblico
+- **1:13-2:10** tira as consequências: santidade (1:13-21), amor (1:22-25), crescimento pela Palavra (2:1-3), identidade de povo de Deus (2:4-10). O estudo de **1 Pedro 2** continua daqui.
+
+**Contexto bíblico**
 - **Abraão, o primeiro peregrino:** "Sou estrangeiro e morador entre vós" (Gn 23:4). A Septuaginta traduz com *paroikos kai parepidēmos*, as duas palavras que Pedro usa (1:1, 17; 2:11). O cristão segue os passos de Abraão, que "aguardava a cidade que tem fundamentos" (Hb 11:9-10, 13).
-- **O Sinai (1:2):** em Êx 24:7-8, o povo diz "Tudo o que falou o SENHOR faremos e obedeceremos", e Moisés asperge o povo com "o sangue da aliança". Obediência e aspersão: a mesma sequência de 1Pe 1:2. *(Ver o estudo "Êxodo 24".)*
 - **Isaías 40 (1:24-25):** o grande capítulo de consolo para os exilados: "Consolai, consolai o meu povo" (Is 40:1). A palavra que permanece era a promessa de volta do exílio. Pedro a aplica a outro povo exilado: o evangelho é essa palavra.
 
 ---
@@ -134,8 +137,7 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 3-4, 7):** *³ Eulogētos ho theos kai patēr tou kyriou hēmōn Iēsou Christou, ho kata to poly autou eleos anagennēsas hēmas eis elpida zōsan di' anastaseōs Iēsou Christou ek nekrōn, ⁴ eis klēronomian aphtharton kai amianton kai amaranton [...] ⁷ hina to dokimion hymōn tēs pisteōs polytimoteron chrysiou tou apollymenou dia pyros de dokimazomenou heurethē eis epainon kai doxan kai timēn en apokalypsei Iēsou Christou.*
 </details>
 
-- **v. 3, "Bendito o Deus":** a carta começa em louvor, como as orações judaicas (*Barukh attah Adonai...*, "Bendito és tu, SENHOR"). As mesmas palavras abrem Ef 1:3 e 2Co 1:3. Antes de pedir algo dos leitores, Pedro leva os olhos deles para Deus.
-- **v. 3, "segundo a sua muita misericórdia":** a causa da salvação não está em nós, mas na "muita misericórdia" (*poly eleos*) de Deus. Misericórdia é o amor que se inclina para o miserável.
+- **v. 3, "Bendito o Deus":** a carta começa em louvor, como as orações judaicas (*Barukh attah Adonai...*, "Bendito és tu, SENHOR"). As mesmas palavras abrem Ef 1:3 e 2Co 1:3. A causa de tudo não está em nós, mas na "muita misericórdia" (*poly eleos*) de Deus.
 - **v. 3, "nos regenerou"** (*anagennēsas*, "fez nascer de novo"): o verbo só aparece aqui e no v. 23 no NT. É a linguagem de Jesus a Nicodemos (Jo 3:3-7). Ninguém se faz nascer; o nascimento é obra de outro. A vida cristã começa com um ato de Deus.
 - **v. 3, "para uma viva esperança":** a esperança dos pagãos era morta; a dos discípulos tinha morrido na sexta-feira (Lc 24:21, "Ora, nós esperávamos..."). Pedro sabia bem o que era isso. A esperança voltou a viver no domingo: "mediante a ressurreição de Jesus Cristo dentre os mortos". Ela é **viva** porque está ligada a um Cristo vivo, e porque dá vida a quem a tem.
 - **v. 4, a herança com três "nãos":** na terra prometida, a herança (*klēronomia*; no AT, *nachalah*) podia ser invadida, contaminada pela idolatria e destruída pela seca. A herança cristã é:
@@ -149,8 +151,8 @@ Quatro perguntas guiam o estudo:
   2. **"se necessário"** (*ei deon*): nenhuma provação é sem sentido; Deus permite só o que é preciso;
   3. **"várias provações"** (*poikilois peirasmois*, "multicoloridas"): a dor tem muitas cores. E a graça também: "a multiforme (*poikilē*) graça de Deus" (4:10). Para cada cor de provação, há uma cor de graça.
 - **v. 7, o ouro no fogo:** "para que, uma vez confirmado o valor da vossa fé (*to dokimion*, a parte aprovada no teste), muito mais preciosa do que o ouro perecível, mesmo apurado por fogo". A lógica é de menor para maior: se até o ouro, que um dia vai perecer, passa pelo fogo para ser purificado, quanto mais a fé, que é eterna. O fogo não destrói o ouro; tira a escória. O resultado é "louvor, glória e honra na revelação de Jesus Cristo": o próprio Cristo vai elogiar a fé que resistiu.
-- **v. 8, amar sem ver:** "a quem, não havendo visto, amais". Pedro tinha visto: andou com Jesus, viu os milagres, a transfiguração, o túmulo vazio. Os leitores, não. E mesmo assim amavam e criam. Lembra a palavra de Jesus a Tomé: "Bem-aventurados os que não viram e creram" (Jo 20:29). E a alegria deles é "indizível (*aneklalētos*, que não se pode expressar em palavras; só aqui no NT) e cheia de glória" (*dedoxasmenē*, "já glorificada": um pedaço da glória futura experimentado agora).
-- **v. 9, "obtendo o fim da vossa fé":** *komizomenoi*, "recebendo como pagamento, levando para casa" (presente: já estão recebendo). O "fim" (*telos*, o alvo, o resultado) é "a salvação da vossa alma". "Alma" aqui não é só a parte imaterial, mas a pessoa inteira, a vida (como o hebraico *nefesh*).
+- **v. 8, amar sem ver:** "a quem, não havendo visto, amais". Pedro tinha visto; os leitores, não, e mesmo assim amavam e criam. Lembra a palavra de Jesus a Tomé: "Bem-aventurados os que não viram e creram" (Jo 20:29). E a alegria deles é "indizível (*aneklalētos*, que não se pode expressar em palavras; só aqui no NT) e cheia de glória" (*dedoxasmenē*, "já glorificada": um pedaço da glória futura experimentado agora).
+- **v. 9, "obtendo o fim da vossa fé":** *komizomenoi*, "recebendo como pagamento, levando para casa". O "fim" (*telos*, o alvo, o resultado) é "a salvação da vossa alma".
 
 ### 4.3 A salvação que os profetas buscaram (1:10-12)
 
@@ -170,7 +172,6 @@ Quatro perguntas guiam o estudo:
 - **v. 11, "o Espírito de Cristo, que neles estava":** uma afirmação extraordinária. O Espírito que inspirou Isaías, Davi e Zacarias era "o Espírito de Cristo". Cristo já estava presente na profecia, falando de si mesmo antes de nascer. Por isso Jesus pôde abrir o AT aos discípulos de Emaús e mostrar "o que a seu respeito constava em todas as Escrituras" (Lc 24:25-27).
 - **v. 11, o resumo do AT:** "os sofrimentos referentes a Cristo e [...] as glórias que os seguiriam". O plural é importante: muitos sofrimentos (Sl 22; Is 53) e muitas glórias (ressurreição, ascensão, entronização, volta). É o mesmo resumo que Jesus deu: "Porventura, não convinha que o Cristo padecesse e entrasse na sua glória?" (Lc 24:26). Pedro, que tinha recusado o sofrimento (Mt 16:22), agora vê que ele vem antes da glória. E esse é também o caminho dos leitores (4:13; 5:10).
 - **v. 12, servos de outra geração:** "não para si mesmos, mas para vós outros, ministravam (*diēkonoun*, serviam como diáconos)". Os profetas foram garçons de um banquete que eles mesmos não comeram. Nós comemos o que eles serviram.
-- **v. 12, a pregação pelo Espírito:** o mesmo Espírito que falou nos profetas falou nos pregadores do evangelho, "pelo Espírito Santo enviado do céu" (alusão ao Pentecostes, At 2). Profecia e pregação apostólica têm a mesma fonte.
 - **v. 12, "coisas essas que anjos anelam perscrutar":** *parakypsai* é "inclinar-se para olhar", "espiar curvando-se". É o verbo usado para Pedro e para Maria olhando para dentro do túmulo vazio (Lc 24:12; Jo 20:5, 11). Os anjos se curvam para olhar a salvação que nós recebemos. Os profetas a desejaram; os anjos a admiram; nós a recebemos. Que grande salvação!
 
 ### 4.4 Santos, porque resgatados (1:13-21)
@@ -190,22 +191,21 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 13, 16, 18-19):** *¹³ Dio anazōsamenoi tas osphyas tēs dianoias hymōn, nēphontes, teleiōs elpisate epi tēn pheromenēn hymin charin en apokalypsei Iēsou Christou [...] ¹⁶ hagioi esesthe, hoti egō hagios [eimi] [...] ¹⁸ ou phthartois, argyriō ē chrysiō, elytrōthēte ek tēs mataias hymōn anastrophēs patroparadotou, ¹⁹ alla timiō haimati hōs amnou amōmou kai aspilou Christou.*
 </details>
 
-- **v. 13, "Por isso":** tudo o que foi dito (vv. 3-12) agora vira chamado. A esperança não é só um sentimento; tem consequências práticas.
-- **v. 13, três atitudes:**
+- **v. 13, "Por isso": três atitudes**, porque a esperança tem consequências práticas:
   1. **"cingindo o vosso entendimento"** (lit. "cingindo os lombos da vossa mente"): quem usava túnica longa amarrava a barra no cinto para correr, trabalhar ou lutar. Os israelitas comeram a Páscoa assim, prontos para sair do Egito (Êx 12:11). Pedro pede uma mente arregaçada, pronta para a ação, sem pensamentos soltos que fazem tropeçar;
   2. **"sede sóbrios"** (*nēphontes*): lucidez, domínio próprio, o contrário da embriaguez (cf. 4:7; 5:8, "sede sóbrios e vigilantes"). Pedro, que dormiu no Getsêmani, sabe o preço da falta de vigilância;
   3. **"esperai inteiramente"** (*teleiōs elpisate*, "esperai de modo completo"): é o único imperativo principal do v. 13. Não meia esperança, dividida entre Cristo e o mundo. E o objeto é "a graça que vos está sendo trazida (*pheromenēn*, presente: já vem a caminho) na revelação de Jesus Cristo". A volta de Cristo não será um juízo a temer, mas uma graça a receber.
 - **v. 14, "Como filhos da obediência":** expressão hebraica (como "filhos da luz"): filhos marcados pela obediência. "Não vos amoldeis" (*syschēmatizomenoi*, tomar a forma de um molde; só aqui e em Rm 12:2) "às paixões que tínheis anteriormente na vossa ignorância". Antes, os desejos davam forma à vida; agora, a forma vem do Pai.
 - **v. 15, a santidade tem modelo:** "segundo é santo aquele que vos chamou, tornai-vos santos também vós mesmos em todo o vosso procedimento (*anastrophē*: o jeito de viver, a conduta diária)". A santidade não é só para o templo ou para o culto; é "em todo" o procedimento: em casa, no trabalho, no mercado, na conversa.
-- **v. 16, "porque escrito está":** Pedro fundamenta a ordem na Escritura (Lv 11:44-45; 19:2). Em Levítico, a santidade de Israel aparecia na comida, no corpo, na justiça, no trato com o pobre. O "santo" (*qadosh*) é o separado, o diferente, o que pertence a Deus. Deus é santo: totalmente outro, puro, sem mistura. O povo dele é chamado a refletir esse caráter. O motivo não é "para que eu te aceite", mas "porque eu sou santo" e vocês são meus.
+- **v. 16, "porque escrito está":** Pedro fundamenta a ordem na Escritura (Lv 11:44-45; 19:2). O "santo" (*qadosh*) é o separado, o diferente, o que pertence a Deus. Deus é santo: totalmente outro, puro, sem mistura. O povo dele é chamado a refletir esse caráter. O motivo não é "para que eu te aceite", mas "porque eu sou santo" e vocês são meus.
 - **v. 17, Pai e Juiz:** "se invocais como Pai aquele que, sem acepção de pessoas (*aprosōpolēmptōs*, "sem olhar para o rosto": não se deixa impressionar por aparência, riqueza ou posição), julga segundo as obras de cada um". O Pai é também o Juiz. Intimidade não anula reverência. Por isso: "portai-vos com temor durante o tempo da vossa peregrinação (*paroikia*, a estada de um estrangeiro residente)". O temor aqui não é pavor de escravo, mas a reverência de um filho que não quer entristecer o Pai.
-- **v. 18, "sabendo":** a motivação mais forte para a santidade não é o medo do juízo, mas o conhecimento do preço. "Não foi mediante coisas corruptíveis, como prata ou ouro". Prata e ouro, os bens mais duráveis que o homem conhece, são "corruptíveis" diante do que Deus pagou. (Lembra Is 52:3: "sem dinheiro sereis resgatados".)
+- **v. 18, "sabendo":** a motivação mais forte para a santidade não é o medo do juízo, mas o conhecimento do preço. "Não foi mediante coisas corruptíveis, como prata ou ouro". (Lembra Is 52:3: "sem dinheiro sereis resgatados".)
 - **v. 18, "resgatados do vosso fútil procedimento que vossos pais vos legaram":**
   - **resgatados** (*elytrōthēte*, de *lytron*, o preço do resgate): libertados mediante pagamento;
   - **fútil** (*mataios*): vazio, sem resultado; a mesma palavra usada no AT grego para os ídolos;
   - **"que vossos pais vos legaram"** (*patroparadotos*, "transmitido pelos pais"): uma tradição de família. Os leitores tinham herdado deuses, costumes e um modo de viver vazio. O sangue de Cristo quebra correntes de gerações.
 - **v. 19, o preço:** "mas pelo precioso sangue (*timiō haimati*, sangue de alto valor, de preço incalculável), como de cordeiro sem defeito (*amōmos*) e sem mácula (*aspilos*), o sangue de Cristo". A frase grega guarda o nome para o fim: "...o de Cristo". A imagem é do cordeiro pascal (Êx 12:5), cujo sangue protegeu Israel e marcou a saída da escravidão, e também do Servo levado "como cordeiro ao matadouro" (Is 53:7). João Batista o tinha apresentado assim: "Eis o Cordeiro de Deus" (Jo 1:29, 36).
-- **v. 20, a cruz não foi improviso:** "conhecido (*proegnōsmenou*, o mesmo verbo da "presciência" do v. 2), com efeito, antes da fundação do mundo, porém manifestado no fim dos tempos, por amor de vós". Antes de existir Éden, já existia o plano do Cordeiro (cf. Ap 13:8). A cruz não foi um plano B depois do fracasso de Adão. E esse plano eterno foi executado "por amor de vós" (*di' hymas*): o centro da história de Deus passou por esses forasteiros da Ásia Menor.
+- **v. 20, a cruz não foi improviso:** "conhecido (*proegnōsmenou*, o mesmo verbo da "presciência" do v. 2), com efeito, antes da fundação do mundo, porém manifestado no fim dos tempos, por amor de vós". A cruz não foi um plano B depois do fracasso de Adão (cf. Ef 1:4; At 2:23). E esse plano eterno foi executado "por amor de vós" (*di' hymas*): o centro da história de Deus passou por esses forasteiros da Ásia Menor.
 - **v. 21, a fé tem um destino:** "que, por meio dele, tendes fé em Deus, o qual o ressuscitou dentre os mortos e lhe deu glória". Cristo é o caminho pelo qual chegamos a Deus. A ressurreição e a glória de Cristo (os "sofrimentos" e as "glórias" do v. 11) garantem que "a vossa fé e esperança estejam em Deus". O capítulo volta à "viva esperança" do v. 3.
 
 ### 4.5 Amor ardente, nascido da Palavra (1:22-25)
@@ -227,7 +227,7 @@ Quatro perguntas guiam o estudo:
 - **v. 23, por que amar assim:** "pois fostes regenerados" (o mesmo verbo do v. 3). Quem nasceu do mesmo Pai é irmão. A família cristã não nasce do sangue nem da escolha de afinidades, mas da mesma semente: "não de semente corruptível, mas de incorruptível, mediante a palavra de Deus, a qual vive e é permanente".
 - **v. 23, a semente:** *spora*, semente, gerou a palavra "esporo". A vida natural vem de uma semente que morre; a vida nova vem de uma semente que não morre: a Palavra de Deus (cf. Tg 1:18; Lc 8:11, "a semente é a palavra de Deus"). Por isso a vida nova é incorruptível como a herança (v. 4).
 - **vv. 24-25, Isaías 40:** Pedro cita o profeta do consolo. "Toda carne é como a erva" (no clima da Palestina, a erva brota com a chuva e seca em poucos dias com o vento quente do deserto). "Toda a sua glória, como a flor da erva": a beleza humana, a fama, o poder, os impérios. "Seca-se a erva, e cai a sua flor". "A palavra do Senhor, porém, permanece eternamente."
-- **v. 25, "Ora, esta é a palavra que vos foi evangelizada":** a palavra eterna de Isaías não é uma ideia abstrata; é o evangelho que eles ouviram. A pregação apostólica é a palavra de Deus que permanece. E é ela, a mesma que gerou a vida nova, que vai alimentá-la: "desejai ardentemente, como crianças recém-nascidas, o genuíno leite espiritual" (2:2). *(O estudo de 1 Pedro 2 começa exatamente aqui.)*
+- **v. 25, "Ora, esta é a palavra que vos foi evangelizada":** a palavra eterna de Isaías não é uma ideia abstrata; é o evangelho que eles ouviram. A pregação apostólica é a palavra de Deus que permanece. E é ela, a mesma que gerou a vida nova, que vai alimentá-la: "desejai ardentemente, como crianças recém-nascidas, o genuíno leite espiritual" (2:2).
 
 ---
 
@@ -274,14 +274,6 @@ Quatro perguntas guiam o estudo:
 | 22 | ἐκτενῶς | *ektenōs* | ardentemente | com intensidade, esticado (4:8; Lc 22:44; At 12:5) |
 | 23 | σπορά | *spora* | semente | a Palavra como semente que gera vida nova |
 
-**A Trindade no capítulo**
-
-| Pessoa | Verso | O que faz |
-|---|---|---|
-| O Pai | 2, 3, 17, 21 | elege, regenera, julga sem acepção, ressuscita e glorifica o Filho |
-| O Espírito | 2, 11, 12 | santifica, falou nos profetas como "Espírito de Cristo", capacita a pregação |
-| O Filho | 2, 3, 7, 11, 13, 19-21 | asperge com o sangue, ressuscitou, sofreu e foi glorificado, resgata como cordeiro, será revelado |
-
 **Observações literárias**
 1. **O que perece e o que permanece:** o capítulo é construído sobre esse contraste. Perecem o ouro (v. 7), a prata e o ouro do resgate (v. 18), a semente corruptível (v. 23), a erva e a flor (v. 24). Permanecem a herança incorruptível (v. 4), a fé provada (v. 7), o sangue precioso (v. 19), a semente incorruptível (v. 23) e a palavra do Senhor (v. 25).
 2. **Nascer de novo duas vezes:** "nos regenerou" (v. 3) pela ressurreição e "fostes regenerados" (v. 23) pela Palavra. O mesmo novo nascimento visto pela sua causa (a ressurreição de Cristo) e pelo seu meio (a Palavra pregada).
@@ -312,11 +304,12 @@ Quatro perguntas guiam o estudo:
 - **"Eleitos, segundo a presciência" (v. 2):** cristãos de tradição reformada entendem a presciência como o amor eletivo de Deus que antecede e causa a fé; cristãos de tradição arminiana/wesleyana entendem que Deus elege conhecendo de antemão a fé. O texto não foi escrito para alimentar esse debate, mas para consolar perseguidos: a salvação deles tem origem no coração do Pai. Note também que a mesma palavra é usada para Cristo no v. 20, onde o sentido é claramente de propósito, não só de informação. Pregue a eleição como Pedro a usa: para dar segurança, humildade e coragem.
 - **"Se necessário" (v. 6)** não ensina que Deus manda todo sofrimento com prazer, nem que toda doença ou perda é castigo. Ensina que nada escapa ao seu governo e que ele usa até a dor para o bem dos seus. Cuidado para não dizer a quem sofre "Deus quis isso", com frieza; Pedro fala com ternura: "por breve tempo".
 - **"Guardados pelo poder de Deus, mediante a fé" (v. 5):** as tradições divergem sobre a possibilidade de um crente verdadeiro cair. O texto põe as duas coisas lado a lado: o poder de Deus guarda, e a fé é o meio. Não pregue uma segurança que dispensa a fé perseverante, nem uma fé ansiosa que esquece o poder de Deus.
-- **"O Espírito de Cristo, que neles estava" (v. 11)** não quer dizer que os profetas entendiam tudo sobre Jesus. O próprio texto diz que eles "indagaram" e não sabiam o tempo nem as circunstâncias. A revelação é progressiva: o que estava em semente no AT floresce no NT.
 - **"Sede santos" (v. 16)** não é um chamado à perfeição sem pecado nesta vida, nem um retorno às leis alimentares de Levítico (que Cristo cumpriu, Mc 7:19; At 10). É o chamado a refletir o caráter de Deus em toda a conduta. A santidade de Levítico passava pelos alimentos; a santidade cristã passa pela mente, pela conduta e pelo amor.
 - **"Julga segundo as obras" (v. 17)** não contradiz a salvação pela graça. Somos salvos pelo sangue (vv. 18-19), não pelas obras; mas as obras serão avaliadas como evidência da fé e como serviço prestado (2Co 5:10). O temor é de filho, não de réu.
+
 **Leitura cristocêntrica**
 - O capítulo inteiro gira em torno de Cristo: ele é o **Senhor** de quem Pedro é apóstolo (v. 1); o **sangue** que asperge e purifica (v. 2); o **ressuscitado** que dá vida à esperança (v. 3); aquele que será **revelado** (vv. 7, 13); o **amado não visto** (v. 8); o **Espírito de Cristo** que falava nos profetas (v. 11); o **Messias sofredor e glorificado** que eles anunciaram (v. 11); o **Cordeiro sem defeito** cujo sangue nos resgatou (v. 19); aquele **conhecido antes da fundação do mundo** (v. 20); o **caminho** pelo qual cremos em Deus (v. 21); e, no centro da Palavra que permanece, o **evangelho** que nos foi anunciado (v. 25).
+
 ---
 
 ## 7. Divisão homilética
@@ -376,21 +369,19 @@ Quatro perguntas guiam o estudo:
 8. Eu leio o Antigo Testamento procurando Cristo, como os profetas e os anjos procuravam?
 9. A minha mente está "cingida", pronta para a ação, ou solta, tropeçando em pensamentos que me derrubam?
 10. Em que área do meu "procedimento" eu ainda não deixei a santidade de Deus entrar?
-11. Que "fútil procedimento" eu herdei da minha família e ainda não entreguei ao sangue de Cristo?
-12. Se eu realmente entendesse o preço do meu resgate, o que mudaria amanhã na minha vida?
 ---
 
 ## 9. Ilustrações
 
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros que você está lendo.*
 
-1. **Pedro diante do túmulo vazio (B, Lc 24:12; Jo 20:3-8; v. 3).** Pedro correu ao túmulo, "abaixando-se (*parakypsas*), viu os lençóis de linho" e voltou "maravilhado". A palavra que ele usa no v. 12 para os anjos que se curvam para olhar a salvação é a mesma. Pedro sabia o que era ver uma esperança morta voltar a viver.
-2. **O ourives e a prata (C, v. 7; Ml 3:3).** Conta-se uma história, muito repetida em púlpitos e sem fonte histórica conhecida, de uma mulher que foi ver um ourives trabalhar e perguntou como ele sabia quando a prata estava pura. Ele respondeu: "Quando eu vejo o meu rosto refletido nela". Use como parábola, não como fato: Deus nos deixa no fogo até ver nele o reflexo de Cristo, e nem um minuto a mais.
-3. **Policarpo de Esmirna (H, vv. 6-8).** Policarpo, bispo de Esmirna (na Ásia, uma das regiões de 1:1), foi martirizado por volta de 155 d.C. Segundo o relato antigo do seu martírio, quando o procônsul mandou que amaldiçoasse a Cristo, ele respondeu que o tinha servido por oitenta e seis anos e Cristo nunca lhe fizera mal; como poderia blasfemar contra o seu Rei e Salvador? Policarpo conhecia e citava 1 Pedro. *(Confira o* Martírio de Policarpo*, cap. 9.)*
-4. **A carta de Plínio (H, vv. 1, 17).** Cerca de 50 anos depois desta carta, o governador da Bitínia descreveu cristãos que se reuniam antes do amanhecer para cantar a Cristo e se comprometiam a não roubar, não adulterar, não quebrar a palavra dada. Eram forasteiros santos: a "boa conduta" que os pagãos viam (2:12). *(Confira Plínio, Epístolas X.96.)*
-5. **O cordeiro na porta (B, Êx 12; v. 19).** Na noite da Páscoa, a diferença entre as casas não era a virtude de quem morava dentro, mas o sangue na porta. "Vendo eu o sangue, passarei por vós" (Êx 12:13). O "precioso sangue [...] de Cristo" é o nosso sangue na porta.
-6. **O ipê e a erva (C, vv. 24-25).** O ipê florido é uma das coisas mais bonitas do inverno brasileiro: em poucos dias a árvore fica toda amarela ou roxa. Em uma ou duas semanas, as flores estão no chão. "Seca-se a erva, e cai a sua flor." Toda glória humana é assim: linda e breve.
-7. **Pontes com Tozer (L, *O Conhecimento do Santo*, cap. sobre a santidade de Deus).** Tozer insiste que não podemos entender a santidade de Deus comparando-a com a nossa; ela é de outra ordem, e a resposta adequada é a reverência. É o "temor" do v. 17 e o "eu sou santo" do v. 16. *(Síntese; confira a obra. Ver também a aba Pregadores, pasta de A. W. Tozer.)*
+1. **O ourives e a prata (C, v. 7; Ml 3:3).** Conta-se uma história, muito repetida em púlpitos e sem fonte histórica conhecida, de uma mulher que foi ver um ourives trabalhar e perguntou como ele sabia quando a prata estava pura. Ele respondeu: "Quando eu vejo o meu rosto refletido nela". Use como parábola, não como fato: Deus nos deixa no fogo até ver nele o reflexo de Cristo, e nem um minuto a mais.
+2. **Policarpo de Esmirna (H, vv. 6-8).** Policarpo, bispo de Esmirna (na Ásia, uma das regiões de 1:1), foi martirizado por volta de 155 d.C. Segundo o relato antigo do seu martírio, quando o procônsul mandou que amaldiçoasse a Cristo, ele respondeu que o tinha servido por oitenta e seis anos e Cristo nunca lhe fizera mal; como poderia blasfemar contra o seu Rei e Salvador? Policarpo conhecia e citava 1 Pedro. *(Confira o* Martírio de Policarpo*, cap. 9.)*
+3. **A carta de Plínio (H, vv. 1, 17).** Cerca de 50 anos depois desta carta, o governador da Bitínia descreveu cristãos que se reuniam antes do amanhecer para cantar a Cristo e se comprometiam a não roubar, não adulterar, não quebrar a palavra dada. Eram forasteiros santos: a "boa conduta" que os pagãos viam (2:12). *(Confira Plínio, Epístolas X.96.)*
+4. **O cordeiro na porta (B, Êx 12; v. 19).** Na noite da Páscoa, a diferença entre as casas não era a virtude de quem morava dentro, mas o sangue na porta. "Vendo eu o sangue, passarei por vós" (Êx 12:13). O "precioso sangue [...] de Cristo" é o nosso sangue na porta.
+5. **O ipê e a erva (C, vv. 24-25).** O ipê florido é uma das coisas mais bonitas do inverno brasileiro: em poucos dias a árvore fica toda amarela ou roxa. Em uma ou duas semanas, as flores estão no chão. "Seca-se a erva, e cai a sua flor." Toda glória humana é assim: linda e breve.
+6. **Pontes com Tozer (L, *O Conhecimento do Santo*, cap. sobre a santidade de Deus).** Tozer insiste que não podemos entender a santidade de Deus comparando-a com a nossa; ela é de outra ordem, e a resposta adequada é a reverência. É o "temor" do v. 17 e o "eu sou santo" do v. 16. *(Síntese; confira a obra. Ver também a aba Pregadores, pasta de A. W. Tozer.)*
+
 ---
 
 ## 10. Comentários famosos
@@ -400,7 +391,6 @@ Quatro perguntas guiam o estudo:
 - **João Calvino** (*Comentário às Epístolas Católicas / 1 Pedro*): Pedro chama os crentes de eleitos para que saibam que a salvação não depende da sua firmeza, mas do propósito de Deus; e lembra que a eleição não é ociosa, pois tem como alvo a santificação e a obediência.
 - **Charles Spurgeon** (sermões sobre o "precioso sangue", 1Pe 1:19): o sangue de Cristo é precioso porque redime, purifica, aproxima de Deus e silencia a acusação; tudo o que o crente tem de valor foi comprado por ele. *(Síntese; confira os sermões no volume correspondente do* Metropolitan Tabernacle Pulpit*. Ver a aba Pregadores, pasta de Charles Spurgeon.)*
 - **Edmund P. Clowney** (*A Mensagem de 1 Pedro*, série A Bíblia Fala Hoje): a carta mostra que o cristão vive "entre os tempos": já nascido de novo e ainda esperando a revelação de Cristo; e é essa esperança, não o conforto presente, que dá coragem para viver como estrangeiro.
-- **Wayne Grudem** (*1 Pedro*, série Cultura Bíblica / Tyndale): a herança guardada nos céus e o crente guardado pelo poder de Deus (vv. 4-5) se completam: Deus não só preserva o prêmio, mas preserva quem vai recebê-lo, e o faz por meio da fé que ele mesmo sustenta.
 - **Matthew Henry** (*Comentário Bíblico*): as aflições dos santos são como o fogo do ourives: não para consumir, mas para refinar; Deus não as manda sem necessidade, não as deixa durar mais do que o necessário e as transforma em louvor no dia de Cristo.
 
 ---
@@ -408,11 +398,10 @@ Quatro perguntas guiam o estudo:
 ## 11. Aplicações
 
 **Para a vida pessoal**
-1. **Leia o v. 3 todas as manhãs desta semana em voz alta:** comece o dia com "Bendito o Deus...", antes de olhar as notícias ou o celular.
-2. **Escreva as suas "várias provações" (v. 6)** e, ao lado de cada uma, um aspecto da "multiforme graça" (4:10) que Deus já lhe deu nela.
-3. **Cinja a mente (v. 13):** identifique um tipo de pensamento que sempre o faz tropeçar (ansiedade, cobiça, ressentimento) e decida com que verdade bíblica vai responder a ele.
-4. **Faça um inventário do "procedimento herdado" (v. 18):** que hábitos, reações e valores você recebeu da família e não combinam com Cristo? Entregue cada um em oração, lembrando o preço do resgate.
-5. **Ame "ardentemente" alguém concreto (v. 22):** escolha um irmão na igreja com quem você tem distância ou atrito e dê um passo de aproximação nesta semana.
+1. **Escreva as suas "várias provações" (v. 6)** e, ao lado de cada uma, um aspecto da "multiforme graça" (4:10) que Deus já lhe deu nela.
+2. **Cinja a mente (v. 13):** identifique um tipo de pensamento que sempre o faz tropeçar (ansiedade, cobiça, ressentimento) e decida com que verdade bíblica vai responder a ele.
+3. **Faça um inventário do "procedimento herdado" (v. 18):** que hábitos, reações e valores você recebeu da família e não combinam com Cristo? Entregue cada um em oração, lembrando o preço do resgate.
+4. **Ame "ardentemente" alguém concreto (v. 22):** escolha um irmão na igreja com quem você tem distância ou atrito e dê um passo de aproximação nesta semana.
 
 **Para o pregador**
 1. **Pregue o indicativo antes do imperativo:** Pedro gasta 12 versículos no que Deus fez antes de dar a primeira ordem (v. 13). Não pregue "Sede santos" sem antes pregar "nos regenerou".
@@ -422,6 +411,7 @@ Quatro perguntas guiam o estudo:
 **Para a igreja**
 1. **Seja uma comunidade de peregrinos:** acolha os que perderam família, amigos ou emprego por causa da fé. A igreja é a família dos forasteiros.
 2. **Cultive o "amor fraternal não fingido" (v. 22):** menos máscaras, mais verdade; menos protocolo, mais cuidado.
+
 **Pontes com os outros estudos, sermões e livros**
 - **1 Pedro 2:** a continuação direta: o "leite genuíno" (2:2) é a Palavra de 1:23-25; "raça eleita" (2:9) retoma os "eleitos" de 1:1; "peregrinos e forasteiros" (2:11) retoma 1:1 e 1:17; e Cristo, o Servo sofredor (2:21-25), desenvolve o Cordeiro de 1:19.
 - **Estudo temático "Escolhidos":** a eleição que consola perseguidos (1Pe 1:1-2) e envia em missão (2:9).
@@ -433,6 +423,7 @@ Quatro perguntas guiam o estudo:
 - **Seu livro *A Majestade de Cristo*, cap. 1 ("A Identidade Antes do Desempenho"):** é exatamente a lógica de 1Pe 1: primeiro o que somos em Cristo (vv. 1-12), depois o que fazemos (vv. 13-25).
 - **Seu livro *A Majestade de Cristo*, cap. 5 ("O Preço que a Reconciliação Custou"):** o "precioso sangue" dos vv. 18-19.
 - **Seu livro *Enchei-vos do Espírito*, cap. 1 ("Quem é o Espírito Santo"):** o Espírito que santifica (v. 2), que falava nos profetas como "Espírito de Cristo" (v. 11) e que deu poder à pregação (v. 12).
+
 ---
 
 ## 12. O caminho para a cruz
@@ -478,8 +469,6 @@ Quatro perguntas guiam o estudo:
 Só depois vem o "por isso". E a vida que Pedro pede é a vida de quem está de passagem, mas não à toa: a mente pronta, a esperança inteira, a santidade em todas as áreas, o temor reverente diante de um Pai que é também Juiz. Tudo isso tem uma motivação central: o preço do resgate. Não fomos comprados com prata ou ouro, mas com o sangue do Cordeiro planejado antes da fundação do mundo.
 
 E o capítulo termina com uma família. Os forasteiros não andam sozinhos. Nasceram da mesma semente, a Palavra que vive e permanece, e por isso se amam "de coração, ardentemente". Num mundo em que toda glória é flor que cai, a igreja é a comunidade que se apoia na única coisa que não cai.
-
-O pescador que um dia afundou nas ondas, que negou o Mestre diante do fogo e chorou amargamente, foi levantado por esse mesmo Cristo ressuscitado. Por isso ele pode escrever, com autoridade de testemunha: a esperança está viva, porque o túmulo está vazio.
 
 **Frase-síntese:**
 > "Eleitos pelo Pai, resgatados pelo sangue do Filho e gerados pela Palavra pelo Espírito, somos peregrinos com uma viva esperança: alegres no fogo, santos no caminho e unidos no amor, até a revelação de Jesus Cristo."
