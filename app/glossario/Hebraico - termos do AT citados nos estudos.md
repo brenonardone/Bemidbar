@@ -102,3 +102,16 @@
 | Lucas 7 | Ml 3:1 | מַלְאָךְ | *mal'akh* | mensageiro, anjo | "eis que eu envio o meu mensageiro"; João Batista (Lc 7:27) |
 | Lucas 7 | Is 53:12 | נָשָׂא | *nasa'* | levar, carregar, erguer | "levou sobre si o pecado de muitos"; o perdão de Lc 7:47-48 tem preço na cruz |
 | Lucas 7 | Is 53:12 | פָּגַע | *paga'* | interceder, intervir | "pelos transgressores intercedeu" |
+| 2 Coríntios 3 | Êx 31:18; 34:1 | לֻחֹת אֶבֶן | *luchot even* | tábuas de pedra | "escritas pelo dedo de Deus"; em 2Co 3:3, "não em tábuas de pedra, mas em tábuas de carne" |
+| 2 Coríntios 3 | Êx 34:29 | קָרַן | *qaran* | irradiar, resplandecer | da raiz de *qeren*, chifre, raio; na Septuaginta, *dedoxastai*, "foi glorificada" (2Co 3:7, 10) |
+| 2 Coríntios 3 | Êx 34:29 | פָּנִים | *panim* | rosto, face | "a pele do seu rosto resplandecia"; o "rosto desvendado" de 2Co 3:18 |
+| 2 Coríntios 3 | Êx 34:33 | מַסְוֶה | *masveh* | véu | palavra que só aparece em Êx 34:33-35; na Septuaginta, *kalymma* (2Co 3:13-16) |
+| 2 Coríntios 3 | Êx 34:34 | סוּר | *sur* | tirar, remover | *yasir et-hammasveh*, "removia o véu"; na Septuaginta, *periēreito*, o verbo de 2Co 3:16 |
+| 2 Coríntios 3 | Jr 31:31 | בְּרִית חֲדָשָׁה | *berit chadashah* | nova aliança | a única ocorrência da expressão no AT; na Septuaginta, *diathēkē kainē* (2Co 3:6) |
+| 2 Coríntios 3 | Jr 31:33 | תּוֹרָה | *torah* | lei, instrução | "porei a minha lei no seu interior"; mais que regra, ensino de Deus |
+| 2 Coríntios 3 | Jr 31:33 | כָּתַב | *katav* | escrever | "no seu coração a escreverei"; a carta escrita pelo Espírito (2Co 3:2-3) |
+| 2 Coríntios 3 | Jr 31:33 | לֵב | *lev* | coração | o centro da pessoa: mente, vontade e afeto; onde Deus escreve e onde o véu fica (2Co 3:3, 15) |
+| 2 Coríntios 3 | Ez 11:19 | לֵב אֶחָד | *lev echad* | um só coração | "dar-lhes-ei um só coração, e espírito novo porei dentro deles" |
+| 2 Coríntios 3 | Ez 36:26 | לֵב הָאֶבֶן | *lev ha'even* | coração de pedra | o coração duro e insensível; cf. os "sentidos embotados" de 2Co 3:14 |
+| 2 Coríntios 3 | Ez 36:26 | לֵב בָּשָׂר | *lev basar* | coração de carne | coração vivo e sensível; na Septuaginta, *kardia sarkinē* (2Co 3:3) |
+| 2 Coríntios 3 | Ez 36:26 | רוּחַ חֲדָשָׁה | *ruach chadashah* | espírito novo | a vida nova que Deus põe dentro; cumprida no Espírito que vivifica (2Co 3:6) |
