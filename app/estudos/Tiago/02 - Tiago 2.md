@@ -47,8 +47,8 @@ Quatro perguntas guiam o estudo:
 
 **Contexto histórico**
 - **"Sinagoga" (v. 2):** Tiago usa *synagōgē* para a reunião cristã, o que combina com leitores judeus. Alguns sugerem uma assembleia reunida para julgar uma causa (cf. 1Co 6:1-6), o que explicaria "juízes" (v. 4). O sentido não muda: a igreja tratou as pessoas pela aparência.
-- **Os lugares de honra:** nas sinagogas havia assentos de destaque, voltados para o povo. Jesus criticou os que amavam "as primeiras cadeiras nas sinagogas" (Mt 23:6). O pobre manda-se ficar "em pé" ou sentar "abaixo do estrado dos meus pés" (v. 3), no chão, ao lado do banquinho onde se apoiavam os pés.
-- **O anel de ouro e a roupa "de luxo" (v. 2):** *chrysodaktylios*, literalmente "dedos de ouro", pode indicar vários anéis. No mundo romano, o anel de ouro era sinal de posição social (a ordem equestre o usava), e a roupa *lampra*, "brilhante", indicava riqueza. O pobre vem com roupa *rhypara*, "suja", talvez a única que tinha.
+- **Os lugares de honra:** nas sinagogas havia assentos de destaque (Mt 23:6). O pobre fica "em pé" ou no chão, junto ao banquinho dos pés (v. 3).
+- **O anel e a roupa (v. 2):** *chrysodaktylios*, "dedos de ouro", talvez vários anéis. No mundo romano, o anel de ouro marcava posição social (a ordem equestre), e a roupa *lampra*, "brilhante", a riqueza.
 - **Patronos e ricos opressores:** a sociedade antiga funcionava na base do favor: o rico protegia, o pobre retribuía com honra. Bajular um rico na igreja podia parecer "estratégia". Ao mesmo tempo, muitos pobres dependiam de grandes proprietários e eram arrastados aos tribunais por dívidas (cf. 5:1-6).
 - **Abraão na tradição judaica:** os judeus contavam as "dez provas" de Abraão (Pirkê Avot 5:3), a maior delas o sacrifício de Isaque. 1 Macabeus já perguntava: "Não foi Abraão achado fiel na provação, e isso lhe foi imputado para justiça?" (1Mc 2:52), juntando Gn 22 e Gn 15:6 como Tiago. *(De memória: confira.)* Clemente de Roma (fim do século I) lembra Abraão e Raabe juntos pela fé e hospitalidade (*1 Clemente* 10-12).
 
@@ -101,10 +101,7 @@ Quatro perguntas guiam o estudo:
   2. **"para o mundo são pobres", mas "ricos em fé":** a pobreza é aos olhos do mundo; aos olhos de Deus, eles são ricos;
   3. **"herdeiros do reino que ele prometeu aos que o amam":** a mesma promessa de 1:12, a coroa da vida "aos que o amam". O pobre que a igreja manda sentar no chão é herdeiro do trono.
 - **v. 6a, "vós outros menosprezastes o pobre":** *atimazō*, desonrar, tirar a honra. Deus honrou; a igreja desonrou. A igreja ficou do lado oposto ao de Deus.
-- **vv. 6b-7, a ironia:** três perguntas mostram o absurdo de bajular os ricos:
-  1. **eles "vos oprimem"** (*katadynasteuō*, dominar com força, explorar);
-  2. **eles "vos arrastam para tribunais"** (*helkō*, arrastar, como se arrasta um preso; cf. At 16:19);
-  3. **eles "blasfemam o bom nome que sobre vós foi invocado"**: o nome de Cristo, pronunciado sobre os crentes, provavelmente no batismo. Na linguagem do AT, ter o nome de Deus "invocado sobre" alguém é pertencer a ele (Dt 28:10; Am 9:12; At 15:17).
+- **vv. 6b-7, a ironia:** os ricos "vos oprimem" (*katadynasteuō*, explorar), "vos arrastam (*helkō*, como se arrasta um preso) para tribunais" e "blasfemam o bom nome que sobre vós foi invocado", o nome de Cristo, provavelmente no batismo. Ter o nome de Deus "invocado sobre" alguém é pertencer a ele (Dt 28:10; Am 9:12). Por que bajular quem oprime?
 
 ### 4.2 A lei régia e a misericórdia (2:8-13)
 
@@ -210,7 +207,6 @@ Quatro perguntas guiam o estudo:
 | 1 | πίστις | *pistis* | fé | 16 vezes na carta, 13 só neste capítulo; em Tiago, a fé verdadeira é confiança que age |
 | 1 | δόξα | *doxa* | glória | "Senhor da glória"; talvez eco da *Shekiná*; 1Co 2:8 |
 | 2 | συναγωγή | *synagōgē* | sinagoga, assembleia | única vez no NT para uma reunião cristã |
-| 2 | χρυσοδακτύλιος | *chrysodaktylios* | com anéis de ouro | "de dedos de ouro"; só aqui no NT |
 | 2 | πτωχός | *ptōchos* | pobre | o mendigo, o que não tem nada (Mt 5:3; Lc 16:20) |
 | 2 | ῥυπαρός | *rhyparos* | sujo, andrajoso | roupa encardida; cf. 1:21, *rhyparia*, imundícia |
 | 3 | ὑποπόδιον | *hypopodion* | estrado dos pés | o lugar dos inimigos vencidos (Sl 110:1) |
@@ -231,7 +227,6 @@ Quatro perguntas guiam o estudo:
 | 14 | ὄφελος | *ophelos* | proveito | "qual é o proveito?" (vv. 14, 16) |
 | 14 | σῴζω | *sōzō* | salvar | no juízo final (1:21; 4:12; 5:20) |
 | 15 | γυμνός | *gymnos* | nu, sem roupa | malvestido, sem agasalho (Mt 25:36) |
-| 15 | ἐφήμερος | *ephēmeros* | diário, de cada dia | o alimento do dia; só aqui no NT |
 | 17 | νεκρός | *nekros* | morto | cadáver (vv. 17, 26) |
 | 18 | δείκνυμι | *deiknymi* | mostrar | a fé se mostra pelas obras (cf. 3:13) |
 | 19 | φρίσσω | *phrissō* | tremer, arrepiar-se | o pavor dos demônios; só aqui no NT |
@@ -368,7 +363,7 @@ Este é o ponto que mais exige cuidado no capítulo. Abaixo, os passos para uma 
 
 **Conclusão:** Tiago e Paulo pregam o mesmo evangelho: somos aceitos por Deus pela fé em Cristo, não pelas nossas obras. Mas a fé que nos une a Cristo é viva, e o que é vivo respira. Ela se vê na cadeira que oferecemos ao pobre, na misericórdia com que tratamos quem errou, no pão entregue ao irmão com fome e na obediência que sobe o monte sem saber como Deus vai cumprir a promessa.
 
-**Apelo:** se a sua fé hoje é só de palavras, não tente ressuscitá-la com obras: volte-se para Cristo, o Senhor da glória que se fez pobre e morreu por você, e confie nele de verdade. Uma fé assim não ficará parada. E se você já crê, pergunte ao Espírito: onde a minha fé precisa respirar esta semana? Que pobre precisa de uma cadeira? Que irmão precisa de pão, e não só de oração?
+**Apelo:** se a sua fé é só de palavras, não tente ressuscitá-la com obras: volte-se para Cristo, o Senhor da glória que se fez pobre e morreu por você, e confie nele. Se você já crê, pergunte: que pobre precisa de uma cadeira? Que irmão precisa de pão, e não só de oração?
 
 **Esboço alternativo (curto): "Tiago e Paulo à mesma mesa" (Tg 2:14-26; Ef 2:8-10)**
 1. **A raiz:** salvos pela graça, mediante a fé, não de obras (Ef 2:8-9)
