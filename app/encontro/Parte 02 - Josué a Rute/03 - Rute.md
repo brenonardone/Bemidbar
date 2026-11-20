@@ -156,7 +156,7 @@
 ## 11. Ligações com o Bemidbar
 
 - **Estudo temático "Redimidos"** (`app/estudos/Temas/02 - Redimidos.md`): a definição de Woodward ("comprar de volta e trazer de volta") e o *go'el* de Rute podem enriquecer esse estudo.
-- **1 Pedro** (`app/estudos/1 Pedro/01 - 1 Pedro 2.md`): a carta de Pedro é a base da "primeira dimensão" da redenção (1Pe 1:18-19, no capítulo anterior ao estudado).
+- **1 Pedro** (`app/estudos/1 Pedro/02 - 1 Pedro 2.md`): a carta de Pedro é a base da "primeira dimensão" da redenção (1Pe 1:18-19, no capítulo anterior ao estudado).
 - **Estudo temático "Não chores"** (`app/estudos/Temas/04 - Nao chores.md`) e **Lucas 7**: Woodward cita Ap 5:5 ("Não chores; eis que o Leão da tribo de Judá venceu"), o mesmo "não chores" do tema do usuário; e Noemi, a viúva que perdeu os filhos, conversa com a viúva de Naim (Lc 7).
 - **Esboço "Vivo por fora, morto por dentro" / "Morte espiritual"**: o pródigo "estava morto e reviveu" (Lc 15) é usado como chave da história de Noemi.
 - **Efésios 1** (`app/estudos/Efésios/01 - Efesios 1.md`): "nele temos a redenção pelo seu sangue" (Ef 1:7) completa a leitura.

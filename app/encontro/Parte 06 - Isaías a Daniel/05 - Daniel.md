@@ -165,7 +165,7 @@
 ## 11. Ligações com o Bemidbar
 - **Daniel 6** (`app/estudos/Daniel/01 - Daniel 6.md`): seu estudo do capítulo é o complemento direto desta aula. As "três convicções" de Woodward (poder de Deus, oração, providência) e a frase "eu não consigo viver na Babilônia sem orar" podem enriquecer as partes de aplicação e ilustração desse estudo.
 - **A Majestade de Cristo** (seu livro): o "Filho do Homem" que vem com as nuvens e recebe domínio eterno (Dn 7:13-14) é o título que Jesus mais usou para si; e a pedra que enche a terra (Dn 2) é o Reino de Cristo.
-- **1 Pedro 2** (`app/estudos/1 Pedro/01 - 1 Pedro 2.md`): "peregrinos e forasteiros", com boa conduta entre os gentios, para que glorifiquem a Deus (1Pe 2:11-12), é exatamente o que Daniel viveu na Babilônia.
+- **1 Pedro 2** (`app/estudos/1 Pedro/02 - 1 Pedro 2.md`): "peregrinos e forasteiros", com boa conduta entre os gentios, para que glorifiquem a Deus (1Pe 2:11-12), é exatamente o que Daniel viveu na Babilônia.
 - **Estudo temático "Discípulos x multidão"** (`app/estudos/Temas/06 - Discipulos x Multidao.md`): Daniel e os três amigos são o retrato do discípulo que não segue a multidão que se curva diante da estátua.
 - **Salmos 20** (`app/estudos/Salmos/02 - Salmos 20.md`): "uns confiam em carros, outros em cavalos; nós, no nome do SENHOR" combina com a lição de Dn 4: o Altíssimo domina sobre os reinos.
 - **Aba Pregadores, Dick Woodward**: a frase "Ouse ser um Daniel" resume bem o tom da pregação dele.
