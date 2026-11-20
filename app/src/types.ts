@@ -74,6 +74,19 @@ export interface Leitura {
   partes: ParteLeitura[];
 }
 
+/** Cenário em 3D (Blender): imagens embutidas + ficha em markdown. */
+export interface Cenario {
+  id: string;
+  titulo: string;
+  /** Abreviação do livro da Bíblia (decide o painel); vazio nos cenários sem livro. */
+  livro: string;
+  textos: string;
+  imagens: Array<{ src: string; legenda: string }>;
+  html: string;
+  texto: string;
+  refs: RefData[];
+}
+
 /** Um dos 7 painéis do Bemidbar (o conteúdo é dividido por grupo de livros da Bíblia). */
 export interface Painel {
   id: string;
@@ -97,4 +110,6 @@ export interface Dados {
   encontro: Leitura[];
   sermoes: Estudo[];
   livros: Livro[];
+  /** Cenários em 3D: uma pasta por cenário em app/cenarios/, com cenario.md e as imagens. */
+  cenarios: Cenario[];
 }

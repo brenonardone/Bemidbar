@@ -22,12 +22,13 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
 - Livros próprios (`livros/*.docx`): estilo literário; referências bíblicas só nos apêndices/glossários.
 
 ## Painel (`app/`)
-- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, O Comum Extraordinário, Pregadores, Encontro com a Palavra, Manuscritos, Outros painéis (cada painel mostra só as abas que têm conteúdo).
+- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Cenários, O Comum Extraordinário, Pregadores, Encontro com a Palavra, Manuscritos, Outros painéis (cada painel mostra só as abas que têm conteúdo).
 - **Encontro com a Palavra:** fichamentos do curso do Dr. Dick Woodward (versão em português do Mini Bible College), a partir das legendas do YouTube. Uma pasta por parte em `app/encontro/Parte NN - Livros/`, um `.md` por livro bíblico, com o minuto do vídeo. Não salvar a transcrição inteira.
 - **Pregadores:** uma pasta por pregador em `app/pregadores/Nome - período/`, com as partes `00 - Quem foi`, `01 - Vida e ministério`, `02 - Teologia e convicções`, `03 - Como ele pregava`, `04 - Sermões marcantes`, `05 - Frases e pensamentos` (sínteses, com aviso para conferir), `06 - Obras e legado`, `07 - Lições para o nosso púlpito` (ligando com o material do usuário).
 - **O Comum Extraordinário:** sermões pregados no canal, lidos de `O Comum Extraordinario/Sermão NN - .../sermao-reescrito.md` (a versão reescrita); o link do YouTube vem de `analise.md` da mesma pasta.
 - **Estudos bíblicos** em `app/estudos/<Livro da Bíblia>/NN - Livro C.md` (Textual) ou `app/estudos/Temas/` (Temático), na estrutura de 13 partes de `app/modelo-estudo.md` (a parte 12, "O caminho para a cruz", mostra como o texto aponta para a cruz, antes das considerações finais). Cada estudo tem o botão "Exportar PDF". A parte 7 (Divisão homilética) entra sozinha na aba Esboços; a tabela "Palavras-chave no grego/hebraico" da Exegese entra sozinha no Glossário.
 - Termos hebraicos de citações do AT nos estudos do NT: acrescentar em `app/glossario/`.
+- **Cenários (3D):** maquetes feitas no Blender (BlenderMCP), uma pasta por cenário em `app/cenarios/<Nome>/` com `cenario.md` e as imagens em JPEG (1280×720, ~50 KB cada; elas vão embutidas no painel). No `cenario.md`: `# Título`, `**Livro:**` (decide o painel), `**Textos:**`, a seção `## Vistas` com uma linha `![legenda](arquivo.jpg)` por imagem, e depois medidas do texto, o caminho até a cruz e a lista do que é reconstrução ilustrativa. Medidas sempre do texto bíblico (côvado ≈ 45 cm); o que o texto não diz é marcado como reconstrução. Cena e scripts do Blender ficam fora do repositório, em `Documentos\BlenderMCP\Cenarios\<Nome>\`.
 
 ## Estudos de Livros (padrão aprovado: manter sempre)
 Quando o usuário estiver lendo um livro e mandar fotos das páginas:
