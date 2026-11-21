@@ -89,11 +89,11 @@ Quatro perguntas guiam o estudo:
 
 - **v. 1, "Rogo, pois":** o "pois" (*oun*) liga o capítulo ao juízo que começa "pela casa de Deus" (4:17). E ele não ordena; "roga" (*parakaleō*, exortar, encorajar, pedir ao lado).
 - **v. 1, três títulos que Pedro escolhe para si:**
-  1. **"presbítero como eles"** (*sympresbyteros*, "co-presbítero"; palavra que só aparece aqui em toda a literatura grega conhecida antes dele): Pedro se põe ao lado, não acima.;
+  1. **"presbítero como eles"** (*sympresbyteros*, "co-presbítero"; palavra que só aparece aqui no NT): Pedro se põe ao lado, não acima;
   2. **"testemunha dos sofrimentos de Cristo"** (*martys*): ele viu o Getsêmani, a prisão e o pátio do sumo sacerdote, onde negou o Senhor três vezes;
   3. **"co-participante da glória que há de ser revelada"** (*koinōnos*): ele já viu um relance dessa glória no monte da transfiguração (Mc 9:2-8; 2Pe 1:16-18), mas fala da glória que ainda virá, a mesma que espera os leitores (4:13; 5:10).
-- **v. 2, "pastoreai o rebanho de Deus":** o verbo é *poimainō*, fazer tudo o que um pastor faz: guiar, alimentar, proteger, procurar a perdida, curar a ferida. É o eco direto de Jo 21:16, "Pastoreia (*poimaine*) as minhas ovelhas". Duas palavras pesam:
-  - **"de Deus":** o rebanho não é do pastor. Ele é empregado, não dono. Paulo disse o mesmo aos presbíteros de Éfeso: "pastoreardes a igreja de Deus, a qual ele comprou com o seu próprio sangue" (At 20:28);
+- **v. 2, "pastoreai o rebanho de Deus":** o verbo é *poimainō*, fazer tudo o que um pastor faz: guiar, alimentar, proteger, procurar a perdida, curar a ferida. É o eco direto de Jo 21:16, "Pastoreia (*poimaine*) as minhas ovelhas".
+  - **"de Deus":** o rebanho não é do pastor. Ele é empregado, não dono. Paulo disse o mesmo aos presbíteros de Éfeso: "pastoreardes a igreja de Deus, a qual ele comprou com o seu próprio sangue" (At 20:28).
 - **v. 2, "[exercendo a supervisão]":** muitos manuscritos trazem *episkopountes*, "supervisionando" (a ESV traduz "exercising oversight"; a ARA não traz a palavra). É o verbo de *episkopos*, bispo (cf. 2:25).
 - **vv. 2-3, três contrastes ("não... mas"):** Pedro descreve o pastor pelo que ele não deve ser e pelo que deve ser. Cada contraste toca uma tentação diferente:
 
@@ -163,7 +163,7 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 8a, "Sede sóbrios e vigilantes":** dois imperativos curtos, como um alarme.
-  - **"sóbrios"** (*nēphō*): não embriagado; por extensão, lúcido, com a cabeça no lugar. É a terceira vez na carta (1:13; 4:7).;
+  - **"sóbrios"** (*nēphō*): não embriagado; por extensão, lúcido, com a cabeça no lugar. É a terceira vez na carta (1:13; 4:7);
   - **"vigilantes"** (*grēgoreō*): ficar acordado, de guarda. É o verbo do Getsêmani: "Vigiai (*grēgoreite*) e orai, para que não entreis em tentação" (Mt 26:41). Jesus encontrou Pedro dormindo e perguntou: "Então, nem uma hora pudestes vós vigiar comigo?" (Mt 26:40). Naquela noite, Pedro caiu. Agora ele diz: fiquem acordados.
 - **v. 8b, "O diabo, vosso adversário":** dois nomes:
   - **"adversário"** (*antidikos*): a parte contrária num processo, o acusador, como o *satan* hebraico (Jó 1-2; Zc 3:1; Ap 12:10);
@@ -173,12 +173,12 @@ Quatro perguntas guiam o estudo:
   - **"procurando alguém para devorar"** (*katapiein*, engolir inteiro): o leão procura a ovelha isolada, cansada, distraída. Por isso o v. 9 lembra a "irmandade": quem fica sozinho é presa fácil;
   - Note que é "**como** leão". O diabo ruge como leão, mas o verdadeiro Leão é outro: "o Leão da tribo de Judá, a Raiz de Davi, venceu" (Ap 5:5).
 - **v. 9a, "resisti-lhe firmes na fé":**
-  - **"resisti"** (*anthistēmi*, ficar de pé contra, não ceder terreno): o mesmo verbo de Tg 4:7 ("resisti ao diabo, e ele fugirá de vós") e de Ef 6:13.;
+  - **"resisti"** (*anthistēmi*, ficar de pé contra, não ceder terreno): o mesmo verbo de Tg 4:7 ("resisti ao diabo, e ele fugirá de vós") e de Ef 6:13;
   - **"firmes"** (*stereoi*, sólidos, duros como a rocha): a palavra lembra o nome que Jesus deu ao apóstolo, Pedro, "pedra";
   - **"na fé"** (*tē pistei*): a resistência não é força de vontade nem fórmula de libertação; é confiança em Deus. A arma contra o leão é a fé, a mesma que Jesus pediu por Pedro: "roguei por ti, para que a tua fé não desfaleça" (Lc 22:32).
 - **v. 9b, "certos de que sofrimentos iguais aos vossos estão-se cumprindo na vossa irmandade espalhada pelo mundo":** o diabo quer convencer o sofredor de que ele é o único, que Deus o esqueceu, que algo está errado com ele. Pedro responde: vocês não estão sozinhos. A "irmandade" (*adelphotēs*, palavra que só aparece aqui e em 2:17 no NT) é mundial.
 - **v. 10, "Ora, o Deus de toda a graça":** o "ora" (*de*) vira a página. O diabo ruge; Deus age. E Pedro o chama de **"o Deus de toda a graça"**: não de alguma graça, mas de toda: a graça que elege (1:2), que salva (1:10), que dá dons (4:10), que dá aos humildes (5:5). Três coisas sobre ele:
-  1. **"que em Cristo vos chamou à sua eterna glória":** o destino está garantido desde o chamado. (cf. 1:15; 2:9);
+  1. **"que em Cristo vos chamou à sua eterna glória":** o destino está garantido desde o chamado (cf. 1:15; 2:9);
   2. **"depois de terdes sofrido por um pouco":** o sofrimento é real, mas tem prazo. "Por um pouco" (*oligon*) diante da "eterna" glória. Cf. 2Co 4:17;
   3. **"ele mesmo"** (*autos*): enfático. Não os pastores, não a força dos crentes, não a disciplina espiritual; ele mesmo.
 - **v. 10, quatro verbos de restauração:** todos no futuro, como promessa:
@@ -470,7 +470,7 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 24b-25):** *hou tō mōlōpi iathēte. ēte gar hōs probata planōmenoi, alla epestraphēte nyn epi ton poimena kai episkopon tōn psychōn hymōn.*
 </details>
 
-**Da cruz para a vida:** a mesma carta liga as duas pontas: o Pastor da cruz (2:25) é o Supremo Pastor da volta (5:4). Quem foi buscado pelo Pastor ferido aprende a pastorear sem dominar e resiste ao leão sem pânico. E quem viu Deus carregar na cruz o peso dos nossos pecados não tem por que duvidar de que ele carrega também o peso da nossa ansiedade: se ele levou o maior, não vai recusar o menor.
+**Da cruz para a vida:** a mesma carta liga as duas pontas: o Pastor da cruz (2:25) é o Supremo Pastor da volta (5:4). Quem foi buscado pelo Pastor ferido aprende a pastorear sem dominar e resiste ao leão sem pânico. E quem viu Deus carregar na cruz o peso dos nossos pecados não tem por que duvidar de que ele carrega também o peso da nossa ansiedade.
 
 **Cuidado:** não reduza a cruz a um exemplo de humildade ou de liderança servidora. Antes de ser modelo, ela é o lugar onde o Pastor morreu pelas ovelhas desgarradas, onde fomos sarados. Só quem foi carregado pelo Pastor tem força para pastorear e para se humilhar.
 

@@ -55,7 +55,6 @@ Quatro perguntas guiam o estudo:
 **Contexto literário**
 - **2:11-4:11** é a grande seção sobre a conduta dos peregrinos no mundo. Dentro dela, **2:13-3:7** é um "código doméstico" adaptado (cf. Ef 5:21-6:9; Cl 3:18-4:1), dirigido a escravos e esposas que vivem sob alguém que pode não crer; **3:8-12** fala a "todos".
 - **3:18 retoma 2:21-24:** "Cristo sofreu em vosso lugar" (2:21) / "Cristo morreu [...] o justo pelos injustos" (3:18). O capítulo 2 mostrou Cristo como **exemplo** e **substituto**; o 3 acrescenta Cristo como **vencedor**.
-- **3:18-22 prepara 4:1-6:** "Ora, tendo Cristo sofrido na carne, armai-vos também vós do mesmo pensamento" (4:1). E 4:6 ("o evangelho foi pregado também a mortos") é um texto diferente, muitas vezes confundido com 3:19.
 
 **Contexto bíblico**
 - **Sara (Gn 18:12):** a única vez em que Sara chama Abraão de "meu senhor" (*adoni*) é no pensamento, enquanto ri da promessa. Pedro lê o detalhe com generosidade. E o mesmo Gênesis mostra Deus dizendo a Abraão: "atende a Sara em tudo o que ela te disser" (Gn 21:12).
@@ -135,18 +134,13 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 8-9, 11):** *⁸ to de telos pantes homophrones, sympatheis, philadelphoi, eusplanchnoi, tapeinophrones, ⁹ mē apodidontes kakon anti kakou ē loidorian anti loidorias, tounantion de eulogountes, hoti eis touto eklēthēte hina eulogian klēronomēsēte [...] ¹¹ ekklinatō de apo kakou kai poiēsatō agathon, zētēsatō eirēnēn kai diōxatō autēn.*
 </details>
 
-- **v. 8, "Finalmente, sede todos":** depois dos grupos, "todos". Cinco adjetivos, em forma de espelho:
-  1. **"de igual ânimo"** (*homophrones*): mesma mentalidade, mesmo rumo (não uniformidade de opiniões);
-  2. **"compadecidos"** (*sympatheis*): sentir com o outro, "chorar com os que choram" (Rm 12:15);
-  3. **"fraternalmente amigos"** (*philadelphoi*): o centro da lista, o amor de irmãos (1:22);
-  4. **"misericordiosos"** (*eusplanchnoi*): de entranhas ternas (Ef 4:32);
-  5. **"humildes"** (*tapeinophrones*): de mente humilde; Pedro voltará a isso: "cingi-vos todos de humildade" (5:5).
+- **v. 8, "Finalmente, sede todos":** cinco adjetivos em forma de espelho: **"de igual ânimo"** (*homophrones*, mesmo rumo, não uniformidade de opiniões), **"compadecidos"** (*sympatheis*, sentir com o outro, Rm 12:15), **"fraternalmente amigos"** (*philadelphoi*, o centro da lista, 1:22), **"misericordiosos"** (*eusplanchnoi*, de entranhas ternas) e **"humildes"** (*tapeinophrones*; cf. 5:5).
 - **v. 9, a regra de ouro sob pressão:** "não pagando mal por mal ou injúria por injúria". É o caminho de Cristo (2:23) e o ensino de Jesus (Lc 6:28; cf. Rm 12:14, 17). "Antes, pelo contrário, bendizendo" (*eulogountes*): não basta não revidar; é preciso abençoar, desejar e pedir o bem para quem nos fere.
 - **vv. 10-12, o Salmo 34:** Pedro cita a Septuaginta quase palavra por palavra, mudando o salmo de pergunta ("Quem é o homem que...?") para afirmação. O salmo mostra três áreas:
   - **a língua** (v. 10): "refreie (*pauō*, faça parar) a língua do mal" e do engano. O primeiro campo da não-vingança é a fala;
   - **a conduta** (v. 11a): "aparte-se do mal, pratique o que é bom";
   - **a paz** (v. 11b): "busque a paz e empenhe-se (*diōkō*, persiga, corra atrás) por alcançá-la". A paz não cai do céu; é caçada com esforço.
-- **v. 12, os olhos, os ouvidos e o rosto do Senhor:** a razão para não se vingar é que Deus vê, ouve e julga. Os olhos do Senhor "repousam" sobre os justos (cuidado), os ouvidos estão abertos às súplicas (as orações que não são interrompidas, v. 7) e o rosto está contra os que fazem o mal (juízo). Pedro omite o fim do versículo do salmo ("para extirpar da terra a memória deles"), talvez porque o tempo agora é de chamar os perseguidores ao arrependimento (2:12).
+- **v. 12, os olhos, os ouvidos e o rosto do Senhor:** a razão para não se vingar é que Deus vê, ouve e julga. Os ouvidos abertos às súplicas lembram as orações "não interrompidas" do v. 7. Pedro omite o fim do versículo do salmo ("para extirpar da terra a memória deles"), talvez porque o tempo agora é de chamar os perseguidores ao arrependimento (2:12).
 
 ### 4.4 Sofrer pela justiça: santificar a Cristo e dar a razão da esperança (3:13-17)
 
@@ -162,7 +156,7 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 14-16):** *¹⁴ all' ei kai paschoite dia dikaiosynēn, makarioi. ton de phobon autōn mē phobēthēte mēde tarachthēte, ¹⁵ kyrion de ton Christon hagiasate en tais kardiais hymōn, hetoimoi aei pros apologian panti tō aitounti hymas logon peri tēs en hymin elpidos, ¹⁶ alla meta praütētos kai phobou, syneidēsin echontes agathēn, hina en hō katalaleisthe kataischynthōsin hoi epēreazontes hymōn tēn agathēn en Christō anastrophēn.*
 </details>
 
-- **v. 13, "quem é que vos há de maltratar":** a pergunta ecoa Is 50:9 ("Eis que o SENHOR Deus me ajuda; quem há que me condene?"). Pedro não promete que ninguém fará mal ao cristão (o v. 14 diz o contrário), mas que ninguém poderá fazer um **dano último** a quem está nas mãos de Deus (cf. Rm 8:31; Mt 10:28). "Zelosos" (*zēlōtai*): apaixonados pelo bem.
+- **v. 13, "quem é que vos há de maltratar":** a pergunta ecoa Is 50:9. Pedro não promete que ninguém fará mal ao cristão (o v. 14 diz o contrário), mas que ninguém poderá fazer um **dano último** a quem está nas mãos de Deus (cf. Rm 8:31; Mt 10:28). "Zelosos" (*zēlōtai*): apaixonados pelo bem.
 - **v. 14, "bem-aventurados sois":** é a voz de Jesus no monte: "Bem-aventurados os perseguidos por causa da justiça" (Mt 5:10). Pedro ouviu o sermão. Sofrer pelo bem não é sinal de abandono, mas de bem-aventurança.
 - **v. 14b-15a, Isaías 8 aplicado a Cristo:** "Não vos amedronteis com as suas ameaças" (lit. "não temais o temor deles"). O antídoto do medo não é a coragem humana, mas outro temor: "santificai (*hagiasate*) a Cristo, como Senhor, em vosso coração".
   - **Santificar** aqui é "tratar como santo, reconhecer como único", como no Pai-Nosso: "santificado seja o teu nome";
@@ -185,9 +179,6 @@ Quatro perguntas guiam o estudo:
 
 **Hebraico (Is 53:11, ecoado no v. 18):** יַצְדִּיק צַדִּיק עַבְדִּי לָרַבִּים וַעֲוֹנֹתָם הוּא יִסְבֹּל
 *Yatsdiq tsaddiq avdi larabbim, va'avonotam hu yisbol*, "O meu Servo, o Justo, justificará a muitos, porque as iniquidades deles levará sobre si".
-
-**Hebraico (Gn 6:3, ecoado no v. 20):** לֹא־יָדוֹן רוּחִי בָאָדָם לְעֹלָם [...] וְהָיוּ יָמָיו מֵאָה וְעֶשְׂרִים שָׁנָה
-*Lo-yadon ruchi va'adam le'olam [...] vehayu yamav me'ah ve'esrim shanah*, "O meu Espírito não agirá para sempre no homem [...] os seus dias serão cento e vinte anos".
 
 **Hebraico (Sl 110:1, ecoado no v. 22):** נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי
 *Ne'um YHWH ladoni: shev limini*, "Disse o SENHOR ao meu senhor: Assenta-te à minha direita".
@@ -287,24 +278,24 @@ Este é o trecho mais discutido da carta. Antes de escolher uma interpretação,
 | 22 | ἐξουσία, δύναμις | *exousia, dynamis* | potestade, poder | os poderes espirituais sujeitos a Cristo (Ef 1:21) |
 
 **Observações literárias**
-1. **"Submeter" no começo e no fim:** "sede submissas" (v. 1) e "ficando-lhe subordinados" (v. 22) usam a mesma raiz (*hypotassō*). O capítulo começa com a submissão humilde dos fracos e termina com a submissão de todos os poderes ao Cristo que sofreu.
+1. **"Submeter" no começo e no fim:** "sede submissas" (v. 1) e "ficando-lhe subordinados" (v. 22) usam a mesma raiz (*hypotassō*).
 2. **"Bom", "bem" e "praticar o bem"** atravessam o capítulo (vv. 6, 11, 13, 16, 17) e culminam na "boa consciência" (vv. 16, 21).
 3. **Temor:** o temor de Deus (v. 2, 15-16) expulsa o temor humano (v. 6, 14).
-4. **Desobedientes:** os maridos que "não obedecem à palavra" (v. 1) e os espíritos que "foram desobedientes" (v. 20) usam o mesmo verbo. A paciência de Deus aguardou nos dias de Noé e aguarda hoje.
+4. **Desobedientes:** os maridos (v. 1) e os espíritos (v. 20) recebem o mesmo verbo (*apeitheō*).
 
 ---
 
 ## 6. Hermenêutica
 
 **Princípios de interpretação**
-- **Leia o capítulo dentro do bloco 2:11-3:12.** A submissão das esposas está na mesma moldura da submissão dos cidadãos e dos escravos: viver o bem "por causa do Senhor", com o objetivo missionário de que os de fora "glorifiquem a Deus" (2:12).
+- **Leia o capítulo dentro do bloco 2:11-3:12:** viver o bem "por causa do Senhor", para que os de fora "glorifiquem a Deus" (2:12).
 - **Leia 3:18-22 a partir do v. 17 e do v. 22.** O texto não foi escrito para alimentar curiosidade sobre o mundo dos mortos, mas para consolar quem sofre: Cristo sofreu, venceu e reina.
 
 **Cuidados de leitura**
 - **A submissão não é para todas as mulheres diante de todos os homens.** É "a vosso próprio marido" (v. 1, 5). O texto não diz nada sobre a mulher ser inferior na igreja, no trabalho ou na sociedade.
 - **A submissão não é absoluta.** A esposa do v. 1 já tinha recusado a religião do marido. Nenhum marido tem autoridade para mandar a esposa pecar, abandonar a fé ou calar a consciência (At 5:29).
 - **Este texto nunca deve ser usado para manter uma mulher sob violência.** O v. 6 diz que as filhas de Sara vivem "não temendo perturbação alguma"; o v. 7 diz que Deus fecha os ouvidos ao marido que a desonra. Violência física, sexual, psicológica, patrimonial ou espiritual é pecado grave e, no Brasil, também crime (Lei Maria da Penha). A igreja deve proteger a vítima, acolher, ajudar a buscar segurança e as autoridades (Rm 13:4). Separar-se para proteger a vida não é desobediência a 1 Pedro 3. Aconselhar uma mulher a "se submeter mais" a quem a agride é trair o texto.
-- **"Ganhar sem palavra" não é uma garantia mecânica.** Pedro diz "para que [...] seja ganho": é propósito e esperança, não promessa automática. Muitas mulheres fiéis oram por décadas. A conversão do marido é obra de Deus, não prêmio pela performance da esposa. Não ponha culpa sobre elas.
+- **"Ganhar sem palavra" não é uma garantia mecânica.** Pedro diz "para que [...] seja ganho": é propósito e esperança, não promessa automática. A conversão do marido é obra de Deus, não prêmio pela performance da esposa. Não ponha culpa sobre elas.
 - **O marido também é chamado a se sujeitar:** a Cristo, e a viver segundo o conhecimento e a honra (cf. Ef 5:21, 25). O texto não é um "manual de poder", mas uma escola de humildade para os dois.
 - **3:19 não ensina segunda chance depois da morte.** A Escritura é clara: "aos homens está ordenado morrerem uma só vez, vindo, depois disto, o juízo" (Hb 9:27); entre o rico e Lázaro há "um grande abismo" (Lc 16:26). Use 3:19 com humildade e não o transforme em base de doutrinas novas.
 - **Não confunda 3:19 com 4:6.** Em 4:6, "o evangelho foi pregado também a mortos" se refere, muito provavelmente, a cristãos que ouviram o evangelho enquanto vivos e já morreram; Pedro consola os leitores dizendo que a morte deles não anulou a salvação.
@@ -390,9 +381,9 @@ Este é o trecho mais discutido da carta. Antes de escolher uma interpretação,
 *Legenda: **(B)** bíblica · **(H)** histórica, verificável · **(C)** do dia a dia · **(L)** dos livros que você está lendo e do seu material.*
 
 1. **Mônica e Patrício (H, vv. 1-2).** Agostinho conta nas *Confissões* (livro IX) que Mônica, casada com o pagão Patrício, de temperamento explosivo, o ganhou com paciência e oração, não com discursos; ele se converteu pouco antes de morrer (*confira*). *Cuidado:* não use a história para sugerir que a mulher deve suportar violência.
-2. **O vaso de porcelana (C, v. 7).** Ninguém carrega a porcelana da avó do mesmo jeito que carrega uma panela de alumínio. Não porque a porcelana valha menos, mas porque vale mais e se quebra mais fácil. "Tendo consideração [...] como parte mais frágil, tratai-a com dignidade."
+2. **O vaso de porcelana (C, v. 7).** Ninguém carrega a porcelana da avó como carrega uma panela de alumínio: não porque valha menos, mas porque vale mais e quebra fácil. "Tendo consideração [...] como parte mais frágil, tratai-a com dignidade."
 3. **Tozer e a oração interrompida (L, pregador A. W. Tozer, v. 7).** Na aba Pregadores, a biografia de Tozer registra que ele, homem de intensa vida devocional, foi distante em casa, e que a esposa criou os sete filhos quase sozinha (*síntese de Lyle Dorsett, conferir*). 1 Pedro 3:7 é um alerta para todo pregador: a oração não se separa da casa.
-4. **Policarpo diante do procônsul (H, vv. 14-15).** No *Martírio de Policarpo* (c. 155 d.C.), o velho bispo de Esmirna, pressionado a amaldiçoar Cristo, respondeu que o servia havia oitenta e seis anos e que Cristo nunca lhe fizera mal: como blasfemaria contra o seu Rei e Salvador? (*síntese; confira o texto*). Cristo santificado no coração; resposta pronta, sem ódio.
+4. **Policarpo diante do procônsul (H, vv. 14-15).** No *Martírio de Policarpo* (c. 155 d.C.), o velho bispo de Esmirna, pressionado a amaldiçoar Cristo, respondeu que o servia havia oitenta e seis anos e que Cristo nunca lhe fizera mal: como blasfemaria contra o seu Rei e Salvador? (*síntese; confira o texto*).
 5. **A arca e os oito (B, v. 20; Gn 6-8).** Por décadas, Noé construiu um barco longe do mar, observado e certamente ridicularizado. Só oito pessoas entraram. Não foi o número que salvou, mas a porta que Deus fechou (Gn 7:16). Igreja pequena não é igreja derrotada.
 6. **Humildade, de Andrew Murray (L, v. 8).** Pelo seu fichamento do cap. 1, a humildade é a raiz de todas as virtudes. Sem ela, o v. 9 (abençoar quem nos fere) é impossível; Pedro voltará ao tema em 5:5-6.
 
@@ -402,7 +393,7 @@ Este é o trecho mais discutido da carta. Antes de escolher uma interpretação,
 
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
-- **Martinho Lutero** (*Preleções sobre 1 Pedro*, 1523): este é um texto tão estranho e obscuro quanto qualquer outro do NT, e ele mesmo confessa não saber com certeza o que Pedro quis dizer com os espíritos em prisão; o que importa é que Cristo, pela sua morte e ressurreição, se tornou Senhor sobre tudo.
+- **Martinho Lutero** (*Preleções sobre 1 Pedro*, 1523): o texto dos espíritos em prisão é dos mais obscuros do NT, e ele confessa não saber ao certo o que Pedro quis dizer; o que importa é que Cristo, pela sua morte e ressurreição, se tornou Senhor sobre tudo.
 - **João Calvino** (*Comentário às Epístolas Gerais*): Pedro não exige da mulher uma sujeição que a afaste de Deus; ele mostra que a mansidão e a pureza da esposa piedosa são um meio pelo qual Deus pode atrair o marido incrédulo; no v. 19, rejeita a ideia de uma segunda oportunidade depois da morte.
 - **Wayne Grudem** (*1 Pedro*, Série Cultura Bíblica): defende a leitura de Agostinho: Cristo pregou por meio de Noé; o texto, assim lido, encoraja os leitores, minoria como Noé, a testemunhar corajosamente esperando que Deus salve alguns, como salvou os oito.
 - **Karen H. Jobes** (*1 Peter*, Baker Exegetical Commentary): a passagem deve ser lida à luz da tradição judaica sobre Gn 6; a proclamação de Cristo aos espíritos rebeldes é o anúncio do seu triunfo, e o consolo para os leitores é que nenhum poder, humano ou espiritual, está fora do domínio do Cristo ressuscitado.
