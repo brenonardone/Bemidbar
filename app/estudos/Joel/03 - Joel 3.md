@@ -277,7 +277,6 @@ Cinco perguntas guiam o estudo:
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
 | 1 | שׁוּב שְׁבוּת | *shuv shevut* (hifil: *heshiv shevut*) | mudar a sorte, trazer de volta os cativos | jogo de som; Jó 42:10; Sl 126:1, 4 |
-| 1 | עֵת | *et* | tempo, ocasião | "naqueles dias e naquele tempo"; liga com 2:29 |
 | 2 | קָבַץ | *qavats* | reunir, congregar | o mesmo verbo da reunião do povo disperso (Dt 30:3) |
 | 2 | גּוֹיִם | *goyim* | nações, povos | vv. 2, 9, 11, 12; o objeto do juízo |
 | 2 | עֵמֶק | *emeq* | vale, planície baixa | vv. 2, 12, 14; o lugar baixo do julgamento |
@@ -285,12 +284,9 @@ Cinco perguntas guiam o estudo:
 | 2 | שָׁפַט | *shafat* (nifal: *nishpat*) | julgar; entrar em juízo, pleitear | vv. 2, 12; a mesma raiz de "Josafá" |
 | 2 | נַחֲלָה | *nachalah* | herança | "minha herança, Israel": o povo como propriedade de Deus |
 | 2 | פָּזַר | *pazar* | espalhar, dispersar | a deportação |
-| 2 | חָלַק | *chalaq* | repartir, dividir | "repartindo a minha terra"; cf. Lv 25:23 |
 | 3 | גּוֹרָל | *goral* | sorte, lote | "lançaram sortes sobre o meu povo" (Ob 11; Na 3:10) |
-| 3 | זוֹנָה | *zonah* | prostituta | o menino trocado por uma prostituta |
 | 4 | גְּמוּל | *gemul* | retribuição, paga | ARA: "vingança"; vv. 4, 7; Ob 15 |
 | 4 | רֹאשׁ | *rosh* | cabeça | "sobre a vossa cabeça": o mal volta a quem o pratica |
-| 5 | הֵיכָל | *hekhal* | templo, palácio | os tesouros de Deus nos templos pagãos |
 | 6 | יְוָנִים | *Yevanim* | gregos, jônios | "filhos de Javã" (Gn 10:2); o mercado de escravos a oeste |
 | 7 | עוּר | *ur* (hifil: *he'ir*) | despertar, suscitar | vv. 7, 9, 12; Deus desperta os cativos e as nações |
 | 8 | שְׁבָאִים | *Sheva'im* | sabeus | o sul da Arábia, o extremo oposto aos gregos |
@@ -308,9 +304,7 @@ Cinco perguntas guiam o estudo:
 | 14 | הָמוֹן | *hamon* | multidão, tumulto, rumor | repetido para imitar o barulho |
 | 14 | חָרוּץ | *charuts* | decisão, veredito; trilho de debulhar | "vale da Decisão": quem decide é Deus |
 | 14 | יוֹם יְהוָה | *yom Adonai* | Dia do SENHOR | 5 vezes em Joel (1:15; 2:1, 11, 31; 3:14) |
-| 15 | נֹגַהּ | *nogah* | brilho, resplendor | as estrelas "retiram o seu resplendor" (2:10) |
 | 16 | שָׁאַג | *sha'ag* | rugir, bramar | o leão que ruge; Am 1:2; 3:8 |
-| 16 | רָעַשׁ | *ra'ash* | tremer, abalar | o terremoto cósmico (2:10; Ag 2:6) |
 | 16 | מַחֲסֶה | *machaseh* | refúgio, abrigo | Sl 46:1; 91:2 |
 | 16 | מָעוֹז | *ma'oz* | fortaleza, cidadela | Sl 27:1; Na 1:7 |
 | 17 | שָׁכַן | *shakhan* | habitar, morar | vv. 17, 21; a raiz de *shekhinah* |

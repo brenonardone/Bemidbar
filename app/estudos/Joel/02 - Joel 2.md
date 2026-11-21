@@ -272,21 +272,16 @@ Cinco perguntas guiam o estudo:
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
 | 1 | שׁוֹפָר | *shofar* | trombeta de chifre de carneiro | alarme no v. 1, convocação no v. 15 |
-| 1 | רוּעַ | *rua* (hifil: *heria*) | dar o grito de alarme | brado de guerra (Nm 10:9) |
 | 1 | יוֹם יְהוָה | *yom YHWH* | dia do SENHOR | vv. 1, 11, 31; o tema do livro |
-| 1 | קָרוֹב | *qarov* | perto, próximo | o dia está à porta (1:15; 3:14) |
 | 2 | חֹשֶׁךְ וַאֲפֵלָה | *choshekh va'afelah* | trevas e escuridão | linguagem do Sinai e do Egito (Êx 10:22; Sf 1:15) |
 | 2 | עַם רַב וְעָצוּם | *am rav ve'atsum* | povo grande e poderoso | o exército de gafanhotos (cf. 1:6, "uma nação") |
 | 3 | גַּן־עֵדֶן | *gan-eden* | jardim do Éden | o Éden virado deserto: criação desfeita |
 | 3 | פְּלֵיטָה | *peletah* | escape, remanescente | "nada lhe escapa" (v. 3); "haverá os que escapam" (v. 32) |
-| 7 | אֹרַח | *orach* | caminho, fileira | a disciplina do exército |
 | 11 | חַיִל | *chayil* | exército, força | "o seu exército": o SENHOR é o comandante |
 | 11 | נוֹרָא | *nora* | terrível, temível | LXX *epiphanēs*, "glorioso" (At 2:20) |
-| 11 | כּוּל | *kul* (hifil: *hekhil*) | suportar, conter | "quem o poderá suportar?" (Ml 3:2) |
 | 12 | וְגַם־עַתָּה | *vegam-attah* | e mesmo agora | a porta da graça antes do juízo |
 | 12 | שׁוּב | *shuv* | voltar, converter-se | vv. 12, 13, 14; Deus também "volta" (v. 14) |
 | 12 | לֵבָב | *levav* | coração | "de todo o vosso coração"; "rasgai o coração" |
-| 12 | צוֹם | *tsom* | jejum | vv. 12, 15; sinal visível do coração quebrado |
 | 13 | קָרַע | *qara* | rasgar | rasgar as vestes era sinal de luto (Gn 37:34) |
 | 13 | חַנּוּן | *channun* | gracioso, misericordioso | Êx 34:6; Jn 4:2 |
 | 13 | רַחוּם | *rachum* | compassivo | de *rechem*, "útero": amor entranhado |
@@ -294,7 +289,6 @@ Cinco perguntas guiam o estudo:
 | 13 | חֶסֶד | *chesed* | amor leal, benignidade | fidelidade de aliança |
 | 13 | נִחַם | *nicham* | arrepender-se, desistir | Deus desiste do mal anunciado (Jr 18:8; Jn 3:10) |
 | 14 | מִי יוֹדֵעַ | *mi yodea* | quem sabe? | humildade diante da liberdade de Deus (Jn 3:9) |
-| 14 | מִנְחָה וָנֶסֶךְ | *minchah vanesekh* | oferta de cereal e libação | o culto restaurado (1:9, 13) |
 | 15 | עֲצָרָה | *atsarah* | assembleia solene | reunião sagrada de todo o povo (Lv 23:36) |
 | 17 | חוּס | *chus* | ter dó, poupar | "poupa o teu povo" |
 | 17 | נַחֲלָה | *nachalah* | herança | Israel é a herança de Deus (Dt 9:29) |
@@ -309,7 +303,6 @@ Cinco perguntas guiam o estudo:
 | 25 | אַרְבֶּה | *arbeh* | gafanhoto migrador | um dos quatro nomes (1:4; 2:25) |
 | 26 | שָׂבַע | *sava* | fartar-se | comer, fartar-se e louvar (Dt 8:10) |
 | 26 | בּוֹשׁ | *bosh* | ser envergonhado | "jamais será envergonhado" (vv. 26-27) |
-| 27 | בְּקֶרֶב | *beqerev* | no meio de | a presença de Deus, o ápice da restauração |
 | 28 | שָׁפַךְ | *shafakh* | derramar | vv. 28-29; derramamento abundante |
 | 28 | רוּחַ | *ruach* | Espírito, vento, sopro | "o meu Espírito" |
 | 28 | כָּל־בָּשָׂר | *kol-basar* | toda carne | todos, sem distinção; o homem na sua fragilidade |
