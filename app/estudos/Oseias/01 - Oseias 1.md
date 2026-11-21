@@ -13,7 +13,7 @@
 | **Tema** | Deus manda o profeta viver no próprio casamento a história do seu amor traído. A infidelidade de Israel traz juízo, gravado no nome de cada filho; mas o mesmo Deus que pronuncia "não sois meu povo" promete que um dia, naquele mesmo lugar, dirá "filhos do Deus vivo" |
 | **Versículo-chave** | 1:10, "no lugar onde se lhes dizia: Vós não sois meu povo, se lhes dirá: Vós sois filhos do Deus vivo" |
 | **Outros versículos centrais** | 1:2 (a terra se prostituiu, desviando-se do SENHOR); 1:4 (chama-lhe Jezreel); 1:6 (Desfavorecida); 1:7 (não pelo arco, nem pela espada); 1:9 (vós não sois meu povo, nem eu serei vosso Deus); 1:11 (uma só cabeça; grande será o dia de Jezreel) |
-| **Palavras-chave** | palavra do SENHOR, prostituição, tomar mulher, Gômer, conceber, dar à luz, chamar o nome, Jezreel, sangue, casa de Jeú, quebrar o arco, misericórdia, perdoar, salvar, arco, espada, cavalos, desmamar, meu povo, eu sou, areia do mar, Deus vivo, congregar, uma só cabeça, subir, dia de Jezreel |
+| **Palavras-chave** | prostituição, Gômer, chamar o nome, Jezreel, casa de Jeú, arco, misericórdia, perdoar, salvar, meu povo, eu sou, areia do mar, Deus vivo, uma só cabeça, dia de Jezreel |
 
 **Divisão do capítulo**
 
@@ -60,7 +60,7 @@ Quatro perguntas guiam o estudo:
 
 - **O profeta.** Oseias é, com Amós, um dos dois profetas escritores que pregaram ao reino do norte; mas, enquanto Amós era de Judá (Am 7:12-15), Oseias parece ser do próprio norte ("o nosso rei", Os 7:5). Woodward o chama de "o Jeremias do reino do norte": um profeta que chora enquanto anuncia a queda. O nome *Hoshea*, "salvação", vem da mesma raiz de *Yehoshua* (Josué) e *Yeshua* (Jesus).
 - **Data e cenário (1:1).** Oseias começa no fim do reinado de Jeroboão II, tempo de prosperidade e fronteiras largas (2Rs 14:25), mas de religião corrompida: os bezerros de Betel e Dã (1Rs 12:28-33) e o culto a Baal misturado ao culto ao SENHOR. Depois vem o caos: em pouco mais de vinte anos, seis reis, quatro deles assassinados (2Rs 15:8-30). A Assíria toma a Galileia e o vale de Jezreel (733 a.C.; 2Rs 15:29) e, em 722 a.C., Samaria cai (2Rs 17). Oseias viveu o declínio inteiro.
-- **Destinatários.** O reino do norte, que ele chama de Israel, Efraim (a tribo principal) ou Samaria (a capital). Judá aparece de passagem, às vezes como advertência ("não se faça culpado Judá", 4:15), às vezes como alvo da esperança (1:7, 11; 3:5).
+- **Destinatários.** O reino do norte (Israel, Efraim ou Samaria). Judá aparece como advertência (4:15) e como alvo da esperança (1:7, 11; 3:5).
 - **Propósito.** Mostrar a Israel o que a idolatria é aos olhos de Deus (adultério, prostituição, quebra da aliança), chamar o povo ao arrependimento e ao "conhecimento de Deus" (4:1, 6; 6:6) e anunciar que, depois do juízo inevitável, o amor de Deus terá a última palavra (2:14-23; 11:8-11; 14:1-9).
 
 **Estrutura do livro**
@@ -74,7 +74,7 @@ Quatro perguntas guiam o estudo:
 
 O livro alterna juízo e esperança em ciclos (1:2-9 e 1:10-2:1; 2:2-13 e 2:14-23; 3:1-4 e 3:5; 4-11:7 e 11:8-11; 11:12-13:16 e 14). Cada bloco de acusação é seguido por uma janela de graça. **Oseias 1 é o primeiro desses ciclos**, em miniatura.
 
-**Oseias no Novo Testamento:** Os 1:10 e 2:23 (Rm 9:25-26; 1Pe 2:10); Os 6:6, "misericórdia quero, e não holocaustos" (citado duas vezes por Jesus: Mt 9:13; 12:7); Os 10:8 (Lc 23:30; Ap 6:16); Os 11:1, "do Egito chamei o meu filho" (Mt 2:15); Os 13:14, "onde estão, ó morte, as tuas pragas?" (1Co 15:55).
+**Oseias no Novo Testamento:** Os 1:10; 2:23 (Rm 9:25-26; 1Pe 2:10); Os 6:6 (Mt 9:13; 12:7); Os 11:1 (Mt 2:15); Os 13:14 (1Co 15:55).
 
 ### O casamento com Gômer: as quatro leituras principais
 
@@ -199,7 +199,7 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **"Desfavorecida"** (*Lo Ruchamah*): lit. "Não-Compadecida", "aquela de quem não se tem compaixão". O verbo *racham* vem da mesma raiz de *rechem*, "útero", "entranhas". É o amor visceral, a compaixão de mãe pelo filho que carregou (Is 49:15; Sl 103:13). Imagine o peso: uma menina recém-nascida recebe o nome "sem colo", "sem ternura". O que parece crueldade com a criança é, na verdade, uma acusação contra o povo: vocês trataram o amor de Deus de tal modo que ele agora retira a ternura.
 - **"para lhe perdoar":** o final do verso é difícil no hebraico (*ki naso essa lahem*). Três leituras: "de modo a perdoá-los de forma alguma" (ARA, ESV); "pois certamente os levarei embora" (ao exílio); ou, numa leitura minoritária, "e, no entanto, os perdoarei". A primeira é a mais aceita. O verbo *nasa* ("levantar", "carregar") é o mesmo de Êx 34:7, "que **perdoa** a iniquidade": Deus, que se apresenta como aquele que carrega a culpa, anuncia que não a carregará mais. Para o leitor cristão, a pergunta fica no ar: se Deus não carregar a culpa, quem a carregará?
 - **v. 7, "Porém da casa de Judá me compadecerei":** uma luz no meio da sentença. A mesma palavra negada a Israel (*racham*) é concedida a Judá. Não porque Judá fosse melhor (Os 5:10-14; 6:4; 12:2 o acusam também), mas porque Deus guarda para si a liberdade da misericórdia (Êx 33:19; Rm 9:15, que Paulo cita poucos versos antes de citar Oseias).
-- **"os salvarei pelo SENHOR, seu Deus":** *vehosha'tim*, da raiz de *Hoshea*. A "salvação" do nome do profeta aparece aqui pela primeira vez no texto, e o sujeito é Deus. A frase é curiosa: Deus fala de si mesmo em terceira pessoa, "salvarei **pelo SENHOR**". O SENHOR salva por meio do SENHOR. Muitos cristãos viram nisso, com prudência, um eco de que Deus salvaria por meio de alguém que é, ele mesmo, o SENHOR (ver a parte 6).
+- **"os salvarei pelo SENHOR, seu Deus":** *vehosha'tim*, da raiz de *Hoshea*. A "salvação" do nome do profeta aparece aqui pela primeira vez no texto, e o sujeito é Deus. A frase é curiosa: Deus fala de si mesmo em terceira pessoa, "salvarei **pelo SENHOR**". O SENHOR salva por meio do SENHOR. Muitos cristãos viram nisso, com prudência, um eco de que Deus salvaria por meio de alguém que é, ele mesmo, o SENHOR.
 - **"não [...] pelo arco, nem pela espada, nem pela guerra, nem pelos cavalos, nem pelos cavaleiros":** cinco meios humanos de salvação, todos descartados. Israel confiava nos seus carros e alianças com o Egito e a Assíria (Os 7:11; 14:3). Judá seria salvo de outro modo: "uns confiam em carros, outros, em cavalos; nós, porém, nos gloriaremos em o nome do SENHOR, nosso Deus" (Sl 20:7; ver o estudo de **Salmos 20**). Cumpriu-se em 701 a.C. (2Rs 19:35).
 
 ### 4.5 O terceiro filho: Lo-Ami, "Não-Meu-Povo" (1:8-9)
@@ -241,8 +241,8 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 </details>
 
 - **"Todavia":** a palavra mais bonita do capítulo. Sem nenhuma condição, sem nenhum "se vocês se arrependerem", Deus passa da sentença à promessa. O juízo é real (os vv. 2-9 não são anulados), mas não é a última palavra.
-- **"como a areia do mar":** a linguagem da promessa a Abraão (Gn 22:17) e a Jacó (Gn 32:12). O povo que ia ser reduzido a nada continuará sendo o povo da promessa. Deus não esqueceu o juramento feito aos pais, mesmo quando os filhos o esqueceram. A promessa abraâmica é mais antiga e mais firme do que a infidelidade de Israel (cf. Gl 3:17).
-- **"no lugar onde":** o lugar do juízo será o lugar da graça. Pode ser Jezreel, pode ser a terra do exílio; em qualquer caso, Deus não leva o povo para longe da sua vergonha para abençoá-lo: ele muda o sentido do próprio lugar da vergonha. O vale de Acor (perturbação) vira "porta de esperança" (2:15).
+- **"como a areia do mar":** a linguagem da promessa a Abraão (Gn 22:17) e a Jacó (Gn 32:12). O povo que ia ser reduzido a nada continuará sendo o povo da promessa. Deus não esqueceu o juramento feito aos pais, mesmo quando os filhos o esqueceram.
+- **"no lugar onde":** o lugar do juízo será o lugar da graça. Pode ser Jezreel, pode ser a terra do exílio; em qualquer caso, Deus não leva o povo para longe da sua vergonha para abençoá-lo: ele muda o sentido do próprio lugar da vergonha.
 - **"Vós sois filhos do Deus vivo":** a reversão vai além do esperado. Não diz só "sois meu povo de novo", mas "**filhos**". É linguagem de família, mais íntima do que linguagem de nação (cf. Êx 4:22; Os 11:1). E Deus é chamado de **"Deus vivo"** (*El chai*), em contraste com Baal, que precisava ser "acordado" a cada estação (1Rs 18:27) e com os bezerros de metal (Os 8:5-6; 13:2).
 - **"constituirão sobre si uma só cabeça":** o texto evita a palavra "rei" (*melekh*) e usa "cabeça" (*rosh*), talvez porque a realeza do norte tinha se tornado sinônimo de golpe (8:4; 13:11). Em Os 3:5 essa cabeça é identificada: "Davi, seu rei", isto é, o rei da linhagem de Davi prometido por Deus (2Sm 7:12-16; Jr 30:9; Ez 34:23-24).
 - **"e subirão da terra":** frase discutida: "subirão da terra do exílio" (novo êxodo; cf. Êx 1:10) ou "brotarão da terra" (como planta, combinando com Jezreel, "Deus semeia"; 2:22-23). As leituras convergem: vida nova onde havia morte.
@@ -416,7 +416,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **João Calvino** (*Comentário sobre os Profetas Menores*): o casamento com Gômer teria sido uma representação profética diante do povo, não um casamento real, porque não lhe parecia digno que Deus mandasse o profeta tomar uma prostituta; Israel precisava ver a própria torpeza num espelho que causasse vergonha. (Posição minoritária hoje, mas mostra como o texto sempre incomodou.)
 - **G. Campbell Morgan** (*Hosea: The Heart and Holiness of God*): Morgan defende que Gômer era pura ao casar e só depois se corrompeu; Oseias, olhando para trás, entendeu que Deus o tinha conduzido àquele casamento para que conhecesse por dentro o coração de Deus. Para Morgan, Oseias aprendeu teologia no sofrimento: o amor de Deus é santo demais para ignorar o pecado e grande demais para desistir do pecador.
 - **Derek Kidner** (*The Message of Hosea*, série "A Bíblia Fala Hoje"): os nomes dos filhos são como golpes de martelo, cada um mais pesado do que o anterior; e o "todavia" do v. 10 é tão abrupto quanto a graça, que não espera condições. Kidner destaca que Deus não promete apenas restaurar o que existia, mas fazer algo maior.
-- **Douglas Stuart** (*Hosea-Jonah*, Word Biblical Commentary): os juízos de Oseias seguem de perto as maldições da aliança de Levítico 26 e Deuteronômio 28-32; o profeta não inventa ameaças, mas aplica a Israel as cláusulas que o próprio povo tinha aceitado no Sinai. Do mesmo modo, as promessas de restauração retomam as bênçãos previstas em Dt 30.
 - **Dick Woodward** (*Encontro com a Palavra*, Parte 07): Oseias é "o profeta do amor de Deus"; a idolatria é "adultério espiritual" ([00:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=300s)); e Deus prepara o pregador por meio da experiência, para que a mensagem seja autêntica.
 
 ---
@@ -441,7 +440,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **1 Pedro 2:** Pedro cita Oseias em 1Pe 2:10; o estudo de 1 Pedro 2 já mostrou o "antes e agora" do povo de Deus.
 - **Temas: Redimidos e Escolhidos:** Oseias comprando Gômer (Os 3) é uma das imagens mais fortes da redenção; e Deus escolher para si o "Não-Meu-Povo" é retrato da eleição pela graça (Rm 9:24-26).
 - **Salmos 80:** a oração do reino do norte (Efraim, Benjamim e Manassés) pedindo "restaura-nos, ó Deus" é a resposta que Oseias esperava do seu povo.
-- **Salmos 20:** "uns confiam em carros, outros, em cavalos" é o comentário perfeito ao v. 7.
 - **Efésios 2 e Efésios 5:** os gentios que estavam "longe" e foram aproximados, "concidadãos dos santos" (Ef 2:12-19); e Cristo, que "amou a igreja e a si mesmo se entregou por ela" (Ef 5:25-32).
 - ***A Majestade de Cristo*:** Cristo como o Noivo fiel diante de uma noiva infiel; a majestade dele brilha também no amor que se humilha para resgatar.
 - ***Enchei-vos do Espírito*:** Ef 5:18 ("enchei-vos do Espírito") abre o trecho que termina no grande mistério de Cristo e a igreja (Ef 5:22-32). A vida cheia do Espírito é a vida da noiva que não procura mais outros amantes.

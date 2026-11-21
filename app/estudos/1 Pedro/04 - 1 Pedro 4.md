@@ -384,10 +384,10 @@ Quatro perguntas guiam o estudo:
 2. **A carta de Plínio (H, v. 16).** O governador da Bitínia contou a Trajano que perguntava três vezes aos acusados se eram cristãos e executava os que insistiam: sofriam pelo nome. E conta que eles se comprometiam a não roubar nem adulterar: sofriam "como cristãos", não "como ladrões" (v. 15). *(Confira o texto da carta antes de citar.)*
 3. **O ourives e a prata (C, v. 12).** Conta-se, como história popular, que o ourives que refina a prata fica junto ao fogo sem tirar os olhos do metal e sabe que a prata está pronta quando consegue ver nela o próprio rosto. *(É uma ilustração popular, não um dado técnico verificado; use como parábola.)* Cf. Ml 3:3: "Assentar-se-á como derretedor e purificador de prata".
 4. **Estêvão (B, At 6:15; 7:55-60; v. 14).** Enquanto as pedras voavam, o Espírito da glória repousava sobre ele: o rosto como de anjo, os olhos no céu, a glória de Deus diante dele. E ele morreu orando como Jesus: "Senhor Jesus, recebe o meu espírito" (At 7:59), o v. 19 na prática.
-5. **Os apóstolos açoitados (B, At 5:40-41; v. 13).** Pedro e os outros saíram do Sinédrio com as costas sangrando, "regozijando-se por terem sido considerados dignos de sofrer afrontas por esse Nome". Trinta anos depois, Pedro escreve o v. 13 sabendo exatamente do que fala.
+5. **Os apóstolos açoitados (B, At 5:40-41; v. 13).** Pedro e os outros saíram do Sinédrio com as costas sangrando, "regozijando-se por terem sido considerados dignos de sofrer afrontas por esse Nome".
 6. **O ex-negador (B, Lc 22:54-62; Jo 21:15-19; v. 16).** Junto a um fogo de brasas, Pedro negou Jesus três vezes. Junto a outro fogo de brasas, à beira do mar, Jesus lhe perguntou três vezes: "Tu me amas?". O homem que teve vergonha de Cristo escreve: "não se envergonhe". A graça transforma o covarde em pastor de mártires.
 7. **Spurgeon e o fogo (L, aba Pregadores, *Charles Spurgeon*, "01 - Vida e ministério").** Em 1856, no Surrey Gardens Music Hall, alguém gritou "Fogo!" durante o culto; não havia fogo, mas sete pessoas morreram no pânico. A imprensa culpou o jovem pregador, que mergulhou numa depressão profunda. Spurgeon aprendeu, nas próprias dores, a consolar os que sofrem. Às vezes o "fogo ardente" vem da calúnia e da dor que Deus usa para formar o pastor.
-8. **Woodward na cama (L, aba Pregadores, *Dick Woodward*; v. 11).** Tetraplégico e preso a uma cama, ele continuou ensinando a Bíblia por décadas, e o seu curso alcançou milhões. Não tinha força nas mãos, mas servia "na força que Deus supre". O dom não depende do corpo, mas do Patrocinador.
+8. **Woodward na cama (L, aba Pregadores, *Dick Woodward*; v. 11).** Tetraplégico e preso a uma cama, ele continuou ensinando a Bíblia por décadas, e o seu curso alcançou milhões. Servia "na força que Deus supre": o dom não depende do corpo, mas do Patrocinador.
 
 ---
 
@@ -400,7 +400,6 @@ Quatro perguntas guiam o estudo:
 - **Robert Leighton** (*Comentário sobre 1 Pedro*, séc. XVII, muito amado por Spurgeon e outros): a alma entregue a Deus está mais segura no fogo do que a que tenta se guardar sozinha numa vida tranquila.
 - **Edmund Clowney** (*A Mensagem de 1 Pedro*, série A Bíblia Fala Hoje): a igreja que vive à luz do fim não foge do mundo; ela se volta para dentro em amor, oração e serviço, e para fora em hospitalidade e testemunho, e assim mostra a glória de Deus diante dos que a caluniam.
 - **Wayne Grudem** (*1 Pedro*, Comentários Tyndale): o v. 6 fala de pessoas que ouviram o evangelho enquanto viviam e já morreram; o texto não oferece base para uma segunda oportunidade depois da morte.
-- **Karen Jobes** (*1 Peter*, Baker Exegetical Commentary): o sofrimento dos leitores era sobretudo social, a hostilidade que nasce quando alguém abandona os costumes religiosos e festivos da cidade; Pedro lhes dá uma nova identidade que torna essa alienação suportável.
 
 ---
 
