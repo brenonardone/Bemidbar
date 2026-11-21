@@ -86,11 +86,11 @@ Quatro perguntas guiam o estudo:
 
 ### 4.1 Mentira, vento e contenda: a acusação (11:12-12:2)
 
-> **ARA:** "^11:12^ Efraim me cercou com mentira, e a casa de Israel, com engano; mas Judá ainda domina com Deus e é fiel com o Santo. ^12:1^ Efraim apascenta o vento e persegue o vento leste todo o dia; multiplica mentiras e destruição; e fazem aliança com a Assíria, e o azeite se leva ao Egito. ² O SENHOR também com Judá tem contenda e castigará Jacó segundo os seus caminhos; segundo as suas obras, o recompensará."
+> **ARA:** "(11:12) Efraim me cercou com mentira, e a casa de Israel, com engano; mas Judá ainda domina com Deus e é fiel com o Santo. (12:1) ¹ Efraim apascenta o vento e persegue o vento leste todo o dia; multiplica mentiras e destruição; e fazem aliança com a Assíria, e o azeite se leva ao Egito. ² O SENHOR também com Judá tem contenda e castigará Jacó segundo os seus caminhos; segundo as suas obras, o recompensará."
 
 <details><summary>Inglês, hebraico e grego</summary>
 
-**Inglês (ESV):** "^11:12^ Ephraim has surrounded me with lies, and the house of Israel with deceit, but Judah still walks with God and is faithful to the Holy One. ^12:1^ Ephraim feeds on the wind and pursues the east wind all day long; they multiply falsehood and violence; they make a covenant with Assyria, and oil is carried to Egypt. ² The LORD has an indictment against Judah and will punish Jacob according to his ways; he will repay him according to his deeds."
+**Inglês (ESV):** "(11:12) Ephraim has surrounded me with lies, and the house of Israel with deceit, but Judah still walks with God and is faithful to the Holy One. (12:1) ¹ Ephraim feeds on the wind and pursues the east wind all day long; they multiply falsehood and violence; they make a covenant with Assyria, and oil is carried to Egypt. ² The LORD has an indictment against Judah and will punish Jacob according to his ways; he will repay him according to his deeds."
 
 **Hebraico (11:12a; no hebraico, 12:1a):** סְבָבֻנִי בְכַחַשׁ אֶפְרַיִם וּבְמִרְמָה בֵּית יִשְׂרָאֵל
 *Sevavuni vekhachash Efrayim, uvemirmah beit Yisra'el*, "cercou-me com mentira Efraim, e com fraude a casa de Israel".

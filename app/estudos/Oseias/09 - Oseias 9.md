@@ -293,21 +293,17 @@ Quatro perguntas guiam o estudo:
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
 | 1 | שָׂמַח | *samach* | alegrar-se | o verbo da alegria da Festa dos Tabernáculos (Dt 16:14); aqui, proibido |
-| 1 | גִּיל | *gil* | exultar, regozijo | alegria expressa em dança e grito; "não exultes como os povos" |
 | 1 | זָנָה | *zanah* | prostituir-se | o fio do livro desde 1:2; idolatria como adultério espiritual |
 | 1 | אֶתְנָן | *etnan* | paga de prostituta | o trigo visto como salário pago por Baal (cf. 2:12; Dt 23:18) |
 | 1 | גֹּרֶן | *goren* | eira | lugar de debulha e, em Israel apóstata, de ritos de fertilidade |
 | 1 | דָּגָן | *dagan* | trigo, cereal | um dos três dons da terra (trigo, vinho, azeite; 2:8) |
-| 2 | יֶקֶב | *yeqev* | lagar | tanque onde se pisavam as uvas |
 | 2 | תִּירוֹשׁ | *tirosh* | vinho novo, mosto | o vinho da colheita; "lhes faltará" |
 | 3 | אֶרֶץ יְהוָה | *erets Adonai* | terra do SENHOR | a terra pertence a Deus; Israel é inquilino (Lv 25:23) |
 | 3 | טָמֵא | *tame* | impuro, imundo | comida que não pode ser consagrada, fora da terra |
-| 4 | נֶסֶךְ | *nesekh* | libação | vinho derramado no altar; acabará no exílio |
 | 4 | אוֹנִים | *onim* | luto, pranteadores | "pão de luto", comida que torna impuro (Nm 19:14; Dt 26:14) |
 | 5 | מוֹעֵד | *mo'ed* | tempo marcado, solenidade | as festas fixas do SENHOR (Lv 23:2) |
 | 5 | חַג | *chag* | festa de peregrinação | provavelmente a Festa dos Tabernáculos |
 | 6 | מֹף | *Mof* | Mênfis | capital do Baixo Egito, famosa pelas necrópoles |
-| 6 | קָבַר | *qavar* | sepultar | jogo com *qavats*, "ajuntar": o Egito ajunta, Mênfis enterra |
 | 7 | פְּקֻדָּה | *pequddah* | visitação, castigo | de *paqad*; Deus "visita" para julgar |
 | 7 | שִׁלֻּם | *shillum* | retribuição | da família de *shalom*: acerto de contas |
 | 7 | אֱוִיל | *evil* | tolo, insensato | o desprezador da sabedoria em Provérbios; rótulo jogado sobre o profeta |
@@ -325,7 +321,6 @@ Quatro perguntas guiam o estudo:
 | 10 | בֹּשֶׁת | *bosheth* | vergonha | nome de desprezo para Baal |
 | 10 | שִׁקּוּץ | *shiqquts* | abominação | o que é detestável; Israel se tornou como o ídolo |
 | 11 | כָּבוֹד | *kavod* | glória, peso | aqui, a força e a descendência de Efraim |
-| 12 | סוּר | *sur* | apartar-se | "quando deles me apartar": a partida de Deus |
 | 14 | רֶחֶם מַשְׁכִּיל | *rechem mashkil* | ventre que aborta | o contrário da bênção de Gn 49:25 |
 | 15 | גִּלְגָּל | *Gilgal* | Gilgal | lugar da consagração (Js 5) e da coroação e rejeição de Saul (1Sm 11; 15) |
 | 15 | שָׂנֵא | *sane* | odiar, rejeitar | linguagem da aliança (Ml 1:3) |
