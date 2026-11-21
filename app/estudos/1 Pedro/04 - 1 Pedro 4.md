@@ -55,20 +55,18 @@ Quatro perguntas guiam o estudo:
 - **A hospitalidade (v. 9).** As hospedarias do mundo antigo tinham má fama. Missionários e irmãos em viagem dependiam das casas cristãs, onde as igrejas também se reuniam. A *Didaquê* (fim do séc. I ou começo do II) já orientava a receber o pregador itinerante por um ou dois dias e desconfiar de quem quisesse ficar mais.
 
 **Contexto literário**
-- **3:18-4:6 é uma unidade.** O "Ora, tendo Cristo sofrido na carne" de 4:1 retoma 3:18, "Pois também Cristo morreu [ou sofreu], uma única vez, pelos pecados, o justo pelos injustos". O "evangelho pregado também a mortos" (4:6) ecoa a pregação aos "espíritos em prisão" (3:19), embora provavelmente trate de outro assunto (ver 4.1).
+- **3:18-4:6 é uma unidade.** O "tendo Cristo sofrido na carne" de 4:1 retoma 3:18. O v. 6 ecoa 3:19, embora provavelmente trate de outro assunto (ver 4.1).
 - **4:7-11 fecha a grande seção de conduta** aberta em 2:11. A doxologia do v. 11 soa como um fim, e alguns pensaram que a carta terminava ali; mas doxologias no meio de cartas são comuns (Rm 11:36; Ef 3:20-21), e 4:12 reabre o tema com um novo "Amados".
-- **4:12-19 retoma 1:6-7.** No capítulo 1, Pedro falou das "várias provações" (*poikilois peirasmois*) que testam a fé como o fogo testa o ouro. Aqui, a provação ganha nome: "fogo ardente" (*pyrōsis*). E a mesma palavra "variada" (*poikilos*) reaparece no v. 10, agora para a graça: às provações multiformes corresponde uma graça multiforme.
+- **4:12-19 retoma 1:6-7.** As "várias provações" (*poikilois peirasmois*) que testam a fé como o fogo testa o ouro ganham nome: "fogo ardente". E *poikilos* reaparece no v. 10 para a graça: às provações multiformes corresponde uma graça multiforme.
 - **Bem-aventurança repetida.** "Bem-aventurados sois" (v. 14) retoma 3:14 ("se padecerdes por causa da justiça, bem-aventurados sois"), que ecoa a última bem-aventurança de Jesus (Mt 5:10-12).
 
 **Contexto bíblico**
-- **Pv 10:12:** "O ódio excita contendas, mas o amor cobre todas as transgressões". Pedro cita a segunda parte no v. 8, numa forma próxima ao hebraico. Tiago usa a mesma linguagem (Tg 5:20).
-- **Is 11:2:** "Repousará sobre ele o Espírito do SENHOR". O Espírito que repousaria sobre o Messias, filho de Jessé, agora "repousa" sobre os que sofrem pelo nome dele (v. 14).
-- **Ez 9:6:** na visão do juízo sobre Jerusalém, Deus manda os executores: "começai pelo meu santuário". O juízo começa pela casa de Deus (v. 17). Ver também Jr 25:29 e Ml 3:1-3.
-- **Pv 11:31:** no hebraico, "Se o justo é punido na terra, quanto mais o perverso e o pecador!". Na Septuaginta, a tradução grega que as igrejas liam: "Se o justo com dificuldade é salvo, onde aparecerá o ímpio e o pecador?". Pedro cita a Septuaginta no v. 18.
-- **Sl 31:5:** "Nas tuas mãos, entrego o meu espírito". Jesus orou essas palavras na cruz (Lc 23:46). O verbo grego da Septuaginta (*paratithēmi*) é o mesmo do v. 19: "encomendem a sua alma ao fiel Criador".
+- **Pv 10:12:** "O ódio excita contendas, mas o amor cobre todas as transgressões". Citado no v. 8 (cf. Tg 5:20).
+- **Is 11:2:** "Repousará sobre ele o Espírito do SENHOR". O Espírito do Messias repousa sobre os que sofrem pelo nome dele (v. 14).
+- **Ez 9:6:** "começai pelo meu santuário" (v. 17); cf. Jr 25:29 e Ml 3:1-3.
+- **Pv 11:31:** no hebraico, "Se o justo é punido na terra, quanto mais o perverso e o pecador!". Na Septuaginta: "Se o justo com dificuldade é salvo, onde aparecerá o ímpio e o pecador?". Pedro cita a Septuaginta no v. 18.
+- **Sl 31:5:** "Nas tuas mãos, entrego o meu espírito". Oração de Jesus na cruz (Lc 23:46); o verbo da Septuaginta (*paratithēmi*) é o do v. 19.
 - **O fogo que prova:** Zc 13:9 ("a purificarei como se purifica a prata"); Pv 27:21 (a Septuaginta usa *pyrōsis*, a palavra do v. 12); Is 48:10 ("provei-te na fornalha da aflição").
-
-*Encontro com a Palavra:* o curso do Dr. Dick Woodward ainda não tem fichamento de 1 Pedro no painel. Vale lembrar, porém, a própria história dele (aba Pregadores, *Dick Woodward*, "00 - Quem foi"): tetraplégico e preso a uma cama, ensinou a Bíblia por décadas "na força que Deus supre" (v. 11).
 
 ---
 
@@ -156,20 +154,20 @@ Quatro perguntas guiam o estudo:
 </details>
 
 - **v. 12, "Amados":** o tom muda. Quem vai ouvir sobre o fogo precisa ouvir primeiro que é amado (*agapētoi*).
-- **v. 12, "não estranheis":** o mesmo verbo do v. 4 (*xenizō*). Os pagãos estranham os cristãos; os cristãos não devem estranhar o sofrimento. O sofrimento pelo nome de Cristo não é um acidente na vida cristã, não é sinal de que Deus se esqueceu, não é "alguma coisa extraordinária" (*xenou*, algo estranho, estrangeiro). Jesus avisou: "Se me perseguiram a mim, também perseguirão a vós outros" (Jo 15:20).
-- **v. 12, "o fogo ardente":** *pyrōsis*, o ato de queimar, o calor da fornalha. Em Ap 18:9, 18, a palavra descreve o incêndio da Babilônia. Na Septuaginta de Pv 27:21, descreve o forno do ourives que prova o ouro. É essa a imagem: não um fogo que destrói, mas um fogo que prova e purifica (1:7).
+- **v. 12, "não estranheis":** o mesmo verbo do v. 4 (*xenizō*). Os pagãos estranham os cristãos; os cristãos não devem estranhar o sofrimento. Sofrer pelo nome de Cristo não é acidente nem sinal de que Deus se esqueceu; não é "alguma coisa extraordinária" (*xenou*). Jesus avisou: "Se me perseguiram a mim, também perseguirão a vós outros" (Jo 15:20).
+- **v. 12, "o fogo ardente":** *pyrōsis*, o calor da fornalha (Ap 18:9, 18). Na Septuaginta de Pv 27:21, o forno do ourives que prova o ouro: não um fogo que destrói, mas que prova e purifica (1:7).
 - **v. 12, "destinado a provar-vos":** *pros peirasmon*, "para prova". O fogo tem propósito: Deus não é autor do mal dos perseguidores, mas usa o fogo para provar a fé.
-- **v. 13, a alegria paradoxal:** "pelo contrário, alegrai-vos". Não "aguentai", nem "conformai-vos", mas "alegrai-vos". Por quê? Duas razões:
-  1. **Comunhão presente:** "na medida em que sois coparticipantes (*koinōneite*, tendes *koinōnia*, comunhão) dos sofrimentos de Cristo". O cristão perseguido não sofre sozinho; ele entra na comunhão dos sofrimentos do seu Senhor (Fp 3:10; Cl 1:24; 2Co 1:5). Não acrescenta nada à obra expiatória de Cristo, que foi "uma única vez" (3:18); mas participa do mesmo caminho e da mesma rejeição que o mundo deu a Cristo.
-  2. **Glória futura:** "para que também, na revelação (*apokalypsis*) de sua glória, vos alegreis exultando (*agalliōmenoi*, pulando de alegria)". A alegria de agora é semente da alegria de depois. Note a ordem: o sofrimento vem antes da glória, como aconteceu com Cristo, "os sofrimentos referentes a Cristo e as glórias que os seguiriam" (1:11).
+- **v. 13, a alegria paradoxal:** "pelo contrário, alegrai-vos". Não "aguentai", mas "alegrai-vos". Duas razões:
+  1. **Comunhão presente:** "na medida em que sois coparticipantes (*koinōneite*, tendes *koinōnia*, comunhão) dos sofrimentos de Cristo". O perseguido não sofre sozinho (Fp 3:10; 2Co 1:5). Não acrescenta nada à expiação, feita "uma única vez" (3:18), mas participa da mesma rejeição que o mundo deu a Cristo.
+  2. **Glória futura:** "para que também, na revelação (*apokalypsis*) de sua glória, vos alegreis exultando (*agalliōmenoi*, pulando de alegria)". O sofrimento vem antes da glória, como com Cristo: "os sofrimentos referentes a Cristo e as glórias que os seguiriam" (1:11).
   - Não é masoquismo: o crente não ama a dor; ama a Cristo e se alegra de estar ao lado dele (At 5:41).
-- **v. 14, "pelo nome de Cristo":** *en onomati Christou*. O "nome" resume a pessoa. Ser injuriado (*oneidizō*: insultar, cobrir de vergonha, ridicularizar em público) por causa de Cristo é ser tratado como ele foi tratado (Mt 27:39-44; Hb 13:13, "levando o seu vitupério", o mesmo campo de palavras).
+- **v. 14, "pelo nome de Cristo":** *en onomati Christou*. Ser injuriado (*oneidizō*, insultar em público) por causa dele é ser tratado como ele foi (Mt 27:39-44; Hb 13:13).
 - **v. 14, "bem-aventurados sois":** *makarioi*, a palavra das bem-aventuranças. Jesus: "Bem-aventurados sois quando, por minha causa, vos injuriarem e vos perseguirem [...] Regozijai-vos e exultai" (Mt 5:11-12). Pedro usa o mesmo verbo para "injuriar" e a mesma dupla de alegria (v. 13).
 - **v. 14, "sobre vós repousa o Espírito da glória e de Deus":** é o motivo da bem-aventurança. Três observações:
   1. **"Repousa"** (*anapauetai*) ecoa Is 11:2, onde o Espírito "repousará" sobre o Messias. O Espírito que repousava sobre Jesus repousa sobre os que sofrem por ele. O insultado está, sem saber, ungido.
-  2. **"O Espírito da glória"**: alguns veem aqui a *Shekinah*, a nuvem de glória que repousava sobre o tabernáculo e o templo (Êx 40:34-35). Quando os homens despejam vergonha sobre o crente, Deus derrama glória sobre ele. É o que aconteceu com Estêvão: diante do Sinédrio, o seu rosto parecia "rosto de anjo" (At 6:15), e, "cheio do Espírito Santo, fitou os olhos no céu e viu a glória de Deus" (At 7:55).
+  2. **"O Espírito da glória"**: alguns veem aqui a *Shekinah*, a nuvem de glória que repousava sobre o tabernáculo e o templo (Êx 40:34-35). Quando os homens despejam vergonha, Deus derrama glória, como em Estêvão (At 6:15; 7:55).
   3. **A glória futura (v. 13) tem um adiantamento presente (v. 14).**
-  - Alguns manuscritos acrescentam: "da parte deles, ele é blasfemado; mas, da vossa parte, é glorificado". As melhores testemunhas não trazem a frase, e as traduções modernas costumam deixá-la de fora ou em nota.
+  - Alguns manuscritos acrescentam: "da parte deles, ele é blasfemado; mas, da vossa parte, é glorificado". As melhores testemunhas não a trazem.
 
 ### 4.4 Sofrer como cristão (4:15-19)
 
@@ -398,8 +396,8 @@ Quatro perguntas guiam o estudo:
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
 - **Martinho Lutero** (*Sermões sobre a Primeira Epístola de São Pedro*, 1523): o cristão não deve procurar a cruz, mas também não deve fugir dela quando vem por causa da Palavra; o sofrimento pelo evangelho é o selo de que pertencemos a Cristo.
-- **João Calvino** (*Comentário às Epístolas Gerais*): o juízo que começa pela casa de Deus é a disciplina paterna com que o Senhor corrige e purifica os seus; se Deus não poupa os filhos, os ímpios não têm onde se esconder. Sobre os dons, Calvino insiste que somos administradores e prestaremos contas do que recebemos.
-- **Robert Leighton** (*Comentário sobre 1 Pedro*, séc. XVII, muito amado por Spurgeon e outros): a alma entregue a Deus está mais segura no meio do fogo do que a alma que tenta se guardar sozinha numa vida tranquila; o crente não perde nada que tenha confiado ao Criador fiel.
+- **João Calvino** (*Comentário às Epístolas Gerais*): o juízo que começa pela casa de Deus é a disciplina paterna com que o Senhor corrige e purifica os seus; se Deus não poupa os filhos, os ímpios não têm onde se esconder.
+- **Robert Leighton** (*Comentário sobre 1 Pedro*, séc. XVII, muito amado por Spurgeon e outros): a alma entregue a Deus está mais segura no fogo do que a que tenta se guardar sozinha numa vida tranquila.
 - **Edmund Clowney** (*A Mensagem de 1 Pedro*, série A Bíblia Fala Hoje): a igreja que vive à luz do fim não foge do mundo; ela se volta para dentro em amor, oração e serviço, e para fora em hospitalidade e testemunho, e assim mostra a glória de Deus diante dos que a caluniam.
 - **Wayne Grudem** (*1 Pedro*, Comentários Tyndale): o v. 6 fala de pessoas que ouviram o evangelho enquanto viviam e já morreram; o texto não oferece base para uma segunda oportunidade depois da morte.
 - **Karen Jobes** (*1 Peter*, Baker Exegetical Commentary): o sofrimento dos leitores era sobretudo social, a hostilidade que nasce quando alguém abandona os costumes religiosos e festivos da cidade; Pedro lhes dá uma nova identidade que torna essa alienação suportável.

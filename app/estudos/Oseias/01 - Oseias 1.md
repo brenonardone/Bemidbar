@@ -36,7 +36,7 @@ Dick Woodward chama Oseias de "o profeta do amor de Deus" e observa que só depo
 
 O pregador precisa entrar neste texto com dois cuidados. Primeiro, **com honestidade**: o casamento com Gômer levanta perguntas sérias (Deus mandou o profeta casar com uma prostituta? Os filhos eram dele?), e não se deve fingir que elas não existem. Segundo, **com delicadeza pastoral**: na igreja há pessoas feridas pela infidelidade, mulheres e homens que foram traídos, e também pessoas que traíram e carregam vergonha. Oseias 1 não foi escrito para humilhar ninguém, nem para impor a toda vítima de adultério o caminho singular do profeta. Foi escrito para mostrar como Deus se sente diante da nossa idolatria, e até onde o seu amor está disposto a ir.
 
-Há ainda uma alegria escondida no capítulo. O apóstolo Paulo (Rm 9:25-26) e o apóstolo Pedro (1Pe 2:10) leram Oseias 1-2 e viram ali a própria igreja: gente que "não era povo" e agora é povo de Deus, gente que "não tinha alcançado misericórdia" e agora alcançou. Quando pregamos Oseias 1, estamos lendo a nossa certidão de nascimento.
+Há ainda uma alegria escondida no capítulo: Paulo (Rm 9:25-26) e Pedro (1Pe 2:10) leram Oseias 1-2 e viram ali a própria igreja, gente que "não era povo" e agora é povo de Deus. Quando pregamos Oseias 1, estamos lendo a nossa certidão de nascimento.
 
 Quatro perguntas guiam o estudo:
 1. Por que Deus pede a um profeta que encene a sua mensagem com a própria vida? (vv. 1-3)
@@ -58,11 +58,10 @@ Quatro perguntas guiam o estudo:
 
 ### O livro de Oseias
 
-- **O profeta.** Oseias é, com Amós, um dos dois profetas escritores que pregaram ao reino do norte. Amós era de Judá e foi a Betel como forasteiro (Am 7:12-15); Oseias parece ser um homem do próprio norte, que fala do "nosso rei" (Os 7:5) e conhece de dentro a vida de Samaria. Woodward o chama de "o Jeremias do reino do norte": um profeta que chora enquanto anuncia a queda. O nome *Hoshea* significa "salvação" e vem da mesma raiz de *Yehoshua* (Josué) e de *Yeshua* (Jesus). Era também o nome original de Josué (Nm 13:16) e o do último rei de Israel (2Rs 17:1).
-- **Data e cenário (1:1).** Oseias começa no fim do reinado de Jeroboão II, um tempo de prosperidade, fronteiras largas (2Rs 14:25) e religião animada, mas corrompida: os bezerros de ouro de Betel e Dã, instalados por Jeroboão I (1Rs 12:28-33), e o culto a Baal misturado ao culto ao SENHOR. Depois da morte de Jeroboão II vem o caos: em pouco mais de vinte anos, seis reis, quatro deles assassinados (2Rs 15:8-30; 17:1-6). A Assíria de Tiglate-Pileser III avança, toma a Galileia e o vale de Jezreel (733 a.C.; 2Rs 15:29), e em 722 a.C. Samaria cai (2Rs 17). Oseias viveu o declínio inteiro.
+- **O profeta.** Oseias é, com Amós, um dos dois profetas escritores que pregaram ao reino do norte; mas, enquanto Amós era de Judá (Am 7:12-15), Oseias parece ser do próprio norte ("o nosso rei", Os 7:5). Woodward o chama de "o Jeremias do reino do norte": um profeta que chora enquanto anuncia a queda. O nome *Hoshea*, "salvação", vem da mesma raiz de *Yehoshua* (Josué) e *Yeshua* (Jesus).
+- **Data e cenário (1:1).** Oseias começa no fim do reinado de Jeroboão II, tempo de prosperidade e fronteiras largas (2Rs 14:25), mas de religião corrompida: os bezerros de Betel e Dã (1Rs 12:28-33) e o culto a Baal misturado ao culto ao SENHOR. Depois vem o caos: em pouco mais de vinte anos, seis reis, quatro deles assassinados (2Rs 15:8-30). A Assíria toma a Galileia e o vale de Jezreel (733 a.C.; 2Rs 15:29) e, em 722 a.C., Samaria cai (2Rs 17). Oseias viveu o declínio inteiro.
 - **Destinatários.** O reino do norte, que ele chama de Israel, Efraim (a tribo principal) ou Samaria (a capital). Judá aparece de passagem, às vezes como advertência ("não se faça culpado Judá", 4:15), às vezes como alvo da esperança (1:7, 11; 3:5).
 - **Propósito.** Mostrar a Israel o que a idolatria é aos olhos de Deus (adultério, prostituição, quebra da aliança), chamar o povo ao arrependimento e ao "conhecimento de Deus" (4:1, 6; 6:6) e anunciar que, depois do juízo inevitável, o amor de Deus terá a última palavra (2:14-23; 11:8-11; 14:1-9).
-- **Palavras-chave do livro.** *Chesed* (amor leal, misericórdia, 2:19; 6:4, 6; 10:12), *da'at Elohim* (conhecimento de Deus, 4:1, 6; 6:6), *zanah* (prostituir-se, mais de vinte vezes), *shuv* (voltar, arrepender-se, 3:5; 6:1; 14:1-2).
 
 **Estrutura do livro**
 
@@ -90,11 +89,11 @@ Este é o ponto mais delicado do capítulo. Os intérpretes cristãos e judeus s
 
 A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferência pela segunda: Oseias se casou de verdade com Gômer; o casamento foi um sinal profético ordenado por Deus; e a infidelidade dela, seja já presente, seja ainda futura, era conhecida de Deus desde o início e fazia parte da mensagem. O texto não se apresenta como alegoria. Woodward, na aula, chega a dizer que o sentido alegórico vale "aconteça ou não literalmente" ([00:24:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1440s)); o próprio livro, porém, conta a história como fato, e a força da mensagem depende de o profeta ter sofrido de verdade aquilo que pregou.
 
-**Profetas que pregaram com a vida.** Oseias não é o único: Isaías andou descalço e despido três anos (Is 20:2-4) e deu aos filhos nomes proféticos (Is 7:3; 8:1-4, 18); Jeremias foi proibido de casar (Jr 16:1-4); Ezequiel ficou deitado de lado por 430 dias (Ez 4) e foi proibido de chorar a morte da esposa (Ez 24:15-24). São ordens únicas, dadas a homens específicos, como **sinais** para o povo, e não modelos de conduta para todos os crentes.
+**Profetas que pregaram com a vida.** Isaías andou despido e descalço três anos (Is 20:2-4) e deu aos filhos nomes proféticos (Is 8:1-4, 18); Jeremias foi proibido de casar (Jr 16:1-4); Ezequiel não pôde chorar a morte da esposa (Ez 24:15-24). São ordens únicas, dadas como **sinais** para o povo, não modelos de conduta para todos os crentes.
 
 ### Contexto histórico do capítulo
 
-- **A casa de Jeú (v. 4).** Cerca de noventa anos antes, Jeú, comandante do exército, foi ungido por ordem de Eliseu para exterminar a casa de Acabe (2Rs 9:1-10). Ele fez isso com uma violência que encheu Jezreel de sangue: matou o rei Jorão de Israel e o rei Acazias de Judá (2Rs 9:24, 27), mandou atirar Jezabel da janela (9:33), fez cortar as cabeças dos setenta filhos de Acabe e as empilhou na porta de Jezreel (10:7-8), matou os parentes de Acazias (10:12-14) e os adoradores de Baal (10:18-28). Deus aprovou a destruição do culto de Baal e prometeu a Jeú quatro gerações no trono (10:30), mas o mesmo texto diz que Jeú "não se apartou dos pecados de Jeroboão" e "não teve cuidado de andar de todo o seu coração na lei do SENHOR" (10:29, 31).
+- **A casa de Jeú (v. 4).** Cerca de noventa anos antes, Jeú foi ungido por ordem de Eliseu para exterminar a casa de Acabe (2Rs 9:1-10) e encheu Jezreel de sangue: Jorão, Acazias de Judá, Jezabel, os setenta filhos de Acabe, os parentes de Acazias e os adoradores de Baal (2Rs 9-10). Deus aprovou a destruição do culto de Baal e prometeu a Jeú quatro gerações no trono (10:30), mas Jeú "não se apartou dos pecados de Jeroboão" (10:29, 31).
 - **As quatro gerações.** Jeú, Jeoacaz, Joás, Jeroboão II e Zacarias. Jeroboão II é o rei do v. 1. Seu filho Zacarias reinou só seis meses e foi assassinado publicamente por Salum (2Rs 15:8-12), "e assim se cumpriu a palavra do SENHOR" (15:12). O "daqui a pouco" do v. 4 se cumpriu poucos anos depois do início do ministério de Oseias.
 - **O vale de Jezreel (v. 5).** A planície mais fértil do país e o grande campo de batalha de Israel (Jz 4-5; 6:33; 1Sm 31; 1Rs 21; 2Rs 9-10). Foi por ali que a Assíria entrou em 733 a.C.
 
@@ -147,12 +146,11 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 </details>
 
 - **"Quando, pela primeira vez, falou o SENHOR":** lit. "o começo do falar do SENHOR por Oseias". A primeira mensagem do profeta não foi um sermão; foi uma ordem para a sua vida. O verbo é "falar **por**" (*be*, "em, por meio de"): Deus fala **através** de Oseias, e o meio é a própria história do profeta. A frase também sugere que Oseias escreve olhando para trás, sabendo como o casamento terminou.
-- **"Vai, toma":** dois imperativos secos. "Tomar mulher" é a expressão comum para casar (Gn 24:4; Dt 24:1). Não se trata de uma relação passageira, mas de casamento, com aliança, casa e filhos.
 - **"mulher de prostituições"** (*eshet zenunim*): o plural abstrato *zenunim* descreve uma inclinação, um caráter, mais do que uma profissão. Não é o termo comum para "prostituta" (*zonah*), que o livro usa em outros lugares (4:14). Por isso muitos entendem: uma mulher marcada pela propensão à infidelidade (ver a tabela da parte 3). O texto não detalha o passado de Gômer, e o pregador não deve inventá-lo.
 - **"e filhos de prostituição":** os filhos não são culpados pelo pecado da mãe (Dt 24:16; Ez 18:20). A expressão diz que nascem dentro de uma casa marcada pela infidelidade, e podem indicar que alguns não eram filhos de Oseias (ver v. 3 e v. 8). Em Os 2:4 a mesma expressão se aplica ao povo: são "filhos de prostituições" porque nasceram de uma mãe infiel.
 - **"porque a terra se prostituiu":** aqui está a chave do verso. A ordem tem uma razão teológica. O casamento de Oseias é um espelho do casamento de Deus com Israel. A construção hebraica (infinitivo absoluto, *zanoh tizneh*) é enfática: "a terra se prostitui escandalosamente". "A terra" é o povo que nela vive, mas também lembra que a "prostituição" de Israel envolvia a terra: o culto a Baal era um culto à fertilidade dos campos, das chuvas e dos rebanhos (2:5, 8).
 - **v. 3, "Foi-se, pois, e tomou":** nenhuma palavra de protesto. Oseias obedece como Abraão obedeceu (Gn 22:3). O silêncio do texto sobre o que ele sentiu é eloquente; o cap. 2 e o cap. 11 mostram, na boca de Deus, o que o profeta conheceu na pele.
-- **"Gômer, filha de Diblaim":** nomes reais, sem sentido simbólico evidente (alguns arriscam "completude" para Gômer e "bolos de figo" para Diblaim, mas não há segurança). Nomes concretos falam a favor de uma pessoa histórica. Gômer não é uma figura de papel: é uma mulher, criada à imagem de Deus, cuja vida foi usada por Deus como sermão.
+- **"Gômer, filha de Diblaim":** nomes reais, sem simbolismo seguro, o que fala a favor de uma pessoa histórica. Gômer não é uma figura de papel: é uma mulher, criada à imagem de Deus, cuja vida foi usada por Deus como sermão.
 - **"e lhe deu um filho":** note o "lhe" (*lo*, "para ele"). No primeiro nascimento o texto diz claramente que o filho foi de Oseias. Nos dois seguintes (vv. 6, 8) esse "lhe" desaparece. Muitos intérpretes veem aí uma sugestão discreta de que os outros filhos não eram dele. É uma possibilidade, não uma afirmação do texto (como observa o fichamento de Woodward sobre o nome Lo-Ami).
 
 ### 4.3 O primeiro filho: Jezreel (1:4-5)
@@ -172,14 +170,13 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 **Grego (Septuaginta, v. 4):** *Kaleson to onoma autou Iezrael, dioti eti mikron kai ekdikēsō to haima tou Iezrael epi ton oikon Iou kai katapausō basileian oikou Israēl*, "chama o seu nome Jezreel, porque ainda um pouco e vingarei o sangue de Jezreel sobre a casa de Jeú e farei cessar o reino da casa de Israel".
 </details>
 
-- **"Chama-lhe Jezreel":** é Deus quem dá o nome, como fez com Isaque (Gn 17:19), com o filho de Isaías (Is 8:3) e com João Batista (Lc 1:13). Cada vez que o menino fosse chamado na rua, Samaria ouviria um sermão.
+- **"Chama-lhe Jezreel":** é Deus quem dá o nome (cf. Is 8:3; Lc 1:13). Cada vez que o menino fosse chamado na rua, Samaria ouviria um sermão.
 - **O nome tem dois sentidos.** *Yizre'el* significa "Deus semeia". O verbo "semear" (*zara'*) pode significar plantar (bênção) ou espalhar como semente ao vento (dispersão, exílio; cf. Zc 10:9). No cap. 1, Jezreel soa como juízo: o lugar do massacre e da derrota. Em 2:22-23, o mesmo nome soa como promessa: "eu a semearei para mim na terra". O primeiro filho carrega, no próprio nome, o juízo e a esperança.
 - **"daqui a pouco"** (*od me'at*): o juízo não é para um futuro distante. Cumpriu-se com o assassinato de Zacarias, bisneto do bisneto de Jeú, c. 752 a.C. (2Rs 15:8-12).
 - **"castigarei, pelo sangue de Jezreel, a casa de Jeú":** o verbo *paqad* significa "visitar", "pedir contas". A dificuldade é evidente: Deus mandou Jeú destruir a casa de Acabe (2Rs 9:6-10) e até o elogiou (2Rs 10:30). Como agora pune a casa de Jeú pelo mesmo sangue? Três respostas, que se completam:
   - Jeú **foi além** do que Deus mandou: matou também o rei de Judá e quarenta e dois parentes dele (2Rs 9:27; 10:12-14), que não estavam na ordem.
   - Jeú agiu por **ambição**, não por zelo santo. "Vem comigo e verás o meu zelo para com o SENHOR" (2Rs 10:16) é a frase de um homem que usou a religião para chegar ao poder. Destruiu Baal, mas manteve os bezerros de Betel e Dã (2Rs 10:29, 31).
   - A casa de Jeú **repetiu** os pecados que ele mesmo tinha punido. Quem é instrumento do juízo não fica isento dele. É o princípio de Is 10:5-15 (a Assíria, vara de Deus, também será julgada) e de Rm 2:1 ("tu, que julgas, praticas o mesmo").
-- **"farei cessar o reino da casa de Israel":** o juízo vai além da dinastia. O próprio reino do norte terá fim. Isso aconteceu em 722 a.C., cerca de trinta anos depois.
 - **v. 5, "quebrarei o arco de Israel":** o arco é o símbolo do poder militar (Gn 49:24; 1Sm 2:4; Sl 46:9). O vale onde Jeú derramou sangue para tomar o poder será o lugar onde o poder de Israel será quebrado. Deus faz o pecado voltar ao lugar onde começou. Historicamente, o vale de Jezreel foi tomado pela Assíria em 733 a.C.
 
 ### 4.4 A filha: Lo-Ruama, "Desfavorecida" (1:6-7)
@@ -342,7 +339,7 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **Cuidado com Gômer.** Não a transforme em caricatura nem a use como imagem de "mulher perigosa". No texto, Gômer representa Israel, isto é, representa **o povo de Deus**, representa **a nós**. O sermão que ri de Gômer perdeu o ponto: nós somos Gômer.
 - **Não invente detalhes.** O texto não diz quem eram os amantes de Gômer, se ela foi prostituta cultual, como Oseias soube da traição ou o que ele sentiu. O cap. 3 diz que ele a resgatou, e só. Detalhes "explicativos" (como uma casa provisória para verificar doenças, que aparece na aula de Woodward) devem ser apresentados como suposições ou omitidos.
 - **Deus não é cruel com as crianças.** Os nomes não definem o destino eterno de Jezreel, Lo-Ruama e Lo-Ami; são sinais para o povo. E o cap. 2 mostra o próprio Deus revertendo os nomes. As crianças que carregaram nomes de juízo se tornaram, no fim, o retrato da graça.
-- **O "Não-Meu-Povo" não foi dito aos gentios, mas a Israel.** Quando Paulo e Pedro aplicam Oseias à igreja, não estão dizendo que Israel foi substituído e esquecido. Paulo, no mesmo bloco (Rm 9-11), insiste que "Deus não rejeitou o seu povo" (Rm 11:1-2) e espera uma futura plenitude de Israel (Rm 11:12, 25-29). Há crentes fiéis que leem isso de modos diferentes: uns, como Woodward, com uma restauração nacional futura bem distinta da igreja; outros vendo a promessa cumprida na igreja de judeus e gentios, com uma conversão em massa de Israel no fim. O pregador pode afirmar o que os apóstolos afirmam (gentios e judeus feitos "filhos do Deus vivo" em Cristo) sem precisar resolver toda a escatologia no púlpito.
+- **O "Não-Meu-Povo" foi dito a Israel, não aos gentios.** Paulo, ao aplicar Oseias à igreja, insiste no mesmo bloco que "Deus não rejeitou o seu povo" (Rm 11:1-2) e espera uma plenitude futura de Israel (Rm 11:12, 25-29). Crentes fiéis divergem nos detalhes (uns, como Woodward, com uma restauração nacional distinta da igreja; outros vendo a promessa cumprida na igreja de judeus e gentios). O pregador pode afirmar o que os apóstolos afirmam sem resolver toda a escatologia no púlpito.
 
 **Leitura cristocêntrica**
 - **Cristo é o verdadeiro Oseias.** Oseias, cujo nome é "salvação", amou uma esposa infiel e a resgatou (Os 3:1-2). Jesus, cujo nome também vem de *yasha'* ("ele salvará o seu povo dos pecados deles", Mt 1:21), é o Noivo que ama uma noiva infiel e a compra de volta, não com prata e cevada, mas com o próprio sangue (Ef 5:25; 1Pe 1:18-19).
@@ -388,12 +385,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 
 **Apelo:** talvez você carregue um nome que a vida, o pecado ou outras pessoas lhe deram: "sem valor", "sem perdão", "sem lugar". Hoje, Deus oferece outro nome. Deixe os amantes que prometem e não cumprem e volte para o Deus vivo. E, se você já é filho, lembre-se de onde Deus o tirou: você também era Lo-Ami.
 
-**Esboço alternativo (curto): "Os três nomes" (vv. 4-9; 2:23)**
-1. **Jezreel:** Deus julga o pecado no lugar do pecado
-2. **Lo-Ruama:** Deus tem um limite para a paciência
-3. **Lo-Ami:** Deus pode retirar a comunhão
-4. **Os nomes revertidos (2:23):** Deus muda os nomes dos que ele ama
-
 **Esboço alternativo (curto): "Não pelo arco" (v. 7)**
 1. **Os cinco recursos que falham:** arco, espada, guerra, cavalos, cavaleiros
 2. **A compaixão que salva:** "me compadecerei"
@@ -408,12 +399,10 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 2. Eu vejo o meu pecado como quebra de regra ou como traição de amor?
 3. Quais são os "amantes" que competem com Deus pelo meu coração: dinheiro, aprovação, conforto, sucesso ministerial?
 4. Em que área eu "deixei de andar atrás do SENHOR" e passei a andar atrás de outra coisa?
-5. Já usei a religião como Jeú, chamando de "zelo para com o SENHOR" o que era ambição pessoal?
-6. Estou abusando da paciência de Deus, contando com um perdão que eu não procuro?
-7. Onde eu confio no "arco" e nos "cavalos" (meus recursos, contatos, planos) mais do que no SENHOR?
-8. Que nome a vida, o pecado ou os outros me deram e eu ainda carrego?
-9. Eu acredito que Deus pode transformar o lugar da minha maior vergonha num lugar de graça?
-10. Eu me lembro de que era Lo-Ami, ou já trato a graça como direito?
+5. Estou abusando da paciência de Deus, contando com um perdão que eu não procuro?
+6. Onde eu confio no "arco" e nos "cavalos" (meus recursos, contatos, planos) mais do que no SENHOR?
+7. Que nome a vida, o pecado ou os outros me deram e eu ainda carrego?
+8. Eu me lembro de que era Lo-Ami, ou já trato a graça como direito?
 ---
 
 ## 9. Ilustrações
@@ -432,10 +421,9 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
-- **João Calvino** (*Comentário sobre os Profetas Menores*): Calvino entende que o casamento com Gômer foi uma representação profética encenada diante do povo, não um casamento real, porque não lhe parece digno que Deus mandasse o profeta tomar uma prostituta. A lição, para ele, é que Israel precisava ver a própria torpeza num espelho que lhe causasse vergonha. (A posição é minoritária hoje, mas mostra como o texto sempre incomodou.)
+- **João Calvino** (*Comentário sobre os Profetas Menores*): o casamento com Gômer teria sido uma representação profética diante do povo, não um casamento real, porque não lhe parecia digno que Deus mandasse o profeta tomar uma prostituta; Israel precisava ver a própria torpeza num espelho que causasse vergonha. (Posição minoritária hoje, mas mostra como o texto sempre incomodou.)
 - **G. Campbell Morgan** (*Hosea: The Heart and Holiness of God*): Morgan defende que Gômer era pura ao casar e só depois se corrompeu; Oseias, olhando para trás, entendeu que Deus o tinha conduzido àquele casamento para que conhecesse por dentro o coração de Deus. Para Morgan, Oseias aprendeu teologia no sofrimento: o amor de Deus é santo demais para ignorar o pecado e grande demais para desistir do pecador.
 - **Derek Kidner** (*The Message of Hosea*, série "A Bíblia Fala Hoje"): os nomes dos filhos são como golpes de martelo, cada um mais pesado do que o anterior; e o "todavia" do v. 10 é tão abrupto quanto a graça, que não espera condições. Kidner destaca que Deus não promete apenas restaurar o que existia, mas fazer algo maior.
-- **David A. Hubbard** (*Hosea*, Tyndale Old Testament Commentaries): a palavra decisiva de Oseias é a fidelidade de Deus à aliança; o juízo é real, mas está a serviço do amor que quer reconquistar a esposa. O casamento do profeta é o lugar onde a teologia do livro foi forjada.
 - **Douglas Stuart** (*Hosea-Jonah*, Word Biblical Commentary): os juízos de Oseias seguem de perto as maldições da aliança de Levítico 26 e Deuteronômio 28-32; o profeta não inventa ameaças, mas aplica a Israel as cláusulas que o próprio povo tinha aceitado no Sinai. Do mesmo modo, as promessas de restauração retomam as bênçãos previstas em Dt 30.
 - **Dick Woodward** (*Encontro com a Palavra*, Parte 07): Oseias é "o profeta do amor de Deus"; a idolatria é "adultério espiritual" ([00:05:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=300s)); e Deus prepara o pregador por meio da experiência, para que a mensagem seja autêntica.
 
@@ -466,7 +454,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **Gênesis 22:** a promessa da descendência "como a areia que está na praia do mar" (Gn 22:17), retomada no v. 10.
 - **Efésios 2 e Efésios 5:** os gentios que estavam "longe" e foram aproximados, "concidadãos dos santos" (Ef 2:12-19); e Cristo, que "amou a igreja e a si mesmo se entregou por ela" (Ef 5:25-32).
 - **Lucas 7 e o esboço "Vivo por fora, morto por dentro":** a mulher pecadora perdoada e o fariseu que não se via como devedor.
-- **Encontro com a Palavra (Woodward, Parte 07):** a aula sobre Oseias, o amor de Deus e a experiência que prepara o pregador.
 - ***A Majestade de Cristo*:** Cristo como o Noivo fiel diante de uma noiva infiel; a majestade dele brilha também no amor que se humilha para resgatar.
 - ***Enchei-vos do Espírito*:** Ef 5:18 ("enchei-vos do Espírito") abre o trecho que termina no grande mistério de Cristo e a igreja (Ef 5:22-32). A vida cheia do Espírito é a vida da noiva que não procura mais outros amantes.
 
