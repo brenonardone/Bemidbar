@@ -307,13 +307,10 @@ Woodward dá aos capítulos títulos simples: Jn 1, "Eu não vou"; Jn 2, "Eu vou
 | 3 | מִלִּפְנֵי יְהוָה | *millifnei Adonai* | de diante da face do SENHOR | abandonar o posto de serviço (1Rs 17:1); vv. 3 (2x), 10 |
 | 3 | יָרַד | *yarad* | descer | Jope, navio, porão (vv. 3, 5); e "os fundamentos dos montes" (2:6) |
 | 3 | יָפוֹ | *Yafo* | Jope | porto do Mediterrâneo; cenário de At 10 |
-| 3 | שָׂכָר | *sakhar* | preço, salário, passagem | "pagou a sua passagem" |
-| 3 | אֳנִיָּה | *oniyyah* | navio | o navio que "pensava em se quebrar" (v. 4) |
 | 4 | טוּל (hifil: *hetil*) | *hetil* | lançar, arremessar | Deus lança o vento (v. 4), os homens lançam a carga (v. 5) e Jonas (vv. 12, 15) |
 | 4 | רוּחַ | *ruach* | vento, espírito | o "grande vento" enviado por Deus |
 | 4 | סַעַר | *sa'ar* | tempestade | "grande tempestade" (vv. 4, 12) |
 | 4 | חָשַׁב | *chashav* | pensar, planejar | o navio "pensava" em se despedaçar: personificação |
-| 4 | שָׁבַר | *shavar* | quebrar, despedaçar | o risco do naufrágio |
 | 5 | מַלָּח | *mallach* | marinheiro | de *melach*, "sal": "homem do sal" |
 | 5 | יָרֵא | *yare* | temer | vv. 5, 9, 10, 16: do pânico à adoração |
 | 5 | זָעַק | *za'aq* | gritar por socorro | os marinheiros clamam aos seus deuses |
@@ -332,14 +329,11 @@ Woodward dá aos capítulos títulos simples: Jn 1, "Eu não vou"; Jn 2, "Eu vou
 | 13 | חָתַר | *chatar* | cavar, remar com força | os homens "escavavam" a água |
 | 14 | אָנָּה | *annah* | ah! rogo! | interjeição de súplica intensa |
 | 14 | דָּם נָקִיא | *dam naqi* | sangue inocente | temor de culpa de homicídio (Dt 21:8; Jr 26:15) |
-| 14 | חָפֵץ | *chafets* | agradar-se, querer | "fizeste como te aprouve" (Sl 115:3; 135:6) |
-| 15 | זַעַף | *za'af* | fúria, ira | "cessou o mar da sua fúria" |
 | 16 | זֶבַח | *zevach* | sacrifício | os pagãos oferecem sacrifício ao SENHOR |
 | 16 | נֶדֶר | *neder* | voto | compromisso para o futuro |
 | 17 | מָנָה (piel) | *minnah* | designar, preparar | Deus "depara" o peixe, a planta, o verme e o vento (1:17; 4:6-8) |
 | 17 | דָּג | *dag* | peixe | *dag gadol*, "grande peixe"; o texto não diz "baleia" |
 | 17 | בָּלַע | *bala* | engolir, tragar | o mesmo verbo da terra que engoliu Corá (Nm 16:30-32) |
-| 17 | מֵעִים | *me'im* | entranhas, ventre | "nas entranhas do peixe" |
 
 **A estrutura dos vv. 4-16 (quiasmo)**
 
