@@ -491,7 +491,7 @@ O capítulo inteiro é a história de um povo que trocou o seu Fazedor pelas coi
 - **Deuteronômio 8:** "guarda-te, não te esqueças do SENHOR" (Dt 8:11). Os 8:14 é o cumprimento triste daquela advertência: "Israel se esqueceu do seu Criador e edificou palácios".
 - **Gálatas 6:** "aquilo que o homem semear, isso também ceifará" (Gl 6:7-8). Paulo aplica a lei da colheita à carne e ao Espírito.
 - **Salmo 80:** a oração do reino do norte (Efraim, Benjamim e Manassés) pedindo restauração. O povo tragado de Os 8:8 é a videira devastada do Sl 80:12-13.
-- **Hebreus (estudos em `app/estudos/Hebreus`):** o único sacrifício aceito (Hb 10:12) e a nova aliança com a lei no coração (Hb 8:8-12).
+- **Hebreus 10:** o único sacrifício aceito (Hb 10:12) e a nova aliança com a lei no coração, citada em Hb 10:16-17 (cf. Hb 8:8-12).
 - **Estudo temático "Morte espiritual":** a religião cheia de atividade e vazia de vida; o caule sem grão.
 - **"Vivo por fora, morto por dentro":** o povo que diz "nós te conhecemos" e rejeitou o bem.
 - **Encontro com a Palavra (Woodward, Parte 07):** "semeiam vento e colhem tempestade" ([00:14:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=840s)), a culpa dos reis e dos sacerdotes ([00:15:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=900s)) e a observação de que Deus não queria reis para Israel ([00:22:00](https://www.youtube.com/watch?v=8iQvWTI9zek&t=1320s)).
