@@ -219,14 +219,12 @@ Quatro perguntas guiam o estudo:
 | 1 | חָשַׁב | *chashav* | planejar, calcular, maquinar | vv. 1 e 3: eles maquinam a iniquidade; Deus maquina o juízo |
 | 1 | אָוֶן | *aven* | iniquidade, engano, vazio | o mal que dá em nada; cf. Bete-Áven, "casa da iniquidade" (Os 4:15) |
 | 1 | מִשְׁכָּב | *mishkav* | leito, cama | o pecado nasce onde ninguém vê (Sl 36:4) |
-| 1 | אוֹר הַבֹּקֶר | *or habboqer* | luz da manhã, alva | a hora dos tribunais e dos negócios |
 | 1 | יֵשׁ לְאֵל יָדָם | *yesh le'el yadam* | está no poder da sua mão | expressão de Gn 31:29 e Pv 3:27; a LXX leu *El*, "Deus" |
 | 2 | חָמַד | *chamad* | cobiçar, desejar | o verbo do décimo mandamento (Êx 20:17) |
 | 2 | גָּזַל | *gazal* | roubar, arrancar à força | o mesmo verbo de Mq 3:2, "arrancais a pele" |
 | 2 | עָשַׁק | *ashaq* | oprimir, extorquir | Lv 19:13; Ec 4:1; Ml 3:5 |
 | 2 | נַחֲלָה | *nachalah* | herança | a porção dada por Deus a cada família (Nm 27; Js 13-19) |
 | 3 | מִשְׁפָּחָה | *mishpachah* | família, clã | a nação tratada como clã culpado (Am 3:1-2) |
-| 3 | צַוָּאר | *tsavvar* | pescoço, cerviz | o jugo que não sairá do pescoço |
 | 3 | רוֹמָה | *romah* | altivamente, de cabeça erguida | palavra rara; o andar orgulhoso acabará |
 | 4 | מָשָׁל | *mashal* | provérbio, canção de escárnio | Is 14:4; Hc 2:6 |
 | 4 | נְהִי | *nehi* | lamento, pranto | *nahah nehi nihyah*: o som imita o gemido |
@@ -242,7 +240,6 @@ Quatro perguntas guiam o estudo:
 | 7 | מַעֲלָל | *ma'alal* | obra, feito | "são estas as suas obras?" |
 | 7 | יָטַב | *yatav* | fazer bem | as palavras de Deus fazem bem ao reto |
 | 7 | יָשָׁר | *yashar* | reto | o que anda em linha reta, sem desvio |
-| 8 | אֶתְמוּל | *etmul* | ontem, há pouco | a injustiça é recente e atual |
 | 8 | אֶדֶר | *eder* | manto, capa | a capa boa; cf. Êx 22:26 |
 | 8 | פָּשַׁט | *pashat* | despir, arrancar | roubam a roupa do corpo |
 | 9 | גָּרַשׁ | *garash* | expulsar, despejar | o verbo usado para a expulsão dos cananeus (Êx 23:28) |
