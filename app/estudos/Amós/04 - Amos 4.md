@@ -233,25 +233,20 @@ Quatro perguntas guiam o estudo:
 
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
-| 1 | שָׁמַע | *shama* | ouvir | "Ouvi esta palavra": abre os sermões de 3:1; 4:1; 5:1 |
 | 1 | פָּרָה | *parah* | vaca, novilha | "vacas de Basã": gado gordo, imagem da elite que só consome |
 | 1 | בָּשָׁן | *Bashan* | Basã | planície fértil a leste do Jordão, famosa pelo gado (Dt 32:14; Sl 22:12) |
-| 1 | שֹׁמְרוֹן | *Shomron* | Samaria | a capital no monte; o lugar da falsa segurança (Am 6:1) |
 | 1 | עָשַׁק | *ashaq* | oprimir, extorquir | tirar do pobre por força ou fraude (Os 12:7; Mq 2:2) |
 | 1 | דַּל | *dal* | fraco, pobre | o pequeno agricultor sem recursos; Am 2:7; 5:11; 8:6 |
 | 1 | רָצַץ | *ratsats* | esmagar, quebrar | o mesmo verbo de Is 42:3, "não esmagará a cana quebrada" |
 | 1 | אֶבְיוֹן | *evyon* | necessitado | o que depende de ajuda alheia; Am 2:6; 5:12; 8:4, 6 |
-| 1 | אָדוֹן | *adon* | senhor, marido | o marido chamado de "senhor", mas comandado pela esposa |
 | 2 | שָׁבַע | *shava* | jurar | Deus jura três vezes em Amós (4:2; 6:8; 8:7) |
 | 2 | קֹדֶשׁ | *qodesh* | santidade | Deus jura pela própria santidade, o que a opressão ofendeu |
 | 2 | צִנָּה | *tsinnah* | gancho, anzol | palavra rara; os cativos levados como peixes ou gado |
 | 2 | אַחֲרִית | *acharit* | fim, resto, posteridade | "a vossa descendência" (ARA) ou "as últimas de vós" (ESV) |
-| 3 | פֶּרֶץ | *perets* | brecha, rombo | os muros arrombados pelo inimigo |
 | 4 | בֵּית־אֵל | *Bet-El* | Betel, "casa de Deus" | o santuário do bezerro (1Rs 12:29; Am 7:13) |
 | 4 | גִּלְגָּל | *Gilgal* | Gilgal | o lugar da memória da entrada na terra (Js 4-5), tornado santuário de pecado |
 | 4 | פָּשַׁע | *pasha* | transgredir, rebelar-se | o pecado como quebra de aliança; Am 1:3-2:6 |
 | 4 | רָבָה | *ravah* | multiplicar | "multiplicai as transgressões": mais culto, mais pecado |
-| 4 | זֶבַח | *zevach* | sacrifício | a oferta com refeição comunitária |
 | 4 | מַעֲשֵׂר | *ma'aser* | dízimo | "de três em três dias": exagero irônico de Dt 14:28 |
 | 5 | קָטַר | *qatar* (piel: *qitter*) | queimar, fazer fumegar | "oferecei" na ARA: queimar o que é levedado contraria Lv 2:11 |
 | 5 | תּוֹדָה | *todah* | ação de graças, louvor | o "sacrifício de louvores" (Lv 7:12-13) |
@@ -259,19 +254,14 @@ Quatro perguntas guiam o estudo:
 | 5 | נְדָבָה | *nedavah* | oferta voluntária | a oferta espontânea, aqui transformada em propaganda |
 | 5 | אָהַב | *ahav* | amar, gostar | "porque disso gostais": a religião sob medida para o adorador |
 | 6 | נִקָּיוֹן | *niqqayon* | limpeza | "dentes limpos": expressão irônica para a fome |
-| 6 | לֶחֶם | *lechem* | pão | "falta de pão em todos os vossos lugares" |
 | 6 | שׁוּב | *shuv* | voltar, converter-se | o refrão, cinco vezes (vv. 6, 8, 9, 10, 11) |
-| 6 | עַד | *ad* (com sufixo: *adai*) | até | "até mim": a volta tem endereço, a pessoa de Deus |
-| 6 | נְאֻם | *ne'um* | oráculo, declaração | *ne'um YHWH*, "disse o SENHOR", fecha cada estrofe |
 | 7 | גֶּשֶׁם | *geshem* | chuva | a chuva retida antes da colheita (Dt 11:17) |
-| 7 | קָצִיר | *qatsir* | ceifa, colheita | "três meses antes da ceifa": a hora em que a chuva era vital |
 | 8 | נוּעַ | *nua* | cambalear, vaguear | gente trôpega indo de cidade em cidade atrás de água |
 | 8 | שָׂבַע | *sava* | saciar-se | "não se saciaram" (cf. Dt 8:10, comer e fartar-se) |
 | 9 | שִׁדָּפוֹן | *shiddafon* | crestamento | o grão queimado pelo vento quente; Dt 28:22; 1Rs 8:37 |
 | 9 | יֵרָקוֹן | *yeraqon* | ferrugem, mofo | o amarelão da espiga; sempre junto do crestamento |
 | 9 | גָּזָם | *gazam* | gafanhoto | um dos nomes do gafanhoto (Jl 1:4; 2:25) |
 | 10 | דֶּבֶר | *dever* | peste | "à maneira do Egito" (Êx 9:3) |
-| 10 | חֶרֶב | *cherev* | espada | a guerra que levou os jovens |
 | 10 | בְּאֹשׁ | *be'osh* | mau cheiro | o cheiro dos mortos nos arraiais (Is 34:3; Jl 2:20) |
 | 11 | הָפַךְ | *hafakh* | subverter, virar | o verbo técnico da destruição de Sodoma (Gn 19:25) |
 | 11 | אוּד | *ud* | tição | pedaço de lenha tirado do fogo (Zc 3:2; Is 7:4) |
@@ -280,7 +270,6 @@ Quatro perguntas guiam o estudo:
 | 12 | קָרָא | *qara* (*liqrat*) | ir ao encontro | o encontro face a face, às vezes de batalha |
 | 13 | יָצַר | *yatsar* | formar | o verbo do oleiro (Gn 2:7; Jr 18:6) |
 | 13 | בָּרָא | *bara* | criar | verbo usado só com Deus como sujeito (Gn 1:1) |
-| 13 | רוּחַ | *ruach* | vento, espírito | o vento que ele cria e comanda |
 | 13 | שֵׂחַ | *seach* | pensamento | palavra única no AT; a Septuaginta leu "o seu ungido" |
 | 13 | בָּמָה | *bamah* | altura, lugar alto | os altos da terra, também os altares idólatras |
 | 13 | צְבָאוֹת | *tseva'ot* | exércitos | "Deus dos Exércitos": o nome que fecha as doxologias de Amós |
