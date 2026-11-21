@@ -320,18 +320,15 @@ Cinco perguntas guiam o estudo:
 
 | Verso | Palavra | Transliteração | Sentido | Observação |
 |---|---|---|---|---|
-| 1 | שָׁמַע | *shama* | ouvir | abre o terceiro sermão (3:1; 4:1; 5:1) |
 | 1 | קִינָה | *qinah* | lamentação, canto fúnebre | o gênero do funeral, em ritmo 3+2 |
 | 2 | נָפַל | *nafal* | cair | perfeito profético: o juízo visto como já ocorrido |
 | 2 | בְּתוּלָה | *betulah* | virgem, moça | Israel como uma jovem morta antes de cumprir seu propósito |
 | 2 | קוּם | *qum* | levantar-se | "não há quem a levante"; Deus levantará a tenda de Davi (9:11) |
-| 3 | שְׁאָר / נִשְׁאַר | *she'ar* | restar, sobrar | de mil, cem; de cem, dez |
 | 4 | דָּרַשׁ | *darash* | buscar, consultar | vv. 4, 5, 6, 14; buscar a Deus, não o santuário |
 | 4 | חָיָה | *chayah* | viver | "vivei" (vv. 4, 6, 14): a vida no capítulo do funeral |
 | 5 | בֵּית־אֵל | *Beit-El* | Betel, "Casa de Deus" | santuário real do Norte (1Rs 12:29) |
 | 5 | גִּלְגָּל | *Gilgal* | Gilgal | trocadilho com *galoh yigleh*, "certamente irá para o exílio" |
 | 5 | אָוֶן | *aven* | nada, iniquidade, vaidade | Betel vira "Bet-Áven" (Os 4:15) |
-| 6 | צָלַח | *tsalach* | irromper, avançar | o fogo que irrompe na casa de José |
 | 7 | לַעֲנָה | *la'anah* | absinto, alosna | planta amarga; o direito virado veneno (6:12) |
 | 7 | מִשְׁפָּט | *mishpat* | direito, juízo, justiça aplicada | vv. 7, 15, 24; a decisão justa no tribunal |
 | 7 | צְדָקָה | *tsedaqah* | justiça, retidão | vv. 7, 24; fidelidade nas relações da aliança |
@@ -341,9 +338,7 @@ Cinco perguntas guiam o estudo:
 | 10 | שַׁעַר | *sha'ar* | porta (da cidade) | vv. 10, 12, 15; o tribunal do povo |
 | 10 | יָכַח | *yakhach* (part. *mokhiach*) | repreender, argumentar | o que prova o erro no tribunal |
 | 10 | תָּמִים | *tamim* | íntegro, sem defeito | a palavra do animal perfeito do sacrifício |
-| 10 | תָּעַב | *ta'av* | abominar | a reação à palavra íntegra |
 | 11 | דַּל | *dal* | pobre, fraco | o pequeno agricultor |
-| 11 | גָּזִית | *gazit* | pedra lavrada | cantaria de luxo (1Rs 5:17) |
 | 12 | פֶּשַׁע | *pesha* | transgressão, rebelião | a mesma palavra de "três transgressões" (1:3) |
 | 12 | כֹּפֶר | *kofer* | suborno, resgate | o preço que compra a absolvição (Êx 23:8) |
 | 12 | אֶבְיוֹן | *evyon* | necessitado | o que chega à porta e é mandado embora |
@@ -354,7 +349,6 @@ Cinco perguntas guiam o estudo:
 | 15 | אוּלַי | *ulay* | talvez | a liberdade soberana da graça (Jl 2:14; Jn 3:9) |
 | 15 | חָנַן | *chanan* | ter graça, compadecer-se | favor imerecido |
 | 15 | שְׁאֵרִית | *she'erit* | restante, remanescente | "o restante de José" |
-| 16 | מִסְפֵּד | *misped* | pranto, lamento | três vezes nos vv. 16-17 |
 | 17 | עָבַר | *avar* | passar | "passarei pelo meio de ti" (cf. Êx 12:12) |
 | 18 | הוֹי | *hoy* | ai! | o grito dos funerais (1Rs 13:30) |
 | 18 | יוֹם יְהוָה | *yom YHWH* | Dia do SENHOR | o dia do juízo; trevas, não luz |
@@ -366,7 +360,6 @@ Cinco perguntas guiam o estudo:
 | 24 | גָּלַל | *galal* | rolar | o direito que desce como torrente |
 | 24 | נַחַל אֵיתָן | *nachal etan* | ribeiro perene | o *wadi* que não seca no verão |
 | 26 | סִכּוּת / כִּיּוּן | *Sikkut* / *Kiyyun* | Sicute / Quium | divindades astrais (Sakkut; Kaiwan, Saturno); LXX: "tenda de Moloque" e "Renfã" |
-| 27 | גָּלָה (hifil) | *higlah* | deportar, exilar | "vos desterrarei para além de Damasco" |
 
 **A estrutura de Amós 5:1-17 (quiasmo)**
 

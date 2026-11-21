@@ -264,20 +264,17 @@ Cinco perguntas guiam o estudo:
 | 1 | נִצָּב | *nitsav* | de pé, posicionado | postura de quem está pronto para agir, como em Gn 28:13 (em Betel!) |
 | 1 | מִזְבֵּחַ | *mizbeach* | altar | quase certamente o de Betel (3:14; 1Rs 13:1-5) |
 | 1 | כַּפְתּוֹר | *kaftor* | capitel, remate da coluna | a LXX traduz por *hilastērion*, "propiciatório" |
-| 1 | סַף | *saf* (pl. *sippim*) | umbral, soleira | golpeia-se o alto, treme a base |
 | 1 | רָעַשׁ | *ra'ash* | tremer, abalar | da mesma raiz de *ra'ash*, "terremoto" (1:1) |
 | 1 | נוּס / מָלַט | *nus* / *malat* | fugir / escapar | os dois verbos de 2:14-16 |
 | 2 | חָתַר | *chatar* | cavar, perfurar | cavar um túnel, como o ladrão (Êx 22:2) |
 | 2 | שְׁאוֹל | *Sheol* | mundo dos mortos | nem a morte esconde do juiz (Sl 139:8) |
 | 3 | כַּרְמֶל | *Karmel* | Carmelo, "jardim, pomar" | o monte de cavernas e matas; aparece também em 1:2 |
 | 3 | נָחָשׁ | *nachash* | serpente | a serpente do mar, símbolo do caos (Is 27:1); obedece a Deus |
-| 4 | שְׁבִי | *shevi* | cativeiro | nem o exílio é esconderijo |
 | 4 | עַיִן | *ayin* | olho | "porei o meu olho [...] para o mal" (inversão de Jr 24:6) |
 | 5 | צְבָאוֹת | *tseva'ot* | exércitos | LXX: *pantokratōr*, "todo-poderoso" |
 | 5 | מוּג | *mug* | derreter-se, amolecer | a terra derrete de medo (v. 5); os outeiros, de fartura (v. 13) |
 | 5 | יְאֹר | *ye'or* | Nilo, rio | palavra egípcia; a cheia anual como imagem do terremoto |
 | 6 | מַעֲלוֹת | *ma'alot* | degraus, câmaras altas | os "quartos altos" de Deus no céu (Sl 104:3) |
-| 6 | אֲגֻדָּה | *aguddah* | feixe, abóbada | o firmamento como arco apoiado na terra |
 | 6 | שְׁמוֹ | *shemo* | o seu nome | fecho das três doxologias (4:13; 5:8; 9:6) |
 | 7 | כּוּשִׁי | *Kushi* | cuxita, etíope | o povo mais distante: Israel não vale mais que ele por direito |
 | 7 | כַּפְתּוֹר | *Kaftor* | Caftor (Creta) | a origem dos filisteus (Dt 2:23; Jr 47:4); mesma grafia de "capitel" (v. 1) |
@@ -293,7 +290,6 @@ Cinco perguntas guiam o estudo:
 | 11 | סֻכָּה | *sukkah* | tenda, cabana | não "casa" nem "palácio": a dinastia reduzida a uma barraca caída |
 | 11 | נָפַל | *nafal* | cair | "a caída"; ecoa 5:2, "caiu a virgem de Israel" |
 | 11 | פֶּרֶץ | *perets* | brecha, rombo | as brechas por onde entrou o juízo (4:3) |
-| 11 | הֲרִיסָה | *harisah* | ruína | o que foi derrubado será levantado |
 | 11 | עוֹלָם | *olam* | antiguidade, eternidade | "como nos dias de outrora", os dias de Davi |
 | 12 | יָרַשׁ | *yarash* | possuir, herdar | a LXX leu *darash*, "buscar" (At 15:17) |
 | 12 | שְׁאֵרִית | *she'erit* | resto, remanescente | "o restante de Edom"; a mesma palavra do remanescente de José (5:15) |
