@@ -263,10 +263,9 @@ Cinco perguntas guiam o estudo:
 
 **Observações literárias**
 1. **"Eis" (*idou*) quatro vezes:** vv. 4, 7, 9 e 11. Tiago chama a atenção como um profeta: olhe!
-2. **"Irmãos" volta depois do v. 6:** os ricos não são chamados de irmãos (v. 1); os oprimidos, sim, quatro vezes (vv. 7, 9, 10, 12) e duas vezes mais no fim (v. 19).
-3. **Fruto e chuva nas duas pontas:** o lavrador espera "o precioso fruto da terra" e as chuvas (v. 7); Elias ora e "o céu deu chuva, e a terra fez germinar seus frutos" (v. 18).
-4. **"Justo" duas vezes:** o justo condenado e morto, que não resiste (v. 6), e o justo cuja súplica pode muito (v. 16). O justo parece fraco diante dos ricos, mas é forte diante de Deus.
-5. **Inclusão com o cap. 1:** provação e perseverança (1:2-4; 5:7-11), oração com fé (1:5-8; 5:13-18), o rico que passa (1:9-11; 5:1-6), *makarios* (1:12; 5:11), a palavra da verdade e a alma salva (1:18, 21; 5:19-20).
+2. **Fruto e chuva nas duas pontas:** o lavrador espera "o precioso fruto da terra" e as chuvas (v. 7); Elias ora e "o céu deu chuva, e a terra fez germinar seus frutos" (v. 18).
+3. **"Justo" duas vezes:** o justo condenado e morto, que não resiste (v. 6), e o justo cuja súplica pode muito (v. 16). O justo parece fraco diante dos ricos, mas é forte diante de Deus.
+4. **Inclusão com o cap. 1:** provação e perseverança (1:2-4; 5:7-11), oração com fé (1:5-8; 5:13-18), o rico que passa (1:9-11; 5:1-6), *makarios* (1:12; 5:11), a palavra da verdade e a alma salva (1:18, 21; 5:19-20).
 
 ---
 
