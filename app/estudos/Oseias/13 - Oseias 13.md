@@ -287,13 +287,11 @@ Cinco perguntas guiam o estudo:
 | 1 | בַּעַל | *Ba'al* | Baal; "senhor", "marido" | o deus cananeu da chuva; em 2:16 Deus não quer mais ser chamado "meu Baal" |
 | 1 | מוּת | *mut* | morrer | "e morreu": a morte espiritual antes da morte histórica |
 | 2 | מַסֵּכָה | *massekhah* | imagem de fundição | o mesmo termo do bezerro de Arão (Êx 32:4) |
-| 2 | עָצָב | *atsav* | ídolo | da raiz de "dor, fadiga": o deus que custa trabalho e dá tristeza |
 | 2 | חָרָשׁ | *charash* | artífice, artesão | o deus sai da oficina (8:6) |
 | 2 | עֵגֶל | *egel* | bezerro | os bezerros de Betel e Dã (1Rs 12:28-29) |
 | 2 | נָשַׁק | *nashaq* | beijar | gesto de adoração (1Rs 19:18; Sl 2:12) |
 | 3 | עָנָן / טַל | *anan / tal* | nuvem / orvalho | o que evapora (6:4); em 14:5, Deus será orvalho |
 | 3 | מֹץ | *mots* | palha, moinha | o que o vento leva da eira (Sl 1:4) |
-| 3 | אֲרֻבָּה | *arubbah* | janela, abertura, chaminé | por onde a fumaça saía da casa |
 | 4 | אָנֹכִי | *anokhi* | eu (enfático) | "mas eu": o contraste com os deuses fabricados |
 | 4 | מוֹשִׁיעַ | *moshia* | salvador | da raiz *yasha*, a mesma de *Hoshea* e *Yeshua* |
 | 5 | יָדַע | *yada* | conhecer | conhecimento de aliança, íntimo (Am 3:2); a Septuaginta leu "pastorear" |
@@ -309,7 +307,6 @@ Cinco perguntas guiam o estudo:
 | 9 | שָׁחַת | *shachat* | destruir, arruinar | "a tua ruína" |
 | 9 | עֵזֶר | *ezer* | socorro, ajuda | Sl 121:1-2; Gn 2:18 |
 | 10 | אֱהִי | *ehi* | onde? | forma rara (vv. 10, 14); soa como *ehyeh*, "eu sou" (Êx 3:14) |
-| 11 | אַף / עֶבְרָה | *af / evrah* | ira / furor | o rei dado e tirado como juízo |
 | 12 | צָרַר | *tsarar* | atar, amarrar | o pecado enrolado como documento ou dinheiro guardado |
 | 12 | צָפַן | *tsafan* | guardar, armazenar, esconder | o pecado reservado para o dia do juízo (Dt 32:34) |
 | 13 | חֶבֶל | *chevel* | dor de parto | a angústia que deveria gerar arrependimento |
