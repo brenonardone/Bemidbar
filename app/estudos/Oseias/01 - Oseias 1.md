@@ -245,7 +245,7 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 - **"no lugar onde":** o lugar do juízo será o lugar da graça. Pode ser Jezreel, pode ser a terra do exílio; em qualquer caso, Deus não leva o povo para longe da sua vergonha para abençoá-lo: ele muda o sentido do próprio lugar da vergonha. O vale de Acor (perturbação) vira "porta de esperança" (2:15).
 - **"Vós sois filhos do Deus vivo":** a reversão vai além do esperado. Não diz só "sois meu povo de novo", mas "**filhos**". É linguagem de família, mais íntima do que linguagem de nação (cf. Êx 4:22; Os 11:1). E Deus é chamado de **"Deus vivo"** (*El chai*), em contraste com Baal, que precisava ser "acordado" a cada estação (1Rs 18:27) e com os bezerros de metal (Os 8:5-6; 13:2).
 - **"constituirão sobre si uma só cabeça":** o texto evita a palavra "rei" (*melekh*) e usa "cabeça" (*rosh*), talvez porque a realeza do norte tinha se tornado sinônimo de golpe (8:4; 13:11). Em Os 3:5 essa cabeça é identificada: "Davi, seu rei", isto é, o rei da linhagem de Davi prometido por Deus (2Sm 7:12-16; Jr 30:9; Ez 34:23-24).
-- **"e subirão da terra":** frase discutida. Três sentidos possíveis: "subirão da terra do exílio" (como num novo êxodo; cf. Êx 1:10, onde a mesma expressão aparece); "brotarão da terra" (como planta, combinando com o nome Jezreel, "Deus semeia"; cf. 2:22-23); ou "tomarão posse da terra". As três leituras convergem: haverá vida nova onde havia morte.
+- **"e subirão da terra":** frase discutida: "subirão da terra do exílio" (novo êxodo; cf. Êx 1:10) ou "brotarão da terra" (como planta, combinando com Jezreel, "Deus semeia"; 2:22-23). As leituras convergem: vida nova onde havia morte.
 - **"porque grande será o dia de Jezreel":** o nome que no v. 4 lembrava sangue e no v. 5 lembrava derrota agora lembra colheita. O dia de Jezreel será o dia em que Deus semeia o seu povo de novo. O capítulo começa com Jezreel como sentença e termina com Jezreel como festa.
 - **O uso no Novo Testamento.** Paulo cita Os 2:23 e 1:10 logo depois de falar dos chamados "não só dentre os judeus, mas também dentre os gentios" (Rm 9:24-26); Pedro aplica Oseias a cristãos da Ásia Menor, muitos deles gentios (1Pe 2:10; ver o estudo de **1 Pedro 2**). Os apóstolos não espiritualizam Oseias de forma arbitrária: se Deus pode fazer do Não-Meu-Povo de Israel filhos, pode fazer o mesmo com os gentios, que nunca tinham sido seu povo.
 
@@ -344,7 +344,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 **Leitura cristocêntrica**
 - **Cristo é o verdadeiro Oseias.** Oseias, cujo nome é "salvação", amou uma esposa infiel e a resgatou (Os 3:1-2). Jesus, cujo nome também vem de *yasha'* ("ele salvará o seu povo dos pecados deles", Mt 1:21), é o Noivo que ama uma noiva infiel e a compra de volta, não com prata e cevada, mas com o próprio sangue (Ef 5:25; 1Pe 1:18-19).
 - **Cristo é a "uma só cabeça"** (v. 11). O Filho de Davi é o líder sob quem judeus e gentios são reunidos (Jo 11:51-52; Ef 1:10, 22; 2:14-16). "Haverá um rebanho e um pastor" (Jo 10:16).
-- **Cristo é quem torna o Não-Meu-Povo em filhos.** "A todos quantos o receberam, deu-lhes o poder de serem feitos filhos de Deus" (Jo 1:12). A adoção acontece "em Cristo" (Gl 3:26; 4:4-7; Ef 1:5).
 - **Cristo carregou o "não mais perdoarei".** O verbo do v. 6 (*nasa*, "carregar", "perdoar") é o mesmo do Servo que "levou sobre si o pecado de muitos" (Is 53:12). Deus anunciou que não carregaria mais a culpa de Israel; na cruz, ele mesmo a carregou.
 
 ---
@@ -384,12 +383,6 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 **Conclusão:** Oseias carregou no corpo, na casa e nos filhos a dor de Deus diante da infidelidade. Mas a última palavra do capítulo não é "Não-Meu-Povo"; é "filhos do Deus vivo". Esse é o Evangelho em miniatura: Deus não ignora o nosso pecado, ele o chama pelo nome; e depois, por causa de Cristo, chama a nós por um nome novo.
 
 **Apelo:** talvez você carregue um nome que a vida, o pecado ou outras pessoas lhe deram: "sem valor", "sem perdão", "sem lugar". Hoje, Deus oferece outro nome. Deixe os amantes que prometem e não cumprem e volte para o Deus vivo. E, se você já é filho, lembre-se de onde Deus o tirou: você também era Lo-Ami.
-
-**Esboço alternativo (curto): "Não pelo arco" (v. 7)**
-1. **Os cinco recursos que falham:** arco, espada, guerra, cavalos, cavaleiros
-2. **A compaixão que salva:** "me compadecerei"
-3. **O Salvador que salva:** "pelo SENHOR, seu Deus"
-4. **O cumprimento:** sem armas, por uma cruz (Cl 2:15)
 
 ---
 
@@ -433,8 +426,7 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 **Para a vida pessoal**
 1. **Dê nome ao seu pecado como Deus dá:** troque palavras suaves ("deslize", "fraqueza") pela palavra bíblica quando o caso for idolatria: traição de amor (v. 2). O arrependimento começa por chamar as coisas pelo nome.
 2. **Faça a lista dos seus "amantes":** escreva o que você procura para ter segurança, prazer ou identidade fora de Deus, e entregue item por item em oração (2:5; 1Jo 5:21).
-3. **Pare de contar com o arco:** antes da próxima decisão importante, ore primeiro, planeje depois (v. 7; Pv 21:31).
-4. **Leia o seu novo nome em voz alta:** escreva 1Pe 2:10 num cartão e leia por uma semana. Quem esquece que era Lo-Ami esquece de agradecer.
+3. **Leia o seu novo nome em voz alta:** escreva 1Pe 2:10 num cartão e leia por uma semana. Quem esquece que era Lo-Ami esquece de agradecer.
 
 **Para o pregador**
 1. **Trate o casamento de Gômer com honestidade e delicadeza.** Apresente as leituras sem sensacionalismo; diga o que o texto diz e cale onde ele cala.
@@ -463,7 +455,7 @@ A leitura deste estudo é a **literal**, entre as opções 1 e 2, com preferênc
 **De onde partimos:** uma esposa infiel, uma terra que se prostituiu, e três nomes que descem como degraus para a escuridão: Jezreel (o juízo), Lo-Ruama (sem compaixão), Lo-Ami (sem aliança). Deus anuncia que não carregará mais a culpa do seu povo (v. 6) e que não será mais o "EU SOU" para ele (v. 9). E, no entanto, logo em seguida, promete chamar esse mesmo povo de "filhos do Deus vivo" (v. 10). Como o Deus justo pode dizer as duas coisas? Como o "não mais perdoarei" vira "filhos"?
 
 **O caminho até a cruz:**
-1. **O Noivo que vem buscar a noiva.** João Batista chama Jesus de "o noivo" (Jo 3:29), e Jesus se apresenta assim (Mc 2:19-20). Ele vem buscar uma noiva que, como Gômer, estava com outros amantes. Ele come com publicanos e pecadores e deixa que uma mulher conhecida como "pecadora" lhe lave os pés (Lc 7:36-50).
+1. **O Noivo que vem buscar a noiva.** Jesus se apresenta como "o noivo" (Mc 2:19-20; Jo 3:29) e vem buscar uma noiva que, como Gômer, estava com outros amantes: come com publicanos e pecadores e deixa uma "pecadora" lavar-lhe os pés (Lc 7:36-50).
 2. **O que carregou o que Deus disse que não carregaria.** O verbo do v. 6 (*nasa*) é o verbo do Servo: "ele **levou** sobre si o pecado de muitos" (Is 53:12). Deus não deixou de ser justo; ele mesmo, em Cristo, levou a culpa que tinha anunciado que não levaria mais. "Carregando ele mesmo em seu corpo, sobre o madeiro, os nossos pecados" (1Pe 2:24).
 3. **O Filho que se tornou Lo-Ami.** Na cruz, aquele que sempre foi o Filho amado ouviu, por assim dizer, o "não sois meu povo": "Deus meu, Deus meu, por que me desamparaste?" (Mt 27:46). Ele foi tratado como Lo-Ruama e Lo-Ami, sem compaixão e sem comunhão, para que nós, os verdadeiros Lo-Ami, fôssemos chamados filhos.
 4. **O resgate da esposa.** Oseias pagou quinze peças de prata e cevada por Gômer (3:2). Jesus foi vendido por trinta moedas (Mt 26:15) e pagou o resgate da noiva com o próprio sangue (1Pe 1:18-19; At 20:28).

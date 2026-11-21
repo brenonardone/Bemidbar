@@ -14,7 +14,7 @@
 | **Tema do capítulo** | porque Cristo sofreu na carne, o crente se arma com o mesmo pensamento: rompe com a vida antiga, vive à luz do fim servindo a igreja com amor e com os dons, e enfrenta o fogo da prova com alegria, sem vergonha, entregando a alma ao fiel Criador |
 | **Versículo-chave** | 4:1, "Ora, tendo Cristo sofrido na carne, armai-vos também vós do mesmo pensamento" |
 | **Outros versículos centrais** | 4:7-8 (o fim está próximo; amor intenso); 4:10-11 (despenseiros da multiforme graça); 4:12-13 (não estranheis o fogo ardente; alegrai-vos); 4:16 (se sofrer como cristão, não se envergonhe); 4:19 (encomendem a sua alma ao fiel Criador) |
-| **Palavras-chave** | sofrer, carne, armar-se, pensamento, vontade de Deus, gentios, dissoluções, estranhar, prestar contas, julgar, fim, sóbrios, orações, amor, cobrir, hospitaleiros, dom, despenseiros, graça, oráculos, força, glória, fogo ardente, prova, participantes, alegrar-se, injuriados, Espírito da glória, cristão, envergonhar-se, juízo, casa de Deus, encomendar, fiel Criador |
+| **Palavras-chave** | sofrer, armar-se, pensamento, vontade de Deus, estranhar, julgar, fim, sóbrios, amor, hospitaleiros, dom, despenseiros, graça, oráculos, glória, fogo ardente, alegrar-se, Espírito da glória, cristão, juízo, encomendar, fiel Criador |
 | **Citações e ecos do AT** | Pv 10:12 (o amor cobre, v. 8); Is 11:2 (o Espírito repousa, v. 14); Ez 9:6 (começar pelo santuário, v. 17); Pv 11:31, na Septuaginta (o justo salvo com dificuldade, v. 18); Sl 31:5 (entregar o espírito, v. 19); Zc 13:9 e Pv 27:21 (o fogo que prova, v. 12) |
 
 **Divisão do capítulo**
@@ -153,7 +153,7 @@ Quatro perguntas guiam o estudo:
 **Grego:** *¹² agapētoi, mē xenizesthe tē en hymin pyrōsei pros peirasmon hymin ginomenē hōs xenou hymin symbainontos, ¹³ alla katho koinōneite tois tou Christou pathēmasin chairete, hina kai en tē apokalypsei tēs doxēs autou charēte agalliōmenoi. ¹⁴ ei oneidizesthe en onomati Christou, makarioi, hoti to tēs doxēs kai to tou theou pneuma eph' hymas anapauetai.*
 </details>
 
-- **v. 12, "Amados":** o tom muda. Quem vai ouvir sobre o fogo precisa ouvir primeiro que é amado (*agapētoi*).
+- **v. 12, "Amados":** quem vai ouvir sobre o fogo precisa ouvir primeiro que é amado (*agapētoi*).
 - **v. 12, "não estranheis":** o mesmo verbo do v. 4 (*xenizō*). Os pagãos estranham os cristãos; os cristãos não devem estranhar o sofrimento. Sofrer pelo nome de Cristo não é acidente nem sinal de que Deus se esqueceu; não é "alguma coisa extraordinária" (*xenou*). Jesus avisou: "Se me perseguiram a mim, também perseguirão a vós outros" (Jo 15:20).
 - **v. 12, "o fogo ardente":** *pyrōsis*, o calor da fornalha (Ap 18:9, 18). Na Septuaginta de Pv 27:21, o forno do ourives que prova o ouro: não um fogo que destrói, mas que prova e purifica (1:7).
 - **v. 12, "destinado a provar-vos":** *pros peirasmon*, "para prova". O fogo tem propósito: Deus não é autor do mal dos perseguidores, mas usa o fogo para provar a fé.
@@ -302,7 +302,7 @@ Quatro perguntas guiam o estudo:
 - **"Segundo a vontade de Deus" (v. 19)** não faz de Deus o autor do mal dos perseguidores. Ao aplicar o versículo a doenças e perdas, lembre que o contexto direto é o sofrimento por causa de Cristo, embora o princípio de entregar a alma ao Criador sirva para toda dor.
 
 **Leitura cristocêntrica**
-- Cristo é aquele que **sofreu na carne** primeiro (v. 1), o **modelo** da mentalidade com que nos armamos (v. 1), o **Juiz de vivos e mortos** diante de quem os caluniadores prestarão contas (v. 5; At 10:42), aquele que foi **morto na carne e vivificado no espírito**, padrão dos que morrem na fé (v. 6; 3:18), o **Senhor** cuja vinda torna o fim próximo (v. 7), o **mediador** por meio de quem Deus é glorificado (v. 11), aquele a quem pertencem **a glória e o domínio** (v. 11), o **companheiro de sofrimento** dos que passam pelo fogo (v. 13), aquele cuja **glória será revelada** (v. 13), o **Messias sobre quem repousou o Espírito** (Is 11:2) e que agora o faz repousar sobre os seus (v. 14), o **nome** que dá nome aos cristãos (vv. 14, 16) e aquele que, na cruz, **entregou o espírito nas mãos do Pai** (Lc 23:46), ensinando-nos a encomendar a alma ao Criador fiel (v. 19).
+- Cristo é aquele que **sofreu na carne** primeiro (v. 1), o **modelo** da mentalidade com que nos armamos (v. 1), o **Juiz de vivos e mortos** diante de quem os caluniadores prestarão contas (v. 5; At 10:42), aquele que foi **morto na carne e vivificado no espírito**, padrão dos que morrem na fé (v. 6; 3:18), o **mediador** por meio de quem Deus é glorificado (v. 11), aquele a quem pertencem **a glória e o domínio** (v. 11), o **companheiro de sofrimento** dos que passam pelo fogo (v. 13), aquele cuja **glória será revelada** (v. 13), o **Messias sobre quem repousou o Espírito** (Is 11:2) e que agora o faz repousar sobre os seus (v. 14) e aquele que, na cruz, **entregou o espírito nas mãos do Pai** (Lc 23:46), ensinando-nos a encomendar a alma ao Criador fiel (v. 19).
 - Não é preciso forçar tipologias: o capítulo é explicitamente cristológico.
 
 ---
@@ -463,7 +463,7 @@ Quatro perguntas guiam o estudo:
 **Grego:** *hoti kai Christos hapax peri hamartiōn epathen [alguns manuscritos: apethanen], dikaios hyper adikōn, hina hymas prosagagē tō theō, thanatōtheis men sarki zōopoiētheis de pneumati.* (*epathen*, "sofreu", da mesma família de *pathontos* em 4:1; *dikaios*, "justo", a palavra de 4:18.)
 </details>
 
-**Da cruz para a vida:** porque Cristo sofreu "uma única vez, pelos pecados", o nosso sofrimento não paga nada; já está pago. O fogo que nos alcança não é o da ira, que ele já suportou, mas o do ourives. Porque ele foi "morto na carne, mas vivificado no espírito", os que morrem na fé "vivem no espírito segundo Deus" (4:6). E porque ele entregou o espírito nas mãos do Pai e o Pai o recebeu, nós podemos entregar a alma ao Criador fiel e voltar a fazer o bem.
+**Da cruz para a vida:** porque Cristo sofreu "uma única vez, pelos pecados", o nosso sofrimento não paga nada; já está pago. O fogo que nos alcança não é o da ira, que ele já suportou, mas o do ourives. E porque ele entregou o espírito nas mãos do Pai e o Pai o recebeu, nós podemos entregar a alma ao Criador fiel e voltar a fazer o bem.
 
 **Cuidado:** não transforme a cruz apenas num exemplo de como sofrer bem. Ela é, antes de tudo, o lugar onde o Justo morreu pelos injustos "para conduzir-vos a Deus". Só quem foi conduzido a Deus pela cruz tem força para seguir o caminho da cruz.
 
@@ -478,7 +478,7 @@ Quatro perguntas guiam o estudo:
 
 Essa mentalidade tem três direções. **Para trás**, ela diz "basta" à vida antiga, mesmo que os antigos companheiros estranhem e caluniem. **Para os lados**, ela produz uma igreja que ora com lucidez, ama com intensidade, abre a casa sem resmungar e administra a graça multiforme de Deus com os dons que recebeu. **Para a frente**, ela olha para o fim: a glória de Cristo que será revelada, o juízo que começa pela casa de Deus e as mãos do Criador fiel, onde a alma está segura.
 
-E o capítulo termina com uma oração simples, a mesma de Jesus na cruz: entregar a alma ao Criador fiel e continuar fazendo o bem. Não é passividade, é confiança em ação. O pescador que um dia negou o nome escreve, perto do próprio martírio, para que ninguém mais se envergonhe dele.
+E o capítulo termina com uma oração simples, a mesma de Jesus na cruz: entregar a alma ao Criador fiel e continuar fazendo o bem. O pescador que um dia negou o nome escreve, perto do próprio martírio, para que ninguém mais se envergonhe dele.
 
 **Frase-síntese:**
 > "Armados com o pensamento de Cristo, deixamos a vida antiga, servimos à luz do fim, enfrentamos o fogo com alegria e, sem vergonha do nome, entregamos a alma ao Criador fiel, fazendo o bem."
