@@ -13,7 +13,7 @@
 | **Tema do capítulo** | a vida cheia do Espírito chega à casa (filhos e pais), ao trabalho (servos e senhores) e à batalha espiritual, onde o crente fica firme vestido com a armadura de Deus e perseverando em oração |
 | **Versículo-chave** | 6:10-11, "Quanto ao mais, sede fortalecidos no Senhor e na força do seu poder. Revesti-vos de toda a armadura de Deus, para poderdes ficar firmes contra as ciladas do diabo" |
 | **Outros versículos centrais** | 6:1-4 (obediência e criação "na disciplina e na admoestação do Senhor"); 6:6-7 (servir de coração, "como ao Senhor"); 6:9 (o Senhor de todos está nos céus); 6:12 (a nossa luta não é contra o sangue e a carne); 6:17 (a espada do Espírito, que é a palavra de Deus); 6:18-20 (orar em todo tempo; o embaixador em cadeias); 6:24 (os que amam a Cristo com amor incorruptível) |
-| **Palavras-chave** | obedecer, honrar, promessa, provocar à ira, disciplina, admoestação, servos, senhores, temor e tremor, sinceridade, de coração, à vista, ameaças, acepção de pessoas, fortalecidos, armadura, ciladas, diabo, luta, principados, potestades, regiões celestes, dia mau, firmes, verdade, couraça, justiça, evangelho da paz, escudo, fé, dardos inflamados, capacete, salvação, espada, palavra, oração, súplica, vigiar, intrepidez, mistério, embaixador, cadeias, Tíquico, paz, graça, incorruptível |
+| **Palavras-chave** | obedecer, honrar, disciplina, admoestação, servos, senhores, de coração, ameaças, acepção de pessoas, fortalecidos, armadura, ciladas, luta, principados, potestades, dia mau, firmes, verdade, justiça, paz, fé, salvação, espada, palavra, oração, vigiar, intrepidez, embaixador, graça |
 | **Ecos do AT** | Êx 20:12 e Dt 5:16 (honra teu pai e tua mãe, vv. 2-3); Dt 10:17 (Deus não faz acepção de pessoas, v. 9); Is 59:17 (couraça da justiça e capacete da salvação, vv. 14, 17); Is 11:5 (o cinto do Messias, v. 14); Is 52:7 (os pés do que anuncia a paz, v. 15); Is 49:2 e 11:4 (a boca como espada, v. 17) |
 
 **Divisão do capítulo**
@@ -31,11 +31,11 @@
 
 ## 2. Considerações iniciais
 
-Efésios 6 é o último degrau de uma escada que começou no céu. A carta abriu com o crente "abençoado com toda sorte de bênção espiritual nas regiões celestiais em Cristo" (1:3) e "assentado" com Cristo nos lugares celestiais (2:6). Depois, a partir de 4:1, mandou o crente "andar": de modo digno, em amor, como filho da luz, como sábio, cheio do Espírito. Agora, no capítulo final, a palavra que domina é **ficar firme**: "para poderdes ficar firmes" (v. 11), "permanecer inabaláveis" (v. 13), "Estai, pois, firmes" (v. 14). Assentados, andando, firmes: esse é o caminho de Efésios.
+Efésios 6 é o último degrau de uma escada que começou no céu. A carta abriu com o crente abençoado e "assentado" com Cristo nos lugares celestiais (1:3; 2:6). A partir de 4:1, mandou-o "andar": de modo digno, em amor, como filho da luz, cheio do Espírito. Agora, no capítulo final, a palavra que domina é **ficar firme**: "para poderdes ficar firmes" (v. 11), "permanecer inabaláveis" (v. 13), "Estai, pois, firmes" (v. 14). Assentados, andando, firmes: esse é o caminho de Efésios.
 
 O capítulo continua o raciocínio de 5:18-21. A ordem "enchei-vos do Espírito" produz uma vida que se sujeita "uns aos outros no temor de Cristo" (5:21), e Paulo mostra essa sujeição em três pares de relacionamentos: maridos e mulheres (5:22-33), filhos e pais (6:1-4), servos e senhores (6:5-9). A plenitude do Espírito não leva o crente para longe da cozinha, da sala e da oficina; leva-o para dentro delas com outro espírito.
 
-Depois vem a virada: "Quanto ao mais" (v. 10). E o leitor descobre que todo esse andar acontece num campo de batalha. A casa, o trabalho e a igreja são lugares onde o diabo arma "ciladas" (v. 11). Não é por acaso que a armadura vem logo depois da família e do trabalho: é ali que a guerra costuma ser travada. As brigas em casa, a amargura no trabalho, a divisão na igreja (4:3, 27) são frentes de uma luta que "não é contra o sangue e a carne" (v. 12).
+Depois vem a virada: "Quanto ao mais" (v. 10). E o leitor descobre que todo esse andar acontece num campo de batalha. A casa, o trabalho e a igreja são lugares onde o diabo arma "ciladas" (v. 11). Não é por acaso que a armadura vem logo depois da família e do trabalho: é ali que a guerra costuma ser travada (4:27).
 
 E a carta termina como começou: com graça e paz (1:2; 6:23-24). Entre uma e outra, um prisioneiro acorrentado a um soldado pede oração, não para sair da prisão, mas para abrir a boca com coragem (vv. 19-20).
 
@@ -52,17 +52,17 @@ Quatro perguntas guiam o estudo:
 **Contexto histórico**
 - **A família romana e o *pater familias*:** no mundo romano, o pai tinha, em teoria, um poder quase absoluto sobre os filhos (*patria potestas*): podia castigá-los com dureza, decidir o casamento deles e, nos primeiros dias de vida, rejeitar um recém-nascido. Paulo fala diretamente com os filhos, como membros da igreja, e põe limite ao pai: "não provoqueis vossos filhos à ira" (v. 4).
 - **A escravidão no Império:** calcula-se que uma parte grande da população das cidades (as estimativas variam, muitas vezes entre um quarto e um terço) era de escravos. Havia escravos no campo e nas minas, em condições terríveis, e escravos domésticos, administradores, professores e médicos. Não se baseava em raça, e alguns escravos recebiam a liberdade; mesmo assim, o escravo era propriedade: podia ser vendido, separado da família e castigado. As igrejas domésticas reuniam escravos e senhores no mesmo culto, à mesma mesa do Senhor.
-- **O soldado romano:** Paulo escreve preso (3:1; 4:1; 6:20), provavelmente em Roma, em prisão domiciliar, vigiado por soldados (At 28:16, 30). A descrição da armadura combina o equipamento do legionário (cinturão, couraça, sandálias, escudo grande, capacete, espada curta) com as imagens do AT. Dick Woodward imagina Paulo olhando para o soldado acorrentado a ele enquanto escrevia ([01:15:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4500s)); é uma imagem viva, mas o texto não diz como a carta foi escrita.
-- **Éfeso e os poderes:** a cidade era famosa pelo templo de Ártemis e pela magia. Os "escritos de Éfeso" (*Ephesia grammata*) eram fórmulas mágicas usadas como amuletos de proteção. Quando o evangelho chegou, os convertidos queimaram livros de magia avaliados em cinquenta mil moedas de prata (At 19:19). Para esses leitores, "principados e potestades" não eram ideias abstratas: eram forças temidas. Paulo não nega que existam, mas mostra que Cristo foi posto "acima de todo principado, e potestade" (1:21) e que a proteção do crente não está em amuletos, mas na armadura de Deus.
+- **O soldado romano:** Paulo escreve preso (3:1; 4:1; 6:20), provavelmente em Roma, em prisão domiciliar, vigiado por soldados (At 28:16, 30). A descrição da armadura combina o equipamento do legionário (cinturão, couraça, sandálias, escudo grande, capacete, espada curta) com as imagens do AT. Woodward imagina Paulo olhando para o soldado acorrentado a ele ([01:15:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4500s)); é imagem viva, mas o texto não diz como a carta foi escrita.
+- **Éfeso e os poderes:** a cidade era famosa pelo templo de Ártemis e pela magia. Os "escritos de Éfeso" (*Ephesia grammata*) eram fórmulas mágicas usadas como amuletos de proteção. Quando o evangelho chegou, os convertidos queimaram livros de magia avaliados em cinquenta mil moedas de prata (At 19:19). Para esses leitores, "principados e potestades" não eram ideias abstratas: eram forças temidas. Paulo não nega que existam, mas põe Cristo "acima de todo principado" (1:21) e troca o amuleto pela armadura de Deus.
 
 **Contexto literário**
 - **O código da casa (5:21-6:9) e Colossenses 3:18-4:1:** a mesma sequência (mulheres e maridos, filhos e pais, servos e senhores). Em Efésios, tudo é introduzido pela sujeição mútua "no temor de Cristo" (5:21), que vem da plenitude do Espírito (5:18). Paralelos: 1Pe 2:18-3:7; Tt 2:1-10.
 - **"Nas regiões celestiais":** a expressão aparece cinco vezes na carta: o lugar das bênçãos (1:3), o trono de Cristo (1:20), o lugar onde estamos assentados com ele (2:6), o palco onde os poderes veem a sabedoria de Deus na igreja (3:10) e, aqui, o campo de batalha (6:12).
-- **Tíquico:** os vv. 21-22 são quase iguais a Cl 4:7-8. Tíquico levou as duas cartas (e provavelmente Filemom), acompanhado de Onésimo, o escravo fugido que voltava ao seu senhor (Cl 4:9). O homem que entregou a carta com as ordens a "servos e senhores" viajava com um escravo convertido.
+- **Tíquico:** os vv. 21-22 são quase iguais a Cl 4:7-8. Tíquico levou as duas cartas (e provavelmente Filemom), acompanhado de Onésimo, o escravo fugido que voltava ao seu senhor (Cl 4:9).
 
 **Contexto bíblico**
 - **Êx 20:12 e Dt 5:16:** o quinto mandamento, citado nos vv. 2-3 na forma da Septuaginta de Dt 5:16 ("para que te vá bem"). Paulo omite "que o SENHOR, teu Deus, te dá", porque a promessa agora alcança leitores fora da terra de Israel.
-- **Is 59:15-17:** Deus vê que não há justiça nem ninguém que intervenha, e ele mesmo se veste para salvar: "vestiu-se de justiça, como de uma couraça, e pôs o capacete da salvação na cabeça". A armadura de Ef 6 é, antes de tudo, a armadura que o próprio Deus usou. Também 1Ts 5:8 usa a imagem: "a couraça da fé e do amor e o capacete da esperança da salvação".
+- **Is 59:15-17:** Deus vê que não há justiça nem ninguém que intervenha, e ele mesmo se veste para salvar: "vestiu-se de justiça, como de uma couraça, e pôs o capacete da salvação na cabeça". A armadura de Ef 6 é, antes de tudo, a armadura que o próprio Deus usou. Cf. 1Ts 5:8.
 - **Is 52:7:** "Que formosos são sobre os montes os pés do que anuncia as boas-novas, que faz ouvir a paz". É a base dos "pés calçados com a preparação do evangelho da paz" (v. 15; cf. Rm 10:15).
 
 ---
@@ -212,7 +212,7 @@ Quatro perguntas guiam o estudo:
 **Grego (vv. 21, 23-24):** *²¹ hina de eidēte kai hymeis ta kat' eme, ti prassō, panta gnōrisei hymin Tychikos ho agapētos adelphos kai pistos diakonos en kyriō [...] ²³ eirēnē tois adelphois kai agapē meta pisteōs apo theou patros kai kyriou Iēsou Christou. ²⁴ hē charis meta pantōn tōn agapōntōn ton kyrion hēmōn Iēsoun Christon en aphtharsia.*
 </details>
 
-- **vv. 21-22, Tíquico:** da Ásia (At 20:4), portador de cartas (Cl 4:7; 2Tm 4:12), "irmão amado" e "fiel ministro (*diakonos*) do Senhor". Um homem de bastidores, sem um sermão registrado, que levou a carta mais elevada sobre a igreja. A carta não traz notícias nem saudações nominais (diferente de Cl 4): elas iriam de boca, o que combina com uma carta circular. E ele iria "consolar" (*parakaleō*, encorajar) os que se preocupavam com o apóstolo preso (3:13).
+- **vv. 21-22, Tíquico:** da Ásia (At 20:4), portador de cartas (Cl 4:7; 2Tm 4:12), "irmão amado" e "fiel ministro (*diakonos*) do Senhor". A carta não traz notícias nem saudações nominais (diferente de Cl 4): elas iriam de boca, o que combina com uma carta circular. E ele iria "consolar" (*parakaleō*, encorajar) os que se preocupavam com o apóstolo preso (3:13).
 - **v. 23, a bênção:** "Paz [...] e amor com fé, da parte de Deus Pai e do Senhor Jesus Cristo". Paz, como no início (1:2) e no centro da carta (2:14: Cristo "é a nossa paz").
 - **v. 24, a graça para os que amam:** a carta abre e fecha com graça. A ARA traduz *en aphtharsia* por "sinceramente"; o sentido literal é "em incorruptibilidade": um amor que não apodrece nem morre (1Co 15:42, 52-54). A última palavra de Efésios é uma palavra de eternidade.
 
@@ -313,7 +313,7 @@ Quatro perguntas guiam o estudo:
 - **A autoria de Efésios** é discutida por alguns estudiosos modernos, por causa do estilo longo e de semelhanças com Colossenses. A carta se apresenta como de Paulo (1:1; 3:1; 6:20-21), a igreja antiga a recebeu como dele, e este estudo segue essa posição. A falta das palavras "em Éfeso" em alguns manuscritos antigos (1:1) apoia a ideia de carta circular.
 
 **Leitura cristocêntrica**
-- Cristo é o **Senhor** em quem os filhos obedecem (v. 1); o **Filho** que honrou perfeitamente o Pai e cuidou da mãe até na cruz (Jo 19:26-27); o **Senhor** cuja disciplina os pais transmitem (v. 4); o **Servo** que lavou os pés dos discípulos e serviu "de coração" a vontade do Pai (vv. 5-7; Fp 2:7); o **Senhor** de servos e senhores, que está nos céus (v. 9); a **força** do crente (v. 10); o **vencedor** que já despojou os principados e potestades na cruz (Cl 2:15); aquele que usou primeiro a armadura (Is 59:17), o **Messias** cingido de justiça e fidelidade (Is 11:5); a **verdade** (Jo 14:6); a nossa **justiça** (1Co 1:30); a nossa **paz** (2:14); o objeto da **fé**; o autor da **salvação**; a **Palavra** que venceu o diabo no deserto com "Está escrito" (Mt 4:4); o **intercessor** que ora por nós (Rm 8:34; Hb 7:25) e que vigiou e orou no Getsêmani enquanto os discípulos dormiam; o **conteúdo** do mistério que o embaixador anuncia (v. 19); e o **Senhor** amado com amor incorruptível (v. 24).
+- Cristo é o **Senhor** em quem os filhos obedecem (v. 1) e o **Filho** que honrou a mãe até na cruz (Jo 19:26-27); o **Servo** (*doulos*, Fp 2:7) que fez de coração a vontade do Pai (vv. 5-7); o **Senhor** de servos e senhores, que está nos céus (v. 9); a **força** do crente (v. 10); o **vencedor** que já despojou os principados na cruz (Cl 2:15); o **Messias** que usou primeiro a armadura (Is 59:17; 11:5); a nossa **verdade**, **justiça** e **paz** (Jo 14:6; 1Co 1:30; Ef 2:14); a **Palavra** que venceu o diabo com "Está escrito" (Mt 4:4); o **intercessor** que vigiou no Getsêmani e ainda ora por nós (Hb 7:25); o **conteúdo** do mistério anunciado (v. 19) e o **Senhor** amado com amor incorruptível (v. 24).
 
 ---
 
@@ -361,13 +361,6 @@ Quatro perguntas guiam o estudo:
 4. **Conheça a sua armadura:** a obra de Cristo vestida (vv. 14-17)
 5. **Conheça o seu recurso constante:** a oração (v. 18)
 
-**Esboço alternativo (curto): "Trabalhando para o patrão invisível" (vv. 5-9)**
-1. **Sem "serviço de olho":** o Senhor vê (v. 6)
-2. **De coração:** o trabalho como vontade de Deus (v. 6)
-3. **De boa vontade:** o serviço que não resmunga (v. 7)
-4. **Com esperança:** nada se perde diante dele (v. 8)
-5. **Sem ameaças:** quem manda também tem um Senhor (v. 9)
-
 ---
 
 ## 8. Perguntas provocativas
@@ -393,13 +386,11 @@ Quatro perguntas guiam o estudo:
 
 1. **O grande teste (L/C, Woodward, vv. 1-4).** No *Encontro com a Palavra*, Dick Woodward lembra que o lugar mais difícil para aplicar Efésios é a própria casa: os recém-convertidos querem pregar em estádios e prisões, mas o último lugar onde aplicam a vida nova é o lar, e Paulo começa justamente por lá ([00:55:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3300s)). Em casa, quando a porta se fecha, "somos nós mesmos" ([00:57:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=3420s); legenda automática, confira no vídeo).
 2. **Jesus e Maria na cruz (B, Jo 19:25-27; v. 2).** Na hora da maior dor, carregando o pecado do mundo, Jesus olhou para a mãe e a entregou aos cuidados de João. O Filho honrou a mãe até o último fôlego.
-3. **O carpinteiro e a catedral (C, vv. 6-7).** Conta-se de artesãos medievais que esculpiam com o mesmo cuidado as partes das catedrais que ficariam escondidas no alto, onde nenhum olho humano veria, dizendo que Deus as veria. A história circula em várias versões; use como parábola. É o contrário do "serviço de olho".
-4. **José na casa de Potifar (B, Gn 39:1-6, 21-23; vv. 5-8).** José era escravo, vendido pelos irmãos. Mas trabalhou de tal maneira que "o SENHOR abençoou a casa do egípcio por amor de José". Mesmo na prisão, o carcereiro lhe confiou tudo. Ele serviu ao Senhor dentro de uma estrutura injusta, e Deus viu.
-5. **Onésimo e Filemom (B, Fm 10-16; v. 9).** Tíquico, o portador de Efésios, viajou com Onésimo, o escravo fugido que se converteu na prisão (Cl 4:7-9). Paulo o devolve a Filemom com uma carta pedindo que o receba "como irmão caríssimo". O v. 9 tinha nome e rosto.
-6. **"Está escrito" (B, Mt 4:1-11; v. 17).** Jesus enfrentou o diabo no deserto com três citações de Deuteronômio (Dt 8:3; 6:16; 6:13). A espada do Espírito na mão do Filho cheio do Espírito (Lc 4:1).
-7. **O pastor que pedia oração (H/L, Spurgeon, vv. 18-19).** Conta-se que, quando visitantes perguntavam a Spurgeon o segredo do seu ministério no Tabernáculo Metropolitano, ele os levava ao porão onde a igreja estava reunida orando e dizia algo como: "aqui está a casa de máquinas". A história é contada em várias versões; confira antes de citar. Em *Lições aos Meus Alunos* (cap. 1), Spurgeon insiste que o pregador depende do Espírito e que, sem ele, a palavra fica sem poder. Veja também a aba Pregadores, em *Charles Spurgeon - 1834-1892*.
-8. **Bunyan e Apoliom (L/H, v. 13).** Em *O Peregrino* (1678), Cristão recebe uma armadura na Casa Formosa e, no Vale da Humilhação, encontra Apoliom. Pensa em fugir, mas lembra que a armadura não protege as costas, e decide ficar e lutar. Vence com a espada e com a palavra: "não te alegres a meu respeito, ó inimiga minha" (Mq 7:8).
-9. **Um pé no mundo real (L, Woodward, vv. 10-20).** Woodward diz que devemos viver "com um pé no mundo real e outro nos lugares celestiais", lutando no poder do Espírito, não nas próprias forças ([01:16:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4560s); legenda automática, confira no vídeo).
+3. **José na casa de Potifar (B, Gn 39:1-6, 21-23; vv. 5-8).** José era escravo, vendido pelos irmãos. Mas trabalhou de tal maneira que "o SENHOR abençoou a casa do egípcio por amor de José". Mesmo na prisão, o carcereiro lhe confiou tudo. Ele serviu ao Senhor dentro de uma estrutura injusta, e Deus viu.
+4. **Onésimo e Filemom (B, Fm 10-16; v. 9).** Tíquico, o portador de Efésios, viajou com Onésimo, o escravo fugido que se converteu na prisão (Cl 4:7-9). Paulo o devolve a Filemom com uma carta pedindo que o receba "como irmão caríssimo". O v. 9 tinha nome e rosto.
+5. **"Está escrito" (B, Mt 4:1-11; v. 17).** Jesus enfrentou o diabo no deserto com três citações de Deuteronômio (Dt 8:3; 6:16; 6:13). A espada do Espírito na mão do Filho cheio do Espírito (Lc 4:1).
+6. **O pastor que pedia oração (H/L, Spurgeon, vv. 18-19).** Conta-se que, quando visitantes perguntavam a Spurgeon o segredo do seu ministério no Tabernáculo Metropolitano, ele os levava ao porão onde a igreja estava reunida orando e dizia algo como: "aqui está a casa de máquinas". A história é contada em várias versões; confira antes de citar. Em *Lições aos Meus Alunos* (cap. 1), Spurgeon insiste que o pregador depende do Espírito e que, sem ele, a palavra fica sem poder. Veja também a aba Pregadores, em *Charles Spurgeon - 1834-1892*.
+7. **Um pé no mundo real (L, Woodward, vv. 10-20).** Woodward diz que devemos viver "com um pé no mundo real e outro nos lugares celestiais", lutando no poder do Espírito, não nas próprias forças ([01:16:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4560s); legenda automática, confira no vídeo).
 
 ---
 
@@ -408,7 +399,7 @@ Quatro perguntas guiam o estudo:
 *As frases abaixo são **sínteses** do pensamento de cada autor sobre o texto, não citações literais. Para citar no púlpito, confira a obra original.*
 
 - **João Calvino** (*Comentário de Efésios*): os filhos devem obedecer aos pais, mas "no Senhor", isto é, sem que a autoridade dos pais se ponha contra a de Deus; e os senhores devem lembrar que eles mesmos são servos, pois terão de dar contas ao Senhor comum, diante de quem não pesa a posição social.
-- **William Gurnall** (*O Cristão com Armadura Completa*, 1655-1662): obra puritana de mais de mil páginas só sobre Ef 6:10-20. Gurnall insiste que o crente não pode descansar em nenhuma fase da vida, porque o inimigo não descansa; mas a força do soldado está toda em Cristo, e o pior perigo é confiar na própria coragem.
+- **William Gurnall** (*O Cristão com Armadura Completa*, 1655-1662): obra puritana enorme só sobre Ef 6:10-20; insiste que o crente não pode descansar em nenhuma fase da vida, porque o inimigo não descansa; mas a força do soldado está toda em Cristo, e o pior perigo é confiar na própria coragem.
 - **D. Martyn Lloyd-Jones** (*O Combate Cristão* e *O Soldado Cristão*, sermões sobre Ef 6:10-20): a maioria dos problemas da vida cristã e da igreja se explica pela ignorância da batalha espiritual; mas a resposta não é o misticismo nem o sensacionalismo, e sim a doutrina: conhecer a verdade, a justiça de Cristo e a Palavra é vestir a armadura.
 - **John Stott** (*A Mensagem de Efésios*, série A Bíblia Fala Hoje): no código da casa, Paulo não aceita simplesmente as estruturas da sociedade; ele as reforma por dentro, exigindo do lado mais forte o que a cultura nunca exigia. Na batalha, o crente precisa conhecer o inimigo (poderoso, perverso e astuto) e conhecer o poder maior de Deus.
 - **Watchman Nee** (*Assentados, Andando, Firmes*, a partir de suas mensagens sobre Efésios): a carta se resume em três verbos: assentar-se com Cristo (2:6), andar de modo digno (4:1) e ficar firme (6:11). Não começamos lutando para conseguir uma posição; começamos assentados na vitória de Cristo, andamos a partir dela e ficamos firmes nela.
@@ -441,7 +432,7 @@ Quatro perguntas guiam o estudo:
 - **Efésios 5:** a plenitude do Espírito (5:18) e a sujeição mútua (5:21) abrem o código da casa que continua aqui.
 - **Colossenses 3 e 4:** o mesmo código da casa (Cl 3:18-4:1), a oração perseverante e vigilante, com o pedido de uma porta aberta para a palavra (Cl 4:2-4), e Tíquico com Onésimo (Cl 4:7-9).
 - **Temas, *Selados*:** o selo do Espírito que garante o crente "para o dia da redenção" (1:13-14; 4:30) é a base do "capacete da salvação" (v. 17).
-- **Seu livro *Enchei-vos do Espírito*:** o capítulo 4 ("As Condições da Plenitude") trata da Palavra e da oração, as duas armas finais da armadura (vv. 17-18); o capítulo 7 ("A Plenitude no Cotidiano") cita Ef 6:6 ("não servindo somente à vista") ao falar do trabalho como lugar de fruto do Espírito, e passa pelo casamento, pela família e pelo trabalho, a mesma sequência de Ef 5:18-6:9; e o capítulo 6 ("Poder Para Testemunhar") lembra que "as armas da nossa milícia não são carnais" (2Co 10:4): "você não luta contra a pessoa, luta por ela", a mesma lógica de Ef 6:12.
+- **Seu livro *Enchei-vos do Espírito*:** o cap. 4 ("As Condições da Plenitude") trata da Palavra e da oração, as armas finais (vv. 17-18); o cap. 6 ("Poder Para Testemunhar") lembra que "as armas da nossa milícia não são carnais" (2Co 10:4): "você não luta contra a pessoa, luta por ela", a lógica de Ef 6:12; o cap. 7 ("A Plenitude no Cotidiano") cita Ef 6:6 ("não servindo somente à vista") ao tratar do trabalho.
 - **Seu livro *A Majestade de Cristo*, cap. 3 ("Vivendo de Modo Digno do Senhor"):** a seção "Força Emprestada, Não Fabricada" é exatamente o "sede fortalecidos no Senhor" de Ef 6:10 (cf. Cl 1:11).
 - **Seu livro *A Majestade de Cristo*, cap. 4 ("O Senhor de Todas as Coisas"):** Cristo, criador e cabeça de todos os "tronos, soberanias, principados e potestades" (Cl 1:16); a seção "Da Cruz ao Trono" mostra por que os poderes de Ef 6:12 já foram vencidos.
 - **Encontro com a Palavra (Woodward, Parte 16, Efésios 5-6):** "o grande teste" em casa, os cinco elos do casamento e "vestidos para a batalha" ([01:14:00](https://www.youtube.com/watch?v=Y5btwyz-P6o&t=4440s)).
@@ -455,11 +446,11 @@ Quatro perguntas guiam o estudo:
 **De onde partimos:** o capítulo pede filhos obedientes, pais pacientes, trabalhadores íntegros, senhores justos e soldados firmes. E depois mostra um inimigo maior do que nós: principados, potestades, dominadores deste mundo tenebroso. Se a vitória dependesse da nossa força, estaríamos perdidos. Mas o texto diz: "sede fortalecidos no Senhor e na força do seu poder" (v. 10), o mesmo poder que ressuscitou Cristo dos mortos (1:19-20). E a armadura é "de Deus": ele a usou primeiro.
 
 **O caminho até a cruz:**
-1. **O Guerreiro que se vestiu para salvar.** Em Is 59:15-17, Deus vê que não há ninguém para intervir, e o seu próprio braço traz a salvação: ele veste a couraça da justiça e o capacete da salvação. Esse Guerreiro divino veio em carne, e a batalha decisiva não foi travada com espada, mas com cravos.
+1. **O Guerreiro que se vestiu para salvar.** Em Is 59:15-17, Deus vê que não há ninguém para intervir, e o seu próprio braço traz a salvação: ele veste a couraça da justiça e o capacete da salvação. Esse Guerreiro veio em carne, e venceu não com espada, mas com cravos.
 2. **O Filho que obedeceu e honrou.** Ele "era-lhes submisso" em Nazaré (Lc 2:51) e, na cruz, cuidou da mãe (Jo 19:26-27). Ele cumpriu o quinto mandamento que nós quebramos.
 3. **O Servo que trabalhou de coração.** Ele "assumiu a forma de servo" (*doulos*, Fp 2:7), fez de coração a vontade do Pai ("não a minha vontade, e sim a tua", Lc 22:42) e foi tratado como escravo: vendido por trinta moedas de prata, o preço de um escravo (Êx 21:32; Mt 26:15).
-4. **O Vigilante do Getsêmani.** Enquanto os discípulos dormiam, ele vigiou e orou (Mt 26:38-41). A batalha do v. 18 foi travada primeiro por ele, até suar como gotas de sangue.
-5. **A vitória na cruz.** Na cruz, "despojando os principados e as potestades, publicamente os expôs ao desprezo, triunfando deles na cruz" (Cl 2:15). Ali o acusador perdeu a sua arma, porque a dívida foi cravada no madeiro (Cl 2:14). É por isso que o crente "fica firme": ele defende uma vitória já ganha.
+4. **O Vigilante do Getsêmani.** Enquanto os discípulos dormiam, ele vigiou e orou (Mt 26:38-41).
+5. **A vitória na cruz.** Na cruz, "despojando os principados e as potestades, publicamente os expôs ao desprezo, triunfando deles na cruz" (Cl 2:15). Ali o acusador perdeu a arma, porque a dívida foi cravada no madeiro (Cl 2:14).
 
 **Texto-chave da cruz: Colossenses 2:14-15**
 
@@ -485,7 +476,7 @@ Quatro perguntas guiam o estudo:
 
 ## 13. Considerações finais
 
-Efésios 6 leva a carta até o chão da vida. A mesma graça que nos assentou com Cristo nas regiões celestiais nos manda para casa, para o trabalho e para a batalha. Em casa, filhos obedecem e honram, e pais nutrem sem exasperar. No trabalho, servimos ao patrão invisível e lideramos sem ameaças, porque todos temos um Senhor nos céus. E em tudo isso há uma guerra que não se vê: o diabo arma ciladas na sala, no escritório e na igreja. A resposta não é medo nem espetáculo, mas firmeza: a força do Senhor, a armadura de Deus, a espada da Palavra e a oração que não dorme.
+Efésios 6 leva a carta até o chão da vida. A mesma graça que nos assentou com Cristo nas regiões celestiais nos manda para casa, para o trabalho e para a batalha. Em casa, filhos obedecem e honram, e pais nutrem sem exasperar. No trabalho, servimos ao patrão invisível e lideramos sem ameaças, porque todos temos um Senhor nos céus. E em tudo há uma guerra invisível, que não se vence com medo nem espetáculo, mas com firmeza: a força do Senhor, a armadura de Deus, a Palavra e a oração que não dorme.
 
 O capítulo termina com um prisioneiro pedindo coragem e com uma palavra de eternidade: graça para os que amam a Cristo com amor incorruptível. O soldado cristão não é um super-herói; é alguém que ama o seu Senhor e fica de pé.
 
@@ -496,10 +487,9 @@ O capítulo termina com um prisioneiro pedindo coragem e com uma palavra de eter
 | **Autor** | Paulo, apóstolo "pela vontade de Deus" (1:1), escrevendo da prisão (3:1; 4:1; 6:20) |
 | **Data e local** | c. 60-62 d.C., provavelmente de Roma; uma das Cartas da Prisão, com Filipenses, Colossenses e Filemom |
 | **Destinatários** | os santos de Éfeso e, provavelmente, outras igrejas da Ásia (carta circular levada por Tíquico) |
-| **Propósito** | mostrar aos crentes, em grande parte gentios, a riqueza do que receberam em Cristo e o lugar deles no plano eterno de Deus: um só corpo de judeus e gentios; e chamá-los a viver de modo digno desse chamado, em unidade, santidade, amor, nas relações da casa e na batalha espiritual |
+| **Propósito** | mostrar aos crentes, em grande parte gentios, a riqueza do que receberam em Cristo e o lugar deles no plano de Deus (um só corpo de judeus e gentios), e chamá-los a viver de modo digno desse chamado |
 | **Tema** | Deus está fazendo convergir em Cristo todas as coisas (1:10), e a igreja, o corpo de Cristo, é a vitrine dessa obra diante do mundo e dos poderes celestiais (3:10) |
 | **Versículos-chave** | 1:3 (toda bênção espiritual em Cristo); 2:8-10 (salvos pela graça para as boas obras); 2:14 (Cristo, a nossa paz); 3:20-21 (àquele que é poderoso para fazer infinitamente mais); 4:1 (andar de modo digno); 5:18 (enchei-vos do Espírito); 6:10-11 (fortalecidos no Senhor, revestidos da armadura) |
-| **Palavras-chave** | "em Cristo" (e equivalentes, dezenas de vezes), regiões celestiais, mistério, graça, igreja, corpo, unidade, andar, amor, Espírito, poder |
 
 **Estrutura de Efésios**
 
@@ -512,7 +502,7 @@ O capítulo termina com um prisioneiro pedindo coragem e com uma palavra de eter
 | | 5 | imitadores de Deus, filhos da luz, cheios do Espírito; o casamento como Cristo e a igreja | andar (5:2, 8, 15) | Efésios 5 |
 | | 6 | a casa, o trabalho, a armadura de Deus, a oração | ficar firme (6:11-14) | Efésios 6 |
 
-A dobradiça é o "pois" de 4:1. Os três primeiros capítulos não têm quase nenhum imperativo; os três últimos estão cheios deles. Primeiro a graça, depois a resposta. Primeiro o que somos em Cristo, depois como andamos. Woodward resume: "três capítulos e meio" de ensino e "dois e meio" de aplicação (Parte 16).
+A dobradiça é o "pois" de 4:1. Primeiro a graça, depois a resposta. Woodward resume: "três capítulos e meio" de ensino e "dois e meio" de aplicação (Parte 16).
 
 A carta que começou nas regiões celestiais, com bênçãos (1:3), termina nas regiões celestiais, com uma batalha (6:12). Mas as duas cenas estão unidas pela mesma pessoa: Cristo, sentado acima de todo principado (1:20-21), cuja vitória é o chão onde o crente pisa. E a última palavra de Efésios é *aphtharsia*: um amor que não se corrompe, porque está ligado a quem venceu a morte.
 
