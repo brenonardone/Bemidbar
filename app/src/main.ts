@@ -89,6 +89,7 @@ function abas(rota: string): void {
     ["glossario", "Glossário"],
     ["cenarios", "Cenários"],
     ["sermoes", "O Comum Extraordinário"],
+    ["personagens", "Personagens"],
     ["pregadores", "Pregadores"],
     ["encontro", "Encontro com a Palavra"],
     ["manuscritos", "Manuscritos"],
@@ -102,6 +103,7 @@ function abas(rota: string): void {
     cenarios: dados.cenarios.length,
     sermoes: dados.sermoes.length,
     pregadores: dados.pregadores.length,
+    personagens: dados.personagens.length,
     encontro: dados.encontro.length,
     manuscritos: dados.livros.length,
   };
@@ -117,6 +119,7 @@ function abas(rota: string): void {
           (h === "cenarios" && rota.startsWith("cenario-")) ||
           (h === "sermoes" && rota.startsWith("sermao-")) ||
           (h === "pregadores" && rota.startsWith("pregador-")) ||
+          (h === "personagens" && rota.startsWith("personagem-")) ||
           (h === "encontro" && rota.startsWith("encontro-")) ||
           (h === "manuscritos" && rota.startsWith("livro-")));
       return `<a href="#${h}" class="aba${ativo ? " ativa" : ""}"${ativo ? ' aria-current="page"' : ""}>${escapeHtml(t)}</a>`;
@@ -159,7 +162,7 @@ function painelDoLivro(abrev: string) {
 
 function vPaineis(): void {
   app.innerHTML = `${secao("Painéis do Bemidbar")}
-    <div class="card vazio-card"><p>O Bemidbar está dividido em sete painéis. Este é o painel <b>${escapeHtml(dados.painel.nome)}</b>; os outros abrem em uma nova aba.</p></div>
+    <div class="card vazio-card"><p>O Bemidbar está dividido em ${dados.painel.todos.length} painéis. Este é o painel <b>${escapeHtml(dados.painel.nome)}</b>; os outros abrem em uma nova aba.</p></div>
     ${barraPaineis()}`;
 }
 
@@ -171,7 +174,7 @@ function vInicio(): void {
     <header class="hero">
       <p class="hero-he" lang="he" dir="rtl">בְּמִדְבַּר</p>
       <h1>Bemidbar</h1>
-      <p class="hero-sub">${escapeHtml(p.nome)} · ${biblico ? "estudos, esboços e glossário destes livros." : "livros, sermões, pregadores e estudos temáticos."}</p>
+      <p class="hero-sub">${escapeHtml(p.nome)} · ${biblico ? "estudos, esboços e glossário destes livros." : p.id === "personagens" ? "as vidas da Bíblia: história, caráter, encontros com Deus e lições para o púlpito." : "livros, sermões, pregadores e estudos temáticos."}</p>
     </header>
     ${barraPaineis()}
     ${
@@ -184,6 +187,8 @@ function vInicio(): void {
                 : `<div class="card res livro-biblia vazio"><span class="rotulo">em breve</span><strong>${escapeHtml(NOME_LIVRO[a])}</strong></div>`;
             })
             .join("")}</div>`
+        : p.id === "personagens"
+        ? `${secao("Personagens")}${cartoesPersonagens()}`
         : `${dados.livros.length ? `${secao("Manuscritos")}${cartoesLivros()}` : ""}
            ${secao("Estudos temáticos")}
            ${dados.estudos.length ? `<div class="resultados">${dados.estudos.map((e) => cartaoEstudo(e)).join("")}</div>` : vazioEstudos}`
@@ -631,6 +636,22 @@ function ampliar(c: Cenario, n: number): void {
   document.body.appendChild(caixa);
 }
 
+function cartoesPersonagens(): string {
+  return `<div class="resultados">${dados.personagens
+    .map(
+      (l) => `<a class="card res livro-card" href="#personagem-${l.id}">
+        <span class="rotulo">${escapeHtml(l.autor || "Personagem")}</span>
+        <strong>${escapeHtml(l.titulo)}</strong>
+        <span class="res-trecho">${l.partes.map((p) => escapeHtml(p.titulo)).join(" · ")}</span>
+      </a>`,
+    )
+    .join("")}</div>`;
+}
+
+function vPersonagens(): void {
+  app.innerHTML = `${secao("Personagens", "vidas da Bíblia, do começo ao fim")}${cartoesPersonagens()}`;
+}
+
 function vPregadores(): void {
   app.innerHTML = `${secao("Pregadores", "vida, teologia e pregação")}${
     dados.pregadores.length
@@ -723,7 +744,7 @@ function vBusca(q: string): void {
   rSe.sort((a, b) => b.p - a.p);
   const rLe: Array<{ l: Leitura; n: number; html: string; p: number }> = [];
   const rPr: Array<{ l: Leitura; n: number; html: string; p: number; base: string }> = [];
-  for (const [l, base] of [...dados.pregadores.map((x) => [x, "pregador"] as const), ...dados.encontro.map((x) => [x, "encontro"] as const)])
+  for (const [l, base] of [...dados.pregadores.map((x) => [x, "pregador"] as const), ...dados.personagens.map((x) => [x, "personagem"] as const), ...dados.encontro.map((x) => [x, "encontro"] as const)])
     l.partes.forEach((pt, n) => {
       if (ref) {
         if (pt.refs.some((r) => refCasa(ref, r))) rPr.push({ l, n, base, p: 1, html: `<span class="res-trecho">${trecho(pt.texto, termosRef)}</span>` });
@@ -843,7 +864,7 @@ function vBusca(q: string): void {
     }
     ${
       rPr.length
-        ? `<h3 class="grupo">Pregadores e Encontro com a Palavra</h3><div class="resultados">${rPr
+        ? `<h3 class="grupo">${dados.personagens.length ? "Personagens" : "Pregadores e Encontro com a Palavra"}</h3><div class="resultados">${rPr
             .map(
               (r) => `<a class="card res" href="#${r.base}-${r.l.id}-p${r.n}" data-destaque="1">
                 <span class="rotulo">${escapeHtml(r.l.titulo)}</span>
@@ -913,6 +934,7 @@ function render(): void {
   if (rota === "leituras") return vLeituras();
   if (rota === "sermoes") return vSermoes();
   if (rota === "pregadores") return vPregadores();
+  if (rota === "personagens") return vPersonagens();
   if (rota === "cenarios") return vCenarios();
   if (rota.startsWith("cenario-")) return vCenario(rota.slice(8));
   if (rota === "encontro") return vEncontro();
@@ -921,6 +943,11 @@ function render(): void {
     if (rota === `encontro-${l.id}`) return vLeitura({ ...l, titulo: l.autor || l.titulo, autor: l.titulo }, 0, "encontro", "#encontro", "Encontro com a Palavra", nome);
     const m = new RegExp(`^encontro-${l.id}-p(\\d+)$`).exec(rota);
     if (m) return vLeitura({ ...l, titulo: l.autor || l.titulo, autor: l.titulo }, Number(m[1]), "encontro", "#encontro", "Encontro com a Palavra", nome);
+  }
+  for (const l of dados.personagens) {
+    if (rota === `personagem-${l.id}`) return vLeitura(l, 0, "personagem", "#personagens", "Personagens", "Personagem");
+    const m = new RegExp(`^personagem-${l.id}-p(\\d+)$`).exec(rota);
+    if (m) return vLeitura(l, Number(m[1]), "personagem", "#personagens", "Personagens", "Personagem");
   }
   for (const l of dados.pregadores) {
     if (rota === `pregador-${l.id}`) return vLeitura(l, 0, "pregador", "#pregadores", "Pregadores", "Pregador");

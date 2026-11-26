@@ -22,6 +22,7 @@ const PASTA_ESBOCOS = path.join(APP, "esbocos");
 const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
 const PASTA_PREGADORES = path.join(APP, "pregadores");
+const PASTA_PERSONAGENS = path.join(APP, "personagens");
 const PASTA_ENCONTRO = path.join(APP, "encontro");
 const PASTA_CENARIOS = path.join(APP, "cenarios");
 const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
@@ -362,7 +363,7 @@ function lerLivros(): Livro[] {
   });
 }
 
-/** Os 7 painéis: seis por grupo de livros da Bíblia e um com livros, sermões, pregadores e estudos temáticos. */
+/** Os painéis: seis por grupo de livros da Bíblia, um com livros, sermões, pregadores e estudos temáticos, e um de personagens. */
 const PAINEIS: Array<{ id: string; nome: string; de?: number; ate?: number }> = [
   { id: "pentateuco", nome: "Pentateuco", de: 0, ate: 4 },
   { id: "historicos", nome: "Históricos", de: 5, ate: 16 },
@@ -371,6 +372,7 @@ const PAINEIS: Array<{ id: string; nome: string; de?: number; ate?: number }> = 
   { id: "evangelhos", nome: "Evangelhos e Atos", de: 39, ate: 43 },
   { id: "cartas", nome: "Cartas e Apocalipse", de: 44, ate: 65 },
   { id: "livros", nome: "Livros e sermões" },
+  { id: "personagens", nome: "Personagens" },
 ];
 const livrosDoPainel = (p: { de?: number; ate?: number }) =>
   p.de === undefined ? [] : Object.keys(NOME_LIVRO).filter((a) => ORDEM_LIVRO[a] >= p.de! && ORDEM_LIVRO[a] <= p.ate!);
@@ -385,7 +387,8 @@ function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, str
     const l = livroDoEstudo(e);
     return p.de === undefined ? !l : !!l && livros.includes(l);
   };
-  const estudos = d.estudos.filter(meu);
+  const soPersonagens = p.id === "personagens";
+  const estudos = soPersonagens ? [] : d.estudos.filter(meu);
   const ids = new Set(estudos.map((e) => e.id));
   const biblico = p.de !== undefined;
   const painel: Painel = {
@@ -398,16 +401,17 @@ function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, str
     ...d,
     painel,
     estudos,
-    esbocos: d.esbocos.filter((e) => (e.estudo ? ids.has(e.estudo) : meu(e))),
-    glossario: d.glossario
+    esbocos: soPersonagens ? [] : d.esbocos.filter((e) => (e.estudo ? ids.has(e.estudo) : meu(e))),
+    glossario: soPersonagens ? [] : d.glossario
       .map((t) => ({ ...t, usos: t.usos.filter((u) => (u.estudo ? ids.has(u.estudo) : true)) }))
       .filter((t) => t.usos.length),
-    leituras: biblico ? [] : d.leituras,
-    pregadores: biblico ? [] : d.pregadores,
-    encontro: biblico ? [] : d.encontro,
-    sermoes: biblico ? [] : d.sermoes,
-    livros: biblico ? [] : d.livros,
-    cenarios: d.cenarios.filter((c) => (biblico ? livros.includes(c.livro) : !c.livro)),
+    leituras: biblico || soPersonagens ? [] : d.leituras,
+    pregadores: biblico || soPersonagens ? [] : d.pregadores,
+    personagens: soPersonagens ? d.personagens : [],
+    encontro: biblico || soPersonagens ? [] : d.encontro,
+    sermoes: biblico || soPersonagens ? [] : d.sermoes,
+    livros: biblico || soPersonagens ? [] : d.livros,
+    cenarios: soPersonagens ? [] : d.cenarios.filter((c) => (biblico ? livros.includes(c.livro) : !c.livro)),
   };
 }
 
@@ -420,6 +424,7 @@ async function main(): Promise<void> {
     glossario: [],
     leituras: [],
     pregadores: [],
+    personagens: [],
     encontro: [],
     sermoes: lerSermoes(),
     livros: lerLivros(),
@@ -431,6 +436,7 @@ async function main(): Promise<void> {
   dados.glossario = lerGlossario(dados.estudos);
   dados.encontro = lerLeituras(PASTA_ENCONTRO).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
+  dados.personagens = lerLeituras(PASTA_PERSONAGENS).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
     bundle: true,
@@ -475,7 +481,7 @@ async function main(): Promise<void> {
     console.log(
       `dist/${p.id}.html`.padEnd(24) +
         `${kb.padStart(6)} KB · ${d.estudos.length} estudos · ${d.esbocos.length} esboços · ${d.glossario.length} termos · ${d.cenarios.length} cenários` +
-        (p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
+        (p.id === "personagens" ? ` · ${d.personagens.length} personagens` : p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
     );
   }
 }
