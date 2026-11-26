@@ -252,4 +252,4 @@ Um homem lutou com ele até o romper do dia. Enquanto Jacó era forte, a luta n�
 - *A Majestade de Cristo*, Capítulo 1 ("Chamado, Comunhão e Identidade"), no ponto "O chamado eficaz sempre transforma": o próprio livro cita Jacó, que "sai da luta no Jaboque com um novo nome e uma marca física no corpo". Peniel é uma boa ilustração da "identidade antes do desempenho" do mesmo capítulo.
 - *Enchei-vos do Espírito*, Capítulo 3 ("O Que Impede a Plenitude"), em "Quando você fala o que não devia": "Se feriu alguém, vá até a pessoa, não só até Deus" (Mt 5:23-24). É exatamente o caminho de Jacó: primeiro Peniel, depois Esaú.
 
-**Neste personagem:** a parte anterior (os vinte anos com Labão) prepara a luta; a parte seguinte (*Siquém, Betel e Belém*) mostra que o novo nome ainda precisava ser confirmado em Betel (35:10).
+**Neste personagem:** a parte anterior (*Harã: o enganador enganado e o Deus que foi com ele*) prepara a luta; a parte seguinte (*Siquém, Betel e Belém: a queda, a volta e as despedidas*) mostra que o novo nome ainda precisava ser confirmado em Betel (35:10).

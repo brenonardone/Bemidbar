@@ -301,4 +301,4 @@ O terror de Deus nas cidades, em lugar da espada de Simeão. "El-Betel": não ma
 - *Enchei-vos do Espírito*, Capítulo 4 ("As Condições da Plenitude"): "Não guarde o que O entristece" (Ef 4:25-32) e "Confesse rápido, sem enrolar" dialogam com os ídolos guardados por anos na bagagem da família de Jacó.
 - *A Majestade de Cristo*, Capítulo 6 ("Cristo em Nós, a Esperança da Glória"): o livro lembra a escada que Jacó viu em Betel; boa ponte para pregar "El-Betel" à luz de Jo 1:51.
 
-**Neste personagem:** a parte anterior (*Peniel: a noite em que Jacó perdeu a luta e ganhou o nome*) dá o nome Israel que aqui é confirmado em Betel; a parte seguinte (José vendido, Gn 37) mostra o fruto do favoritismo e do engano que estes capítulos deixam em aberto.
+**Neste personagem:** a parte anterior (*Peniel: a noite em que Jacó perdeu a luta e ganhou o nome*) dá o nome Israel que aqui é confirmado em Betel; a parte seguinte (*O velho Jacó: a túnica, o luto e o bordão*, a partir de Gn 37) mostra o fruto do favoritismo e do engano que estes capítulos deixam em aberto.
