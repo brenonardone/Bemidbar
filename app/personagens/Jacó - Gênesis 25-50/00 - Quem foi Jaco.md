@@ -185,7 +185,7 @@ A última parte da vida de Jacó é dominada pelo sofrimento: Raquel morta, Din�
 | 02 | A bênção roubada | Gn 26:34-28:9 |
 | 03 | Betel | Gn 28:10-22 |
 | 04 | Harã | Gn 29-31 |
-| 05 | Peniel | Gn 32-33 |
+| 05 | Peniel | Gn 32:1-33:17 |
 | 06 | Siquém, Betel e Belém | Gn 33:18-35:29 |
 | 07 | O velho Jacó, José e o Egito | Gn 37; 42-50 |
 | 08 | Caráter, teologia e Cristo | síntese |
