@@ -8,7 +8,7 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
 - "..." quer dizer "pode seguir".
 - Uma pergunta por vez.
 - Depois de cada atualização relevante: `npm run build` em `app/`, commit, push e republicar o(s) painel(is) afetado(s) (arquivo `app/dist/<id>.html`; os links ficam em `app/paineis.json`).
-- O Bemidbar é dividido em 7 painéis (artifacts):
+- O Bemidbar é dividido em painéis (artifacts):
   1. Pentateuco (`pentateuco`): https://claude.ai/artifact/1jQbAYn87GSDsG6WnLnk6J
   2. Históricos, Josué a Ester (`historicos`): https://claude.ai/artifact/D9tow3g8nYgFFik8owKJVb
   3. Poéticos, Jó a Cantares (`poeticos`): https://claude.ai/artifact/3fvRTj3e3V4JSe92fa5SoF
@@ -17,12 +17,13 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
   6. Cartas e Apocalipse (`cartas`): https://claude.ai/artifact/VCAijMfZ9CRsKYZtdDZa2C
   7. Livros e sermões (`livros`: manuscritos, estudos de livros, O Comum Extraordinário, pregadores, Encontro com a Palavra, estudos temáticos): https://claude.ai/artifact/2cFCCJY2UeocurmLwBK46t
   8. Encontro com a Palavra, transcrições completas (`encontro`, privado, só para leitura pessoal): https://claude.ai/artifact/EUzvp7tue38sMr19JKnbDT. Gerado com `npm run build:encontro` a partir dos .txt que o usuário envia, guardados em `app/encontro-transcricoes/` (ignorada pelo git, como o `app/dist/encontro.html`). As transcrições nunca vão para o repositório.
+  9. Personagens (`personagens`): https://claude.ai/artifact/UiKgJfuvXZRgwG2Z7h8P6n. Uma pasta por personagem em `app/personagens/Nome - textos/` (ex.: `Jacó - Gênesis 25-50`), com as partes `00 - Quem foi` (ficha, família, linha do tempo, viagens, índice), uma parte por episódio da vida (ficha, o que aconteceu, texto-chave nas 4 línguas, palavras do original, o que revela do personagem e de Deus, cuidados de leitura, Cristo no episódio, lições, perguntas, esboço curto, para aprofundar), `Caráter, teologia e Cristo`, `Para o púlpito` (sermões do usuário e esboços) e `O que disseram` (Woodward e comentaristas).
   Cada painel tem só o seu conteúdo (estudos, esboços e glossário dos seus livros) e links para os outros. Os novos levam `capabilities: {"downloads": true}` (Exportar PDF).
 - Não abrir PR sem pedido.
 - Livros próprios (`livros/*.docx`): estilo literário; referências bíblicas só nos apêndices/glossários.
 
 ## Painel (`app/`)
-- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Cenários, O Comum Extraordinário, Pregadores, Encontro com a Palavra, Manuscritos, Outros painéis (cada painel mostra só as abas que têm conteúdo).
+- Abas: Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Cenários, O Comum Extraordinário, Personagens, Pregadores, Encontro com a Palavra, Manuscritos, Outros painéis (cada painel mostra só as abas que têm conteúdo).
 - **Encontro com a Palavra:** fichamentos do curso do Dr. Dick Woodward (versão em português do Mini Bible College), a partir das legendas do YouTube. Uma pasta por parte em `app/encontro/Parte NN - Livros/`, um `.md` por livro bíblico, com o minuto do vídeo. Não salvar a transcrição inteira.
 - **Pregadores:** uma pasta por pregador em `app/pregadores/Nome - período/`, com as partes `00 - Quem foi`, `01 - Vida e ministério`, `02 - Teologia e convicções`, `03 - Como ele pregava`, `04 - Sermões marcantes`, `05 - Frases e pensamentos` (sínteses, com aviso para conferir), `06 - Obras e legado`, `07 - Lições para o nosso púlpito` (ligando com o material do usuário).
 - **O Comum Extraordinário:** sermões pregados no canal, lidos de `O Comum Extraordinario/Sermão NN - .../sermao-reescrito.md` (a versão reescrita); o link do YouTube vem de `analise.md` da mesma pasta.
