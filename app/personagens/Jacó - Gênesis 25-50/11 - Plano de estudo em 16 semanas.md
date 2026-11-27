@@ -64,6 +64,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 01 · Agarrado ao calcanhar: o nascimento e a primogenitura.
 > - Painel Pentateuco: estudo "Gênesis 25: a morte de Abraão, os gêmeos e a primogenitura vendida".
 > - Versículo da semana: Gênesis 25:23 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 12, "Semana 1: A família e o nascimento de Jacó" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 2 — A personalidade e as diferenças entre os irmãos
@@ -88,6 +89,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 01 · Agarrado ao calcanhar: o nascimento e a primogenitura.
 > - Painel Pentateuco: estudo "Gênesis 25: a morte de Abraão, os gêmeos e a primogenitura vendida".
 > - Versículo da semana: Gênesis 25:34; Hebreus 12:16 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 13, "Semana 2: A personalidade e as diferenças entre os irmãos" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 3 — O engano e a bênção de Isaque
@@ -112,6 +114,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 02 · Peles de cabrito: a bênção roubada.
 > - Painel Pentateuco: estudo "Gênesis 27: a bênção roubada e a família ferida".
 > - Versículo da semana: Gênesis 27:36 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 14, "Semana 3: O engano e a bênção de Isaque" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ## MÓDULO 2 — O ENCONTRO DE JACÓ COM DEUS
@@ -138,6 +141,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 03 · Betel: o céu aberto sobre o fugitivo; parte 09 · Para o púlpito (o sermão "A Visão da Escada").
 > - Painel Pentateuco: estudo "Gênesis 28: a escada de Betel e o Deus que está neste lugar".
 > - Versículo da semana: Gênesis 28:15-16 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 15, "Semana 4: A fuga e o encontro em Betel" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 5 — Jacó na casa de Labão
@@ -162,6 +166,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 04 · Harã: o enganador enganado.
 > - Painel Pentateuco: estudo "Gênesis 29: o enganador enganado e o louvor de Lia".
 > - Versículo da semana: Gênesis 29:25 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 16, "Semana 5: Jacó na casa de Labão" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 6 — A formação da família de Jacó
@@ -186,6 +191,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 04 · Harã: o enganador enganado.
 > - Painel Pentateuco: estudo "Gênesis 29: o enganador enganado e o louvor de Lia"; estudo "Gênesis 30: a guerra das irmãs, o Deus que se lembra e o rebanho de Jacó".
 > - Versículo da semana: Gênesis 29:35 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 17, "Semana 6: A formação da família de Jacó" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ## MÓDULO 3 — FAMÍLIA, TRABALHO E CONSEQUÊNCIAS
@@ -212,6 +218,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 04 · Harã: o enganador enganado.
 > - Painel Pentateuco: estudo "Gênesis 30: a guerra das irmãs, o Deus que se lembra e o rebanho de Jacó".
 > - Versículo da semana: Gênesis 30:27 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 18, "Semana 7: O trabalho e a prosperidade de Jacó" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 8 — O conflito com Labão
@@ -236,6 +243,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 04 · Harã: o enganador enganado.
 > - Painel Pentateuco: estudo "Gênesis 31: a fuga de Harã e o Deus que foi comigo".
 > - Versículo da semana: Gênesis 31:42 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 19, "Semana 8: O conflito com Labão" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 9 — O retorno à terra prometida
@@ -260,6 +268,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 05 · Peniel: a noite em que Jacó perdeu a luta e ganhou o nome.
 > - Painel Pentateuco: estudo "Gênesis 32: a luta no Jaboque e o nome novo".
 > - Versículo da semana: Gênesis 32:1-2 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 20, "Semana 9: O retorno à terra prometida" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 10 — A oração de Jacó
@@ -284,6 +293,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 05 · Peniel: a noite em que Jacó perdeu a luta e ganhou o nome.
 > - Painel Pentateuco: estudo "Gênesis 32: a luta no Jaboque e o nome novo".
 > - Versículo da semana: Gênesis 32:10 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 21, "Semana 10: A oração de Jacó" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ## MÓDULO 4 — TRANSFORMAÇÃO ESPIRITUAL
@@ -312,6 +322,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 05 · Peniel: a noite em que Jacó perdeu a luta e ganhou o nome.
 > - Painel Pentateuco: estudo "Gênesis 32: a luta no Jaboque e o nome novo".
 > - Versículo da semana: Gênesis 32:28 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 22, "Semana 11: Peniel, a luta com Deus" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 12 — A reconciliação com Esaú
@@ -336,6 +347,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 05 · Peniel: a noite em que Jacó perdeu a luta e ganhou o nome.
 > - Painel Pentateuco: estudo "Gênesis 33: o abraço de Esaú e o altar em Siquém".
 > - Versículo da semana: Gênesis 33:4 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 23, "Semana 12: A reconciliação com Esaú" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 13 — O retorno a Betel
@@ -360,6 +372,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 06 · Siquém, Betel e Belém.
 > - Painel Pentateuco: estudo "Gênesis 35: de volta a Betel, entre altares e túmulos".
 > - Versículo da semana: Gênesis 35:3 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 24, "Semana 13: O retorno a Betel" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ## MÓDULO 5 — MATURIDADE E LEGADO ESPIRITUAL
@@ -386,6 +399,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 06 · Siquém, Betel e Belém; parte 07 · O velho Jacó: a túnica, o luto e o bordão.
 > - Painel Pentateuco: estudo "Gênesis 35: de volta a Betel, entre altares e túmulos"; estudo "Gênesis 37: a túnica, os sonhos e o irmão vendido".
 > - Versículo da semana: Gênesis 37:3 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 25, "Semana 14: As crises familiares e a história de José" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 15 — Jacó no Egito
@@ -410,6 +424,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 07 · O velho Jacó: a túnica, o luto e o bordão.
 > - Painel Pentateuco: estudo "Gênesis 46: "Não temas descer ao Egito" e o reencontro de pai e filho"; estudo "Gênesis 47: Jacó diante de Faraó, a fome e o juramento de José".
 > - Versículo da semana: Gênesis 46:3-4 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 26, "Semana 15: Jacó no Egito" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ### Semana 16 — As últimas palavras e o legado de Jacó
@@ -434,6 +449,7 @@ Orientação: avance com calma. Leia o texto no contexto, compare passagens e re
 > - Painel Personagens, Jacó: parte 07 · O velho Jacó: a túnica, o luto e o bordão; parte 08 · Caráter, teologia e Cristo.
 > - Painel Pentateuco: estudo "Gênesis 48: Jacó abençoa Efraim e Manassés, as mãos cruzadas"; estudo "Gênesis 49: as palavras de Jacó aos doze e o cetro de Judá"; estudo "Gênesis 50: "Deus o tornou em bem" e os ossos de José".
 > - Versículo da semana: Hebreus 11:21 (memorize na sua tradução habitual).
+> - **Semana preenchida:** parte 27, "Semana 16: As últimas palavras e o legado de Jacó" (roteiro dos 5 dias, respostas, ficha preenchida e revisão).
 
 
 ## Método de estudo diário

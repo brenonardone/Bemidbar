@@ -191,5 +191,22 @@ A última parte da vida de Jacó é dominada pelo sofrimento: Raquel morta, Din�
 | 08 | Caráter, teologia e Cristo | síntese |
 | 09 | Para o púlpito | sermões e esboços |
 | 10 | O que disseram sobre Jacó | comentários famosos (sínteses) |
+| 11 | Plano de estudo em 16 semanas | o cronograma do pastor, ligado às partes e aos estudos |
+| 12 | Semana 1: A família e o nascimento de Jacó | estudo semanal preenchido |
+| 13 | Semana 2: A personalidade e as diferenças entre os irmãos | estudo semanal preenchido |
+| 14 | Semana 3: O engano e a bênção de Isaque | estudo semanal preenchido |
+| 15 | Semana 4: A fuga e o encontro em Betel | estudo semanal preenchido |
+| 16 | Semana 5: Jacó na casa de Labão | estudo semanal preenchido |
+| 17 | Semana 6: A formação da família de Jacó | estudo semanal preenchido |
+| 18 | Semana 7: O trabalho e a prosperidade de Jacó | estudo semanal preenchido |
+| 19 | Semana 8: O conflito com Labão | estudo semanal preenchido |
+| 20 | Semana 9: O retorno à terra prometida | estudo semanal preenchido |
+| 21 | Semana 10: A oração de Jacó | estudo semanal preenchido |
+| 22 | Semana 11: Peniel, a luta com Deus | estudo semanal preenchido |
+| 23 | Semana 12: A reconciliação com Esaú | estudo semanal preenchido |
+| 24 | Semana 13: O retorno a Betel | estudo semanal preenchido |
+| 25 | Semana 14: As crises familiares e a história de José | estudo semanal preenchido |
+| 26 | Semana 15: Jacó no Egito | estudo semanal preenchido |
+| 27 | Semana 16: As últimas palavras e o legado de Jacó | estudo semanal preenchido |
 
 **Para aprofundar:** os estudos de capítulo de Gênesis 25 a 50, no painel Pentateuco (de "Gênesis 25: a morte de Abraão, os gêmeos e a primogenitura vendida" a "Gênesis 50: 'Deus o tornou em bem' e os ossos de José"); a lição "Jacó: graça e crise de identidade" do Dr. Dick Woodward, no fichamento de Gênesis do Encontro com a Palavra (Parte 01), a partir de [03:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=11880s); e o estudo temático "Escolhidos: amados por Deus, em Cristo, para uma missão". Em *A Majestade de Cristo*, Jacó aparece duas vezes: o enganador que sai do Jaboque "com um novo nome e uma marca física no corpo", e a escada vista em sonho sobre uma pedra, que apontava para algo maior do que um lugar.
