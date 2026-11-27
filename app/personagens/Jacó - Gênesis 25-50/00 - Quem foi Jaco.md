@@ -86,19 +86,19 @@ As idades são aproximadas. Elas se calculam de trás para frente a partir de do
 | ~77 | Betel: o sonho da escada e o voto | 28:10-22 | 03 |
 | ~77 a ~97 | Harã: 7 anos por Raquel (recebe Lia), mais 7 por Raquel, mais 6 pelo rebanho: **20 anos** | 29-31; 31:38, 41 | 04 |
 | ~84 a ~91 | Nascem os onze primeiros filhos e Diná; José nasce por último em Harã | 29:31-30:24 | 04 |
-| ~97 | Foge de Labão; o pacto de Gileade (Galeede/Mispa) | 31 | 04 |
-| ~97 | Maanaim e Peniel: a luta no Jaboque, o nome Israel | 32 | 05 |
-| ~97 | O encontro com Esaú | 33:1-17 | 05 |
-| ~97 a ~105 (anos em Sucote e Siquém) | Siquém: compra de terra, altar *El-Elohe-Israel*; Diná violentada e a matança feita por Simeão e Levi | 33:18-34:31 | 06 |
-| ~105 | Volta a Betel; tira os deuses estranhos; Deus confirma o nome Israel | 35:1-15 | 06 |
-| ~105 (antes de José ter 17) | Nasce Benjamim; Raquel morre no caminho de Efrata (Belém) | 35:16-20 | 06 |
-| ~108 | José, com 17 anos, é vendido pelos irmãos; Jacó o julga morto | 37 | 07 |
-| ~120 | Morre Isaque, aos 180; Esaú e Jacó o sepultam juntos | 35:28-29 | 06 |
-| ~128 a 130 | Anos de fome; os filhos descem ao Egito; "Benjamim também me levareis?" | 42-43 | 07 |
-| **130** | Descobre que José vive; Deus lhe diz em Berseba "não temas descer ao Egito"; diante de Faraó: "poucos e maus foram os dias" | 45:25-47:10 | 07 |
-| 130 a 147 | Vive 17 anos em Gósen | 47:27-28 | 07 |
-| ~147 | Adota e abençoa Efraim e Manassés, com as mãos cruzadas | 48 | 07 |
-| **147** | Abençoa os doze filhos; o cetro de Judá; morre e é sepultado em Macpela | 49:1-50:14 | 07 |
+| ~97 | Foge de Labão; o pacto de Gileade (Galeede/Mispa) | 31 | 05 |
+| ~97 | Maanaim e Peniel: a luta no Jaboque, o nome Israel | 32 | 06 e 07 |
+| ~97 | O encontro com Esaú | 33:1-17 | 08 |
+| ~97 a ~105 (anos em Sucote e Siquém) | Siquém: compra de terra, altar *El-Elohe-Israel*; Diná violentada e a matança feita por Simeão e Levi | 33:18-34:31 | 09 |
+| ~105 | Volta a Betel; tira os deuses estranhos; Deus confirma o nome Israel | 35:1-15 | 09 |
+| ~105 (antes de José ter 17) | Nasce Benjamim; Raquel morre no caminho de Efrata (Belém) | 35:16-20 | 10 |
+| ~108 | José, com 17 anos, é vendido pelos irmãos; Jacó o julga morto | 37 | 10 |
+| ~120 | Morre Isaque, aos 180; Esaú e Jacó o sepultam juntos | 35:28-29 | 10 |
+| ~128 a 130 | Anos de fome; os filhos descem ao Egito; "Benjamim também me levareis?" | 42-43 | 11 |
+| **130** | Descobre que José vive; Deus lhe diz em Berseba "não temas descer ao Egito"; diante de Faraó: "poucos e maus foram os dias" | 45:25-47:10 | 11 |
+| 130 a 147 | Vive 17 anos em Gósen | 47:27-28 | 11 |
+| ~147 | Adota e abençoa Efraim e Manassés, com as mãos cruzadas | 48 | 12 |
+| **147** | Abençoa os doze filhos; o cetro de Judá; morre e é sepultado em Macpela | 49:1-50:14 | 12 |
 
 **Um detalhe para o púlpito.** Os anos mais longos e tranquilos de Jacó foram os últimos 17, no Egito, com José ao lado. José viveu os primeiros 17 anos com o pai em Canaã (37:2); Jacó viveu os últimos 17 com o filho no Egito (47:28). Deus devolveu os anos que o luto tinha roubado.
 
@@ -176,37 +176,23 @@ A última parte da vida de Jacó é dominada pelo sofrimento: Raquel morta, Din�
 
 ---
 
-## 8. Índice das partes deste personagem
+## 8. Índice dos capítulos
 
-| Parte | Título | Textos principais |
+| Capítulo | Título | Texto |
 |---|---|---|
 | 00 | Quem foi Jacó (esta ficha) | Gn 25-50 |
-| 01 | Nascimento e primogenitura | Gn 25:19-34 |
-| 02 | A bênção roubada | Gn 26:34-28:9 |
-| 03 | Betel | Gn 28:10-22 |
-| 04 | Harã | Gn 29-31 |
-| 05 | Peniel | Gn 32:1-33:17 |
-| 06 | Siquém, Betel e Belém | Gn 33:18-35:29 |
-| 07 | O velho Jacó, José e o Egito | Gn 37; 42-50 |
-| 08 | Caráter, teologia e Cristo | síntese |
-| 09 | Para o púlpito | sermões e esboços |
-| 10 | O que disseram sobre Jacó | comentários famosos (sínteses) |
-| 11 | Plano de estudo em 16 semanas | o cronograma do pastor, ligado às partes e aos estudos |
-| 12 | Semana 1: A família e o nascimento de Jacó | estudo semanal preenchido |
-| 13 | Semana 2: A personalidade e as diferenças entre os irmãos | estudo semanal preenchido |
-| 14 | Semana 3: O engano e a bênção de Isaque | estudo semanal preenchido |
-| 15 | Semana 4: A fuga e o encontro em Betel | estudo semanal preenchido |
-| 16 | Semana 5: Jacó na casa de Labão | estudo semanal preenchido |
-| 17 | Semana 6: A formação da família de Jacó | estudo semanal preenchido |
-| 18 | Semana 7: O trabalho e a prosperidade de Jacó | estudo semanal preenchido |
-| 19 | Semana 8: O conflito com Labão | estudo semanal preenchido |
-| 20 | Semana 9: O retorno à terra prometida | estudo semanal preenchido |
-| 21 | Semana 10: A oração de Jacó | estudo semanal preenchido |
-| 22 | Semana 11: Peniel, a luta com Deus | estudo semanal preenchido |
-| 23 | Semana 12: A reconciliação com Esaú | estudo semanal preenchido |
-| 24 | Semana 13: O retorno a Betel | estudo semanal preenchido |
-| 25 | Semana 14: As crises familiares e a história de José | estudo semanal preenchido |
-| 26 | Semana 15: Jacó no Egito | estudo semanal preenchido |
-| 27 | Semana 16: As últimas palavras e o legado de Jacó | estudo semanal preenchido |
-
-**Para aprofundar:** os estudos de capítulo de Gênesis 25 a 50, no painel Pentateuco (de "Gênesis 25: a morte de Abraão, os gêmeos e a primogenitura vendida" a "Gênesis 50: 'Deus o tornou em bem' e os ossos de José"); a lição "Jacó: graça e crise de identidade" do Dr. Dick Woodward, no fichamento de Gênesis do Encontro com a Palavra (Parte 01), a partir de [03:18:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=11880s); e o estudo temático "Escolhidos: amados por Deus, em Cristo, para uma missão". Em *A Majestade de Cristo*, Jacó aparece duas vezes: o enganador que sai do Jaboque "com um novo nome e uma marca física no corpo", e a escada vista em sonho sobre uma pedra, que apontava para algo maior do que um lugar.
+| 01 | Agarrado ao calcanhar: o nascimento e a primogenitura | Gn 25:19-34 |
+| 02 | Peles de cabrito: a bênção roubada | Gn 26:34-28:9 |
+| 03 | Betel: o céu aberto sobre o fugitivo | Gn 28:10-22 |
+| 04 | Na casa de Labão: o enganador enganado e a casa dividida | Gn 29:1-30:24 |
+| 05 | Se não fora o Deus de meu pai: trabalho, prosperidade e a saída de Harã | Gn 30:25-31:55 |
+| 06 | Maanaim: o caminho de volta passa pelo irmão | Gn 32:1-21 |
+| 07 | Peniel: perdeu a luta e ganhou o nome | Gn 32:22-32; Os 12:3-5 |
+| 08 | O abraço que Jacó não mereceu: a reconciliação com Esaú | Gn 33:1-17 |
+| 09 | De Siquém a Betel: a queda e a volta | Gn 33:18-35:15 |
+| 10 | A túnica e as sepulturas: perdas e crises | Gn 35:16-29; 37 |
+| 11 | "Não temas descer": Jacó no Egito | Gn 42-47 |
+| 12 | Apoiado no bordão: as últimas palavras e o legado | Gn 48-50; Hb 11:21 |
+| 13 | Caráter, teologia e Cristo: o que Jacó ensina | síntese da vida, perguntas teológicas respondidas |
+| 14 | Para o púlpito | o sermão "A Visão da Escada", esboços e série |
+| 15 | O que disseram sobre Jacó | Woodward e comentaristas |

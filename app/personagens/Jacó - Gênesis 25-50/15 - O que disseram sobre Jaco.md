@@ -58,17 +58,17 @@ Esta parte reúne vozes que, ao longo dos séculos, pregaram e comentaram a vida
 ### 1.3 Avaliação
 
 **Pontos fortes:**
-- A síntese "Abraão = fé; Jacó = graça; José = providência" é simples, verdadeira e fácil de pregar (ver parte 08, seção 7).
+- A síntese "Abraão = fé; Jacó = graça; José = providência" é simples, verdadeira e fácil de pregar (ver capítulo 13, seção 7).
 - Os três olhares (para cima, para dentro, ao redor) dão uma estrutura pastoral clara para toda a vida de Jacó, de Betel ao Jaboque e ao abraço de Esaú.
-- A leitura de "Qual é o teu nome?" como convite à confissão é fiel ao contraste com Gn 27:18-19 (ver parte 05).
+- A leitura de "Qual é o teu nome?" como convite à confissão é fiel ao contraste com Gn 27:18-19 (ver capítulo 07).
 - A "bênção da coroa defeituosa" e "esperar é o oposto de manipular" são imagens fortes, coerentes com Gn 32 e com o restante da Escritura (Is 40:31; Sl 27:14).
 - O humor e a honestidade pessoal ("eu me identifico com Jacó") aproximam o ouvinte do texto.
 
 **Cuidados ao usar:**
 - **A teoria da ordem de nascimento** é psicologia popular, não ensino bíblico. Funciona como ilustração; não dê a ela peso de doutrina.
 - **Alguns detalhes são imaginação do pregador**, não texto: que Labão tenha embebedado Jacó na noite do casamento (o texto não diz; fala de banquete, 29:22-23) e o que Labão "pensava". Se usar, diga que é imaginação.
-- **"Israel significa lutador"** simplifica: o nome é formado com *El* (Deus) e o texto explica "lutaste com Deus" (ver parte 08, seção 3.3).
-- **"Eu amo Jacó, mas eu odeio Esaú"** é apresentado sem explicação do idioma hebraico de "amar/odiar" nem das diferentes leituras de Rm 9 (ver parte 08, seção 2).
+- **"Israel significa lutador"** simplifica: o nome é formado com *El* (Deus) e o texto explica "lutaste com Deus" (ver capítulo 13, seção 3.3).
+- **"Eu amo Jacó, mas eu odeio Esaú"** é apresentado sem explicação do idioma hebraico de "amar/odiar" nem das diferentes leituras de Rm 9 (ver capítulo 13, seção 2).
 - **As varas listradas**: Woodward acerta ao dizer que o resultado veio de Deus; vale acrescentar que o próprio Jacó, depois, atribui o fruto a Deus e a um sonho (Gn 31:9-12).
 
 ---

@@ -1,6 +1,6 @@
 # Para o púlpito: sermões e esboços sobre Jacó
 
-*Textos bíblicos citados de memória: confira na sua Bíblia (ARA). Os esboços de cada episódio estão também no fim das partes 01 a 07.*
+*Textos bíblicos citados de memória: confira na sua Bíblia (ARA). Os esboços de cada episódio estão também no fim das capítulos 01 a 12.*
 
 ---
 
