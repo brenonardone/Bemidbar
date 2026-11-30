@@ -10,7 +10,7 @@ Livro novo que funde *A Majestade de Cristo* e *Enchei-vos do Espírito*, com ba
 
 | Seção | Estado |
 | --- | --- |
-| Abertura e Introdução | Texto completo (1ª versão) |
+| Abertura e Introdução | Texto completo (Introdução reescrita em texto corrido, 2ª versão) |
 | Parte 1 — Vivendo de modo digno do Senhor (cap. 1-7) | Texto completo (1ª versão) |
 | Parte 2 — Frutificando em toda boa obra (cap. 8-14) | Esqueleto com fontes |
 | Parte 3 — Crescendo no pleno conhecimento (cap. 15-21) | Esqueleto com fontes |
