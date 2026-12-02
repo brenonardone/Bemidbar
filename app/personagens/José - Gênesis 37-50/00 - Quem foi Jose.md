@@ -225,19 +225,19 @@ O mesmo verbo (*chashav*, "pensar, planejar, tramar") serve para os irmãos e pa
 |---|---|---|
 | 00 | Quem foi José (esta ficha) | Gn 37-50 |
 | 01 | O filho amado e os sonhos | Gn 37:1-11 (com 30:22-24) |
-| 02 | Vendido pelos irmãos | Gn 37:12-36 |
-| 03 | Judá e Tamar | Gn 38 |
-| 04 | Na casa de Potifar | Gn 39:1-20 |
-| 05 | Na prisão | Gn 39:20-40:23 |
-| 06 | Diante de Faraó | Gn 41 |
-| 07 | A primeira viagem dos irmãos | Gn 42 |
-| 08 | Benjamim e a taça | Gn 43-44 |
-| 09 | "Eu sou José" | Gn 45:1-46:7 |
-| 10 | Jacó no Egito e o governo na fome | Gn 46:8-47:31 |
-| 11 | Efraim, Manassés e a bênção de José | Gn 48; 49:22-26 |
+| 02 | Do poço ao Egito: vendido pelos irmãos | Gn 37:12-36 |
+| 03 | Judá e Tamar: "mais justa é ela do que eu" | Gn 38 |
+| 04 | Na casa de Potifar: o SENHOR era com José | Gn 39:1-20 |
+| 05 | Na prisão: lembra-te de mim | Gn 39:20-40:23 |
+| 06 | "Não está em mim": José diante de Faraó | Gn 41 |
+| 07 | "Na verdade, somos culpados": os irmãos diante de José | Gn 42 |
+| 08 | "Fique teu servo em lugar do moço": Benjamim e a taça | Gn 43-44 |
+| 09 | "Eu sou José": o choro que quebrou o silêncio | Gn 45:1-46:7 |
+| 10 | Perto de mim: José, o pai em Gósen e o governo na fome | Gn 46:8-47:31 |
+| 11 | As mãos cruzadas e o ramo junto à fonte | Gn 48; 49:22-26 |
 | 12 | "Deus o tornou em bem" | Gn 50; Hb 11:22 |
-| 13 | Caráter, teologia e Cristo | síntese da vida, perguntas teológicas respondidas, José como figura de Cristo |
-| 14 | Para o púlpito | esboços de vários ângulos, série de mensagens, frases |
+| 13 | Caráter, teologia e Cristo: o que José ensina | síntese da vida, perguntas teológicas respondidas, José como figura de Cristo |
+| 14 | Para o púlpito: esboços e série sobre José | esboços de vários ângulos, série de mensagens, frases |
 | 15 | O que disseram sobre José | Woodward e comentaristas |
 
 **No material do pastor.** Cada capítulo remete aos estudos de Gênesis 37 a 50 do painel Pentateuco (por exemplo, *Gênesis 37: a túnica, os sonhos e o irmão vendido*; *Gênesis 39: o SENHOR era com José, na casa e na prisão*; *Gênesis 45: "Eu sou José", Deus me enviou adiante de vós*; *Gênesis 50: "Deus o tornou em bem" e os ossos de José*), à vida de Jacó na aba Personagens e à aula de José no *Encontro com a Palavra*, Parte 01 ([03:43:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=13380s) a [03:59:00](https://www.youtube.com/watch?v=VGo6ZK222yk&t=14340s)).
