@@ -23,6 +23,7 @@ const PASTA_GLOSSARIO = path.join(APP, "glossario");
 const PASTA_LEITURAS = path.join(APP, "leituras");
 const PASTA_PREGADORES = path.join(APP, "pregadores");
 const PASTA_PERSONAGENS = path.join(APP, "personagens");
+const PASTA_ANOTACOES = path.join(APP, "anotacoes");
 const PASTA_ENCONTRO = path.join(APP, "encontro");
 const PASTA_CENARIOS = path.join(APP, "cenarios");
 const PASTA_SERMOES = path.join(RAIZ, "O Comum Extraordinario");
@@ -373,6 +374,7 @@ const PAINEIS: Array<{ id: string; nome: string; de?: number; ate?: number }> = 
   { id: "cartas", nome: "Cartas e Apocalipse", de: 44, ate: 65 },
   { id: "livros", nome: "Livros e sermões" },
   { id: "personagens", nome: "Personagens" },
+  { id: "anotacoes", nome: "Anotações" },
 ];
 const livrosDoPainel = (p: { de?: number; ate?: number }) =>
   p.de === undefined ? [] : Object.keys(NOME_LIVRO).filter((a) => ORDEM_LIVRO[a] >= p.de! && ORDEM_LIVRO[a] <= p.ate!);
@@ -387,7 +389,8 @@ function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, str
     const l = livroDoEstudo(e);
     return p.de === undefined ? !l : !!l && livros.includes(l);
   };
-  const soPersonagens = p.id === "personagens";
+  const soAnotacoes = p.id === "anotacoes";
+  const soPersonagens = p.id === "personagens" || soAnotacoes;
   const estudos = soPersonagens ? [] : d.estudos.filter(meu);
   const ids = new Set(estudos.map((e) => e.id));
   const biblico = p.de !== undefined;
@@ -407,7 +410,8 @@ function recorte(d: Dados, p: (typeof PAINEIS)[number], urls: Record<string, str
       .filter((t) => t.usos.length),
     leituras: biblico || soPersonagens ? [] : d.leituras,
     pregadores: biblico || soPersonagens ? [] : d.pregadores,
-    personagens: soPersonagens ? d.personagens : [],
+    personagens: soPersonagens && !soAnotacoes ? d.personagens : [],
+    anotacoes: soAnotacoes ? d.anotacoes : [],
     encontro: biblico || soPersonagens ? [] : d.encontro,
     sermoes: biblico || soPersonagens ? [] : d.sermoes,
     livros: biblico || soPersonagens ? [] : d.livros,
@@ -425,6 +429,7 @@ async function main(): Promise<void> {
     leituras: [],
     pregadores: [],
     personagens: [],
+    anotacoes: [],
     encontro: [],
     sermoes: lerSermoes(),
     livros: lerLivros(),
@@ -437,6 +442,11 @@ async function main(): Promise<void> {
   dados.encontro = lerLeituras(PASTA_ENCONTRO).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.personagens = lerLeituras(PASTA_PERSONAGENS).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
+  // anotações do pastor: uma pasta por livro da Bíblia, um .md por passagem, na ordem da Bíblia
+  const ordemLivro = (t: string) => ORDEM_LIVRO[ABREV_DE[slug(t)] ?? ""] ?? 99;
+  dados.anotacoes = lerLeituras(PASTA_ANOTACOES)
+    .map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }))
+    .sort((a, b) => ordemLivro(a.titulo) - ordemLivro(b.titulo));
   const js = await build({
     entryPoints: [path.join(APP, "src/main.ts")],
     bundle: true,
@@ -481,7 +491,7 @@ async function main(): Promise<void> {
     console.log(
       `dist/${p.id}.html`.padEnd(24) +
         `${kb.padStart(6)} KB · ${d.estudos.length} estudos · ${d.esbocos.length} esboços · ${d.glossario.length} termos · ${d.cenarios.length} cenários` +
-        (p.id === "personagens" ? ` · ${d.personagens.length} personagens` : p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
+        (p.id === "anotacoes" ? ` · ${d.anotacoes.length} livros anotados` : p.id === "personagens" ? ` · ${d.personagens.length} personagens` : p.de === undefined ? ` · ${d.leituras.length} leituras · ${d.pregadores.length} pregadores · ${d.encontro.length} partes do Encontro · ${d.sermoes.length} sermões · ${d.livros.length} livros` : ""),
     );
   }
 }

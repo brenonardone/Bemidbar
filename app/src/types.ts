@@ -108,6 +108,8 @@ export interface Dados {
   pregadores: Leitura[];
   /** Personagens bíblicos: uma pasta por personagem ("Nome - textos"), um .md por parte. */
   personagens: Leitura[];
+  /** Anotações do pastor: uma pasta por livro da Bíblia, um .md por passagem (cópia fiel das anotações). */
+  anotacoes: Leitura[];
   /** Encontro com a Palavra (Dr. Dick Woodward): uma pasta por parte do curso, um fichamento por livro bíblico. */
   encontro: Leitura[];
   sermoes: Estudo[];
