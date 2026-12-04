@@ -132,7 +132,7 @@ O verbo *zakhar* (lembrar-se) é um dos grandes verbos da aliança na Bíblia. Q
 - "O SENHOR se lembrou dela" (1Sm 1:19), e Ana concebe Samuel.
 - "Lembra-te de mim quando vieres no teu reino" (Lc 23:42), e o ladrão ouve: "hoje estarás comigo no paraíso".
 
-Em todos os casos, a lembrança de Deus é o começo da salvação. E o contraste com a memória humana é forte. Na vida de José, o copeiro-mor "não se lembrou de José; porém dele se esqueceu" (Gn 40:23); José ficou mais dois anos na prisão (o capítulo *Na prisão*, da vida de José, trata disso). Os homens esquecem; Deus se lembra. O salmista pergunta: "Até quando, SENHOR? Esquecer-te-ás de mim para sempre?" (Sl 13:1). E Isaías responde em nome de Deus: "Acaso, pode uma mulher esquecer-se do filho que ainda mama [...]? Mas ainda que esta viesse a se esquecer dele, eu, todavia, não me esquecerei de ti" (Is 49:15).
+Em todos os casos, a lembrança de Deus é o começo da salvação. E o contraste com a memória humana é forte. Na vida de José, o copeiro-mor "não se lembrou de José; porém dele se esqueceu" (Gn 40:23); José ficou mais dois anos na prisão (o capítulo *Na prisão: lembra-te de mim*, da vida de José, trata disso). Os homens esquecem; Deus se lembra. O salmista pergunta: "Até quando, SENHOR? Esquecer-te-ás de mim para sempre?" (Sl 13:1). E Isaías responde em nome de Deus: "Acaso, pode uma mulher esquecer-se do filho que ainda mama [...]? Mas ainda que esta viesse a se esquecer dele, eu, todavia, não me esquecerei de ti" (Is 49:15).
 
 Os cento e cinquenta dias de 7:24 não foram esquecimento. Foram o tempo de Deus. E, quando ele "se lembrou", foi porque nunca tinha deixado de saber onde Noé estava.
 
@@ -460,7 +460,7 @@ Os fichamentos estão na aba **Encontro com a Palavra** (Parte 01, Gênesis, lin
 **No material do pastor:**
 - **Painel Pentateuco:** estudo *Gênesis 8: lembrou-se Deus de Noé* (o centro do relato, a tabela da re-criação, o tempo na arca, Ararate, a exegese de *zakhar*, *ruach*, *nuach*, e o esboço).
 - **Personagens, vida de Jacó:** *Na casa de Labão: o enganador enganado e a casa dividida*, no ponto "Lembrou-se Deus de Raquel" (30:22).
-- **Personagens, vida de José:** *Na prisão*, com o copeiro que "não se lembrou de José" (40:23). O contraste entre a memória dos homens e a de Deus.
+- **Personagens, vida de José:** *Na prisão: lembra-te de mim*, com o copeiro que "não se lembrou de José" (40:23). O contraste entre a memória dos homens e a de Deus.
 - ***Enchei-vos do Espírito*, Capítulo 1** ("Quem é o Espírito Santo"): o Espírito que pairava sobre as águas e que dá vida nova a um coração morto. E o **Capítulo 8** ("Buscar Continuamente e Transmitir"), no tema de ser guardado para transmitir: depois da arca, "sai" e frutifica.
 - ***A Majestade de Cristo*, Capítulo 4** ("O Senhor de Todas as Coisas"): o Cristo em quem "tudo subsiste" (Cl 1:17) governa as águas e o vento, como no barco no mar da Galileia (Mc 4:35-41, citado pelo livro).
 - **Estudo temático** *Não chores: o Senhor que vê a dor e vence a morte*: o Deus que se lembra é o Senhor que vê a dor e age.
