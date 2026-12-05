@@ -337,17 +337,132 @@ function geral(ps: Parte[], rotulo: string): Slide[] {
   return sl;
 }
 
-/* ---------- a tela ---------- */
+/* ---------- a tela: no estilo da Telemetria (papel claro, vermelho e bordô, vidro, trilha de capítulos) ---------- */
+
+/** Ritmos de leitura: o tempo de cada slide sai do número de palavras que ele mostra. */
+const RITMOS = [
+  { nome: "calmo", base: 10, ppm: 120 },
+  { nome: "normal", base: 7, ppm: 160 },
+  { nome: "rápido", base: 5, ppm: 220 },
+];
+let ritmo = 0;
+try {
+  const r = Number(localStorage.getItem("bemidbar-ritmo"));
+  if (Number.isInteger(r) && r >= 0 && r < RITMOS.length) ritmo = r;
+} catch {
+  /* sem armazenamento: fica no ritmo calmo */
+}
+
+/** Palavras visíveis num trecho de HTML (sem contar as explicações que só abrem ao toque). */
+function palavras(html: string): number {
+  const d = document.createElement("div");
+  d.innerHTML = html;
+  d.querySelectorAll(".ap-full, .ap-completo").forEach((x) => x.remove());
+  return txt(d).split(" ").filter(Boolean).length;
+}
+const duracao = (html: string) => {
+  const r = RITMOS[ritmo];
+  return Math.round(Math.min(180, Math.max(16, r.base + palavras(html) / (r.ppm / 60))) * 1000);
+};
+const mmss = (ms: number) => {
+  const s = Math.max(0, Math.ceil(ms / 1000));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+};
+const EOUT = "cubic-bezier(.16,1,.3,1)";
+const EIN = "cubic-bezier(.7,0,.84,0)";
+const reduz = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** O céu do fundo: estrelas em três camadas que andam devagar e esticam (warp) na troca de slide. */
+function ceu(canvas: HTMLCanvasElement) {
+  const cx = canvas.getContext("2d");
+  const parado = { warp: (_d: number) => {}, parar: () => {} };
+  if (!cx) return parado;
+  const CAM = [
+    { r: 0.7, v: 5, a: 0.16, c: "122,20,20" },
+    { r: 1.1, v: 11, a: 0.22, c: "34,26,22" },
+    { r: 1.7, v: 22, a: 0.3, c: "230,0,0" },
+  ];
+  let est: Array<{ x: number; y: number; k: number }> = [];
+  let w = 0;
+  let h = 0;
+  let raf = 0;
+  let t0 = performance.now();
+  let warpT = -1;
+  let warpDir = 1;
+  const semMov = reduz();
+  const tamanho = () => {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    w = canvas.clientWidth;
+    h = canvas.clientHeight;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    est = Array.from({ length: Math.round((w * h) / 6500) }, () => ({ x: Math.random() * w, y: Math.random() * h, k: Math.floor(Math.random() * 3) }));
+    if (semMov) quadro(performance.now());
+  };
+  const quadro = (t: number) => {
+    const dt = Math.min(64, t - t0) / 1000;
+    t0 = t;
+    let wv = 0;
+    if (warpT >= 0) {
+      const k = (t - warpT) / 1100;
+      if (k >= 1) warpT = -1;
+      else wv = Math.sin(Math.PI * k);
+    }
+    cx.clearRect(0, 0, w, h);
+    for (const e of est) {
+      const L = CAM[e.k];
+      if (!semMov) e.x -= L.v * (1 + wv * 28) * warpDir * dt;
+      if (e.x < -200) e.x += w + 200;
+      else if (e.x > w + 200) e.x -= w + 200;
+      cx.strokeStyle = cx.fillStyle = `rgba(${L.c},${L.a})`;
+      if (wv > 0.05) {
+        cx.lineWidth = L.r;
+        cx.beginPath();
+        cx.moveTo(e.x, e.y);
+        cx.lineTo(e.x + L.v * wv * 5 * warpDir, e.y);
+        cx.stroke();
+      } else {
+        cx.beginPath();
+        cx.arc(e.x, e.y, L.r, 0, Math.PI * 2);
+        cx.fill();
+      }
+    }
+    if (!semMov) raf = requestAnimationFrame(quadro);
+  };
+  tamanho();
+  window.addEventListener("resize", tamanho);
+  if (!semMov) raf = requestAnimationFrame(quadro);
+  return {
+    warp: (d: number) => {
+      warpDir = d;
+      warpT = performance.now();
+    },
+    parar: () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("resize", tamanho);
+    },
+  };
+}
+
+/** Onde fica o brilho do fundo em cada slide (ele passeia pela tela). */
+const BRILHO = [
+  [-35, -45], [25, -40], [40, 5], [-10, 20], [-45, -5], [30, 25], [-25, -25], [5, -50],
+];
 
 export function apresentar(rotulo: string, titulo: string, html: string): void {
   fechar();
   const ps = partes(html);
-  const estudo = ps.filter((p) => p.num >= 1 && p.num <= 13).length >= 8;
+  // estudo de 13 partes: tem "Informações básicas" e "Exposição" (os capítulos de personagens, com 16 seções, vão pelo modo geral)
+  const estudo = ps.filter((p) => p.num >= 1 && p.num <= 13).length >= 8 && ps.some((p) => p.num === 1 && /informa/i.test(p.titulo)) && ps.some((p) => p.num === 4 && /exposi/i.test(p.titulo));
   const slides = estudo ? aula(ps) : geral(ps, rotulo);
   const p1 = ps.find((p) => p.num === 1);
   const chave = p1
     ? [...(p1.nos.find((n) => n.tagName === "TABLE")?.querySelectorAll("tr") ?? [])].find((tr) => /versículo-chave/i.test(txt(tr.children[0])))
     : undefined;
+  const total = slides.length + 1;
+  const durs = [16000, ...slides.map((s) => duracao(s.corpo))];
+  const tempoTotal = () => durs.reduce((a, b) => a + b, 0);
 
   const ov = document.createElement("div") as HTMLElement & { _limpar?: () => void };
   ov.className = "ap";
@@ -355,41 +470,106 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
   ov.setAttribute("aria-modal", "true");
   ov.setAttribute("aria-label", `Apresentação: ${titulo}`);
   ov.innerHTML = `
-    <div class="ap-palco"><div class="ap-slide" id="ap-slide" aria-live="polite"></div></div>
-    <nav class="ap-barra" aria-label="Controles da apresentação">
-      <button type="button" class="ap-bt" data-ap="ant" aria-label="Slide anterior">←</button>
-      <span class="ap-conta" id="ap-conta"></span>
-      <button type="button" class="ap-bt" data-ap="prox" aria-label="Próximo slide">→</button>
-      <div class="ap-progresso"><i id="ap-prog"></i></div>
-      <button type="button" class="ap-bt ap-txt" data-ap="indice" aria-expanded="false">Slides</button>
-      <button type="button" class="ap-bt ap-txt" data-ap="tela" aria-label="Tela cheia">⛶</button>
-      <button type="button" class="ap-bt ap-txt" data-ap="fechar" aria-label="Fechar apresentação">✕</button>
+    <div class="ap-brilho" aria-hidden="true"></div>
+    <canvas class="ap-ceu" aria-hidden="true"></canvas>
+    <div class="ap-grade" aria-hidden="true"></div>
+    <header class="ap-hud">
+      <div class="ap-marca"><span class="ap-mk" lang="he">ב</span><b>Bemidbar</b></div>
+      <div class="ap-missao">${e(rotulo)} · <em>${e(titulo)}</em></div>
+      <div class="ap-sp"></div>
+      <div class="ap-relogio" id="ap-relogio" data-estado="play" aria-hidden="true"><i></i><b id="ap-rel">0:00</b></div>
+      <button type="button" class="ap-bt ap-fechar" data-ap="fechar" aria-label="Fechar apresentação">✕</button>
+      <div class="ap-mprog" aria-hidden="true"><i id="ap-mprog"></i></div>
+    </header>
+    <main class="ap-palco" id="ap-palco"></main>
+    <nav class="ap-nav" aria-label="Controles da apresentação">
+      <div class="ap-ctl">
+        <button type="button" class="ap-bt" data-ap="ant" aria-label="Slide anterior">◀</button>
+        <button type="button" class="ap-bt ap-play" data-ap="play" aria-label="Pausar">❚❚</button>
+        <button type="button" class="ap-bt" data-ap="prox" aria-label="Próximo slide">▶</button>
+      </div>
+      <div class="ap-trilha">
+        <div class="ap-linha" aria-hidden="true"><i id="ap-feito"></i></div>
+        <div class="ap-marcas" id="ap-marcas"></div>
+        <div class="ap-onde" id="ap-onde" aria-live="polite"></div>
+      </div>
+      <div class="ap-extra">
+        <button type="button" class="ap-bt ap-txt" data-ap="ritmo" title="Tempo de cada slide">⏱ <span id="ap-ritmo"></span></button>
+        <button type="button" class="ap-bt ap-txt" data-ap="indice" aria-expanded="false">Slides</button>
+        <button type="button" class="ap-bt ap-txt" data-ap="tela" aria-label="Tela cheia">⛶</button>
+      </div>
     </nav>
     <div class="ap-indice" id="ap-indice" hidden></div>`;
   document.body.append(ov);
   document.body.classList.add("ap-aberta");
   aberto = ov;
 
-  const palco = ov.querySelector("#ap-slide") as HTMLElement;
-  const conta = ov.querySelector("#ap-conta") as HTMLElement;
-  const prog = ov.querySelector("#ap-prog") as HTMLElement;
-  const indice = ov.querySelector("#ap-indice") as HTMLElement;
-  const btIndice = ov.querySelector('[data-ap="indice"]') as HTMLButtonElement;
-  const total = slides.length + 1;
+  const $ = <T extends HTMLElement>(s: string) => ov.querySelector(s) as T;
+  const palco = $<HTMLElement>("#ap-palco");
+  const indice = $<HTMLElement>("#ap-indice");
+  const btIndice = $<HTMLButtonElement>('[data-ap="indice"]');
+  const btPlay = $<HTMLButtonElement>('[data-ap="play"]');
+  const relogio = $<HTMLElement>("#ap-relogio");
+  const rel = $<HTMLElement>("#ap-rel");
+  const mprog = $<HTMLElement>("#ap-mprog");
+  const feito = $<HTMLElement>("#ap-feito");
+  const onde = $<HTMLElement>("#ap-onde");
+  const marcas = $<HTMLElement>("#ap-marcas");
+  const brilho = $<HTMLElement>(".ap-brilho");
+  const estrelas = ceu($<HTMLCanvasElement>(".ap-ceu"));
   let i = 0;
+  let tocando = !reduz();
+  let decorrido = 0;
+  let atual: HTMLElement | null = null;
 
-  const capa = `<div class="ap-capa">
-      <span class="ap-rotulo">${e(rotulo)}</span>
-      <h1>${e(titulo)}</h1>
-      ${chave ? `<p class="ap-chave">${e(corta(txt(chave.children[1]), 200))}</p>` : ""}
-      <p class="ap-dica">${total} slides · use → e ←, a barra de espaço ou deslize o dedo · toque num ponto para abrir a explicação completa · Esc fecha</p>
+  const titulos = ["Capa", ...slides.map((s) => s.titulo)];
+  marcas.innerHTML = titulos
+    .map((t, k) => `<button type="button" class="ap-mk-pt" data-n="${k}" aria-label="${k + 1}. ${e(t)}" title="${k + 1}. ${e(t)}"></button>`)
+    .join("");
+  indice.innerHTML = titulos.map((t, k) => `<button type="button" data-n="${k}"><b>${String(k + 1).padStart(2, "0")}</b> ${e(t)}</button>`).join("");
+
+  const capa = () => {
+    const min = Math.max(1, Math.round(tempoTotal() / 60000));
+    return `<div class="ap-capa">
+      <section class="ap-card ap-heroi">
+        <span class="ap-olho"><i></i>${e(rotulo)}</span>
+        <h1>${e(titulo)}</h1>
+        ${chave ? `<p class="ap-chave">${e(corta(txt(chave.children[1]), 220))}</p>` : ""}
+      </section>
+      <div class="ap-kpis">
+        <div class="ap-card ap-kpi"><span class="ap-lbl">Slides</span><b>${total}</b><small>do texto à cruz</small></div>
+        <div class="ap-card ap-kpi"><span class="ap-lbl">Tempo da aula</span><b>~${min}<em>min</em></b><small>ritmo ${RITMOS[ritmo].nome}</small></div>
+        <div class="ap-card ap-kpi ap-como"><span class="ap-lbl">Como usar</span><p><b>Espaço</b> pausa ou continua · <b>← →</b> trocam de slide · toque num ponto com <b>＋</b> para abrir a explicação · <b>Esc</b> fecha</p></div>
+      </div>
     </div>`;
+  };
+  const slideHtml = (n: number) => {
+    if (n === 0) return capa();
+    const s = slides[n - 1];
+    return `<header class="ap-cab">
+        <span class="ap-olho"><i></i>${e(s.rotulo)}</span>
+        <h2>${e(s.titulo)}</h2>
+        <span class="ap-num" aria-hidden="true">${String(n + 1).padStart(2, "0")}</span>
+      </header>
+      <div class="ap-corpo">${s.corpo}</div>
+      <div class="ap-pe"><button type="button" class="ap-mais" data-ap="completo">📖 Ver a parte completa</button></div>
+      <div class="ap-completo prose" hidden>${s.completo}</div>`;
+  };
+
+  /** Cada coluna do slide vira um card de vidro; a primeira coluna da exposição (o texto bíblico) é o card vermelho. */
+  const vestir = (el: HTMLElement) => {
+    const corpo = el.querySelector(".ap-corpo") as HTMLElement | null;
+    if (!corpo) return;
+    const grade = corpo.querySelector(":scope > .ap-cols, :scope > .ap-duplo");
+    if (grade) [...grade.children].forEach((c) => c.classList.add("ap-card"));
+    else corpo.innerHTML = `<div class="ap-card">${corpo.innerHTML}</div>`;
+  };
 
   /** Diminui a letra do slide até o conteúdo caber (no celular diminui pouco: o slide rola). */
   const ajustar = () => {
-    const corpo = palco.querySelector(".ap-corpo") as HTMLElement | null;
+    const corpo = atual?.querySelector(".ap-corpo") as HTMLElement | null;
     if (!corpo) return;
-    const min = window.innerWidth < 700 ? 0.86 : 0.58;
+    const min = window.innerWidth < 700 ? 0.86 : 0.56;
     let escala = 1;
     corpo.style.setProperty("--ap-escala", "1");
     while (corpo.scrollHeight > corpo.clientHeight + 1 && escala > min) {
@@ -398,59 +578,165 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
     }
   };
 
-  const mostrar = (n: number) => {
-    i = Math.max(0, Math.min(total - 1, n));
-    if (i === 0) palco.innerHTML = capa;
-    else {
-      const s = slides[i - 1];
-      palco.innerHTML = `<header class="ap-cab">
-          <span class="ap-rotulo">${e(s.rotulo)}</span>
-          <h2>${e(s.titulo)}</h2>
-        </header>
-        <div class="ap-corpo">${s.corpo}</div>
-        <button type="button" class="ap-mais" data-ap="completo">📖 Ver a parte completa</button>
-        <div class="ap-completo prose" hidden>${s.completo}</div>`;
-    }
-    palco.classList.toggle("ap-eh-capa", i === 0);
-    conta.textContent = `${i + 1} / ${total}`;
-    prog.style.width = `${((i + 1) / total) * 100}%`;
-    indice.querySelectorAll("button").forEach((b) => b.classList.toggle("atual", Number(b.dataset.n) === i));
-    ajustar();
+  /** A entrada: cabeçalho, cards e pontos aparecem em sequência. */
+  const entrar = (el: HTMLElement) => {
+    if (reduz()) return;
+    const an = (x: Element, k: number, base: number, passo: number, kf?: Keyframe[]) =>
+      (x as HTMLElement).animate(kf ?? [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 650, easing: EOUT, delay: base + Math.min(k, 14) * passo, fill: "backwards" });
+    el.querySelectorAll(".ap-cab > *, .ap-heroi > *").forEach((x, k) => an(x, k, 120, 90, [{ opacity: 0, transform: "translateX(-24px)" }, { opacity: 1, transform: "none" }]));
+    el.querySelectorAll(".ap-card").forEach((x, k) => an(x, k, 260, 120, [{ opacity: 0, transform: "translateY(26px) scale(.98)" }, { opacity: 1, transform: "none" }]));
+    el.querySelectorAll(".ap-lista > li, .ap-esboco > li, .ap-dl > dt, .ap-tab tr, .ap-cit, .ap-card > p").forEach((x, k) => an(x, k, 520, 110));
   };
 
-  indice.innerHTML = [`<button type="button" data-n="0">Capa</button>`, ...slides.map((s, k) => `<button type="button" data-n="${k + 1}">${k + 2}. ${e(s.titulo)}</button>`)].join("");
+  /** As trocas de slide variam: deslizar, aproximar, cortina vermelha, círculo. */
+  const trocar = (sai: HTMLElement | null, entra: HTMLElement, d: number, n: number) => {
+    if (!sai || reduz()) {
+      sai?.remove();
+      return;
+    }
+    const fim = () => sai.remove();
+    const tipo = n % 4;
+    if (tipo === 0) {
+      sai.animate([{ opacity: 1, transform: "none", filter: "blur(0)" }, { opacity: 0, transform: `translateX(${-70 * d}px)`, filter: "blur(6px)" }], { duration: 420, easing: EIN, fill: "forwards" }).finished.then(fim, fim);
+      entra.animate([{ opacity: 0, transform: `translateX(${90 * d}px)` }, { opacity: 1, transform: "none" }], { duration: 700, delay: 160, easing: EOUT, fill: "backwards" });
+    } else if (tipo === 1) {
+      sai.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "scale(1.05)" }], { duration: 380, easing: EIN, fill: "forwards" }).finished.then(fim, fim);
+      entra.animate([{ opacity: 0, transform: "scale(.93)" }, { opacity: 1, transform: "none" }], { duration: 760, delay: 140, easing: EOUT, fill: "backwards" });
+    } else if (tipo === 2) {
+      const c = document.createElement("div");
+      c.className = "ap-cortina";
+      palco.append(c);
+      c.animate([{ transform: `translateX(${d > 0 ? "-100%" : "100%"})` }, { transform: "translateX(0)" }, { transform: `translateX(${d > 0 ? "100%" : "-100%"})` }], { duration: 900, easing: "cubic-bezier(.65,0,.35,1)" }).finished.then(() => c.remove(), () => c.remove());
+      sai.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, delay: 250, fill: "forwards" }).finished.then(fim, fim);
+      entra.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 430, fill: "backwards" });
+    } else {
+      sai.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 500, fill: "forwards" }).finished.then(fim, fim);
+      entra.animate([{ clipPath: "circle(0% at 50% 45%)" }, { clipPath: "circle(150% at 50% 45%)" }], { duration: 900, easing: "cubic-bezier(.65,0,.35,1)", fill: "backwards" });
+    }
+  };
+
+  const atualizarRelogio = () => {
+    const dur = durs[i];
+    const frac = Math.min(1, decorrido / dur);
+    mprog.style.transform = `scaleX(${frac})`;
+    feito.style.width = `${total > 1 ? ((i + (tocando ? frac : 0)) / (total - 1)) * 100 : 100}%`;
+    const ultimo = i === total - 1;
+    relogio.dataset.estado = !tocando ? (ultimo && decorrido >= dur ? "fim" : "pausa") : "play";
+    rel.textContent = relogio.dataset.estado === "fim" ? "FIM" : relogio.dataset.estado === "pausa" ? `❚❚ ${mmss(dur - decorrido)}` : mmss(dur - decorrido);
+  };
+
+  const definirPlay = (p: boolean) => {
+    tocando = p;
+    btPlay.textContent = p ? "❚❚" : "▶";
+    btPlay.setAttribute("aria-label", p ? "Pausar" : "Continuar");
+    ov.classList.toggle("ap-pausado", !p);
+    atualizarRelogio();
+  };
+
+  const mostrar = (n: number) => {
+    n = Math.max(0, Math.min(total - 1, n));
+    const d = n >= i ? 1 : -1;
+    const primeira = !atual;
+    const mudou = n !== i || primeira;
+    i = n;
+    decorrido = 0;
+    palco.querySelectorAll(".ap-slide.saindo").forEach((x) => x.remove());
+    const el = document.createElement("div");
+    el.className = `ap-slide${n === 0 ? " ap-eh-capa" : ""}`;
+    el.innerHTML = slideHtml(n);
+    vestir(el);
+    const velho = atual;
+    if (velho) velho.classList.add("saindo");
+    palco.append(el);
+    atual = el;
+    ajustar();
+    if (mudou && !primeira) {
+      trocar(velho, el, d, n);
+      estrelas.warp(d);
+    } else velho?.remove();
+    entrar(el);
+    const [bx, by] = BRILHO[n % BRILHO.length];
+    brilho.style.transform = `translate(calc(${bx}vmax), calc(${by}vmax))`;
+    marcas.querySelectorAll("button").forEach((b) => {
+      const k = Number(b.dataset.n);
+      b.classList.toggle("feito", k < i);
+      b.classList.toggle("atual", k === i);
+    });
+    indice.querySelectorAll("button").forEach((b) => b.classList.toggle("atual", Number(b.dataset.n) === i));
+    onde.innerHTML = `<b>${String(i + 1).padStart(2, "0")}</b><span>/ ${String(total).padStart(2, "0")}</span> ${e(titulos[i])}`;
+    $<HTMLElement>("#ap-ritmo").textContent = RITMOS[ritmo].nome;
+    atualizarRelogio();
+  };
+
+  // o relógio: conta o tempo do slide e passa sozinho para o próximo
+  let ult = performance.now();
+  const tique = window.setInterval(() => {
+    const agora = performance.now();
+    const dt = Math.min(1000, agora - ult);
+    ult = agora;
+    if (!tocando || lendo()) return atualizarRelogio();
+    decorrido += dt;
+    if (decorrido >= durs[i]) {
+      if (i < total - 1) mostrar(i + 1);
+      else {
+        decorrido = durs[i];
+        definirPlay(false);
+      }
+    } else atualizarRelogio();
+  }, 200);
 
   const alternarIndice = (abrir = indice.hidden) => {
     indice.hidden = !abrir;
     btIndice.setAttribute("aria-expanded", String(abrir));
   };
-  const completoAberto = () => !!palco.querySelector(".ap-completo:not([hidden])");
+  const lendo = () => !!atual?.querySelector(".ap-completo:not([hidden])");
   const alternarCompleto = (abrir?: boolean) => {
-    const c = palco.querySelector(".ap-completo") as HTMLElement | null;
-    const b = palco.querySelector(".ap-mais") as HTMLButtonElement | null;
-    if (!c || !b) return;
+    const c = atual?.querySelector(".ap-completo") as HTMLElement | null;
+    const b = atual?.querySelector(".ap-mais") as HTMLButtonElement | null;
+    if (!c || !b || !atual) return;
     const ab = abrir ?? c.hidden;
     c.hidden = !ab;
-    palco.classList.toggle("ap-lendo", ab);
+    atual.classList.toggle("ap-lendo", ab);
     b.textContent = ab ? "✕ Voltar ao slide" : "📖 Ver a parte completa";
-    if (ab) c.scrollTop = 0;
+    if (ab) {
+      c.scrollTop = 0;
+      definirPlay(false);
+    }
   };
-
   const alternarPonto = (li: HTMLElement) => {
     const ab = !li.classList.contains("aberto");
     li.classList.toggle("aberto", ab);
     li.setAttribute("aria-expanded", String(ab));
+    if (ab) definirPlay(false);
   };
+  const mudarRitmo = () => {
+    ritmo = (ritmo + 1) % RITMOS.length;
+    try {
+      localStorage.setItem("bemidbar-ritmo", String(ritmo));
+    } catch {
+      /* sem armazenamento */
+    }
+    for (let k = 1; k < total; k++) durs[k] = duracao(slides[k - 1].corpo);
+    $<HTMLElement>("#ap-ritmo").textContent = RITMOS[ritmo].nome;
+    if (decorrido > durs[i]) decorrido = durs[i] - 3000;
+    atualizarRelogio();
+  };
+
   ov.addEventListener("click", (ev) => {
-    const ponto = (ev.target as HTMLElement).closest(".ap-exp") as HTMLElement | null;
-    if (ponto && !(ev.target as HTMLElement).closest("a")) return alternarPonto(ponto);
-    const alvo = (ev.target as HTMLElement).closest("button") as HTMLButtonElement | null;
+    const alvoEl = ev.target as HTMLElement;
+    const ponto = alvoEl.closest(".ap-exp") as HTMLElement | null;
+    if (ponto && !alvoEl.closest("a")) return alternarPonto(ponto);
+    const alvo = alvoEl.closest("button") as HTMLButtonElement | null;
     if (!alvo) return;
     const acao = alvo.dataset.ap;
     if (acao === "ant") mostrar(i - 1);
     else if (acao === "prox") mostrar(i + 1);
-    else if (acao === "fechar") fechar();
+    else if (acao === "play") {
+      if (!tocando && i === total - 1 && decorrido >= durs[i]) mostrar(0);
+      definirPlay(!tocando);
+    } else if (acao === "fechar") fechar();
     else if (acao === "indice") alternarIndice();
+    else if (acao === "ritmo") mudarRitmo();
     else if (acao === "completo") alternarCompleto();
     else if (acao === "tela") {
       if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
@@ -471,17 +757,18 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
       ev.stopPropagation();
       return;
     }
-    if (completoAberto() && !["Escape"].includes(k)) return; // lendo a parte completa: as setas rolam o texto
-    if (["ArrowRight", "PageDown", " ", "Enter"].includes(k)) mostrar(i + 1);
+    if (lendo() && k !== "Escape") return; // lendo a parte completa: as setas rolam o texto
+    if (["ArrowRight", "PageDown", "Enter"].includes(k)) mostrar(i + 1);
     else if (["ArrowLeft", "PageUp", "Backspace"].includes(k)) mostrar(i - 1);
+    else if (k === " " || k === "k" || k === "K") btPlay.click();
     else if (k === "Home") mostrar(0);
     else if (k === "End") mostrar(total - 1);
     else if (k === "Escape") {
-      if (completoAberto()) alternarCompleto(false);
+      if (lendo()) alternarCompleto(false);
       else if (!indice.hidden) alternarIndice(false);
       else if (!document.fullscreenElement) fechar();
       else return;
-    } else if (k === "f" || k === "F") (ov.querySelector('[data-ap="tela"]') as HTMLButtonElement).click();
+    } else if (k === "f" || k === "F") $<HTMLButtonElement>('[data-ap="tela"]').click();
     else return;
     ev.preventDefault();
     ev.stopPropagation();
@@ -495,7 +782,7 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
     y0 = ev.touches[0].clientY;
   }, { passive: true });
   palco.addEventListener("touchend", (ev) => {
-    if (completoAberto()) return;
+    if (lendo()) return;
     const dx = ev.changedTouches[0].clientX - x0;
     const dy = ev.changedTouches[0].clientY - y0;
     if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) mostrar(i + (dx < 0 ? 1 : -1));
@@ -510,14 +797,17 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
   const aoMudarRota = () => fechar();
   window.addEventListener("hashchange", aoMudarRota);
   ov._limpar = () => {
+    clearInterval(tique);
+    estrelas.parar();
     document.removeEventListener("keydown", teclas, true);
     window.removeEventListener("resize", redimensionar);
     window.removeEventListener("hashchange", aoMudarRota);
   };
 
   mostrar(0);
+  definirPlay(tocando);
   void (document as Document & { fonts?: FontFaceSet }).fonts?.ready.then(() => aberto === ov && ajustar());
-  (ov.querySelector('[data-ap="prox"]') as HTMLButtonElement).focus();
+  btPlay.focus();
 }
 
 export function fechar(): void {
