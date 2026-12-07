@@ -622,3 +622,13 @@ ol.ap-lista > li::before {
 .ap-modo-alvo .ap-mk { background: linear-gradient(140deg, #ffb020, var(--ap-verm) 55%, var(--ap-bordo)); }
 .ap-modo-alvo .ap-corpo { display: flex; flex-direction: column; justify-content: center; font-size: calc(clamp(17px, 1.75vw, 30px) * var(--ap-escala)); }
 .ap-modo-alvo .ap-corpo > .ap-cols { width: 100%; }
+.ap-corpo .ap-enorme { font-size: 1.42em; line-height: 1.38; }
+.ap-alvo-pontos > li > span { display: block; }
+.ap-alvo-pontos > li > small { display: block; margin-top: .3em; font: 400 .62em/1.45 var(--ap-sans); text-transform: none; letter-spacing: 0; color: var(--ap-mudo); }
+.ap-alvo-perg { font: 500 1.12em/1.45 var(--ap-serif); color: var(--ap-tinta); }
+.ap-alvo-perg > li { margin-bottom: .9em; }
+.ap-passo > .ap-card { max-width: 980px; margin: 0 auto; width: 100%; padding: clamp(24px, 3vw, 48px); color: #fff; border-color: rgba(255, 255, 255, .25); background: linear-gradient(135deg, #ff2d1f 0%, var(--ap-verm) 34%, #a80d0d 70%, var(--ap-bordo) 100%); box-shadow: 0 2px 4px rgba(122, 20, 20, .18), 0 24px 48px -22px rgba(230, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .35); }
+.ap-passo > .ap-card .ap-grande, .ap-passo > .ap-card b { color: #fff; }
+.ap-passo > .ap-card b { display: block; margin-bottom: .25em; font: 700 1.05em/1.15 var(--ap-display); text-transform: uppercase; }
+.ap-passo > .ap-card .ap-sub { color: rgba(255, 255, 255, .8); }
+.ap-passo > .ap-card .ap-sub::before { background: #fff; }
