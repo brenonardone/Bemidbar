@@ -1,7 +1,7 @@
 import type { Cenario, Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
 import { exportarPdf } from "./pdf.ts";
-import { apresentar } from "./apresentacao.ts";
+import { apresentar, mensagemAlvo, temAlvo } from "./apresentacao.ts";
 import { hidratar } from "./texto.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
 
@@ -353,6 +353,7 @@ function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string
       ${e.video ? `<a class="do-estudo" href="${escapeHtml(e.video)}" target="_blank" rel="noopener">▶ Assistir à pregação no YouTube</a>` : ""}
       <div class="acoes-leitor">
         <button type="button" class="exportar apresentar" id="apresentar">▶ Apresentação</button>
+        ${temAlvo(e.html) ? `<button type="button" class="exportar alvo" id="alvo">🎯 Mensagem Alvo</button>` : ""}
         <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF</button>
       </div>
       ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
@@ -365,6 +366,7 @@ function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string
   const btPdf = $("#exportar-pdf") as HTMLButtonElement;
   btPdf.addEventListener("click", () => exportarPdf(btPdf, [e.tipo, e.serie].filter(Boolean).join(" · "), e.titulo, e.html));
   $("#apresentar")!.addEventListener("click", () => apresentar([e.tipo, e.serie].filter(Boolean).join(" · "), e.titulo, e.html));
+  $("#alvo")?.addEventListener("click", () => mensagemAlvo([e.tipo, e.serie].filter(Boolean).join(" · "), e.titulo, e.html));
   const texto = $("#texto")!;
   texto.querySelector("h1")?.remove();
   const lista = app.querySelector(".indice-estudo ol")!;
@@ -701,6 +703,7 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
       <h1>${escapeHtml(l.titulo)}</h1>
       <div class="acoes-leitor">
         <button type="button" class="exportar apresentar" id="apresentar">▶ Apresentação</button>
+        ${temAlvo(p.html) ? `<button type="button" class="exportar alvo" id="alvo">🎯 Mensagem Alvo</button>` : ""}
         <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF desta parte</button>
       </div>
     </header>
@@ -725,6 +728,7 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
     exportarPdf(btPdf, [l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html),
   );
   $("#apresentar")!.addEventListener("click", () => apresentar([l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html));
+  $("#alvo")?.addEventListener("click", () => mensagemAlvo([l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html));
   const primeiro = realcar($("#texto")!);
   if (primeiro) primeiro.scrollIntoView({ block: "center" });
   else window.scrollTo(0, 0);

@@ -450,8 +450,132 @@ const BRILHO = [
   [-35, -45], [25, -40], [40, 5], [-10, 20], [-45, -5], [30, 25], [-25, -25], [5, -50],
 ];
 
+/* ---------- Mensagem Alvo: um devocional rápido, direto ao ponto do texto ---------- */
+
+type Alvo = { slides: Slide[]; frase: string; verso: string };
+
+/** Monta a Mensagem Alvo a partir do estudo (13 partes) ou do capítulo de personagem (16 seções): o texto, a verdade, Cristo, a vida e a resposta. */
+function montarAlvo(html: string): Alvo | undefined {
+  const ps = partes(html);
+  const nos = ps.flatMap((p) => p.nos);
+  const secao = (re: RegExp) => ps.find((p) => re.test(p.titulo));
+  // um campo "**Rótulo:** texto" (as linhas seguidas do esboço viram um só parágrafo, separadas por <br>)
+  const rot = (re: RegExp): string => {
+    for (const n of nos) {
+      if (n.tagName !== "P") continue;
+      for (const pedaco of n.innerHTML.split(/<br\s*\/?>/i)) {
+        const d = document.createElement("div");
+        d.innerHTML = pedaco.trim();
+        const f = d.firstElementChild;
+        if (f?.tagName === "STRONG" && txt(d).startsWith(txt(f)) && re.test(txt(f))) return txt(d).slice(txt(f).length).replace(/^[\s:]+/, "");
+      }
+    }
+    return "";
+  };
+  // o versículo central (tabela da parte 1 ou da ficha)
+  let verso = "";
+  for (const tr of nos.filter((n) => n.tagName === "TABLE").flatMap((t) => [...t.querySelectorAll("tr")])) {
+    if (tr.children.length > 1 && /vers[íi]culo[- ]?(chave|central)/i.test(txt(tr.children[0]))) {
+      verso = txt(tr.children[1]);
+      break;
+    }
+  }
+  // a frase-síntese (na mesma linha ou na citação logo abaixo)
+  let frase = rot(/^frase-s[íi]ntese/i);
+  if (!frase) frase = txt(depoisDe(nos, /^frase-s[íi]ntese/i, "BLOCKQUOTE"));
+  frase = frase.replace(/^["“]|["”]$/g, "");
+  const prop = rot(/^proposi[çc][ãa]o/i);
+  const tituloEsb = rot(/^t[íi]tulo/i);
+  const pontos: string[] = nos
+    .filter((n) => n.tagName === "P" && n.firstElementChild?.tagName === "STRONG" && /^[IVX]+\.\s/.test(txt(n.firstElementChild)))
+    .map((n) => txt(n.firstElementChild).replace(/^[IVX]+\.\s*/, ""))
+    .slice(0, 5);
+  if (pontos.length < 2) {
+    // esboços numerados com algarismos ("**1. ...**" ou lista "1. **...**"), na seção que tem a proposição
+    const sEsb = ps.find((p) => p.nos.some((n) => n.tagName === "P" && [...n.querySelectorAll("strong")].some((b) => /^proposi[çc][ãa]o/i.test(txt(b)))));
+    if (sEsb) {
+      const ns = sEsb.nos;
+      const i0 = ns.findIndex((n) => n.tagName === "P" && [...n.querySelectorAll("strong")].some((b) => /^proposi[çc][ãa]o/i.test(txt(b))));
+      const depois = ns.slice(i0 + 1);
+      const ps1 = depois.filter((n) => n.tagName === "P" && n.firstElementChild?.tagName === "STRONG" && /^\d+\.\s/.test(txt(n.firstElementChild)));
+      const ol = depois.find((n) => n.tagName === "OL" && n.children[0]?.firstElementChild?.tagName === "STRONG");
+      const achados = ps1.length >= 2 ? ps1.map((n) => txt(n.firstElementChild).replace(/^\d+\.\s*/, "")) : ol ? [...ol.children].map((li) => txt(li.querySelector("strong"))) : [];
+      pontos.push(...achados.slice(0, 5));
+    }
+  }
+  if (!(frase || prop) || pontos.length < 2) return undefined;
+
+  // Cristo neste texto
+  let cristo = rot(/^da cruz para a vida/i) || rot(/^conclus[ãa]o e cruz/i);
+  const cristoLista = depoisDe(nos, /^cristo no trecho/i, "UL");
+  // a vida: o primeiro ponto de cada grupo de aplicações (pessoal, família, igreja)
+  const sApl = secao(/aplica[çc]/i) ?? secao(/para a vida hoje/i);
+  const vida: Array<{ g: string; li: Element }> = [];
+  if (sApl) {
+    let g = "";
+    for (const n of sApl.nos) {
+      const soNegrito = n.tagName === "P" && n.children.length === 1 && n.firstElementChild?.tagName === "STRONG" && txt(n) === txt(n.firstElementChild);
+      if (soNegrito) g = txt(n).replace(/[:.]$/, "");
+      else if ((n.tagName === "UL" || n.tagName === "OL") && n.children[0] && !/^pontes?/i.test(g) && !vida.some((v) => v.g === g && g)) vida.push({ g, li: n.children[0] });
+      if (vida.length >= 3) break;
+    }
+  }
+  // a pergunta para o coração
+  const sPerg = secao(/perguntas/i);
+  const sGrande = secao(/grande pergunta/i);
+  const pergunta = sPerg ? txt(itens(sPerg.nos)[0]) : sGrande ? txt(sGrande.nos.find((n) => n.tagName === "P")) : "";
+  const apelo = rot(/^apelo/i);
+  const oracao = rot(/^ora[çc][ãa]o/i);
+
+  const R = "Mensagem Alvo";
+  const sl: Slide[] = [];
+  const todo = (...h: string[]) => h.join("");
+  sl.push({
+    titulo: "A Palavra",
+    rotulo: `${R} · o texto`,
+    corpo: `<div class="ap-cols ap-expo"><div>${verso ? `<p class="ap-sub">O versículo</p><blockquote class="ap-cit">${e(corta(verso, 420))}</blockquote>` : `<p class="ap-sub">O texto</p><p class="ap-prop">${e(frases(tituloEsb, 200))}</p>`}</div><div><p class="ap-sub">A mensagem em uma frase</p><p class="ap-grande">${e(frases(prop || frase, 380))}</p></div></div>`,
+    completo: todo(verso ? `<p><b>Versículo:</b> ${e(verso)}</p>` : "", prop ? `<p><b>Proposição:</b> ${e(prop)}</p>` : ""),
+  });
+  sl.push({
+    titulo: tituloEsb ? frases(tituloEsb, 90) : "O que Deus está dizendo",
+    rotulo: `${R} · a verdade`,
+    corpo: `<p class="ap-sub">O que Deus está dizendo</p><ol class="ap-lista ap-alvo-pontos">${pontos.map((t) => `<li>${e(t)}</li>`).join("")}</ol>`,
+    completo: `<ol>${pontos.map((t) => `<li>${e(t)}</li>`).join("")}</ol>`,
+  });
+  if (cristo || cristoLista) {
+    sl.push({
+      titulo: "Cristo aqui",
+      rotulo: `${R} · o caminho para a cruz`,
+      corpo: cristo ? `<p class="ap-grande">${e(frases(cristo, 460))}</p>` : lista([...cristoLista!.children], 3, 220),
+      completo: cristo ? `<p>${e(cristo)}</p>` : cristoLista!.outerHTML,
+    });
+  }
+  if (vida.length || pergunta) {
+    sl.push({
+      titulo: "Para hoje",
+      rotulo: `${R} · a vida`,
+      corpo: `<div class="ap-cols ap-cols-${vida.length && pergunta ? 2 : 1}">${vida.length ? `<div><p class="ap-sub">Leve para a semana</p><ul class="ap-lista">${vida.map((v) => item(v.li, 200)).join("")}</ul></div>` : ""}${pergunta ? `<div><p class="ap-sub">Pergunta para o coração</p><p class="ap-grande">${e(frases(pergunta, 260))}</p></div>` : ""}</div>`,
+      completo: todo(...vida.map((v) => `<p><b>${e(v.g)}</b></p><ul>${v.li.outerHTML}</ul>`), pergunta ? `<p><b>Pergunta:</b> ${e(pergunta)}</p>` : ""),
+    });
+  }
+  sl.push({
+    titulo: "Responda a Deus",
+    rotulo: `${R} · a resposta`,
+    corpo: `<div class="ap-cols ap-expo"><div><p class="ap-sub">Para guardar</p><blockquote class="ap-cit">${e(frases(frase || prop, 400))}</blockquote></div><div>${apelo ? `<p class="ap-sub">O convite</p><p>${e(frases(apelo, 380))}</p>` : ""}${oracao ? `<p class="ap-sub">Oração</p><p class="ap-oracao">${e(frases(oracao, 520))}</p>` : ""}</div></div>`,
+    completo: todo(apelo ? `<p><b>Apelo:</b> ${e(apelo)}</p>` : "", oracao ? `<p><b>Oração:</b> ${e(oracao)}</p>` : "", frase ? `<blockquote>${e(frase)}</blockquote>` : ""),
+  });
+  return { slides: sl, frase: frase || prop, verso };
+}
+
+/** O texto tem o que a Mensagem Alvo precisa (esboço com proposição ou frase-síntese e pontos)? */
+export const temAlvo = (html: string) => !!montarAlvo(html);
+
+export function mensagemAlvo(rotulo: string, titulo: string, html: string): void {
+  const a = montarAlvo(html);
+  if (a) abrir(rotulo, titulo, a.slides, a.verso, a.frase);
+}
+
 export function apresentar(rotulo: string, titulo: string, html: string): void {
-  fechar();
   const ps = partes(html);
   // estudo de 13 partes: tem "Informações básicas" e "Exposição" (os capítulos de personagens, com 16 seções, vão pelo modo geral)
   const estudo = ps.filter((p) => p.num >= 1 && p.num <= 13).length >= 8 && ps.some((p) => p.num === 1 && /informa/i.test(p.titulo)) && ps.some((p) => p.num === 4 && /exposi/i.test(p.titulo));
@@ -460,6 +584,12 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
   const chave = p1
     ? [...(p1.nos.find((n) => n.tagName === "TABLE")?.querySelectorAll("tr") ?? [])].find((tr) => /versículo-chave/i.test(txt(tr.children[0])))
     : undefined;
+  abrir(rotulo, titulo, slides, chave ? txt(chave.children[1]) : "");
+}
+
+/** A tela: abre os slides (aula completa ou Mensagem Alvo, quando vem a frase do alvo). */
+function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, alvo?: string): void {
+  fechar();
   const total = slides.length + 1;
   const durs = [16000, ...slides.map((s) => duracao(s.corpo))];
   const tempoTotal = () => durs.reduce((a, b) => a + b, 0);
@@ -468,13 +598,14 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
   ov.className = "ap";
   ov.setAttribute("role", "dialog");
   ov.setAttribute("aria-modal", "true");
-  ov.setAttribute("aria-label", `Apresentação: ${titulo}`);
+  ov.setAttribute("aria-label", `${alvo ? "Mensagem Alvo" : "Apresentação"}: ${titulo}`);
+  if (alvo) ov.classList.add("ap-modo-alvo");
   ov.innerHTML = `
     <div class="ap-brilho" aria-hidden="true"></div>
     <canvas class="ap-ceu" aria-hidden="true"></canvas>
     <div class="ap-grade" aria-hidden="true"></div>
     <header class="ap-hud">
-      <div class="ap-marca"><span class="ap-mk" lang="he">ב</span><b>Bemidbar</b></div>
+      <div class="ap-marca"><span class="ap-mk" lang="he">ב</span><b>${alvo ? "Mensagem Alvo" : "Bemidbar"}</b></div>
       <div class="ap-missao">${e(rotulo)} · <em>${e(titulo)}</em></div>
       <div class="ap-sp"></div>
       <div class="ap-relogio" id="ap-relogio" data-estado="play" aria-hidden="true"><i></i><b id="ap-rel">0:00</b></div>
@@ -530,11 +661,24 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
 
   const capa = () => {
     const min = Math.max(1, Math.round(tempoTotal() / 60000));
+    if (alvo)
+      return `<div class="ap-capa ap-capa-alvo">
+      <section class="ap-card ap-heroi">
+        <span class="ap-olho"><i></i>🎯 Mensagem Alvo · ${e(rotulo)}</span>
+        <h1>${e(titulo)}</h1>
+        <p class="ap-chave ap-chave-alvo">${e(frases(alvo, 300))}</p>
+      </section>
+      <div class="ap-kpis">
+        <div class="ap-card ap-kpi"><span class="ap-lbl">Devocional</span><b>${total}<em>slides</em></b><small>direto ao ponto</small></div>
+        <div class="ap-card ap-kpi"><span class="ap-lbl">Tempo</span><b>~${min}<em>min</em></b><small>ritmo ${RITMOS[ritmo].nome}</small></div>
+        ${chave ? `<div class="ap-card ap-kpi ap-como"><span class="ap-lbl">O texto</span><p>${e(corta(chave, 240))}</p></div>` : ""}
+      </div>
+    </div>`;
     return `<div class="ap-capa">
       <section class="ap-card ap-heroi">
         <span class="ap-olho"><i></i>${e(rotulo)}</span>
         <h1>${e(titulo)}</h1>
-        ${chave ? `<p class="ap-chave">${e(corta(txt(chave.children[1]), 220))}</p>` : ""}
+        ${chave ? `<p class="ap-chave">${e(corta(chave, 220))}</p>` : ""}
       </section>
       <div class="ap-kpis">
         <div class="ap-card ap-kpi"><span class="ap-lbl">Slides</span><b>${total}</b><small>do texto à cruz</small></div>
@@ -552,7 +696,7 @@ export function apresentar(rotulo: string, titulo: string, html: string): void {
         <span class="ap-num" aria-hidden="true">${String(n + 1).padStart(2, "0")}</span>
       </header>
       <div class="ap-corpo">${s.corpo}</div>
-      <div class="ap-pe"><button type="button" class="ap-mais" data-ap="completo">📖 Ver a parte completa</button></div>
+      ${alvo ? "" : `<div class="ap-pe"><button type="button" class="ap-mais" data-ap="completo">📖 Ver a parte completa</button></div>`}
       <div class="ap-completo prose" hidden>${s.completo}</div>`;
   };
 
