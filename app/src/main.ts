@@ -644,15 +644,19 @@ function ampliar(c: Cenario, n: number): void {
 }
 
 function cartoesPersonagens(): string {
-  return `<div class="resultados">${dados.personagens
-    .map(
-      (l) => `<a class="card res livro-card" href="#personagem-${l.id}">
-        <span class="rotulo">${escapeHtml(l.autor || "Personagem")}</span>
-        <strong>${escapeHtml(l.titulo)}</strong>
-        <span class="res-trecho">${l.partes.map((p) => escapeHtml(p.titulo)).join(" · ")}</span>
-      </a>`,
-    )
-    .join("")}</div>`;
+  // a lista dos personagens em tabela, na ordem da Bíblia (o pastor escolhe por ela)
+  return `<div class="card tabela-pers"><table>
+    <thead><tr><th>#</th><th>Personagem</th><th>Textos</th><th>Capítulos</th></tr></thead>
+    <tbody>${dados.personagens
+      .map(
+        (l, i) => `<tr data-href="#personagem-${l.id}" tabindex="0" role="link">
+        <td class="tp-n">${i + 1}</td>
+        <td><a href="#personagem-${l.id}">${escapeHtml(l.titulo)}</a></td>
+        <td>${escapeHtml(l.autor)}</td>
+        <td class="tp-n">${l.partes.length}</td>
+      </tr>`,
+      )
+      .join("")}</tbody></table></div>`;
 }
 
 function cartoesAnotacoes(): string {
@@ -1040,3 +1044,14 @@ carregarDados()
   .catch((e) => {
     app.innerHTML = `<div class="card vazio-card"><p>Não foi possível carregar os dados: ${escapeHtml(String(e))}</p></div>`;
   });
+
+// a linha inteira da tabela de personagens abre o personagem (clique ou Enter)
+document.addEventListener("click", (ev) => {
+  const alvo = ev.target as HTMLElement;
+  const tr = alvo.closest<HTMLElement>(".tabela-pers tr[data-href]");
+  if (tr && !alvo.closest("a")) location.hash = tr.dataset.href!;
+});
+document.addEventListener("keydown", (ev) => {
+  const tr = (ev.target as HTMLElement).closest?.<HTMLElement>(".tabela-pers tr[data-href]");
+  if (tr && ev.key === "Enter") location.hash = tr.dataset.href!;
+});

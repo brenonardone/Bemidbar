@@ -632,3 +632,15 @@ ol.ap-lista > li::before {
 .ap-passo > .ap-card b { display: block; margin-bottom: .25em; font: 700 1.05em/1.15 var(--ap-display); text-transform: uppercase; }
 .ap-passo > .ap-card .ap-sub { color: rgba(255, 255, 255, .8); }
 .ap-passo > .ap-card .ap-sub::before { background: #fff; }
+
+/* personagens: a lista em tabela */
+.tabela-pers { padding: 6px 10px; overflow-x: auto; }
+.tabela-pers table { width: 100%; border-collapse: collapse; font: 400 15px/1.45 var(--sans); }
+.tabela-pers th { text-align: left; padding: 12px 14px; font: 600 11px/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--vinho); border-bottom: 1px solid var(--linha); }
+.tabela-pers td { padding: 14px; border-bottom: 1px solid var(--linha); color: var(--tinta-2); vertical-align: top; }
+.tabela-pers tbody tr:last-child td { border-bottom: 0; }
+.tabela-pers tbody tr { cursor: pointer; transition: background .2s; }
+.tabela-pers tbody tr:hover, .tabela-pers tbody tr:focus-visible { background: rgba(110, 15, 30, .05); outline: none; }
+.tabela-pers td a { color: var(--tinta); font-weight: 600; text-decoration: none; }
+.tabela-pers tbody tr:hover td a { color: var(--vermelho); }
+.tabela-pers .tp-n { font: 500 13px/1.45 var(--mono); color: var(--tinta-3); white-space: nowrap; }

@@ -441,7 +441,18 @@ async function main(): Promise<void> {
   dados.glossario = lerGlossario(dados.estudos);
   dados.encontro = lerLeituras(PASTA_ENCONTRO).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
-  dados.personagens = lerLeituras(PASTA_PERSONAGENS).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
+  // personagens na ordem da Bíblia: pelo livro e pelo primeiro capítulo dos textos ("Gênesis 25-50"); empate, pelo nome
+  const ordemBiblica = (textos: string): [number, number] => {
+    const m = /^(.+?)\s+(\d+)/.exec(textos);
+    return m ? [ORDEM_LIVRO[ABREV_DE[slug(m[1])] ?? ""] ?? 99, Number(m[2])] : [99, 0];
+  };
+  dados.personagens = lerLeituras(PASTA_PERSONAGENS)
+    .map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }))
+    .sort((a, b) => {
+      const [la, ca] = ordemBiblica(a.autor);
+      const [lb, cb] = ordemBiblica(b.autor);
+      return la - lb || ca - cb || a.titulo.localeCompare(b.titulo, "pt");
+    });
   // anotações do pastor: uma pasta por livro da Bíblia, um .md por passagem, na ordem da Bíblia
   const ordemLivro = (t: string) => ORDEM_LIVRO[ABREV_DE[slug(t)] ?? ""] ?? 99;
   dados.anotacoes = lerLeituras(PASTA_ANOTACOES)
