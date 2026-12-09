@@ -73,3 +73,98 @@ Amós: "Buscai-me e vivei!"
 Jesus disse: "Pedi → dar; buscai e encontrareis!"
 
 **Quem busca, encontra!**
+
+---
+
+*Continuação, 09/12/2026*
+
+**A minha alma tem sede de ti.**
+
+- Anseio
+- Espera
+- Fé
+- Obediência
+
+→ **Presença**
+
+Davi está no deserto, fugindo, desamparado e injustiçado, mas a adoração e o anseio estão na sua alma.
+
+Ela tem sede!
+
+O Espírito desperta uma necessidade da plenitude de Deus.
+
+Não há contentamento com a porção que recebemos de Deus, porque ele é infinito.
+
+De todas as providências aqui da terra, temos que ser contentes; Paulo disse para nos contentarmos e sermos gratos em toda e qualquer situação.
+
+Mas, em relação à presença de Deus, é impossível um nascido de Deus não ter sede e fome constante de Deus.
+
+Por mais que desfrute de muitas bênçãos de Deus, nossa necessidade é de Deus.
+
+Por isso, o maior triunfo é saber que habitaremos com o Senhor. Para sempre!
+
+- Eternidade
+- Presença
+- Gozo
+- Alegria
+
+→ **Sede!**
+
+O peregrino sempre estará no deserto, comendo do maná, bebendo das águas e ansiando por Deus, a caminho de uma terra prometida.
+
+A carne também almeja; ele é inteiramente consagrado.
+
+**Corpo, alma, espírito** → plenitude, santificação.
+
+Ele ressalta que a terra é árida e sem água. No deserto, nossa habitação é incômoda, mas para um fim.
+
+**Deuteronômio 8:** deixou ter fome para ver o coração e provar que nem só de pão viverá o homem, mas de toda a palavra de Deus!
+
+É como uma terra rachada, seca, desidratada, que tem anseio pela chuva; assim a alma de Davi anseia por Deus. Assim o corpo de Davi anseia por Deus.
+
+Nós somos o tabernáculo do Espírito.
+
+Davi suplica: "Não retires de mim o teu Espírito."
+
+Como foi penoso para Sansão ter saído o Espírito de Deus: ficou cego e se tornou motivo de zombaria.
+
+Como foi penoso para Saul ter saído o Espírito de Deus: ficou atormentado, perseguiu Davi, se tornou tolo e pretensioso, era inconstante e instável.
+
+Então nossa alma, corpo e espírito são do Senhor! Devem ansiar pela presença de Deus, independentemente de a terra ser árida, seca, frutífera ou abundante.
+
+A sede deve existir porque Deus é inesgotável.
+
+Malaquias diz que Deus é imutável!
+
+- **Ó Deus →** chamado (1).
+- **Tu és o meu Deus →** afirmação.
+- **Minha alma tem sede de ti →** necessidade.
+- **Te buscarei de madrugada →** opção.
+- **A minha carne anseia, numa terra árida e seca →** necessidade (2).
+
+**Davi →** salmista, rei, pastor, guerreiro, músico, adorador.
+
+**Deserto de Judá →** refúgio, esconderijo, prova, fuga.
+
+**Sede →** necessidade fisiológica de água, hidratação; sentido espiritual, sede do Espírito.
+
+- Título/epígrafe: OK
+- Autor/local: OK
+- Verso 1: OK
+
+## "Como de tutano e de gordura farta-se a minha alma!"
+
+Este verso, um dos mais lindos da Bíblia, mostra o ápice da adoração. Davi conhecia a lei, devia ter meditado no Pentateuco e sabia da importância da gordura nos sacrifícios; também era a parte mais saborosa da comida, tanto que Hofni e Fineias espetavam a gordura dos sacrifícios para seu consumo pessoal.
+
+Tutano é nutriente para os ossos e o corpo; no deserto, uma dieta calórica e nutritiva era um fator de sobrevivência.
+
+Então Davi usa no verso:
+
+- **Tutano →** nutrientes.
+- **Gordura →** sabor.
+
+É isso que a presença significa para ele: nutrientes, vitaminas, sabor e deleite.
+
+Sua alma se farta! Essa expressão é de suficiência, satisfação.
+
+Deleite na presença como um grande banquete.
