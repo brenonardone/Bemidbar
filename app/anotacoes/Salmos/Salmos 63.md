@@ -136,21 +136,11 @@ A sede deve existir porque Deus é inesgotável.
 
 Malaquias diz que Deus é imutável!
 
-- **Ó Deus →** chamado (1).
-- **Tu és o meu Deus →** afirmação.
-- **Minha alma tem sede de ti →** necessidade.
-- **Te buscarei de madrugada →** opção.
-- **A minha carne anseia, numa terra árida e seca →** necessidade (2).
-
 **Davi →** salmista, rei, pastor, guerreiro, músico, adorador.
 
 **Deserto de Judá →** refúgio, esconderijo, prova, fuga.
 
 **Sede →** necessidade fisiológica de água, hidratação; sentido espiritual, sede do Espírito.
-
-- Título/epígrafe: OK
-- Autor/local: OK
-- Verso 1: OK
 
 ## "Como de tutano e de gordura farta-se a minha alma!"
 
