@@ -1,6 +1,6 @@
 import type { Cenario, Dados, Estudo, Leitura, Livro, RefData, Termo } from "./types.ts";
 import { NOME_LIVRO, ORDEM_LIVRO, refCasa, refDaBusca, refTexto } from "./refs.ts";
-import { exportarPdf } from "./pdf.ts";
+import { exportarPdf, exportarPdfCompleto } from "./pdf.ts";
 import { apresentar, mensagemAlvo, temAlvo } from "./apresentacao.ts";
 import { hidratar } from "./texto.ts";
 import { $, destacarDom, escapeHtml, norm, ocorrencias, termosDe, trecho } from "./util.ts";
@@ -708,7 +708,7 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
       <div class="acoes-leitor">
         <button type="button" class="exportar apresentar" id="apresentar">▶ Apresentação</button>
         ${temAlvo(p.html) ? `<button type="button" class="exportar alvo" id="alvo">🎯 Mensagem Alvo</button>` : ""}
-        <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF desta parte</button>
+        <button type="button" class="exportar" id="exportar-pdf">${base === "personagem" ? `⤓ Exportar PDF completo (${l.partes.length} capítulos)` : "⤓ Exportar PDF desta parte"}</button>
       </div>
     </header>
     <div class="livro-grade">
@@ -729,7 +729,9 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
   ligarRefs();
   const btPdf = $("#exportar-pdf") as HTMLButtonElement;
   btPdf.addEventListener("click", () =>
-    exportarPdf(btPdf, [l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html),
+    base === "personagem"
+      ? exportarPdfCompleto(btPdf, "Personagem · " + [l.titulo, l.autor].filter(Boolean).join(" · "), l.titulo, l.partes.map((x) => ({ titulo: x.titulo, html: x.html })))
+      : exportarPdf(btPdf, [l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html),
   );
   $("#apresentar")!.addEventListener("click", () => apresentar([l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html));
   $("#alvo")?.addEventListener("click", () => mensagemAlvo([l.titulo, l.autor].filter(Boolean).join(" · "), p.titulo, p.html));

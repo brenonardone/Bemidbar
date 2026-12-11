@@ -90,3 +90,71 @@ export async function exportarPdf(botao: HTMLButtonElement, rotulo: string, titu
     setTimeout(() => (botao.textContent = original), 3000);
   }
 }
+
+/**
+ * Gera UM PDF com todas as partes (ex.: a vida inteira de um personagem). Cada parte é desenhada
+ * separada e acrescentada ao mesmo arquivo (começando numa página nova): assim o navegador não
+ * precisa desenhar centenas de páginas de uma vez.
+ */
+export async function exportarPdfCompleto(
+  botao: HTMLButtonElement,
+  rotulo: string,
+  titulo: string,
+  partes: Array<{ titulo: string; html: string }>,
+): Promise<Blob | undefined> {
+  const original = botao.textContent;
+  botao.disabled = true;
+  const caixa = document.createElement("div");
+  caixa.style.cssText = "position:fixed;left:-10000px;top:0;";
+  document.body.append(caixa);
+  const bloco = (html: string) => {
+    const el = document.createElement("div");
+    el.innerHTML = `<style>${ESTILO}</style><div class="pdf">${html}</div>`;
+    el.querySelectorAll("details").forEach((d) => (d.open = true));
+    caixa.append(el);
+    return el.querySelector(".pdf") as HTMLElement;
+  };
+  let blob: Blob | undefined;
+  try {
+    const opcoes = {
+      margin: [14, 14, 16, 14] as [number, number, number, number],
+      image: { type: "jpeg" as const, quality: 0.6 },
+      html2canvas: { scale: 1.25, useCORS: true, backgroundColor: "#ffffff" },
+      jsPDF: { unit: "mm", format: "a4", orientation: "portrait" as const, compress: true },
+      pagebreak: { mode: ["css", "legacy"], avoid: ["h2", "h3", "tr", "li", "blockquote", "p"] },
+    };
+    // capa com o índice
+    const capa = bloco(`<header class="pdf-cab"><div class="pdf-rotulo">${escapeHtml(rotulo)}</div><h1>${escapeHtml(titulo)}</h1></header>
+      <h2>Capítulos</h2><ol>${partes.map((p) => `<li>${escapeHtml(p.titulo)}</li>`).join("")}</ol>`);
+    botao.textContent = `Gerando PDF… 0/${partes.length}`;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let worker: any = html2pdf().set(opcoes).from(capa).toPdf();
+    for (let i = 0; i < partes.length; i++) {
+      const p = partes[i];
+      const k = i + 1;
+      const el = bloco(`<header class="pdf-cab"><div class="pdf-rotulo">${escapeHtml(titulo)} · ${k}/${partes.length}</div><h1>${escapeHtml(p.titulo)}</h1></header>${p.html}`);
+      el.querySelector(".pdf-cab ~ h1")?.remove();
+      worker = worker
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        .get("pdf")
+        .then((pdf: any) => {
+          pdf.addPage();
+          botao.textContent = `Gerando PDF… ${k}/${partes.length}`;
+        })
+        .from(el)
+        .toContainer()
+        .toCanvas()
+        .toPdf();
+    }
+    blob = (await worker.outputPdf("blob")) as Blob;
+    const r = await entregar(nomeArquivo(titulo), blob);
+    botao.textContent = r === "ok" ? "PDF pronto ✓" : "Exportação cancelada";
+  } catch {
+    botao.textContent = "Não foi possível gerar o PDF";
+  } finally {
+    caixa.remove();
+    botao.disabled = false;
+    setTimeout(() => (botao.textContent = original), 3000);
+  }
+  return blob;
+}
