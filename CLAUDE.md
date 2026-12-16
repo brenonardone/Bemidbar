@@ -7,7 +7,7 @@ O dono deste repositório é pregador e autor. Responda sempre em **português**
 - Textos citados de memória levam aviso para conferir na Bíblia; "comentários famosos" são sínteses, não citações literais.
 - "..." quer dizer "pode seguir".
 - Uma pergunta por vez.
-- Depois de cada atualização relevante: `npm run build` em `app/`, commit, push e republicar o(s) painel(is) afetado(s) (arquivo `app/dist/<id>.html`; os links ficam em `app/paineis.json`).
+- Depois de cada atualização relevante: `npm run build` em `app/`, commit, push no branch de trabalho **e também no `main`** (o `main` é o que aparece no GitHub; o pastor autorizou de forma permanente: se o `main` tiver commits novos do backup automático, primeiro juntar com `git merge origin/main`, nunca forçar) e republicar o(s) painel(is) afetado(s) (arquivo `app/dist/<id>.html`; os links ficam em `app/paineis.json`). Manter o `README.md` em dia quando mudar o conteúdo ou o funcionamento dos painéis.
 - O Bemidbar é dividido em painéis (artifacts):
   1. Pentateuco (`pentateuco`): https://claude.ai/artifact/1jQbAYn87GSDsG6WnLnk6J
   2. Históricos, Josué a Ester (`historicos`): https://claude.ai/artifact/D9tow3g8nYgFFik8owKJVb
