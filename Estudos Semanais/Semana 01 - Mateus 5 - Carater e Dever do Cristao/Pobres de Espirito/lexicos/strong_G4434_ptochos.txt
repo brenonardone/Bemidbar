@@ -1,0 +1,159 @@
+Fonte: https://biblehub.com/greek/4434.htm
+
+﻿
+ Strong's Greek: 4434. πτωχός (ptóchos) -- Poor, destitute, beggar 
+
+ Bible > Strong's > Greek > 4434
+
+ ◄ 4434. ptóchos ► 
+
+ Lexical Summary
+ ptóchos: Poor, destitute, beggar 
+ Original Word: πτωχός 
+ Part of Speech: Adjective
+ Transliteration: ptóchos
+ Pronunciation: pto-khos'
+ Phonetic Spelling: (pto-khos')
+ KJV: beggar(-ly), poor 
+ NASB: poor, poor man, worthless
+ Word Origin: [from ptosso "to crouch", akin to G4422 (πτοέω - startled) and the alternate of G4098 (πίπτω - fell) ]
+
+1. a beggar (as cringing), a pauper
+2. (figuratively) distressed
+3. (literally, as a noun) strictly denoting absolute or public dependency on charity
+{also used in a qualified or relative sense; whereas G3993 properly means only financial distress in private} Strong's Exhaustive Concordance
+beggar, poor. From ptosso (to crouch); akin to ptoeo and the alternate of pipto ); a beggar (as cringing), i.e. Pauper (strictly denoting absolute or public mendicancy, although also used in a qualified or relative sense; whereas penes properly means only straitened circumstances in private), literally (often as noun) or figuratively (distressed) -- beggar(-ly), poor. see GREEK ptoeo see GREEK pipto see GREEK penes HELPS Word-studies
+ 4434 ptō xó s (from ptōssō , "to crouch or cower like a beggar") – properly, bent over; (figuratively) deeply destitute , completely lacking resources (earthly wealth) – i.e. helpless as a beggar . 4434 ( ptōxós ) relates to "the pauper rather than the mere peasant, the extreme opposite of the rich" ( WP , 1, 371).
+ NAS Exhaustive Concordance
+ Word Origin 
+adjective from ptóssó (to crouch, cower)
+ Definition 
+(of one who crouches and cowers, hence) beggarly, poor
+ NASB Translation 
+poor (29), poor man (5), worthless (1). 
+ Thayer's Greek Lexicon
+ STRONGS NT 4434: πτωχός 
+
+ πτωχός , πτωχή , πτωχόν ( πτώσσω , to be thoroughly frightened, to cower down or hide oneself for fear; hence, πτωχός properly, one who slinks and crouches), often involving the idea of roving about in wretchedness (see πένης , at the end; "but it always had a bad sense till it was ennobled in the Gospels; see Matthew 5:3 ; Luke 6:20 , cf. 2 Corinthians 8:9 " (Liddell and Scott, under I.)); hence, 1. in classical Greek from Homer down, reduced to beggary, begging, mendicant, asking alms : Luke 14:13, 21 ; Luke 16:20, 22 . 2. poor, needy (opposed to πλούσιος ): Matthew 19:21 ; Matthew 26:9, 11 ; Mark 10:21 ; Mark 12:42, 43 ; Mark 14:5, 7 ; Luke 18:22 ; Luke 19:8 ; Luke 21:3 ; John 12:5, 6, 8 ; John 13:29 ; Romans 15:26 ; 2 Corinthians 6:10 ; Galatians 2:10 ; James 2:2, 3, 6 ; Revelation 13:16 ; in a broader sense, destitute of wealth, influence, position, honors; lowly, afflicted : Matthew 11:5 ; Luke 4:18 (from Isaiah 61:1 ); ; οἱ πτωχοί τοῦ κόσμου (partitive genitive), the poor of the human race, James 2:5 ; but the more correct reading is that of L T Tr WH viz. τῷ κόσμῳ ( unto the world ), i. e. the ungodly world being judge, cf. Winer s Grammar, § 31, 4 a.; Buttmann , § 133, 14; ( R. V. as to the world (see next head, and cf. κόσμος , 7)). tropically, destitute of the Christian virtues and the eternal riches, Revelation 3:17 ; like the Latin inops , equivalent to helpless, powerless to accomplish an end : στοιχεῖα , Galatians 4:9 (`bringing no rich endowment of spiritual treasure' ( Lightfoot )). 3. universally, lacking in anything, with a dative of the respect: τῷ πνεύματι , as respects their spirit, i. e. destitute of the wealth of learning and intellectual culture which the schools afford (men of this class most readily gave themselves up to Christ's teaching and proved themselves fitted to lay hold of the heavenly treasure, Matthew 11:25 ; John 9:39 ; 1 Corinthians 1:26, 27 ; (others make the idea more inward and ethical: 'conscious of their spiritual need')), Matthew 5:3 ; compare with this the Epistle of Barnabas 19 [ET], see ἔσῃ ἁπλοῦς τῇ καρδία καί πλούσιος τῷ πνεύματι , abounding in Christian graces and the riches of the divine kingdom. (The Sept. for עָנִי , דַּל , רָשׁ , אֶבְיון , etc.) 
+
+ Topical Lexicon
+ Summary of Usage The term translated “poor” occurs thirty-four times in the Greek New Testament and gathers two intertwined ideas: material destitution and utter dependence upon God. In the Synoptic Gospels it regularly names those who lack economic resources, yet the same word is used by Jesus and the apostles to describe the spiritually humble who cast themselves entirely on divine mercy. Old Testament Roots and Continuity Israel’s law, poetry, and prophecy hold the poor close to the heart of covenant faithfulness (for example, Deuteronomy 15:11 ; Psalm 72:4 ; Isaiah 61:1 ). The New Testament usage carries this heritage forward, revealing a God who defends the powerless and expects His people to do likewise (compare Luke 4:18 with Isaiah 61:1 ). The Messiah’s Good News to the Poor Jesus inaugurates His public ministry with the proclamation, “The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor” ( Luke 4:18 ). His healings, table fellowship, and teaching demonstrate that the gospel reaches first to those the world overlooks ( Matthew 11:5 ; Luke 7:22 ). The Poor in Kingdom Ethics In the Sermon on the Mount Jesus pronounces, “Blessed are the poor in spirit, for theirs is the kingdom of heaven” ( Matthew 5:3 ), while the Lukan parallel underscores material poverty: “Blessed are you who are poor, for yours is the kingdom of God” ( Luke 6:20 ). Taken together, the sayings affirm that both tangible need and spiritual humility position a person to receive God’s reign. Apostolic Mandate for Relief Paul’s letters reveal an enduring obligation to remember the needy. When recounting his Jerusalem consultation he writes, “They asked only that we should continue to remember the poor, the very thing I was eager to do” ( Galatians 2:10 ). His later collection from Macedonia and Achaia for “the poor among the saints in Jerusalem” ( Romans 15:26 ) shows practical follow-through. Poverty as a Testing Ground of Faith James confronts assemblies that honor wealth while shaming need: “Has not God chosen those who are poor in the eyes of the world to be rich in faith…?” ( James 2:5 ). Ignoring or exploiting the destitute contradicts genuine faith ( James 2:3 – 6). In 2 Corinthians 6:10 Paul can speak of apostles as “poor, yet making many rich,” highlighting the paradox of gospel ministry. The Eschatological Reversal Jesus’ parable of the rich man and Lazarus ( Luke 16:20 – 22) and His words to the complacent church in Laodicea, “You do not realize that you are…poor” ( Revelation 3:17 ), warn that earthly prosperity offers no guarantee before God. Conversely, material poverty coupled with faith anticipates eternal honor ( Luke 14:13 – 21). Historical Practice in the Early Church From the shared possessions of Acts 2 and Acts 4 to organized distributions hinted at in John 13:29 , the apostolic community treated relief of the poor as central, not peripheral, to its life and witness. Deaconal structures later formalized this concern, reflecting continuity with Old Testament gleaning laws and prophetic calls for justice. Pastoral and Missional Application 1. Proclamation: The gospel is expressly for those conscious of need; evangelism must therefore cross socioeconomic lines. 
+2. Discipleship: Spiritual maturity involves cultivating poverty of spirit—humble reliance upon God regardless of bank balance. 
+3. Mercy Ministry: Consistent, generous care for the materially poor validates the church’s message ( Matthew 26:11 ; Mark 14:7 ). 
+4. Prophetic Witness: Like James, modern congregations must resist favoritism, advocating for systems and practices that honor the dignity of the vulnerable. Through these thirty-four New Testament occurrences, Scripture presents poverty not merely as an economic category but as a window into the kingdom’s upside-down values—where dependence becomes wealth and self-reliance is exposed as poverty. Forms and Transliterations
+πτωχα πτωχά πτωχὰ πτωχη πτωχή πτωχὴ πτωχοι πτωχοί πτωχοὶ πτωχοις πτωχοίς πτωχοῖς πτωχον πτωχόν πτωχὸν πτωχος πτωχός πτωχὸς πτωχού πτωχους πτωχούς πτωχοὺς πτωχω πτωχώ πτωχῷ πτωχων πτωχών πτωχῶν πύγαργον ptocha ptochà ptōcha ptōchà ptoche ptochḕ ptōchē ptōchḕ ptocho ptōchō ptochoi ptochoí ptochoì ptochôi ptōchoi ptōchoí ptōchoì ptōchō̂i ptochois ptochoîs ptōchois ptōchoîs ptochon ptochón ptochòn ptochôn ptōchon ptōchón ptōchòn ptōchōn ptōchō̂n ptochos ptochòs ptōchos ptōchòs ptochous ptochoús ptochoùs ptōchous ptōchoús ptōchoùs Links
+ Interlinear Greek • Interlinear Hebrew • Strong's Numbers • Englishman's Greek Concordance • Englishman's Hebrew Concordance • Parallel Texts 
+
+ Englishman's Concordance
+ Matthew 5:3 Adj-NMP 
+ GRK: ΜΑΚΑΡΙΟΙ οἱ πτωχοὶ τῷ πνεύματι 
+ NAS: Blessed are the poor in spirit,
+ KJV: Blessed [are] the poor in spirit: for
+ INT: Blessed [are] the poor in the spirit Matthew 11:5 Adj-NMP 
+ GRK: ἐγείρονται καὶ πτωχοὶ εὐαγγελίζονται 
+ NAS: are raised up, and [the] POOR HAVE THE GOSPEL PREACHED
+ KJV: and the poor have the gospel preached to them.
+ INT: are raised and poor are evangelized Matthew 19:21 Adj-DMP 
+ GRK: δὸς τοῖς πτωχοῖς καὶ ἕξεις 
+ NAS: and give to [the] poor, and you will have
+ KJV: give to the poor, and
+ INT: give the to poor and you will have Matthew 26:9 Adj-DMP 
+ GRK: καὶ δοθῆναι πτωχοῖς 
+ NAS: and [the money] given to the poor. 
+ KJV: and given to the poor. 
+ INT: and have been given to [the] poor Matthew 26:11 Adj-AMP 
+ GRK: γὰρ τοὺς πτωχοὺς ἔχετε μεθ' 
+ NAS: have the poor with you; but you do not always
+ KJV: For ye have the poor always with
+ INT: indeed the poor you have with Mark 10:21 Adj-DMP 
+ GRK: δὸς τοῖς πτωχοῖς καὶ ἕξεις 
+ NAS: and give to the poor, and you will have
+ KJV: give to the poor, and
+ INT: give to the poor and you will have Mark 12:42 Adj-NFS 
+ GRK: μία χήρα πτωχὴ ἔβαλεν λεπτὰ 
+ NAS: A poor widow came
+ KJV: a certain poor widow,
+ INT: one widow poor cast [in] lepta Mark 12:43 Adj-NFS 
+ GRK: αὕτη ἡ πτωχὴ πλεῖον πάντων 
+ NAS: I say to you, this poor widow put
+ KJV: That this poor widow hath cast
+ INT: this poor more than all Mark 14:5 Adj-DMP 
+ GRK: δοθῆναι τοῖς πτωχοῖς καὶ ἐνεβριμῶντο 
+ NAS: and [the money] given to the poor. And they were scolding
+ KJV: have been given to the poor. And
+ INT: to have been given to the poor And they grumbled Mark 14:7 Adj-AMP 
+ GRK: γὰρ τοὺς πτωχοὺς ἔχετε μεθ' 
+ NAS: have the poor with you, and whenever
+ KJV: For ye have the poor with you
+ INT: indeed the poor you have with Luke 4:18 Adj-DMP 
+ GRK: με εὐαγγελίσασθαι πτωχοῖς ἀπέσταλκέν με 
+ NAS: ME TO PREACH THE GOSPEL TO THE POOR. HE HAS SENT
+ KJV: to preach the gospel to the poor; he hath sent
+ INT: me to preach good news to [the] poor he has sent me Luke 6:20 Adj-NMP 
+ GRK: Μακάριοι οἱ πτωχοί ὅτι ὑμετέρα 
+ NAS: Blessed [are] you [who are] poor, for yours
+ KJV: Blessed [be ye] poor: for
+ INT: Blessed [are] the poor for yours Luke 7:22 Adj-NMP 
+ GRK: νεκροὶ ἐγείρονται πτωχοὶ εὐαγγελίζονται 
+ NAS: are raised up, [the] POOR HAVE THE GOSPEL PREACHED
+ KJV: are raised, to the poor the gospel is preached.
+ INT: dead are raised poor are evangelized Luke 14:13 Adj-AMP 
+ GRK: ποιῇς κάλει πτωχούς ἀναπείρους χωλούς 
+ NAS: invite [the] poor, [the] crippled,
+ KJV: call the poor, the maimed,
+ INT: you make call the poor the crippled the lame Luke 14:21 Adj-AMP 
+ GRK: καὶ τοὺς πτωχοὺς καὶ ἀναπείρους 
+ NAS: in here the poor and crippled
+ KJV: hither the poor, and
+ INT: and the poor and crippled Luke 16:20 Adj-NMS 
+ GRK: πτωχὸς δέ τις 
+ NAS: And a poor man named Lazarus
+ KJV: a certain beggar named
+ INT: a beggar moreover certain Luke 16:22 Adj-AMS 
+ GRK: ἀποθανεῖν τὸν πτωχὸν καὶ ἀπενεχθῆναι 
+ NAS: Now the poor man died
+ KJV: it came to pass, that the beggar died,
+ INT: died the poor man and was carried away Luke 18:22 Adj-DMP 
+ GRK: καὶ διάδος πτωχοῖς καὶ ἕξεις 
+ NAS: and distribute it to the poor, and you shall have
+ KJV: distribute unto the poor, and
+ INT: and distribute to [the] poor and you will have Luke 19:8 Adj-DMP 
+ GRK: κύριε τοῖς πτωχοῖς δίδωμι καὶ 
+ NAS: I will give to the poor, and if
+ KJV: goods I give to the poor; and if
+ INT: Lord to the poor I give and Luke 21:3 Adj-NFS 
+ GRK: αὕτη ἡ πτωχὴ πλεῖον πάντων 
+ NAS: I say to you, this poor widow put
+ KJV: that this poor widow hath cast
+ INT: this poor more than all John 12:5 Adj-DMP 
+ GRK: καὶ ἐδόθη πτωχοῖς 
+ NAS: denarii and given to poor [people]?
+ KJV: and given to the poor? 
+ INT: and given to [the] poor John 12:6 Adj-GMP 
+ GRK: περὶ τῶν πτωχῶν ἔμελεν αὐτῷ 
+ NAS: about the poor, but because
+ KJV: cared for the poor; but because
+ INT: for the poor he was caring to him John 12:8 Adj-AMP 
+ GRK: τοὺς πτωχοὺς γὰρ πάντοτε 
+ NAS: have the poor with you, but you do not always
+ KJV: For the poor always ye have
+ INT: the poor indeed always John 13:29 Adj-DMP 
+ GRK: ἢ τοῖς πτωχοῖς ἵνα τι 
+ NAS: something to the poor. 
+ KJV: he should give something to the poor. 
+ INT: or to the poor that something Romans 15:26 Adj-AMP 
+ GRK: εἰς τοὺς πτωχοὺς τῶν ἁγίων 
+ NAS: a contribution for the poor among the saints
+ KJV: contribution for the poor saints which
+ INT: for the poor of the saints Strong's Greek 4434 
+ 34 Occurrences 
+
+ πτωχὰ — 1 Occ. 
+ πτωχὴ — 3 Occ. 
+ πτωχῷ — 1 Occ. 
+ πτωχῶν — 2 Occ. 
+ πτωχοὶ — 5 Occ. 
+ πτωχοῖς — 9 Occ. 
+ πτωχὸν — 2 Occ. 
+ πτωχὸς — 3 Occ. 
+ πτωχοὺς — 8 Occ.
