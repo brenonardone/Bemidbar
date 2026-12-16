@@ -2,3 +2,6 @@
 # Transcrições do Encontro com a Palavra: só locais, nunca no repositório
 app/encontro-transcricoes/
 app/dist/encontro.html
+
+# Transcrições de vídeos de terceiros (Estudos Semanais): ficam só no computador, nunca no repositório
+Estudos Semanais/**/transcricoes/
