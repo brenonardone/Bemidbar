@@ -103,7 +103,7 @@ Cinco perguntas guiam o estudo:
 - **v. 4, a pergunta:** "É lícito nos sábados fazer o bem ou fazer o mal? Salvar a vida ou tirá-la?" Jesus muda a pergunta. Os fariseus perguntavam: "o que é proibido fazer?". Jesus pergunta: "para que serve o sábado?". E coloca as alternativas de um jeito que não deixa espaço neutro: deixar de fazer o bem quando se pode fazê-lo é escolher o mal. A pergunta tem um gume duplo: enquanto Jesus pensa em salvar a vida de um homem, eles estão pensando em tirar a vida de Jesus (v. 6). Quem está, de fato, quebrando o sábado?
 - **v. 4, "ficaram em silêncio":** *esiōpōn*, imperfeito: ficaram calados e continuaram calados. Não é o silêncio de quem pensa; é o silêncio de quem não quer responder porque a resposta o condenaria. O mesmo verbo aparece quando os discípulos se calam depois de discutir quem era o maior (9:34) e quando Jesus se cala diante do sumo sacerdote (14:61).
 - **v. 5, o olhar de Jesus:** "olhando-os ao redor" (*periblepsamenos*): é um verbo típico de Marcos (3:34; 5:32; 9:8; 10:23; 11:11). Jesus olha devagar, um por um. E Marcos descreve duas emoções ao mesmo tempo:
-  1. **"indignado"** (*met' orgēs*, "com ira"): é a única vez nos Evangelhos que se diz explicitamente que Jesus sentiu ira (*orgē*). É uma ira santa, contra a injustiça de quem prefere a regra ao homem;
+  1. **"indignado"** (*met' orgēs*, "com ira"): é a única vez nos Evangelhos em que a palavra *orgē*, ira, é usada para Jesus (em 10:14 ele "se indignou", com outro verbo). É uma ira santa, contra a injustiça de quem prefere a regra ao homem;
   2. **"condoído"** (*syllypoumenos*, "entristecido junto", com dor profunda): a ira de Jesus não é fria nem vingativa; ela vem misturada com tristeza. Ele sofre pelo estado do coração deles;
   3. **"com a dureza do seu coração"** (*pōrōsis*, calo, endurecimento, a pele grossa que perde a sensibilidade): o problema dos fariseus não é falta de conhecimento da lei; é um coração que perdeu a capacidade de sentir a dor do outro. Mateus e Lucas omitem as emoções; Marcos, que provavelmente ouviu Pedro, as registra.
 - **v. 5, "Estende a mão":** Jesus não toca o homem, não faz nenhum gesto que pudesse ser chamado de "trabalho". Ele só fala. E pede ao homem que faça exatamente o que ele não conseguia fazer: estender a mão. A fé obedece antes de ver. "Estendeu-a, e a mão lhe foi restaurada" (*apekatestathē*, foi restabelecida, devolvida ao estado original; o mesmo verbo para a restauração de todas as coisas em 9:12). A cura é uma pequena amostra da restauração que o reino traz.
@@ -261,7 +261,7 @@ Cinco perguntas guiam o estudo:
 | 4 | ἀγαθοποιέω / κακοποιέω | *agathopoieō / kakopoieō* | fazer o bem / fazer o mal | não há neutralidade: deixar de fazer o bem é escolher o mal |
 | 4 | σιωπάω | *siōpaō* | calar-se | imperfeito: o silêncio obstinado (9:34; 14:61) |
 | 5 | περιβλέπομαι | *periblepomai* | olhar ao redor | verbo típico de Marcos (3:5, 34; 5:32; 10:23) |
-| 5 | ὀργή | *orgē* | ira | única menção explícita da ira de Jesus nos Evangelhos |
+| 5 | ὀργή | *orgē* | ira | a única vez em que os Evangelhos usam *orgē* para Jesus |
 | 5 | συλλυπέομαι | *syllypeomai* | entristecer-se profundamente, condoer-se | ira e tristeza ao mesmo tempo; só aqui no NT |
 | 5 | πώρωσις | *pōrōsis* | dureza, endurecimento | calo, pele grossa sem sensibilidade (Rm 11:25; Ef 4:18) |
 | 5 | ἀποκαθίστημι | *apokathistēmi* | restaurar | devolver ao estado original (8:25; 9:12) |
