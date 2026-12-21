@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bemidbar · estudo bíblico e preparo de pregação</title>
+<meta name="description" content="Bemidbar: biblioteca de estudo bíblico e preparo de pregação. Estudos de capítulo, vidas de personagens, esboços, glossário do hebraico e do grego, sermões e anotações.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2f0,#140c0c);--card:light-dark(#fffdfc,#1f1414);--ink:light-dark(#221a16,#f3ebe7);--mudo:light-dark(#6b5f58,#b8a9a2);--fio:light-dark(rgba(122,20,20,.14),rgba(255,180,170,.16));--verm:light-dark(#d10000,#ff5a4a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",Arial,sans-serif}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.heroi{color:#fff;background:linear-gradient(135deg,#ff2d1f 0%,#e60000 34%,#a80d0d 70%,#7a1414 100%);padding-block:clamp(40px,7vw,88px)}
+.he{font:400 clamp(28px,4vw,40px)/1 "Times New Roman",serif;opacity:.9;direction:rtl;text-align:left}
+h1{font:700 clamp(44px,8vw,84px)/1 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;margin:8px 0 0}
+.heroi p{max-width:64ch;font-size:18px;margin:16px 0 0;color:rgba(255,255,255,.93)}
+h2{font:700 clamp(24px,3.4vw,32px)/1.05 Oswald,sans-serif;text-transform:uppercase;margin:0 0 18px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+a.painel{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--fio);border-radius:20px;padding:20px 22px;transition:transform .3s}
+a.painel:hover,a.painel:focus-visible{transform:translateY(-3px);outline:2px solid var(--verm);outline-offset:2px}
+a.painel b{display:block;font:600 22px/1.1 Oswald,sans-serif;text-transform:uppercase}
+a.painel span{display:block;margin-top:6px;color:var(--mudo);font-size:15px}
+a.painel em{display:block;margin-top:10px;font-style:normal;font-weight:600;color:var(--verm);font-size:14px}
+.nota{color:var(--mudo);font-size:14px;max-width:70ch}
+.nota a{color:var(--verm)}
+@media(prefers-reduced-motion:reduce){a.painel{transition:none}}
+</style>
+</head>
+<body>
+<header class="band heroi"><div class="in">
+  <div class="he">בְּמִדְבַּר</div>
+  <h1>Bemidbar</h1>
+  <p><strong>"No deserto"</strong>: o nome hebraico do livro de Números. Uma biblioteca de estudo bíblico e preparo de pregação, com estudos de capítulo, vidas de personagens, esboços, glossário do hebraico e do grego, sermões e anotações.</p>
+</div></header>
+
+<main class="band"><div class="in">
+  <h2>Os painéis</h2>
+  <div class="grade" id="paineis"></div>
+  <p class="nota">Cada painel abre os estudos com os botões <b>Apresentação</b>, <b>Mensagem Alvo</b> e <b>Exportar PDF</b>, além das abas Esboços e Glossário. Os textos bíblicos citados de memória levam o aviso para conferir na Bíblia. Código e conteúdo: <a href="https://github.com/brenonardone/Bemidbar">github.com/brenonardone/Bemidbar</a>.</p>
+</div></main>
+
+<script>
+{
+  const P = [
+    ["pentateuco","Pentateuco","Gênesis a Deuteronômio","os 187 capítulos completos"],
+    ["historicos","Históricos","Josué a Ester","Josué completo; 1 e 2 Reis"],
+    ["poeticos","Poéticos","Jó a Cantares","Salmos e Provérbios"],
+    ["profetas","Profetas","Isaías a Malaquias","os 12 profetas menores completos"],
+    ["evangelhos","Evangelhos e Atos","Mateus a Atos","estudos de Lucas e Atos"],
+    ["cartas","Cartas e Apocalipse","Romanos a Apocalipse","Gálatas, Efésios, Colossenses, Tiago, 1 Pedro e mais"],
+    ["personagens","Personagens","as vidas da Bíblia","de Abel a Arão, do começo ao fim"],
+    ["livros","Livros e sermões","sermões, livros, pregadores","O Comum Extraordinário, Encontro com a Palavra, temas"],
+    ["anotacoes","Anotações","o caderno de meditação","cópia fiel, passagem por passagem"]
+  ];
+  document.getElementById("paineis").innerHTML = P.map(([id,n,s,e]) =>
+    `<a class="painel" href="app/dist/${id}.html"><b>${n}</b><span>${s}</span><em>${e} →</em></a>`).join("");
+}
+</script>
+</body>
+</html>

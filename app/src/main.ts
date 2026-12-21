@@ -145,14 +145,18 @@ function realcar(raiz: HTMLElement): HTMLElement | null {
 
 /* ---------- telas ---------- */
 
+/** Fora do claude.ai (GitHub Pages ou o arquivo aberto no computador), os painéis estão lado a lado em dist/: o link é relativo. */
+const foraDoClaude = /github\.io$/.test(location.hostname) || location.protocol === "file:";
+const linkPainel = (p: { id: string; url: string }) => (foraDoClaude ? `${p.id}.html` : p.url);
+
 /** Barra com os 7 painéis do Bemidbar (os outros abrem em nova aba). */
 function barraPaineis(): string {
   return `<nav class="paineis" aria-label="Painéis do Bemidbar">${dados.painel.todos
     .map((p) =>
       p.id === dados.painel.id
         ? `<span class="painel atual" aria-current="page">${escapeHtml(p.nome)}</span>`
-        : p.url
-          ? `<a class="painel" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.nome)} ↗</a>`
+        : linkPainel(p)
+          ? `<a class="painel" href="${escapeHtml(linkPainel(p))}"${foraDoClaude ? "" : ' target="_blank" rel="noopener"'}>${escapeHtml(p.nome)}${foraDoClaude ? "" : " ↗"}</a>`
           : `<span class="painel off">${escapeHtml(p.nome)}</span>`,
     )
     .join("")}</nav>`;
@@ -843,7 +847,7 @@ function vBusca(q: string): void {
   const outro = ref && !dados.painel.livros.includes(ref.l) ? painelDoLivro(ref.l) : undefined;
   const avisoOutro = outro
     ? `<div class="card vazio-card"><p><b>${escapeHtml(NOME_LIVRO[ref!.l] ?? ref!.l)}</b> fica no painel <b>${escapeHtml(outro.nome)}</b>.${
-        outro.url ? ` <a href="${escapeHtml(outro.url)}" target="_blank" rel="noopener">Abrir o painel ${escapeHtml(outro.nome)} ↗</a>` : ""
+        linkPainel(outro) ? ` <a href="${escapeHtml(linkPainel(outro))}"${foraDoClaude ? "" : ' target="_blank" rel="noopener"'}>Abrir o painel ${escapeHtml(outro.nome)}${foraDoClaude ? "" : " ↗"}</a>` : ""
       }</p><p>Abaixo, o que este painel tem sobre a passagem.</p></div>`
     : "";
   app.innerHTML = `

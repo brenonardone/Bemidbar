@@ -2,6 +2,8 @@
 
 ***Bemidbar*** é o nome hebraico do livro de Números e quer dizer **"no deserto"**. É no deserto que Deus fala, prova e forma o seu povo. Este repositório é a biblioteca de estudo bíblico e de preparo de pregação de um pastor e autor brasileiro: estudos de capítulo, vidas de personagens, esboços, glossário do hebraico e do grego, sermões, livros, anotações do caderno de meditação e um app que transforma tudo isso em painéis de leitura, apresentação e devocional.
 
+> **Abrir os painéis:** [brenonardone.github.io/Bemidbar](https://brenonardone.github.io/Bemidbar/)
+>
 > Tudo está em **português**. As citações bíblicas seguem a ordem **Almeida Revista e Atualizada (ARA) → ESV (inglês) → hebraico (com transliteração) → grego (transliterado)**. Os textos citados de memória levam o aviso "confira na sua Bíblia", e os "comentários famosos" são sínteses, não citações literais.
 
 ---
@@ -49,7 +51,21 @@ npm run build        # gera app/dist/<painel>.html
 npm run typecheck    # confere o TypeScript
 ```
 
-Os painéis prontos já estão em [`app/dist/`](app/dist/): basta abrir o arquivo no navegador.
+Os painéis prontos estão em [`app/dist/`](app/dist/) e abrem direto no navegador, pelo GitHub Pages:
+
+**🌐 [brenonardone.github.io/Bemidbar](https://brenonardone.github.io/Bemidbar/)**
+
+- [Pentateuco](https://brenonardone.github.io/Bemidbar/app/dist/pentateuco.html)
+- [Históricos](https://brenonardone.github.io/Bemidbar/app/dist/historicos.html)
+- [Poéticos](https://brenonardone.github.io/Bemidbar/app/dist/poeticos.html)
+- [Profetas](https://brenonardone.github.io/Bemidbar/app/dist/profetas.html)
+- [Evangelhos e Atos](https://brenonardone.github.io/Bemidbar/app/dist/evangelhos.html)
+- [Cartas e Apocalipse](https://brenonardone.github.io/Bemidbar/app/dist/cartas.html)
+- [Personagens](https://brenonardone.github.io/Bemidbar/app/dist/personagens.html)
+- [Livros e sermões](https://brenonardone.github.io/Bemidbar/app/dist/livros.html)
+- [Anotações](https://brenonardone.github.io/Bemidbar/app/dist/anotacoes.html)
+
+Também dá para baixar o repositório e abrir o arquivo do painel no computador.
 
 ### O que cada painel faz
 
