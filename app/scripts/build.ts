@@ -442,17 +442,19 @@ async function main(): Promise<void> {
   dados.encontro = lerLeituras(PASTA_ENCONTRO).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   dados.pregadores = lerLeituras(PASTA_PREGADORES).map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   // personagens na ordem da Bíblia: pelo livro e pelo primeiro capítulo dos textos ("Gênesis 25-50"); empate, pelo nome
-  const ordemBiblica = (textos: string): [number, number] => {
-    const m = /^(.+?)\s+(\d+)/.exec(textos);
-    return m ? [ORDEM_LIVRO[ABREV_DE[slug(m[1])] ?? ""] ?? 99, Number(m[2])] : [99, 0];
+  // quando os textos não trazem capítulo ("Êxodo a Deuteronômio"), vale o primeiro capítulo desse livro citado no capítulo 01
+  const ordemBiblica = (l: LeituraComMd): [number, number] => {
+    const m = /^(.+?)(?:\s+(\d+)|\s+a\s+.*|$)/.exec(l.autor);
+    const abrev = m ? ABREV_DE[slug(m[1])] : undefined;
+    const ordem = ORDEM_LIVRO[abrev ?? ""] ?? 99;
+    if (m?.[2]) return [ordem, Number(m[2])];
+    const cap = l.partes.slice(1, 2).flatMap((p) => p.refs).find((r) => r.l === abrev && r.c)?.c;
+    return [ordem, cap ?? 0];
   };
   dados.personagens = lerLeituras(PASTA_PERSONAGENS)
-    .map((l) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }))
-    .sort((a, b) => {
-      const [la, ca] = ordemBiblica(a.autor);
-      const [lb, cb] = ordemBiblica(b.autor);
-      return la - lb || ca - cb || a.titulo.localeCompare(b.titulo, "pt");
-    });
+    .map((l) => ({ l, o: ordemBiblica(l) }))
+    .sort((a, b) => a.o[0] - b.o[0] || a.o[1] - b.o[1] || a.l.titulo.localeCompare(b.l.titulo, "pt"))
+    .map(({ l }) => ({ ...l, partes: l.partes.map(({ md: _md, ...p }) => p) }));
   // anotações do pastor: uma pasta por livro da Bíblia, um .md por passagem, na ordem da Bíblia
   const ordemLivro = (t: string) => ORDEM_LIVRO[ABREV_DE[slug(t)] ?? ""] ?? 99;
   dados.anotacoes = lerLeituras(PASTA_ANOTACOES)

@@ -57,7 +57,7 @@ async function entregar(nome: string, blob: Blob): Promise<"ok" | "recusado"> {
 
 /** Gera o PDF de `html` (o estudo completo, com o h1) e oferece o arquivo. */
 export async function exportarPdf(botao: HTMLButtonElement, rotulo: string, titulo: string, html: string): Promise<void> {
-  const original = botao.textContent;
+  const original = botao.innerHTML;
   botao.disabled = true;
   botao.textContent = "Gerando PDF…";
   const caixa = document.createElement("div");
@@ -87,7 +87,7 @@ export async function exportarPdf(botao: HTMLButtonElement, rotulo: string, titu
   } finally {
     caixa.remove();
     botao.disabled = false;
-    setTimeout(() => (botao.textContent = original), 3000);
+    setTimeout(() => (botao.innerHTML = original), 3000);
   }
 }
 
@@ -102,7 +102,7 @@ export async function exportarPdfCompleto(
   titulo: string,
   partes: Array<{ titulo: string; html: string }>,
 ): Promise<Blob | undefined> {
-  const original = botao.textContent;
+  const original = botao.innerHTML;
   botao.disabled = true;
   const caixa = document.createElement("div");
   caixa.style.cssText = "position:fixed;left:-10000px;top:0;";
@@ -154,7 +154,7 @@ export async function exportarPdfCompleto(
   } finally {
     caixa.remove();
     botao.disabled = false;
-    setTimeout(() => (botao.textContent = original), 3000);
+    setTimeout(() => (botao.innerHTML = original), 3000);
   }
   return blob;
 }

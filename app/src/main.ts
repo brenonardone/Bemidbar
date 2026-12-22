@@ -145,6 +145,13 @@ function realcar(raiz: HTMLElement): HTMLElement | null {
 
 /* ---------- telas ---------- */
 
+/** Ícones de linha (16px, traço de 1.6), no lugar de emojis. */
+const ICONE = {
+  play: `<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 3.2v9.6L12.6 8z" fill="currentColor"/></svg>`,
+  alvo: `<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><circle cx="8" cy="8" r="3.2"/><circle cx="8" cy="8" r=".6" fill="currentColor"/></svg>`,
+  baixar: `<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.6 7.4 8 10.8l3.4-3.4M3 13.5h10"/></svg>`,
+};
+
 /** Fora do claude.ai (GitHub Pages ou o arquivo aberto no computador), os painéis estão lado a lado em dist/: o link é relativo. */
 const foraDoClaude = /github\.io$/.test(location.hostname) || location.protocol === "file:";
 const linkPainel = (p: { id: string; url: string }) => (foraDoClaude ? `${p.id}.html` : p.url);
@@ -354,11 +361,11 @@ function vLeitor(e: Estudo, voltar: string, voltarTxt: string, partesTxt: string
     <header class="leitor-cab card">
       <span class="rotulo">${escapeHtml([e.tipo, e.serie].filter(Boolean).join(" · "))}</span>
       <h1>${escapeHtml(e.titulo)}</h1>
-      ${e.video ? `<a class="do-estudo" href="${escapeHtml(e.video)}" target="_blank" rel="noopener">▶ Assistir à pregação no YouTube</a>` : ""}
+      ${e.video ? `<a class="do-estudo" href="${escapeHtml(e.video)}" target="_blank" rel="noopener">Assistir à pregação no YouTube ↗</a>` : ""}
       <div class="acoes-leitor">
-        <button type="button" class="exportar apresentar" id="apresentar">▶ Apresentação</button>
-        ${temAlvo(e.html) ? `<button type="button" class="exportar alvo" id="alvo">🎯 Mensagem Alvo</button>` : ""}
-        <button type="button" class="exportar" id="exportar-pdf">⤓ Exportar PDF</button>
+        <button type="button" class="exportar apresentar" id="apresentar">${ICONE.play}Apresentação</button>
+        ${temAlvo(e.html) ? `<button type="button" class="exportar alvo" id="alvo">${ICONE.alvo}Mensagem Alvo</button>` : ""}
+        <button type="button" class="exportar" id="exportar-pdf">${ICONE.baixar}Exportar PDF</button>
       </div>
       ${refs.length ? `<details class="refs"><summary>Passagens citadas (${refs.length})</summary><div class="chips">${refs.map(botaoRef).join("")}</div></details>` : ""}
     </header>
@@ -710,9 +717,9 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
       <span class="rotulo">${escapeHtml(l.autor || rotuloPadrao)}</span>
       <h1>${escapeHtml(l.titulo)}</h1>
       <div class="acoes-leitor">
-        <button type="button" class="exportar apresentar" id="apresentar">▶ Apresentação</button>
-        ${temAlvo(p.html) ? `<button type="button" class="exportar alvo" id="alvo">🎯 Mensagem Alvo</button>` : ""}
-        <button type="button" class="exportar" id="exportar-pdf">${base === "personagem" ? `⤓ Exportar PDF completo (${l.partes.length} capítulos)` : "⤓ Exportar PDF desta parte"}</button>
+        <button type="button" class="exportar apresentar" id="apresentar">${ICONE.play}Apresentação</button>
+        ${temAlvo(p.html) ? `<button type="button" class="exportar alvo" id="alvo">${ICONE.alvo}Mensagem Alvo</button>` : ""}
+        <button type="button" class="exportar" id="exportar-pdf">${ICONE.baixar}${base === "personagem" ? `Exportar PDF completo (${l.partes.length} capítulos)` : "Exportar PDF desta parte"}</button>
       </div>
     </header>
     <div class="livro-grade">

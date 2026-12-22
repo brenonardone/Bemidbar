@@ -76,6 +76,10 @@ Também dá para baixar o repositório e abrir o arquivo do painel no computador
 - **⤓ Exportar PDF:** o estudo inteiro em PDF (nos personagens, a vida completa num só arquivo, com capa e índice).
 - **Esboços e Glossário automáticos:** a parte 7 de cada estudo (divisão homilética) entra na aba Esboços; a tabela de palavras-chave do hebraico e do grego entra no Glossário.
 
+### O visual
+
+Um design system próprio, definido em tokens no topo de `app/src/styles.css`: papel calmo, tinta firme e um único acento cor de vinho; serifa para ler a Escritura e sans para operar a ferramenta; tema claro e escuro; tabelas, listas e fios finos no lugar de enfeites.
+
 ### Como o código está organizado
 
 | Arquivo | O que faz |
