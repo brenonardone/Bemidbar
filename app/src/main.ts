@@ -1068,3 +1068,8 @@ document.addEventListener("keydown", (ev) => {
   const tr = (ev.target as HTMLElement).closest?.<HTMLElement>(".tabela-pers tr[data-href]");
   if (tr && ev.key === "Enter") location.hash = tr.dataset.href!;
 });
+
+// aplicativo (GitHub Pages): o service worker guarda os painéis abertos para ler sem internet
+if (/github\.io$/.test(location.hostname) && "serviceWorker" in navigator) {
+  navigator.serviceWorker.register("../../sw.js").catch(() => {});
+}

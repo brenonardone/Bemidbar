@@ -1,0 +1,17 @@
+{
+  "name": "Bemidbar",
+  "short_name": "Bemidbar",
+  "description": "Biblioteca de estudo bíblico e preparo de pregação: estudos de capítulo, personagens, esboços, glossário, sermões e anotações.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f6f2",
+  "theme_color": "#8a1c2c",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

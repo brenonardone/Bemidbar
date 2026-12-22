@@ -67,6 +67,14 @@ Os painéis prontos estão em [`app/dist/`](app/dist/) e abrem direto no navegad
 
 Também dá para baixar o repositório e abrir o arquivo do painel no computador.
 
+### Instalar no celular (aplicativo)
+
+O site é um aplicativo instalável (PWA): ícone próprio, tela cheia e leitura sem internet. Ele se atualiza sozinho sempre que há conexão.
+
+- **Android (Chrome):** abra o site → menu ⋮ → **Instalar app** (ou "Adicionar à tela inicial").
+- **iPhone (Safari):** abra o site → **Compartilhar** → **Adicionar à Tela de Início**.
+- **Sem internet:** na página inicial, **Guardar no aparelho** baixa os 9 painéis (cerca de 30 MB); os painéis abertos também ficam guardados.
+
 ### O que cada painel faz
 
 - **Abas:** Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Cenários, O Comum Extraordinário, Personagens, Pregadores, Encontro com a Palavra, Manuscritos e Outros painéis. Cada painel mostra só as abas que têm conteúdo.

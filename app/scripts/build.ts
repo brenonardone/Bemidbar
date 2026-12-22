@@ -482,6 +482,13 @@ async function main(): Promise<void> {
 <title>Bemidbar · ${p.nome}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Bemidbar · ${p.nome}: estudos bíblicos, esboços e glossário">
+<meta name="theme-color" content="#8a1c2c">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../icones/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bemidbar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
