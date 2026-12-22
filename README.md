@@ -79,7 +79,7 @@ O site é um aplicativo instalável (PWA): ícone próprio, tela cheia e leitura
 
 - **Abas:** Início, Estudos, Esboços Homiléticos, Estudos de Livros, Glossário, Cenários, O Comum Extraordinário, Personagens, Pregadores, Encontro com a Palavra, Manuscritos e Outros painéis. Cada painel mostra só as abas que têm conteúdo.
 - **Busca:** por palavra, tema ou passagem bíblica (ex.: "Rm 8:28", "graça", "Moisés").
-- **▶ Apresentação:** transforma o estudo numa aula de até 20 slides, no estilo "Telemetria": papel claro, vermelho e bordô, cards de vidro, trilha de slides, relógio e tempo de leitura calculado pelo tamanho do texto (ritmo calmo, normal ou rápido).
+- **Apresentação:** transforma o estudo numa aula de até 20 slides, no mesmo visual do painel (papel liso, um campo vinho para o texto bíblico, trilha de slides), com relógio e tempo de leitura calculado pelo tamanho do texto (ritmo calmo, normal ou rápido).
 - **🎯 Mensagem Alvo:** um devocional rápido, em poucos slides, direto ao ponto: a verdade central, os pontos com uma linha de explicação, Cristo no texto, aplicações para a vida pessoal, a família e a igreja, perguntas para refletir e um passo para a semana.
 - **⤓ Exportar PDF:** o estudo inteiro em PDF (nos personagens, a vida completa num só arquivo, com capa e índice).
 - **Esboços e Glossário automáticos:** a parte 7 de cada estudo (divisão homilética) entra na aba Esboços; a tabela de palavras-chave do hebraico e do grego entra no Glossário.

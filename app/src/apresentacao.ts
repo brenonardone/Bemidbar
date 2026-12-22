@@ -337,7 +337,7 @@ function geral(ps: Parte[], rotulo: string): Slide[] {
   return sl;
 }
 
-/* ---------- a tela: no estilo da Telemetria (papel claro, vermelho e bordô, vidro, trilha de capítulos) ---------- */
+/* ---------- a tela: no design system do Bemidbar (papel, tinta, um acento; trilha de slides) ---------- */
 
 /** Ritmos de leitura: o tempo de cada slide sai do número de palavras que ele mostra. */
 const RITMOS = [
@@ -368,87 +368,8 @@ const mmss = (ms: number) => {
   const s = Math.max(0, Math.ceil(ms / 1000));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 };
-const EOUT = "cubic-bezier(.16,1,.3,1)";
-const EIN = "cubic-bezier(.7,0,.84,0)";
 const reduz = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** O céu do fundo: estrelas em três camadas que andam devagar e esticam (warp) na troca de slide. */
-function ceu(canvas: HTMLCanvasElement) {
-  const cx = canvas.getContext("2d");
-  const parado = { warp: (_d: number) => {}, parar: () => {} };
-  if (!cx) return parado;
-  const CAM = [
-    { r: 0.7, v: 5, a: 0.16, c: "122,20,20" },
-    { r: 1.1, v: 11, a: 0.22, c: "34,26,22" },
-    { r: 1.7, v: 22, a: 0.3, c: "230,0,0" },
-  ];
-  let est: Array<{ x: number; y: number; k: number }> = [];
-  let w = 0;
-  let h = 0;
-  let raf = 0;
-  let t0 = performance.now();
-  let warpT = -1;
-  let warpDir = 1;
-  const semMov = reduz();
-  const tamanho = () => {
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
-    w = canvas.clientWidth;
-    h = canvas.clientHeight;
-    canvas.width = Math.round(w * dpr);
-    canvas.height = Math.round(h * dpr);
-    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    est = Array.from({ length: Math.round((w * h) / 6500) }, () => ({ x: Math.random() * w, y: Math.random() * h, k: Math.floor(Math.random() * 3) }));
-    if (semMov) quadro(performance.now());
-  };
-  const quadro = (t: number) => {
-    const dt = Math.min(64, t - t0) / 1000;
-    t0 = t;
-    let wv = 0;
-    if (warpT >= 0) {
-      const k = (t - warpT) / 1100;
-      if (k >= 1) warpT = -1;
-      else wv = Math.sin(Math.PI * k);
-    }
-    cx.clearRect(0, 0, w, h);
-    for (const e of est) {
-      const L = CAM[e.k];
-      if (!semMov) e.x -= L.v * (1 + wv * 28) * warpDir * dt;
-      if (e.x < -200) e.x += w + 200;
-      else if (e.x > w + 200) e.x -= w + 200;
-      cx.strokeStyle = cx.fillStyle = `rgba(${L.c},${L.a})`;
-      if (wv > 0.05) {
-        cx.lineWidth = L.r;
-        cx.beginPath();
-        cx.moveTo(e.x, e.y);
-        cx.lineTo(e.x + L.v * wv * 5 * warpDir, e.y);
-        cx.stroke();
-      } else {
-        cx.beginPath();
-        cx.arc(e.x, e.y, L.r, 0, Math.PI * 2);
-        cx.fill();
-      }
-    }
-    if (!semMov) raf = requestAnimationFrame(quadro);
-  };
-  tamanho();
-  window.addEventListener("resize", tamanho);
-  if (!semMov) raf = requestAnimationFrame(quadro);
-  return {
-    warp: (d: number) => {
-      warpDir = d;
-      warpT = performance.now();
-    },
-    parar: () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("resize", tamanho);
-    },
-  };
-}
-
-/** Onde fica o brilho do fundo em cada slide (ele passeia pela tela). */
-const BRILHO = [
-  [-35, -45], [25, -40], [40, 5], [-10, 20], [-45, -5], [30, 25], [-25, -25], [5, -50],
-];
 
 /* ---------- Mensagem Alvo: um devocional rápido, direto ao ponto do texto ---------- */
 
@@ -653,9 +574,6 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
   ov.setAttribute("aria-label", `${alvo ? "Mensagem Alvo" : "Apresentação"}: ${titulo}`);
   if (alvo) ov.classList.add("ap-modo-alvo");
   ov.innerHTML = `
-    <div class="ap-brilho" aria-hidden="true"></div>
-    <canvas class="ap-ceu" aria-hidden="true"></canvas>
-    <div class="ap-grade" aria-hidden="true"></div>
     <header class="ap-hud">
       <div class="ap-marca"><span class="ap-mk" lang="he">ב</span><b>${alvo ? "Mensagem Alvo" : "Bemidbar"}</b></div>
       <div class="ap-missao">${e(rotulo)} · <em>${e(titulo)}</em></div>
@@ -698,8 +616,7 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
   const feito = $<HTMLElement>("#ap-feito");
   const onde = $<HTMLElement>("#ap-onde");
   const marcas = $<HTMLElement>("#ap-marcas");
-  const brilho = $<HTMLElement>(".ap-brilho");
-  const estrelas = ceu($<HTMLCanvasElement>(".ap-ceu"));
+  const estrelas = { warp: (_d: number) => {}, parar: () => {} };
   let i = 0;
   let tocando = !reduz();
   let decorrido = 0;
@@ -716,7 +633,7 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
     if (alvo)
       return `<div class="ap-capa ap-capa-alvo">
       <section class="ap-card ap-heroi">
-        <span class="ap-olho"><i></i>🎯 Mensagem Alvo · ${e(rotulo)}</span>
+        <span class="ap-olho"><i></i>Mensagem Alvo · ${e(rotulo)}</span>
         <h1>${e(titulo)}</h1>
         <p class="ap-chave ap-chave-alvo">${e(frases(alvo, 300))}</p>
       </section>
@@ -748,7 +665,7 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
         <span class="ap-num" aria-hidden="true">${String(n + 1).padStart(2, "0")}</span>
       </header>
       <div class="ap-corpo">${s.corpo}</div>
-      ${alvo ? "" : `<div class="ap-pe"><button type="button" class="ap-mais" data-ap="completo">📖 Ver a parte completa</button></div>`}
+      ${alvo ? "" : `<div class="ap-pe"><button type="button" class="ap-mais" data-ap="completo">Ver a parte completa</button></div>`}
       <div class="ap-completo prose" hidden>${s.completo}</div>`;
   };
 
@@ -774,41 +691,24 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
     }
   };
 
-  /** A entrada: cabeçalho, cards e pontos aparecem em sequência. */
+  /** A entrada: o conteúdo aparece em sequência curta (ajuda o olho a seguir a ordem de leitura). */
   const entrar = (el: HTMLElement) => {
     if (reduz()) return;
-    const an = (x: Element, k: number, base: number, passo: number, kf?: Keyframe[]) =>
-      (x as HTMLElement).animate(kf ?? [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 650, easing: EOUT, delay: base + Math.min(k, 14) * passo, fill: "backwards" });
-    el.querySelectorAll(".ap-cab > *, .ap-heroi > *").forEach((x, k) => an(x, k, 120, 90, [{ opacity: 0, transform: "translateX(-24px)" }, { opacity: 1, transform: "none" }]));
-    el.querySelectorAll(".ap-card").forEach((x, k) => an(x, k, 260, 120, [{ opacity: 0, transform: "translateY(26px) scale(.98)" }, { opacity: 1, transform: "none" }]));
-    el.querySelectorAll(".ap-lista > li, .ap-esboco > li, .ap-dl > dt, .ap-tab tr, .ap-cit, .ap-card > p").forEach((x, k) => an(x, k, 520, 110));
+    const kf: Keyframe[] = [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }];
+    el.querySelectorAll(".ap-cab > *, .ap-heroi > *, .ap-card").forEach((x, k) =>
+      (x as HTMLElement).animate(kf, { duration: 220, easing: "ease-out", delay: 40 + Math.min(k, 8) * 40, fill: "backwards" }),
+    );
   };
 
-  /** As trocas de slide variam: deslizar, aproximar, cortina vermelha, círculo. */
-  const trocar = (sai: HTMLElement | null, entra: HTMLElement, d: number, n: number) => {
+  /** A troca de slide: um esmaecer curto com leve deslocamento na direção do avanço. */
+  const trocar = (sai: HTMLElement | null, entra: HTMLElement, d: number, _n: number) => {
     if (!sai || reduz()) {
       sai?.remove();
       return;
     }
     const fim = () => sai.remove();
-    const tipo = n % 4;
-    if (tipo === 0) {
-      sai.animate([{ opacity: 1, transform: "none", filter: "blur(0)" }, { opacity: 0, transform: `translateX(${-70 * d}px)`, filter: "blur(6px)" }], { duration: 420, easing: EIN, fill: "forwards" }).finished.then(fim, fim);
-      entra.animate([{ opacity: 0, transform: `translateX(${90 * d}px)` }, { opacity: 1, transform: "none" }], { duration: 700, delay: 160, easing: EOUT, fill: "backwards" });
-    } else if (tipo === 1) {
-      sai.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "scale(1.05)" }], { duration: 380, easing: EIN, fill: "forwards" }).finished.then(fim, fim);
-      entra.animate([{ opacity: 0, transform: "scale(.93)" }, { opacity: 1, transform: "none" }], { duration: 760, delay: 140, easing: EOUT, fill: "backwards" });
-    } else if (tipo === 2) {
-      const c = document.createElement("div");
-      c.className = "ap-cortina";
-      palco.append(c);
-      c.animate([{ transform: `translateX(${d > 0 ? "-100%" : "100%"})` }, { transform: "translateX(0)" }, { transform: `translateX(${d > 0 ? "100%" : "-100%"})` }], { duration: 900, easing: "cubic-bezier(.65,0,.35,1)" }).finished.then(() => c.remove(), () => c.remove());
-      sai.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, delay: 250, fill: "forwards" }).finished.then(fim, fim);
-      entra.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 430, fill: "backwards" });
-    } else {
-      sai.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 500, fill: "forwards" }).finished.then(fim, fim);
-      entra.animate([{ clipPath: "circle(0% at 50% 45%)" }, { clipPath: "circle(150% at 50% 45%)" }], { duration: 900, easing: "cubic-bezier(.65,0,.35,1)", fill: "backwards" });
-    }
+    sai.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, easing: "ease-in", fill: "forwards" }).finished.then(fim, fim);
+    entra.animate([{ opacity: 0, transform: `translateX(${12 * d}px)` }, { opacity: 1, transform: "none" }], { duration: 220, delay: 100, easing: "ease-out", fill: "backwards" });
   };
 
   const atualizarRelogio = () => {
@@ -851,8 +751,6 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
       estrelas.warp(d);
     } else velho?.remove();
     entrar(el);
-    const [bx, by] = BRILHO[n % BRILHO.length];
-    brilho.style.transform = `translate(calc(${bx}vmax), calc(${by}vmax))`;
     marcas.querySelectorAll("button").forEach((b) => {
       const k = Number(b.dataset.n);
       b.classList.toggle("feito", k < i);
@@ -893,7 +791,7 @@ function abrir(rotulo: string, titulo: string, slides: Slide[], chave: string, a
     const ab = abrir ?? c.hidden;
     c.hidden = !ab;
     atual.classList.toggle("ap-lendo", ab);
-    b.textContent = ab ? "✕ Voltar ao slide" : "📖 Ver a parte completa";
+    b.textContent = ab ? "Voltar ao slide" : "Ver a parte completa";
     if (ab) {
       c.scrollTop = 0;
       definirPlay(false);
