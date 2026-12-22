@@ -11,7 +11,7 @@
   --c-sunken: #f1eee8;
   --c-ink: #1d1a17;
   --c-ink-2: #4f4943;
-  --c-ink-3: #857e76;
+  --c-ink-3: #6f6962;
   --c-line: #e4dfd7;
   --c-line-strong: #cfc8be;
   --c-accent: #8a1c2c;
@@ -248,6 +248,11 @@ mark { background: var(--c-highlight); color: inherit; border-radius: 2px; paddi
 #texto { scroll-margin-top: 130px; }
 #texto.tudo .proxima { display: none; }
 .parte { font: var(--t-label); color: var(--c-accent); }
+
+/* pular para o conteúdo (teclado e leitores de tela) */
+.pular { position: absolute; left: var(--s-4); top: -60px; z-index: 40; padding: var(--s-2) var(--s-3); background: var(--c-accent); color: var(--c-accent-ink); border-radius: var(--r-2); font: 500 14px/1 var(--f-ui); text-decoration: none; }
+.pular:focus { top: calc(env(safe-area-inset-top, 0px) + var(--s-2)); }
+.nota-lista { margin: 0; font: var(--t-small); color: var(--c-ink-3); }
 
 /* listas de resultados e cartões de conteúdo */
 .grupo { margin: var(--s-4) 0 0; color: var(--c-ink-2); font-weight: 600; }
@@ -655,3 +660,35 @@ ol.ap-lista > li::before {
 .tabela-pers td a { color: var(--c-ink); font-weight: 600; text-decoration: none; }
 .tabela-pers tbody tr:hover td a { color: var(--c-accent); }
 .tabela-pers .tp-n { font: var(--t-data); color: var(--c-ink-3); white-space: nowrap; width: 1%; }
+
+/* coleções em lista: uma linha por item, rótulo à esquerda, título e resumo à direita
+   (mais fácil de percorrer do que uma grade de cards; os livros da Bíblia e os cenários, que são visuais, continuam em grade) */
+.resultados:not(.livros-painel):not(.cenarios) {
+  display: flex; flex-direction: column; gap: 0;
+  background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-3); overflow: hidden;
+}
+.resultados:not(.livros-painel):not(.cenarios) > .res {
+  display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); column-gap: var(--s-5); row-gap: 4px; align-items: baseline;
+  border: 0; border-bottom: 1px solid var(--c-line); border-radius: 0; padding: var(--s-3) var(--s-4); background: transparent;
+}
+.resultados:not(.livros-painel):not(.cenarios) > .res:last-child { border-bottom: 0; }
+.resultados:not(.livros-painel):not(.cenarios) > .res > * { grid-column: 2; }
+.resultados:not(.livros-painel):not(.cenarios) > .res > .rotulo { grid-column: 1; grid-row: 1 / span 3; }
+.resultados:not(.livros-painel):not(.cenarios) > .res:hover { background: var(--c-sunken); box-shadow: none; }
+.resultados:not(.livros-painel):not(.cenarios) > .res:hover strong { color: var(--c-accent); }
+@media (max-width: 640px) {
+  .resultados:not(.livros-painel):not(.cenarios) > .res { grid-template-columns: minmax(0, 1fr); }
+  .resultados:not(.livros-painel):not(.cenarios) > .res > .rotulo { grid-column: 1; grid-row: auto; }
+  .resultados:not(.livros-painel):not(.cenarios) > .res > * { grid-column: 1; }
+}
+
+/* dica do atalho "/" dentro da busca (só em telas com teclado) */
+#form-busca { position: relative; }
+@media (hover: hover) and (min-width: 641px) {
+  #form-busca::after {
+    content: "/"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+    min-width: 20px; height: 20px; display: grid; place-items: center; padding: 0 5px;
+    font: 500 11px/1 var(--f-mono); color: var(--c-ink-3); border: 1px solid var(--c-line-strong); border-radius: var(--r-1); pointer-events: none;
+  }
+  #form-busca:focus-within::after { display: none; }
+}

@@ -272,19 +272,59 @@ function vLista(
     </div>
     ${
       exigeFiltro && !f.tipo && !f.livro
-        ? `<div class="card vazio-card"><p><b>${itens.length} estudos.</b></p><p>Escolha um tipo ou um livro da Bíblia para ver os estudos.</p></div>`
+        ? indiceLivros(itens, livros, capitulo)
         : lista.length
           ? `<div class="resultados">${lista.map((e) => cartaoEstudo(e, "", rota)).join("")}</div>`
           : `<div class="card vazio-card"><p>${
               f.livro ? `Ainda não há ${escapeHtml(titulo.toLowerCase())} de ${escapeHtml(NOME_LIVRO[f.livro])}.` : "Nada com esses filtros."
             }</p></div>`
     }`;
+  app.querySelectorAll<HTMLElement>("[data-livro-f]").forEach((tr) => {
+    const ir = () => {
+      f.livro = tr.dataset.livroF!;
+      refazer();
+      window.scrollTo(0, 0);
+    };
+    tr.addEventListener("click", ir);
+    tr.addEventListener("keydown", (ev) => ev.key === "Enter" && ir());
+  });
   for (const k of ["tipo", "livro"] as const) {
     ($(`#f-${k}`) as HTMLSelectElement).addEventListener("change", (ev) => {
       f[k] = (ev.target as HTMLSelectElement).value;
       refazer();
     });
   }
+}
+
+/** Sem filtro, os estudos aparecem como um índice: um livro por linha, com quantos estudos e quais capítulos. */
+function indiceLivros(itens: Estudo[], livros: string[], capitulo: (e: Estudo) => number): string {
+  const faixas = (ns: number[]) => {
+    const v = [...new Set(ns.filter(Boolean))].sort((a, b) => a - b);
+    const out: string[] = [];
+    for (let i = 0; i < v.length; ) {
+      let j = i;
+      while (j + 1 < v.length && v[j + 1] === v[j] + 1) j++;
+      out.push(i === j ? `${v[i]}` : `${v[i]}–${v[j]}`);
+      i = j + 1;
+    }
+    return out.join(", ");
+  };
+  const linhas = livros
+    .map((l) => ({ l, es: itens.filter((e) => norm(e.serie) === norm(NOME_LIVRO[l] ?? "")) }))
+    .filter((x) => x.es.length);
+  const temas = itens.filter((e) => e.tipo === "Temático").length;
+  if (!linhas.length) return `<div class="resultados">${itens.map((e) => cartaoEstudo(e, "", "estudo")).join("")}</div>`;
+  return `<div class="card tabela-pers"><table>
+    <thead><tr><th>Livro</th><th>Estudos</th><th>Capítulos</th></tr></thead>
+    <tbody>${linhas
+      .map(
+        ({ l, es }) => `<tr data-livro-f="${l}" tabindex="0" role="link">
+        <td><a href="#estudos" onclick="return false">${escapeHtml(NOME_LIVRO[l])}</a></td>
+        <td class="tp-n">${es.length}</td>
+        <td>${escapeHtml(faixas(es.map(capitulo)))}</td>
+      </tr>`,
+      )
+      .join("")}</tbody></table></div>${temas ? `<p class="nota-lista">${temas} estudos temáticos: escolha "Temático" no filtro.</p>` : ""}`;
 }
 
 function vEstudos(): void {
@@ -1073,3 +1113,16 @@ document.addEventListener("keydown", (ev) => {
 if (/github\.io$/.test(location.hostname) && "serviceWorker" in navigator) {
   navigator.serviceWorker.register("../../sw.js").catch(() => {});
 }
+
+// atalho de teclado: "/" leva à busca (como nas ferramentas de produtividade)
+document.addEventListener("keydown", (ev) => {
+  const alvo = ev.target as HTMLElement;
+  if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(alvo.tagName) || alvo.isContentEditable || document.body.classList.contains("ap-aberta")) return;
+  const b = document.getElementById("busca") as HTMLInputElement | null;
+  if (b) {
+    ev.preventDefault();
+    b.focus();
+    b.select();
+  }
+});

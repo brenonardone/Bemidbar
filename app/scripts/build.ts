@@ -495,10 +495,11 @@ async function main(): Promise<void> {
 <style>${css}</style>
 <div class="fundo-brilho" aria-hidden="true"></div>
 <div class="fundo-grade" aria-hidden="true"></div>
+<a class="pular" href="#app">Pular para o conteúdo</a>
 <header class="topo">
   <div class="topo-in">
     <a class="marca" href="#inicio"><b>Bemidbar</b><i>${p.nome}</i></a>
-    <form id="form-busca" role="search"><input id="busca" type="search" autocomplete="off" placeholder="Pesquise neste painel: um livro, tema ou passagem…" aria-label="Pesquisar livro, tema ou passagem bíblica"></form>
+    <form id="form-busca" role="search"><input id="busca" type="search" autocomplete="off" placeholder="Pesquisar livro, tema ou passagem" aria-label="Pesquisar livro, tema ou passagem bíblica"></form>
     <nav id="abas" aria-label="Seções"></nav>
   </div>
 </header>
