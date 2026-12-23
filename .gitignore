@@ -11,3 +11,7 @@ Estudos Semanais/**/transcricoes/
 devarim/sermoes/*
 !devarim/sermoes/LEIA-ME.md
 devarim/node_modules/
+
+# Salmos: os JSON com transcricoes de terceiros ficam so no computador, nunca no repositorio
+salmos/fontes/
+salmos/node_modules/

@@ -45,6 +45,10 @@
 
 Na pasta [`devarim/`](devarim/) fica o **Devarim**, um aplicativo à parte para desenvolver, editar e pregar sermões expositivos a partir de um texto-base: editor por blocos com perguntas-guia, exposição versículo por versículo, modo Púlpito, slides e exportação em PDF, Word e Markdown. Site: https://brenonardone.github.io/Bemidbar/devarim/. Os sermões ficam no aparelho; a pasta `devarim/sermoes/` não vai para o repositório.
 
+## Salmos (estudo dos Salmos)
+
+Na pasta [`salmos/`](salmos/) fica o **Salmos**, um aplicativo à parte com o estudo completo de cada salmo, compilado de sermões e estudos de autores reformados encontrados no YouTube. O pastor manda o arquivo `salmo_NNN.json` (gerado pelo robô `salmos.py`) na conversa, e o Claude Code segue o [`salmos/PROMPT.md`](salmos/PROMPT.md): lê todas as transcrições, escreve o estudo em `salmos/estudos/` e publica em https://brenonardone.github.io/Bemidbar/salmos/. As transcrições não vão para o repositório; entra só o estudo.
+
 ## O app
 
 O app (`app/`) lê os arquivos Markdown do repositório e gera **um painel por grupo** (um arquivo HTML único, que funciona sozinho, sem servidor). Cada painel tem só o seu conteúdo e links para os outros.
