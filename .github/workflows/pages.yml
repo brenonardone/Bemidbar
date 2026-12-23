@@ -29,6 +29,8 @@ jobs:
           cp index.html .nojekyll manifest.webmanifest sw.js _site/
           cp -r icones _site/
           cp app/dist/*.html _site/app/dist/
+          mkdir -p _site/devarim
+          cp -r devarim/dist/. _site/devarim/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

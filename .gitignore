@@ -5,3 +5,9 @@ app/dist/encontro.html
 
 # Transcrições de vídeos de terceiros (Estudos Semanais): ficam só no computador, nunca no repositório
 Estudos Semanais/**/transcricoes/
+
+# Devarim: sermões exportados ficam só no computador (o repositório é público e o backup envia tudo ao main).
+# Para publicar um sermão, o pastor pede, e ele entra com "git add -f".
+devarim/sermoes/*
+!devarim/sermoes/LEIA-ME.md
+devarim/node_modules/
