@@ -11,7 +11,7 @@ atualizado_em: 2026-12-23
 
 # Salmo 1: Os dois caminhos
 
-> **Sobre este estudo.** O arquivo `salmo_001.json` trouxe 30 vídeos de pregadores e canais reformados, mas **nenhum veio com transcrição**: o YouTube bloqueou o download de todas as legendas (erro 429, "Too Many Requests"). Por isso, **nada neste estudo é atribuído aos pregadores dos vídeos**. O que está aqui são **notas do estudo** (texto, hebraico, contexto, teologia e comentários clássicos), escritas de memória e marcadas para conferir. Quando o robô conseguir baixar as transcrições e um JSON novo chegar, as falas dos pregadores entram nas seções 5, 9 e 10, sem perder o que já está aqui. A lista dos 30 vídeos está em **Fontes**.
+> **Sobre este estudo.** O arquivo `salmo_001.json` trouxe 30 vídeos de pregadores e canais reformados, mas **nenhum veio com transcrição**: o YouTube bloqueou o download de todas as legendas (erro 429, "Too Many Requests"). Por isso, **nada neste estudo é atribuído aos pregadores dos vídeos**. O que está aqui são **notas do estudo** (texto, hebraico, contexto, teologia e comentários clássicos), escritas de memória e marcadas para conferir. Quando o robô conseguir baixar as transcrições e um JSON novo chegar, as falas dos pregadores entram nas seções 5, 9 e 10, sem perder o que já está aqui. A lista dos 30 vídeos está em **Fontes**. No fim do estudo, a seção **Aprofundamento** responde às cinco perguntas de pesquisa do pastor.
 
 ## 1. Ficha
 
@@ -276,6 +276,144 @@ O Salmo 1 é uma porta estreita no começo de um livro largo. Antes de cantar, c
 > **Frase-síntese:** a vida tem dois caminhos; a Palavra mostra qual é o seu, e o SENHOR conhece os que andam no dele.
 
 **Oração.** Senhor, nós confessamos que muitas vezes andamos, paramos e nos assentamos onde não devíamos. Obrigado por Cristo, o Justo, que nunca se desviou e foi tratado como palha em nosso lugar. Planta-nos junto às tuas águas. Dá-nos prazer na tua Palavra, para meditar nela de dia e de noite, e fruto no tempo que tu escolheres. Guarda o nosso caminho, porque tu o conheces. Em nome de Jesus. Amém.
+
+## Aprofundamento: cinco perguntas do pastor
+
+*Pesquisa pedida pelo pastor em 23/12/2026. Tudo aqui é **nota do estudo**: vem de léxicos, do texto hebraico, da Septuaginta e dos comentários clássicos, de memória. Confira o hebraico num léxico (Holladay, BDB ou HALOT), o grego numa edição da Septuaginta e as frases dos comentaristas nas obras deles: são sínteses, não citações literais. Nada aqui foi dito pelos pregadores dos vídeos (as transcrições ainda não chegaram).*
+
+### 1. O que é um ímpio, um pecador e um escarnecedor?
+
+O v. 1 não usa três sinônimos para enfeitar a frase. Cada palavra mostra um lado do mal, e juntas elas descrevem um endurecimento.
+
+| | Ímpio | Pecador | Escarnecedor |
+|---|---|---|---|
+| **Hebraico** | רָשָׁע *rasha'* (plural *resha'im*) | חַטָּא *chatta'* (plural *chatta'im*) | לֵץ *lets* (plural *letsim*) |
+| **Raiz e sentido** | O culpado, o que está errado diante do juiz. É o oposto de *tsaddiq*, "justo" | De *chata'*, "errar o alvo" (Jz 20:16: os fundibulários que "não erravam" a pedra). A forma *chatta'* é de hábito: não quem tropeçou uma vez, mas quem vive errando o alvo | De *lits*, "zombar", "fazer pouco". O que ri do que é santo e não aceita correção |
+| **Septuaginta** | *asebēs*, "sem reverência", sem temor de Deus | *hamartōlos*, "pecador" | *loimos*, "peste", "praga" (a tradução vê o zombador como alguém que contamina os outros) |
+| **Onde mais aparece** | Sl 1:4-6; 37; 73; Pv 10 (o par justo × ímpio); Ez 18:21-24 | Gn 13:13 (os homens de Sodoma); Sl 104:35; Pv 1:10 | Pv 1:22; 9:7-8; 13:1; 21:24 ("soberbo, presumido, zombador é o seu nome"); 2Pe 3:3 |
+| **O que define** | A **posição** diante de Deus: culpado, fora da aliança | A **prática**: uma vida que não acerta o alvo da vontade de Deus | A **atitude**: o desprezo, o coração que já não aceita ser ensinado |
+
+**O ímpio (*rasha'*).** É a palavra mais importante das três, porque é a que o salmo retoma nos vv. 4, 5 e 6. No Antigo Testamento, *rasha'* é linguagem de tribunal: num processo, um é declarado *tsaddiq* (justo, inocente) e o outro *rasha'* (culpado) (Dt 25:1; Êx 23:7). Por isso o ímpio não é, em primeiro lugar, alguém muito violento ou escandaloso; é alguém que vive sem Deus como referência, e por isso está em culpa diante dele. O ímpio pode ser educado, religioso e próspero (Sl 73:3-12). O que o define é que Deus não é o centro da sua vida: "Não há temor de Deus diante de seus olhos" (Sl 36:1; Rm 3:18).
+
+**O pecador (*chatta'*).** A palavra chama a atenção para a vida concreta: o alvo errado, repetidas vezes, até virar estilo. Todo homem peca (1Rs 8:46; Rm 3:23), mas o salmo não fala do crente que tropeça e se arrepende (Davi no Salmo 51); fala de quem fez do pecado um caminho e se sente à vontade nele.
+
+**O escarnecedor (*lets*).** É o ponto mais baixo. Provérbios o descreve como alguém que não ouve repreensão (Pv 13:1; 15:12) e que ainda ri de quem a dá (Pv 9:7-8). Ele não só peca: ele zomba da santidade, ridiculariza a fé e faz da piedade uma piada. Pedro avisa que nos últimos dias "virão escarnecedores com os seus escárnios" (2Pe 3:3). O perigo do escarnecedor é que o seu riso contagia: por isso a Septuaginta o chamou de "peste".
+
+**A escada para baixo.** Lidos juntos, os três mostram como o mal endurece: primeiro se vive **sem Deus** (ímpio), depois se vive **contra a vontade de Deus** (pecador), por fim se **zomba de Deus** (escarnecedor). Calvino comenta, em síntese, que o salmista sobe de grau em grau para mostrar que quem começa a se acostumar com o mal acaba perdendo o pudor e se gloriando nele. Matthew Henry vê nos três a mesma progressão: os ímpios são negligentes com Deus, os pecadores são abertos contra ele, e os escarnecedores desafiam a religião. *(Sínteses; confira.)*
+
+**Uma ressalva reformada.** Todos nós, por natureza, estávamos nessa escada (Ef 2:1-3; Tt 3:3). O salmo não divide o mundo em "gente boa" e "gente má" de nascença; divide entre os que a graça tirou da escada e os que continuam descendo. Por isso Paulo pode dizer que Deus "justifica o ímpio" (Rm 4:5): a palavra grega ali é *asebē*, a mesma da Septuaginta no Salmo 1.
+
+### 2. Não anda, não se detém, não se assenta
+
+Os três verbos formam um movimento de corpo que mostra o envolvimento crescente com o pecado.
+
+| Verbo | Hebraico | Imagem | Lugar | O que acontece |
+|---|---|---|---|---|
+| **Anda** | הָלַךְ *halakh* | Passar, caminhar ao lado | **No conselho** (*'atsat*) | A pessoa ouve e se deixa guiar pelo modo de pensar dos ímpios |
+| **Se detém** | עָמַד *'amad* | Parar, ficar em pé, firmar-se | **No caminho** (*derekh*) | A pessoa para no estilo de vida dos pecadores e passa a viver como eles |
+| **Se assenta** | יָשַׁב *yashav* | Sentar, morar, instalar-se | **Na roda** (*moshav*) | A pessoa se instala na companhia dos escarnecedores e participa da zombaria |
+
+**Andar no conselho.** *Halakh*, "andar", é o verbo da conduta no Antigo Testamento (de onde vem *halakhá*, o modo de viver na tradição judaica). "Andar no conselho" é deixar que as ideias de quem não teme a Deus decidam as escolhas: os valores, as prioridades, o que é sucesso, o que é felicidade. O primeiro passo não é um ato escandaloso; é ouvir a voz errada. A queda de Roboão começou assim: ele deixou o conselho dos anciãos e "seguiu o conselho dos jovens" (1Rs 12:8).
+
+**Deter-se no caminho.** *'Amad* é parar e ficar firme. Quem começou a andar no conselho logo para no caminho: já não só ouve, mas adota a prática. O "caminho" (*derekh*) é a palavra-moldura do salmo (vv. 1 e 6): a vida é uma estrada, e cada um está em uma. Pedro, no pátio do sumo sacerdote, mostra a descida: seguiu de longe, ficou junto ao fogo, sentou-se com os servos, e então negou (Lc 22:54-57). *(Ilustração clássica; vários comentaristas a usam.)*
+
+**Assentar-se na roda.** *Yashav* é sentar, mas também morar. A "roda" (*moshav*) é o lugar onde se senta para ficar, a reunião, o círculo. Quem se assentou já não está de passagem: está em casa no meio dos que zombam. É o ponto em que o pecado vira identidade e comunidade.
+
+**O avesso do justo.** O salmo mostra o justo também com o corpo inteiro, mas na direção oposta: em vez de **andar** no conselho dos ímpios, ele **medita** na lei (v. 2); em vez de **se deter** no caminho dos pecadores, ele é **plantado** junto às águas (v. 3); em vez de **se assentar** com os escarnecedores, ele permanece na **congregação dos justos** (v. 5). Deuteronômio 6:7 usa os mesmos verbos para a Palavra: falar dela "assentado em tua casa, e andando pelo caminho, e ao deitar-te, e ao levantar-te". Ou a Palavra acompanha o andar, o parar e o sentar, ou outra voz ocupa esses lugares. *(Nota do estudo.)*
+
+**Para o púlpito.** Spurgeon resume a progressão, em síntese, dizendo que o pecado começa como um viajante, vira hóspede e termina como dono da casa. *(Síntese de uma imagem que Spurgeon usa em* O Tesouro de Davi *e em sermões; confira a forma exata.)*
+
+### 3. Prazer, meditação e lei
+
+O v. 2 é o centro do salmo. Ele explica por que o justo consegue dizer os três "nãos" do v. 1: ele tem um "sim" maior.
+
+**A lei (*torah*, תּוֹרָה).**
+- A palavra vem de *yarah*, "lançar", "apontar", e daí "ensinar", "instruir" (o arqueiro que aponta a flecha; o mestre que aponta o caminho). *Torah* é mais que "lei" no sentido de código jurídico: é a **instrução** de Deus.
+- No Salmo 1, a *torah* inclui os cinco livros de Moisés, mas, na posição em que o salmo está, também todo o ensino de Deus, inclusive o próprio Saltério que vem em seguida. Os 150 salmos foram até divididos em cinco livros, como a Torá de Moisés.
+- O salmo fala da "lei **do SENHOR**" e depois "**na sua lei**". A lei é dele: o prazer não é numa regra impessoal, mas na palavra de alguém que se conhece e se ama.
+- Na leitura reformada, a lei tem três usos: mostrar o pecado e levar a Cristo, conter o mal na sociedade e guiar a vida do crente. O Salmo 1 fala sobretudo do **terceiro uso**: a lei como caminho de vida para quem já foi alcançado pela graça (Calvino, *Institutas* II.7.12, em síntese; confira).
+
+**O prazer (*chefets*, חֵפֶץ).**
+- *Chefets* é o deleite, aquilo em que a vontade se inclina com gosto. A mesma palavra descreve o prazer de Deus: "o SENHOR... tem prazer na misericórdia" (Mq 7:18) e "não tenho prazer na morte do perverso" (Ez 33:11).
+- O justo não obedece porque é obrigado, mas porque gosta. A Palavra é "mais doce do que o mel" (Sl 19:10; 119:103), "a minha delícia" (Sl 119:24, 77, 174).
+- Esse prazer não nasce no coração natural, que "não se sujeita à lei de Deus, nem mesmo pode" (Rm 8:7). É fruto da nova aliança: "Porei a minha lei no seu interior e a escreverei no seu coração" (Jr 31:33; Ez 36:26-27). Paulo pode dizer: "no tocante ao homem interior, tenho prazer na lei de Deus" (Rm 7:22).
+
+**A meditação (*hagah*, הָגָה).**
+- *Hagah* é um som baixo e contínuo: o gemido da pomba (Is 38:14; 59:11), o rosnar do leão sobre a presa (Is 31:4), o murmúrio de quem fala sozinho. A ideia é **ler em voz baixa, repetir, ruminar**. Na Antiguidade, lia-se murmurando; meditar era repetir o texto até ele entrar.
+- A imagem do leão é útil para o púlpito: o leão não larga a presa; fica sobre ela, rosnando. Assim o justo fica sobre a Palavra.
+- **"De dia e de noite"** é um merisma (duas pontas que significam o todo): o tempo inteiro, nas horas claras e nas escuras. Não quer dizer que o justo não trabalha, mas que a Palavra o acompanha em tudo (Js 1:8; Sl 119:97, 148).
+- A meditação bíblica é o oposto da meditação que esvazia a mente: ela **enche** a mente com o que Deus disse e a **dobra** à vontade dele.
+
+**A ordem do versículo.** Primeiro o prazer, depois a meditação. Ninguém medita de dia e de noite naquilo de que não gosta; e quem medita passa a gostar mais. O prazer leva à meditação, e a meditação aprofunda o prazer. *(Nota do estudo.)*
+
+**Os puritanos.** Thomas Watson e Richard Baxter escreveram muito sobre a meditação e insistiam, em síntese, que ler sem meditar é como comer sem digerir: a leitura traz o alimento, a meditação o transforma em força. *(Síntese; confira nos escritos deles sobre meditação.)*
+
+### 4. A árvore plantada, os ribeiros de águas, a folha que não murcha e o fruto no tempo certo
+
+O v. 3 é a única imagem longa do salmo. Cada detalhe tem peso, e a imagem se repete em vários lugares da Bíblia.
+
+**"Árvore plantada" (*'ets shatul*).**
+- *Shatul* não é "nascida", é **plantada** ou **transplantada**. A árvore foi tirada de um lugar e posta junto à água por alguém. A palavra aparece em Jeremias 17:8, Ezequiel 17:8, 22-23 e Salmo 92:13 ("plantados na Casa do SENHOR, florescerão nos átrios do nosso Deus").
+- **A lição:** a estabilidade do justo não é mérito dele. Deus o tirou do caminho dos ímpios e o plantou junto a si. Isaías chama os redimidos de "carvalhos de justiça, plantação do SENHOR, para a sua glória" (Is 61:3).
+
+**"Junto a correntes de águas" (*'al-palguê mayim*).**
+- *Peleg* (plural *palguê*) é um **canal**, um curso de água dividido, como os canais de irrigação dos jardins do antigo Oriente (Egito e Mesopotâmia). Não é um rio selvagem nem a chuva de uma estação: é água que **chega sempre**, conduzida por um jardineiro.
+- Numa terra seca como Israel, uma árvore assim era uma imagem forte: verde no verão, quando tudo em volta seca.
+- **Jeremias 17:5-8** é o melhor comentário: "Bendito o homem que confia no SENHOR... Porque ele é como a árvore plantada junto às águas, que estende as suas raízes para o ribeiro e não receia quando vem o calor, mas a sua folha fica verde; e, no ano de sequidão, não se perturba, nem deixa de dar fruto." Jeremias acrescenta o que o Salmo 1 só sugere: a árvore **não é poupada do calor**; ela atravessa o calor e continua verde.
+- **A linha da Bíblia:** o rio que sai do Éden (Gn 2:10), o rio do templo que faz brotar árvores com folhas que não murcham e fruto todo mês (Ez 47:12), a "água viva" de Jesus (Jo 4:14; 7:37-39, o Espírito) e o rio da vida com a árvore da vida dos dois lados (Ap 22:1-2). O justo do Salmo 1 é uma pequena antecipação do jardim restaurado.
+
+**"Que, no devido tempo, dá o seu fruto" (*'asher piryo yitten be'itto*).**
+- *Be'itto* é "no seu tempo", na estação certa. A árvore não dá fruto todo dia, nem na pressa do dono; dá na hora de Deus.
+- **Duas lições pastorais:** primeiro, há estações sem fruto visível, e isso não quer dizer morte; segundo, o fruto não é para a árvore, é para os outros. O fruto do justo é o caráter (Gl 5:22-23), as boas obras (Ef 2:10; Cl 1:10) e as vidas que ele toca.
+
+**"E cuja folhagem não murcha" (*we'alehu lo'-yibbol*).**
+- *Navel* é "murchar", "secar", "cair": o verbo de Isaías 40:7-8 ("seca-se a erva, e caem as flores... mas a palavra de nosso Deus permanece eternamente"). A ironia é bonita: a folha do justo não murcha porque ele está ligado à Palavra que não murcha.
+- As folhas falam de **vida contínua**, mesmo fora da estação do fruto, e de **perseverança** até a velhice: "Na velhice darão ainda frutos, serão cheios de seiva e de verdor" (Sl 92:14). Woodward lê as folhas como "longevidade sem amargura" ([02:46:00](https://www.youtube.com/watch?v=HQxzCjB2no8&t=9960s)). *(Do fichamento do curso; confira no vídeo.)*
+- Em Apocalipse 22:2, "as folhas da árvore são para a cura das nações": a vida do justo também abençoa os outros.
+
+**"E tudo quanto ele faz será bem-sucedido" (*wekhol 'asher-ya'aseh yatsliach*).**
+- Muitos estudiosos notam que a frase pode ser lida de duas formas: "tudo o que **ele** (o justo) faz prospera" ou "tudo o que **ela** (a árvore) produz prospera". As duas apontam para o mesmo: uma vida plantada em Deus não é desperdiçada.
+- A mesma raiz de Josué 1:8 e de Gênesis 39:2-3, 23: o SENHOR era com José, "e tudo o que ele fazia o SENHOR prosperava", **inclusive na prisão**. A prosperidade bíblica cabe numa cela.
+
+**Que árvore era?** O texto não diz. Os comentaristas pensam na tamareira e no cedro (Sl 92:12, "o justo florescerá como a palmeira, crescerá como o cedro no Líbano") ou na oliveira (Sl 52:8; 128:3). O silêncio parece intencional: o que importa não é a espécie, mas o lugar onde ela foi plantada. *(Nota do estudo.)*
+
+| Detalhe | O que significa | Textos ligados |
+|---|---|---|
+| Plantada | A graça: Deus põe o justo onde ele vive | Sl 92:13; Is 61:3; Jr 17:8 |
+| Correntes de águas | A Palavra e o Espírito, fonte constante | Ez 47:12; Jo 7:37-39; Ap 22:1-2 |
+| Fruto no tempo certo | Caráter e boas obras, na estação de Deus | Gl 5:22-23; Jo 15:5, 8 |
+| Folha que não murcha | Vida contínua e perseverança | Sl 92:14; Is 40:8; Ap 22:2 |
+| Tudo prospera | Uma vida que, em Deus, não é desperdiçada | Js 1:8; Gn 39:23; 1Co 15:58 |
+
+### 5. A diferença entre ímpios e justos no juízo e na congregação
+
+O v. 5 diz: "Por isso, os perversos não prevalecerão no juízo, nem os pecadores, na congregação dos justos." Há duas cenas: um **tribunal** e uma **assembleia**.
+
+**"Não prevalecerão" (*lo'-yaqumu*).**
+- *Qum* é "levantar-se", "ficar de pé". No tribunal antigo, quem era absolvido ficava de pé; o condenado caía ou não conseguia se levantar para se defender. "Quem pode subsistir diante dele?" (Na 1:6; Ml 3:2; Sl 130:3: "Se observares, SENHOR, iniquidades, quem, Senhor, subsistirá?").
+- A palha do v. 4 explica o v. 5: o que não tem peso não fica de pé quando o vento sopra.
+
+**"No juízo" (*bammishpat*).**
+- *Mishpat* é o julgamento, a sentença, o tribunal de Deus.
+- **Duas leituras que se completam:** (1) os juízos de Deus na **história**, quando ele expõe e derruba os ímpios (Sl 37:35-36; 73:17-20); (2) o **juízo final**, onde todos comparecerão (Ec 12:14; Mt 25:31-46; 2Co 5:10; Ap 20:11-15). O juízo histórico é uma prévia do final.
+- **A diferença:** o justo **fica de pé** no juízo, não porque não pecou, mas porque foi justificado. "Quem intentará acusação contra os eleitos de Deus? É Deus quem os justifica" (Rm 8:33-34). O ímpio não fica de pé porque comparece com a própria justiça, que é "trapo da imundícia" (Is 64:6).
+
+**"Na congregação dos justos" (*ba'adat tsaddiqim*).**
+- *'Edah* é a assembleia, a comunidade reunida, a palavra usada para a "congregação de Israel" no deserto (Êx 12:3; Nm 14). É o povo de Deus reunido diante dele.
+- **Hoje** os ímpios podem estar misturados ao povo: o joio no meio do trigo (Mt 13:24-30, 36-43), os peixes bons e ruins na mesma rede (Mt 13:47-50), a palha junto com o grão na eira (Mt 3:12). Nem todos que estão na igreja são da igreja (1Jo 2:19).
+- **No fim** haverá separação. Os ímpios "não se levantarão" na assembleia dos justos: não terão lugar quando Deus reunir os seus (Sl 24:3-5; Ap 21:27; 22:14-15).
+- **Agora,** a igreja exerce, com humildade, uma antecipação dessa separação pela disciplina (Mt 18:15-20; 1Co 5:12-13), sempre com o alvo de restaurar.
+
+| | O justo | O ímpio |
+|---|---|---|
+| **No juízo** | Fica de pé, justificado em Cristo (Rm 8:1, 33-34) | Não se levanta: comparece com a própria culpa (Sl 130:3) |
+| **Na congregação** | Pertence a ela e permanece (Sl 92:13; Hb 12:22-23) | Pode estar misturado hoje, mas não terá lugar no fim (Mt 13:30) |
+| **O que decide** | O SENHOR o conhece (v. 6; 2Tm 2:19) | O seu caminho perece (v. 6; Mt 7:23) |
+| **A imagem** | Árvore: raiz, fruto, folha verde | Palha: leve, sem fruto, levada pelo vento |
+
+**Uma advertência e um consolo.** A advertência: estar na congregação não é o mesmo que pertencer a ela; o Salmo 1 obriga cada ouvinte a perguntar em que caminho está. O consolo: o justo não fica de pé por força própria, mas porque o SENHOR "conhece" o seu caminho (v. 6). Spurgeon comenta, em síntese, que o ímpio pode até se misturar entre os santos aqui, mas no fim ficará do lado de fora, enquanto os justos entram; e que a única esperança do pecador é ser revestido da justiça de outro. *(Síntese; confira em* O Tesouro de Davi.*)*
+
+> **Para o púlpito:** no tribunal de Deus só fica de pé quem está escondido em Cristo; na congregação final só permanece quem foi plantado nele.
 
 ## Fontes
 
