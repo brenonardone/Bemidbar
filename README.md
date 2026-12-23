@@ -47,7 +47,7 @@ Na pasta [`devarim/`](devarim/) fica o **Devarim**, um aplicativo à parte para 
 
 ## Salmos (estudo dos Salmos)
 
-Na pasta [`salmos/`](salmos/) fica o **Salmos**, um aplicativo à parte com o estudo completo de cada salmo, compilado de sermões e estudos de autores reformados encontrados no YouTube. O pastor manda o arquivo `salmo_NNN.json` (gerado pelo robô `salmos.py`) na conversa, e o Claude Code segue o [`salmos/PROMPT.md`](salmos/PROMPT.md): lê todas as transcrições, escreve o estudo em `salmos/estudos/` e publica em https://brenonardone.github.io/Bemidbar/salmos/. As transcrições não vão para o repositório; entra só o estudo.
+Na pasta [`salmos/`](salmos/) fica o **Salmos**, um aplicativo à parte com o estudo completo de cada salmo, compilado de sermões e estudos de autores reformados encontrados no YouTube. O pastor manda o arquivo `salmo_NNN.json` (gerado pelo robô `salmos.py`) na conversa, e o Claude Code segue o [`salmos/PROMPT.md`](salmos/PROMPT.md): lê todas as transcrições, escreve o estudo em `salmos/estudos/` e publica em https://brenonardone.github.io/Bemidbar/salmos/. As transcrições não vão para o repositório; entra só o estudo. **Salmos estudados: 1 de 150** (Salmo 1, ainda sem as falas dos pregadores, porque as transcrições vieram bloqueadas).
 
 ## O app
 
