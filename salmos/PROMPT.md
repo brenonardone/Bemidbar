@@ -2,7 +2,17 @@
 
 Este é o prompt do app **Salmos** (`salmos/`). Ele vale sempre que o pastor mandar na conversa um ou mais arquivos `salmo_NNN.json`. Esses arquivos são gerados pelo robô `salmos.py` (repositório Analogffkt), que pesquisa no YouTube sermões e estudos de autores reformados sobre um salmo e copia as transcrições.
 
-Siga também o `CLAUDE.md` da raiz: responda em português; cite a Bíblia na ordem ARA → ESV → hebraico (com transliteração) → grego da Septuaginta (transliterado); avise para conferir o que for citado de memória; faça uma pergunta por vez; depois de publicar, faça o commit e o push no branch de trabalho e no `main`.
+Siga também o `CLAUDE.md` da raiz: responda em português; faça uma pergunta por vez; depois de publicar, faça o commit e o push no branch de trabalho e no `main`. **No app Salmos vale a regra de linguagem abaixo, que substitui a ordem das quatro línguas do `CLAUDE.md`: os versículos entram só em português (ARA), com um aviso único no topo para conferir na Bíblia.**
+
+## Linguagem (pedido do pastor, permanente)
+
+O estudo precisa ser lido e entendido por qualquer pessoa, do pescador que mal sabe ler ao teólogo. Por isso:
+- **Claro e prático:** frases curtas, palavras do dia a dia, imagens concretas, tom espiritual e caloroso. Profundo, mas simples.
+- **Sem tabelas.** Use parágrafos curtos e listas simples.
+- **Sem traduções longas:** nada de inglês, hebraico ou grego escritos por extenso, nem transliterações. Quando uma palavra do original ajudar, explique o sentido em português numa frase ("a palavra usada aqui lembra alguém que repete baixinho").
+- **Sem termos difíceis:** nada de jargão (merisma, tipologia, sobrescrito, Septuaginta, terceiro uso da lei, hermenêutica...). Se um termo da fé for necessário (justificar, graça, aliança), explique em palavras simples.
+- **Sem notas técnicas espalhadas:** um aviso só, no topo, para conferir os versículos na Bíblia; nada de "(nota do estudo; confira)" em cada parágrafo.
+- **Referências bíblicas** por extenso e curtas: "(João 7:37)", não "(Jo 7:37-39; cf. Ez 47:12)". Poucas e bem escolhidas.
 
 ## O que fazer quando chegar um JSON
 
@@ -22,7 +32,7 @@ Siga também o `CLAUDE.md` da raiz: responda em português; cite a Bíblia na or
 
 - O que um autor "disse" vem **só** da transcrição dele. Não ponha na boca de um pregador algo que ele não falou, nem complete com o que ele costuma ensinar.
 - As falas dos autores entram como **síntese**, com o nome do autor e o link do vídeo. Citação literal só em frase curta (até 2 linhas), entre aspas, com o aviso "(transcrição automática; confira no vídeo)".
-- O que vier do seu conhecimento (hebraico, contexto histórico, comentários clássicos como Calvino, Spurgeon em *O Tesouro de Davi*, Matthew Henry) fica separado do que os autores dos vídeos disseram, marcado como "nota do estudo", com o aviso de conferir. Os "comentários clássicos" são sínteses, não citações literais.
+- O que vier do seu conhecimento (contexto, sentido das palavras, comentários clássicos) entra no texto do estudo, em linguagem simples, e **nunca** é atribuído a um pregador dos vídeos. Os pregadores só aparecem na parte 8.
 - Quando os autores discordarem, mostre as posições lado a lado e diga qual leitura o texto sustenta melhor, com o motivo. Não esconda a divergência.
 - A leitura é reformada: soberania de Deus, graça, aliança, Cristo como centro das Escrituras, Lei e Evangelho.
 - **Direitos autorais:** o JSON e as transcrições **nunca** vão para o repositório (ele é público). Se precisar guardar o arquivo durante o trabalho, use `salmos/fontes/`, que fica no `.gitignore`. No repositório entra só o estudo.
@@ -32,9 +42,9 @@ Siga também o `CLAUDE.md` da raiz: responda em português; cite a Bíblia na or
 ```markdown
 ---
 salmo: NNN
-titulo: <título curto do estudo>
+titulo: <título curto>
 livro_do_saltério: <I a V>
-genero: <lamento, louvor, sabedoria, real, messiânico, imprecatório, peregrinação...>
+genero: <em palavra simples: louvor, lamento, sabedoria, confiança, gratidão, arrependimento, o rei, peregrinação...>
 autores: [<nomes dos pregadores que entraram>]
 videos_lidos: <n>
 videos_usados: <n>
@@ -43,52 +53,48 @@ atualizado_em: AAAA-MM-DD
 
 # Salmo N: <título>
 
-## 1. Ficha
-Número, sobrescrito (título hebraico, se houver), autor, ocasião, livro do Saltério (I a V), gênero, versículo-chave e frase-síntese do salmo.
+*Aviso único: versículos citados de memória, confira na sua Bíblia. (Se ainda não houver transcrições, diga aqui, numa frase.)*
+
+## 1. O salmo em uma frase
+A mensagem do salmo numa frase simples, e o versículo para guardar.
 
 ## 2. O texto
-O salmo inteiro na ARA, versículo por versículo (aviso: confira na sua Bíblia). Depois, o versículo-chave nas 4 línguas.
+O salmo inteiro na ARA, versículo por versículo, sem notas.
 
-## 3. Panorama e contexto
-Contexto histórico e literário, lugar no Saltério, o salmo antes e depois, uso no culto de Israel e na igreja.
+## 3. Para entender o salmo
+Quem escreveu, quando e por quê, e onde ele está no livro dos Salmos, em poucos parágrafos e palavras simples.
 
-## 4. Estrutura
-Divisão do salmo em partes (tabela: parte · versículos · tema) e o movimento do texto.
+## 4. O caminho do salmo
+As partes do salmo numa lista simples ("Versículo 1: ...").
 
-## 5. Exposição versículo por versículo
-Para cada versículo ou bloco: o que o texto diz; palavras do original; o que os autores dos vídeos disseram sobre ele (síntese, com o nome); notas do estudo.
+## 5. Versículo por versículo
+Uma subseção por versículo ou grupo de versículos (### Versículo 1: <título>), explicando com imagens do dia a dia.
 
-## 6. Palavras-chave no hebraico
-Tabela: palavra · transliteração · sentido · onde aparece · peso no salmo.
+## 6. Perguntas que o salmo responde
+As perguntas que o salmo levanta (e as que o pastor pedir para pesquisar), uma subseção para cada, respondidas com clareza.
 
-## 7. Temas teológicos
-Os grandes temas do salmo, na leitura reformada, com outras passagens que os confirmam.
+## 7. Jesus no salmo
+Como o salmo aponta para Jesus e para a cruz, sem forçar, e uma frase para guardar.
 
-## 8. Cristo no Salmo e o caminho para a cruz
-Como o salmo aponta para Cristo: citações no Novo Testamento, tipologia, cumprimento. Fecha com uma frase para o púlpito.
+## 8. O que os pregadores ensinaram
+Uma subseção por pregador: quem é, a mensagem dele e o que ele ensina de mais útil, em síntese e em palavras simples, com o link do vídeo. Frases dele só curtas, entre aspas.
 
-## 9. O que disseram os pregadores
-Uma subseção por autor: quem é (igreja ou ministério), a tese dele, os pontos principais, ilustrações que usou, o que ele traz de próprio, frases curtas (com aviso) e o link do vídeo.
+## 9. Para a vida
+Para você, para a sua casa e para a igreja: coisas concretas para fazer.
 
-## 10. Onde concordam e onde divergem
-O consenso dos autores e as diferenças de leitura ou de ênfase, com a avaliação.
+## 10. Para conversar em grupo
+De 8 a 12 perguntas simples, da leitura à vida.
 
-## 11. Aplicações
-Para a vida pessoal, a família e a igreja. Concretas, ligadas ao texto.
+## 11. Para pregar
+Título, texto, a mensagem em uma frase, os pontos com os versículos, uma ilustração e um convite.
 
-## 12. Perguntas para estudo em grupo
-De 8 a 12 perguntas, da observação à aplicação.
+## 12. No material do pastor
+Links para os estudos, as anotações, os sermões e os pregadores do Bemidbar sobre o salmo ("ainda não há", se for o caso).
 
-## 13. Esboço para pregar
-Título, texto, proposição, divisões com subpontos e versículos, ilustração sugerida, apelo.
-
-## 14. No material do pastor
-Links para os estudos, as anotações, os sermões e os pregadores do Bemidbar que tratam deste salmo (se não houver, escreva "ainda não há").
-
-## 15. Considerações finais e oração
+## 13. Oração
 
 ## Fontes
-Tabela dos vídeos usados: autor · título · link · duração. Depois, os vídeos que ficaram de fora, com o motivo, e os que não tinham legenda.
+Lista simples (sem tabela): pregador (canal): [título](link), duração. Depois, os que ficaram de fora e por quê.
 ```
 
 ## O app Salmos (`salmos/`)
