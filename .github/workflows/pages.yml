@@ -31,6 +31,8 @@ jobs:
           cp app/dist/*.html _site/app/dist/
           mkdir -p _site/devarim
           cp -r devarim/dist/. _site/devarim/
+          mkdir -p _site/salmos
+          cp -r salmos/dist/. _site/salmos/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

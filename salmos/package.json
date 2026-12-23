@@ -1,0 +1,16 @@
+{
+  "name": "salmos",
+  "private": true,
+  "type": "module",
+  "description": "Salmos: o estudo completo de cada salmo, compilado de sermões e estudos de autores reformados",
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.25.12",
+    "marked": "^14.1.4",
+    "typescript": "^5.7.0"
+  }
+}

@@ -95,10 +95,10 @@ Tabela dos vídeos usados: autor · título · link · duração. Depois, os ví
 
 App à parte, como o Devarim: mesma base técnica do Bemidbar (TypeScript, esbuild, marked, um HTML único por build), mesmo design system (tokens do topo de `app/src/styles.css`, papel calmo, acento vinho, Source Serif 4 e IBM Plex Sans, claro e escuro) e o mesmo padrão de qualidade do `CLAUDE.md`. Mudanças no Salmos não alteram nada do Bemidbar nem do Devarim.
 
-**Se o app ainda não existir**, crie antes de publicar o primeiro estudo:
-- `salmos/package.json` com `npm run build` (gera `salmos/dist/index.html`) e `npm run typecheck`; `salmos/scripts/build.ts` lê `salmos/estudos/*.md` (frontmatter + Markdown) e embute tudo no HTML.
+O app já existe (criado em 23/12/2026). Ao mexer nele, mantenha o que está descrito aqui:
+- `salmos/package.json` com `npm run build` (gera `salmos/dist/index.html`) e `npm run typecheck`; `salmos/scripts/build.ts` lê `salmos/estudos/Salmo NNN.md` (frontmatter + Markdown) e embute tudo no HTML. O `salmos/dist/` vai para o repositório (o GitHub Pages copia a pasta pronta, como no Devarim). Para testar com estudos de exemplo sem tocar no repositório: `SALMOS_ESTUDOS=<pasta> SALMOS_DIST=<pasta> node scripts/build.ts`.
 - **Tela inicial:** os 150 salmos numa tabela (# · Título · Gênero · Livro do Saltério · Autores · Atualizado), com os que já têm estudo em destaque e os outros apagados; filtro por livro do Saltério (I a V) e por gênero; busca com o atalho `/`.
-- **Tela do estudo:** leitura com sumário lateral das 15 seções, link para cada vídeo nas fontes, "Exportar PDF" e "Apresentação" (no mesmo estilo das apresentações do Bemidbar).
+- **Tela do estudo:** leitura com sumário lateral das seções (marca a que está na tela), estudos anterior e próximo, "Exportar PDF" (impressão do navegador, só o texto) e "Apresentação" (um slide por seção, sem as Fontes e o "No material do pastor").
 - **Pregadores:** lista de todos os autores que aparecem nos estudos, com os salmos em que cada um entra.
 - PWA como o Devarim (`manifest.webmanifest`, `sw.js` com rede primeiro e cópia para ler sem internet, ícones).
 - Publicação em `/salmos/` pelo mesmo `.github/workflows/pages.yml` (copiar `salmos/dist/` para `_site/salmos/`, como é feito com o `devarim/`) e um item na lista do `index.html` da raiz.
