@@ -15,6 +15,8 @@ import { gerarPdf } from "./pdf.ts";
 import { gerarDocx } from "./docx.ts";
 import { vPulpito } from "./pulpito.ts";
 import { esc, $, $$, IC } from "./util.ts";
+import * as sync from "./sync.ts";
+import { montarBackup, normalizarBackup } from "./backup.ts";
 
 declare global {
   interface Window { __ESTUDOS?: Record<string, { painel: string; id: string; titulo: string }> }
@@ -31,6 +33,7 @@ async function rota() {
   const h = decodeURIComponent(location.hash.slice(1));
   fecharDialogo();
   if (h === "novo") return vNovo();
+  if (h === "ajustes") return vAjustes();
   let m = /^s-([a-z0-9]+)-pulpito$/.exec(h);
   if (m) {
     const s = await carregar(m[1]);
@@ -106,6 +109,7 @@ async function vLista() {
   const livrosUsados = [...new Set(todos.map((s) => s.livro))].sort((a, b) => ordemLivro(a) - ordemLivro(b));
   app.innerHTML = `${topo(`
     <span class="sp"></span>
+    <a class="bt sec" href="#ajustes" aria-label="Ajustes">${IC.ajustes}<span>Ajustes</span></a>
     <label class="bt sec" for="importar">${IC.subir}<span>Importar Markdown</span></label>
     <input type="file" id="importar" accept=".md,.markdown,text/markdown,text/plain" hidden>
     <a class="bt pri" href="#novo">${IC.mais}<span>Novo sermão</span></a>`)}
@@ -132,7 +136,7 @@ async function vLista() {
     }
     <section class="nota-pasta">
       <h2>Onde ficam os sermões</h2>
-      <p>No próprio aparelho, salvos a cada alteração, e funcionam sem internet. Para levar um sermão a outro aparelho, exporte em Markdown e importe lá.</p>
+      <p>No próprio aparelho, salvos a cada alteração, e funcionam sem internet. ${sync.estado().conectado ? `Sincronizados com o GitHub (<span data-sync-status>${esc(sync.textoStatus())}</span>).` : `Para não perder nada ao limpar o navegador ou trocar de aparelho, ligue a sincronização em <a href="#ajustes">Ajustes</a>.`}</p>
       ${
         podeEscolherPasta()
           ? `<p>Exportações: ${pasta ? `gravadas na pasta <b>${esc(pasta)}</b>.` : "vão para Downloads."} <button class="bt-link" id="pasta">${pasta ? "Trocar a pasta" : "Escolher a pasta devarim/sermoes"}</button>${pasta ? ` · <button class="bt-link" id="esquecer">Voltar a usar Downloads</button>` : ""}</p>`
@@ -664,6 +668,175 @@ export async function exportar(s: Sermao, op: { pdf: boolean; docx: boolean; md:
   return feitos;
 }
 
+/* ---------------- ajustes: sincronização e cópias ---------------- */
+const quando = (iso: string) => {
+  const d = new Date(iso);
+  return isNaN(+d) ? "" : `${dataBR(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`)} às ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+};
+
+async function vAjustes() {
+  await salvarAgora();
+  atual = null;
+  const e = sync.estado();
+  const copias = await db.listarCopias();
+  const pasta = podeEscolherPasta() ? await nomePasta() : null;
+  app.innerHTML = `${topo(`<span class="sp"></span><a class="bt sec" href="#">${IC.voltar}<span>Sermões</span></a>`)}
+  <main id="conteudo" class="pagina estreita ajustes">
+    <h1>Ajustes</h1>
+    <section class="secao" aria-labelledby="t-sync">
+      <h2 id="t-sync">Sincronização</h2>
+      <p class="sub">Guarda uma cópia de todos os sermões num arquivo <code>dados.json</code> de um repositório seu no GitHub. Assim nada se perde ao limpar o navegador ou trocar de aparelho: basta conectar de novo e tudo volta.</p>
+      ${
+        e.conectado
+          ? `<div class="sync-on">
+        <p class="sync-linha"><span class="sync-ponto" data-sync-ponto></span><b data-sync-status>${esc(sync.textoStatus())}</b></p>
+        <p class="mudo">Repositório <b>${esc(e.repo)}</b> · branch <b>${esc(e.branch)}</b> · arquivo <code>dados.json</code></p>
+        ${e.privado === false ? `<p class="alerta" role="alert"><b>Atenção: este repositório é público.</b> Qualquer pessoa pode ler os seus sermões em github.com/${esc(e.repo)}. Para manter os sermões só seus, desconecte e use um repositório privado.</p>` : ""}
+        <div class="acoes-l"><button class="bt pri" id="sync-agora">Sincronizar agora</button><button class="bt sec" id="sync-sair">Desconectar</button></div>
+        <p class="dica">Ao desconectar, o token é apagado deste aparelho. Os sermões continuam aqui e no GitHub.</p>
+      </div>`
+          : `<form id="form-sync" class="form-sync" autocomplete="off">
+        <label class="bloco-campo"><span>Repositório</span><input id="s-repo" name="repo" placeholder="usuario/repositorio" value="${esc(e.repo || sync.repoDaUrl())}" spellcheck="false" autocapitalize="off"></label>
+        <label class="bloco-campo"><span>Branch</span><input id="s-branch" name="branch" value="${esc(e.branch || "dados")}" spellcheck="false" autocapitalize="off"></label>
+        <label class="bloco-campo"><span>Token de acesso</span><input id="s-token" name="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+        <details class="ajuda"><summary>Como criar o token</summary>
+          <ol>
+            <li>No GitHub, abra <b>Settings › Developer settings › Personal access tokens › Fine-grained tokens</b> e clique em <b>Generate new token</b>.</li>
+            <li>Em <b>Repository access</b>, escolha <b>Only select repositories</b> e marque só o repositório dos dados.</li>
+            <li>Em <b>Permissions › Repository permissions</b>, dê <b>Contents: Read and write</b>.</li>
+            <li>Gere, copie o token e cole aqui. Ele fica só neste aparelho e nunca vai para os dados.</li>
+          </ol>
+        </details>
+        <p class="alerta">Use de preferência um <b>repositório privado</b> só para os dados (por exemplo, <code>usuario/devarim-dados</code>). Num repositório público, qualquer pessoa pode ler os sermões. Os dados nunca são gravados na branch principal, a que publica o site.</p>
+        <p id="sync-erro" class="erro" role="alert" aria-live="assertive"></p>
+        <div class="acoes-l"><button class="bt pri" type="submit" id="sync-conectar">Conectar</button></div>
+      </form>`
+      }
+    </section>
+    <section class="secao" aria-labelledby="t-copias">
+      <h2 id="t-copias">Cópias de segurança</h2>
+      <p class="sub">Sempre que uma versão substitui outra (na sincronização ou ao restaurar), a que saiu fica guardada aqui. As últimas 8.</p>
+      ${
+        copias.length
+          ? `<ul class="copias">${copias
+              .map((c) => `<li><div><b>${esc(quando(c.em))}</b><span>${c.origem === "github" ? "Versão do GitHub" : "Versão deste aparelho"} · ${c.total} sermão(ões)${c.motivo ? ` · ${esc(c.motivo)}` : ""}</span></div><button class="bt sec" data-restaurar="${esc(c.id)}">Restaurar</button></li>`)
+              .join("")}</ul>`
+          : `<p class="mudo">Nenhuma cópia ainda.</p>`
+      }
+    </section>
+    <section class="secao" aria-labelledby="t-backup">
+      <h2 id="t-backup">Cópia completa em arquivo</h2>
+      <p class="sub">Um arquivo JSON com todos os sermões, no mesmo formato da sincronização.</p>
+      <div class="acoes-l">
+        <button class="bt sec" id="bk-baixar">${IC.baixar}<span>Baixar cópia completa</span></button>
+        <label class="bt sec" for="bk-arquivo">${IC.subir}<span>Restaurar de um arquivo</span></label>
+        <input type="file" id="bk-arquivo" accept=".json,application/json" hidden>
+      </div>
+      <p id="bk-estado" class="estado" aria-live="polite"></p>
+    </section>
+    ${
+      podeEscolherPasta()
+        ? `<section class="secao"><h2>Pasta das exportações</h2><p class="sub">${pasta ? `PDF, Word e Markdown são gravados na pasta <b>${esc(pasta)}</b>.` : "PDF, Word e Markdown vão para Downloads."}</p>
+      <div class="acoes-l"><button class="bt sec" id="aj-pasta">${pasta ? "Trocar a pasta" : "Escolher a pasta devarim/sermoes"}</button>${pasta ? `<button class="bt sec" id="aj-esquecer">Voltar a usar Downloads</button>` : ""}</div></section>`
+        : ""
+    }
+  </main>`;
+  $("#form-sync")?.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const bt = $<HTMLButtonElement>("#sync-conectar")!;
+    const erro = $("#sync-erro")!;
+    erro.textContent = "";
+    bt.disabled = true;
+    bt.textContent = "Conectando…";
+    try {
+      await sync.conectar($<HTMLInputElement>("#s-repo")!.value, $<HTMLInputElement>("#s-branch")!.value, $<HTMLInputElement>("#s-token")!.value);
+      vAjustes();
+    } catch (err) {
+      bt.disabled = false;
+      bt.textContent = "Conectar";
+      if (sync.estado().conectado) vAjustes();
+      else if ($("#sync-erro")) $("#sync-erro")!.textContent = (err as Error).message;
+    }
+  });
+  $("#sync-agora")?.addEventListener("click", () => void sync.sincronizar());
+  $("#sync-sair")?.addEventListener("click", async () => {
+    if (await confirmar("Desconectar a sincronização? O token será apagado deste aparelho; os sermões continuam aqui e no GitHub.", "Desconectar")) {
+      sync.desconectar();
+      vAjustes();
+    }
+  });
+  app.querySelectorAll<HTMLElement>("[data-restaurar]").forEach((b) =>
+    b.addEventListener("click", async () => {
+      const c = copias.find((x) => x.id === b.dataset.restaurar);
+      if (!c) return;
+      if (!(await confirmar(`Restaurar a cópia de ${quando(c.em)} (${c.total} sermão(ões))? A versão atual deste aparelho vira uma cópia de segurança.`, "Restaurar"))) return;
+      try {
+        const n = await sync.restaurarCopia(c.dados);
+        aviso(`Cópia restaurada: ${n} sermão(ões).`);
+      } catch (err) {
+        aviso((err as Error).message);
+      }
+    }),
+  );
+  $("#bk-baixar")?.addEventListener("click", async () => {
+    const b = montarBackup(await db.listar(), new Date().toISOString());
+    const r = await guardar(new Blob([JSON.stringify(b, null, 1)], { type: "application/json" }), `devarim-copia-${new Date().toISOString().slice(0, 10)}.json`);
+    $("#bk-estado")!.textContent = r === "pasta" ? "Cópia gravada na pasta." : "Cópia baixada.";
+  });
+  $<HTMLInputElement>("#bk-arquivo")?.addEventListener("change", async (ev) => {
+    const f = (ev.target as HTMLInputElement).files?.[0];
+    if (!f) return;
+    try {
+      const dados = normalizarBackup(JSON.parse(await f.text()));
+      if (!(await confirmar(`Restaurar ${dados.sermoes.length} sermão(ões) deste arquivo? A versão atual deste aparelho vira uma cópia de segurança.`, "Restaurar"))) return;
+      await sync.restaurarCopia(dados);
+      aviso(`Restaurado: ${dados.sermoes.length} sermão(ões).`);
+    } catch (err) {
+      aviso(err instanceof SyntaxError ? "O arquivo não é um JSON válido." : (err as Error).message);
+    }
+  });
+  $("#aj-pasta")?.addEventListener("click", async () => ((await escolherPasta()) ? vAjustes() : undefined));
+  $("#aj-esquecer")?.addEventListener("click", async () => (await esquecerPasta(), vAjustes()));
+}
+
+/* faixa discreta quando a sincronização falha, e o status ao vivo */
+const faixaSync = document.createElement("div");
+faixaSync.className = "faixa-sync";
+faixaSync.setAttribute("role", "status");
+faixaSync.hidden = true;
+document.body.prepend(faixaSync);
+function mostrarSync(e: sync.Estado, oc: boolean) {
+  const t = sync.textoStatus(e, oc);
+  for (const el of $$("[data-sync-status]")) el.textContent = t;
+  for (const el of $$("[data-sync-ponto]")) el.dataset.estado = oc ? "ocupado" : e.erro ? "erro" : e.pendente ? "pendente" : "ok";
+  const falhou = e.conectado && !!e.erro && !oc;
+  faixaSync.hidden = !falhou || location.hash === "#ajustes";
+  if (falhou) faixaSync.innerHTML = `<span>${IC.alerta} Sincronização: ${esc(e.erro)}</span> <a href="#ajustes">Ajustes</a>`;
+}
+sync.aoMudar(mostrarSync);
+addEventListener("hashchange", () => mostrarSync(sync.estado(), sync.ocupado()));
+
+sync.iniciar({
+  antesDeLer: salvarAgora,
+  aplicado: () => {
+    // a versão do GitHub entrou: recarrega a tela a partir do banco
+    sujo = false;
+    clearTimeout(timerSalvar);
+    atual = null;
+    void rota();
+  },
+  perguntar: (info) =>
+    new Promise((ok) => {
+      const d = dialogo(`<form method="dialog">
+        <header class="dlg-cab"><h2>Os dois lados têm sermões diferentes</h2></header>
+        <p class="dlg-msg">Neste aparelho há <b>${info.local}</b> sermão(ões); no GitHub, <b>${info.remoto}</b>${info.remotoEm ? ` (atualizados em ${esc(quando(info.remotoEm))})` : ""}. Qual versão manter? A outra fica guardada em Cópias de segurança.</p>
+        <div class="acoes"><button class="bt sec" value="cancelar">Cancelar</button><button class="bt sec" value="aparelho">Enviar os deste aparelho</button><button class="bt pri" value="github">Usar os do GitHub</button></div>
+      </form>`, "pequeno");
+      d.addEventListener("close", () => ok(d.returnValue === "github" ? "github" : d.returnValue === "aparelho" ? "aparelho" : null));
+    }),
+});
+mostrarSync(sync.estado(), sync.ocupado());
+
 /* atalhos e início */
 document.addEventListener("keydown", (e) => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s" && atual) {
@@ -684,4 +857,4 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 }
 
 // para os testes automáticos
-(window as unknown as Record<string, unknown>).__devarim = { db, exportar, importarMd, exportarMd, documento, novoSermao, garantir };
+(window as unknown as Record<string, unknown>).__devarim = { db, exportar, importarMd, exportarMd, documento, novoSermao, garantir, sync };

@@ -35,6 +35,26 @@ Blocos e pontos podem ser acrescentados, removidos e reordenados; há também o 
 - **Estudo no Bemidbar:** link para o estudo do mesmo capítulo, quando existe.
 - **Checklist:** os pontos nascem do texto? Há uma só ideia central? Cada ponto termina em aplicação?
 
+## Sincronização com o GitHub (Ajustes)
+
+Para que nada se perca ao limpar o navegador ou trocar de aparelho, o Devarim pode guardar todos os sermões num arquivo **`dados.json`** de um repositório do GitHub.
+
+- **Onde ligar:** Ajustes › Sincronização. Campos: repositório (`usuario/repositorio`; no site, vem preenchido com o próprio repositório), branch (padrão `dados`) e token de acesso.
+- **O token:** crie um *fine-grained token* em github.com › Settings › Developer settings › Fine-grained tokens, com acesso **só ao repositório dos dados** e a permissão **Contents: Read and write**. Ele fica **só no aparelho**, numa chave separada do navegador, e nunca entra no `dados.json`, nas cópias nem nos backups. "Desconectar" apaga o token.
+- **⚠ Repositório público:** num repositório público, **qualquer pessoa pode ler os sermões** em github.com. O app avisa quando o repositório é público. O recomendado é um repositório **privado** só para os dados (por exemplo, `usuario/devarim-dados`). O repositório Bemidbar é público.
+- **Nunca na branch principal:** os dados nunca são gravados na branch padrão (a que publica o site). Se a branch escolhida não existir, ela é criada a partir da principal.
+- **Quando sincroniza:** envia uns 4 segundos depois da última alteração (um envio por pausa, não por tecla); busca ao abrir o app, ao voltar para ele e quando a internet volta; e envia o que estiver pendente ao sair.
+- **Segurança dos dados:**
+  - ao conectar com o aparelho vazio, recupera tudo do GitHub; se os dois lados tiverem sermões diferentes, o app pergunta qual versão manter; se o GitHub estiver vazio, envia os do aparelho;
+  - se o arquivo mudou no GitHub e não há alteração local pendente, aplica a versão de lá; se os dois lados mudaram, vence a mais recente;
+  - a versão que perde **sempre** vira uma **cópia de segurança** local (as últimas 8, em Ajustes › Cópias de segurança, com o botão Restaurar);
+  - sem internet, a alteração fica pendente e vai depois; o que for alterado durante um envio vai no envio seguinte;
+  - um `dados.json` inválido no GitHub mostra erro e não sobrescreve nada.
+- **Erros:** token inválido ou expirado (401), sem permissão ou limite da API (403), repositório não encontrado (404), sem conexão. Quando a sincronização falha, aparece uma faixa discreta no alto da tela, com link para os Ajustes.
+- **Cópia completa em arquivo:** Ajustes › "Baixar cópia completa" gera um JSON no mesmo formato do `dados.json` (`{ "app": "devarim", "versao": 1, "sermoes": [...] }`, mais `atualizadoEm` na sincronização); "Restaurar de um arquivo" traz de volta.
+
+O service worker não passa as chamadas para `api.github.com` (cache `devarim-v2`).
+
 ## Onde ficam os sermões
 No próprio aparelho. As exportações vão para `devarim/sermoes/` (no computador, escolhendo a pasta uma vez, em Chrome ou Edge) ou para Downloads. **A pasta `devarim/sermoes/` fica fora do Git**: o repositório é público e nenhum sermão é publicado sem pedido do pastor.
 

@@ -43,7 +43,7 @@
 
 ## Devarim (sermões)
 
-Na pasta [`devarim/`](devarim/) fica o **Devarim**, um aplicativo à parte para desenvolver, editar e pregar sermões expositivos a partir de um texto-base: editor por blocos com perguntas-guia, exposição versículo por versículo, modo Púlpito, slides e exportação em PDF, Word e Markdown. Site: https://brenonardone.github.io/Bemidbar/devarim/. Os sermões ficam no aparelho; a pasta `devarim/sermoes/` não vai para o repositório.
+Na pasta [`devarim/`](devarim/) fica o **Devarim**, um aplicativo à parte para desenvolver, editar e pregar sermões expositivos a partir de um texto-base: editor por blocos com perguntas-guia, exposição versículo por versículo, modo Púlpito, slides e exportação em PDF, Word e Markdown. Site: https://brenonardone.github.io/Bemidbar/devarim/. Os sermões ficam no aparelho; a pasta `devarim/sermoes/` não vai para o repositório. Em Ajustes, dá para ligar a **sincronização** com um arquivo `dados.json` num repositório do GitHub (com token que fica só no aparelho); **use um repositório privado**, porque num público qualquer pessoa pode ler os sermões. Detalhes no [README do Devarim](devarim/README.md).
 
 ## Salmos (estudo dos Salmos)
 

@@ -1,6 +1,6 @@
 // Devarim: abre sem internet. Rede primeiro (sempre a versão nova); sem conexão, a cópia guardada.
 // Os sermões não passam por aqui: ficam no IndexedDB do aparelho.
-const CACHE = "devarim-v1";
+const CACHE = "devarim-v2";
 const BASE = new URL("./", self.location).href;
 const CASCA = ["./", "index.html", "manifest.webmanifest", "icones/icone-192.png", "icones/icone-512.png", "icones/apple-touch-icon.png"];
 
@@ -31,6 +31,7 @@ self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
+  if (url.hostname === "api.github.com") return; // a sincronização fala direto com o GitHub, sem cópia
   if (url.href.startsWith(BASE)) e.respondWith(rede(req));
   else if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") e.respondWith(guardadaPrimeiro(req));
 });
