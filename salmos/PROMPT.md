@@ -41,6 +41,8 @@ O estudo precisa ser lido e entendido por qualquer pessoa, do pescador que mal s
 
 ## Modelo do estudo (`salmos/estudos/Salmo NNN.md`)
 
+> **Modelo aprovado pelo pastor (24/12/2026): o estudo do Salmo 1 (`salmos/estudos/Salmo 001.md`) é a referência de estrutura, tom e nível de detalhe. Todo salmo novo segue exatamente essa estrutura.** Como foi feito: (1) ler cada transcrição inteira; (2) montar um dossiê por assunto (introdução ao livro, o salmo como porta, a divisão do salmo, cada versículo por temas, Jesus, outros temas, aplicações, ilustrações, frases, esboços), com o autor em cada item; (3) escrever cada parte a partir do dossiê, juntando ensinos iguais numa frase com todos os nomes; (4) em cada versículo: "O que o texto diz", os temas com os ensinos (item com palavra em negrito no começo e o nome em itálico no fim), "Imagens para entender" e "Para guardar".
+
 Didático e bem estruturado, sem perder a simplicidade: cada parte com subtítulos curtos, listas e um "Para guardar" no fim dos blocos principais. Os pregadores entram em todas as partes, com o nome em itálico no fim da frase.
 
 ```markdown
