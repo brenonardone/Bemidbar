@@ -32,20 +32,24 @@ O estudo precisa ser lido e entendido por qualquer pessoa, do pescador que mal s
 
 - O que um autor "disse" vem **só** da transcrição dele. Não ponha na boca de um pregador algo que ele não falou, nem complete com o que ele costuma ensinar.
 - As falas dos autores entram como **síntese**, com o nome do autor e o link do vídeo. Citação literal só em frase curta (até 2 linhas), entre aspas, com o aviso "(transcrição automática; confira no vídeo)".
-- O que vier do seu conhecimento (contexto, sentido das palavras, comentários clássicos) entra no texto do estudo, em linguagem simples, e **nunca** é atribuído a um pregador dos vídeos. Os pregadores só aparecem na parte 8.
+- **Tudo o que as transcrições ensinam entra no estudo, espalhado pelas partes, sempre com o nome de quem falou no fim da frase, em itálico:** "A árvore não é cano: a água que entra vira fruto. *(Augusto Brayner)*". Quando vários dizem a mesma coisa, junte numa frase e ponha os nomes: *(Spurgeon, Lloyd-Jones, John Piper)*. (Pedido do pastor, 24/12/2026.)
+- Para isso, leia cada transcrição inteira e monte primeiro um dossiê por assunto (cada versículo e cada tema), com o autor em cada item; depois escreva o estudo a partir do dossiê.
+- O que vier do seu conhecimento (contexto, sentido das palavras) entra sem nome de pregador; **nunca** atribua a um pregador o que ele não disse.
 - Quando os autores discordarem, mostre as posições lado a lado e diga qual leitura o texto sustenta melhor, com o motivo. Não esconda a divergência.
 - A leitura é reformada: soberania de Deus, graça, aliança, Cristo como centro das Escrituras, Lei e Evangelho.
 - **Direitos autorais:** o JSON e as transcrições **nunca** vão para o repositório (ele é público). Se precisar guardar o arquivo durante o trabalho, use `salmos/fontes/`, que fica no `.gitignore`. No repositório entra só o estudo.
 
 ## Modelo do estudo (`salmos/estudos/Salmo NNN.md`)
 
+Didático e bem estruturado, sem perder a simplicidade: cada parte com subtítulos curtos, listas e um "Para guardar" no fim dos blocos principais. Os pregadores entram em todas as partes, com o nome em itálico no fim da frase.
+
 ```markdown
 ---
 salmo: NNN
 titulo: <título curto>
 livro_do_saltério: <I a V>
-genero: <em palavra simples: louvor, lamento, sabedoria, confiança, gratidão, arrependimento, o rei, peregrinação...>
-autores: [<nomes dos pregadores que entraram>]
+genero: <palavra simples>
+autores: [<pregadores que entraram>]
 videos_lidos: <n>
 videos_usados: <n>
 atualizado_em: AAAA-MM-DD
@@ -53,48 +57,51 @@ atualizado_em: AAAA-MM-DD
 
 # Salmo N: <título>
 
-*Aviso único: versículos citados de memória, confira na sua Bíblia. (Se ainda não houver transcrições, diga aqui, numa frase.)*
+*Aviso único: versículos de memória (confira na Bíblia) e falas dos pregadores tiradas de transcrições automáticas (confira no vídeo antes de citar).*
 
 ## 1. O salmo em uma frase
-A mensagem do salmo numa frase simples, e o versículo para guardar.
+A mensagem numa frase, o versículo para guardar e "Em resumo": 3 a 5 linhas com o caminho do estudo.
 
 ## 2. O texto
-O salmo inteiro na ARA, versículo por versículo, sem notas.
+O salmo na ARA, versículo por versículo.
 
 ## 3. Para entender o salmo
-Quem escreveu, quando e por quê, e onde ele está no livro dos Salmos, em poucos parágrafos e palavras simples.
+Subtítulos: o livro dos Salmos; o lugar deste salmo; quem escreveu e quando. Com o que os pregadores disseram (com nome).
 
 ## 4. O caminho do salmo
-As partes do salmo numa lista simples ("Versículo 1: ...").
+As partes do salmo em lista; depois "Como os pregadores dividem o salmo" (uma linha por divisão, com nome).
 
 ## 5. Versículo por versículo
-Uma subseção por versículo ou grupo de versículos (### Versículo 1: <título>), explicando com imagens do dia a dia.
+Uma subseção por versículo (### Versículo 1: <título>), cada uma com:
+- **O que o texto diz** (explicação simples);
+- **O que os pregadores ensinam** (lista, um ensino por item, com nome);
+- **Imagens para entender** (ilustrações dos pregadores, com nome);
+- **Para guardar** (uma frase).
 
 ## 6. Perguntas que o salmo responde
-As perguntas que o salmo levanta (e as que o pastor pedir para pesquisar), uma subseção para cada, respondidas com clareza.
+As perguntas do salmo e as do pastor, respondidas com clareza e com o que os pregadores disseram (com nome).
 
 ## 7. Jesus no salmo
-Como o salmo aponta para Jesus e para a cruz, sem forçar, e uma frase para guardar.
+Como o salmo aponta para Jesus e para a cruz, com o que os pregadores disseram (com nome), e uma frase para guardar.
 
-## 8. O que os pregadores ensinaram
-Uma subseção por pregador: quem é, a mensagem dele e o que ele ensina de mais útil, em síntese e em palavras simples, com o link do vídeo. Frases dele só curtas, entre aspas.
+## 8. Os pregadores
+"Onde todos concordam", "Onde eles se diferenciam" (com a avaliação) e uma apresentação curta de cada pregador: quem é, a mensagem dele e os vídeos (links).
 
 ## 9. Para a vida
-Para você, para a sua casa e para a igreja: coisas concretas para fazer.
+Para você, para a sua casa, para a igreja e para o mundo, com as aplicações dos pregadores (com nome).
 
 ## 10. Para conversar em grupo
-De 8 a 12 perguntas simples, da leitura à vida.
+De 8 a 12 perguntas simples.
 
 ## 11. Para pregar
-Título, texto, a mensagem em uma frase, os pontos com os versículos, uma ilustração e um convite.
+Um esboço principal e os esboços que os pregadores usaram (com nome).
 
 ## 12. No material do pastor
-Links para os estudos, as anotações, os sermões e os pregadores do Bemidbar sobre o salmo ("ainda não há", se for o caso).
 
 ## 13. Oração
 
 ## Fontes
-Lista simples (sem tabela): pregador (canal): [título](link), duração. Depois, os que ficaram de fora e por quê.
+Lista simples: pregador (canal): [título](link), duração. Depois, os que ficaram de fora e por quê, e os que ainda não têm transcrição.
 ```
 
 ## O app Salmos (`salmos/`)
