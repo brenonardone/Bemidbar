@@ -1,8 +1,8 @@
 # Sermões no Spurgeon TV: Salmos
 
-*98 sermões de C. H. Spurgeon sobre os Salmos, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal: confira. A transcrição completa não fica no repositório.*
+*99 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
-*Em ordem dos salmos. Os sermões de Spurgeon sobre outros livros estão na parte "Sermões no Spurgeon TV".*
+*Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
@@ -60,6 +60,7 @@
 - Salmo 73:22-25 — Como um animal diante de ti, e contudo contigo
 - Salmo 73:28 — Bom é aproximar-me de Deus
 - Salmo 77:9 — Porventura Deus se esqueceu de ser misericordioso?
+- Salmo 78:41 — De que maneiras você está limitando Deus?
 - Salmo 80:19 — Restaura-nos, Senhor
 - Salmo 81:10 — Abre bem a tua boca, e eu a encherei
 - Salmo 83:3 — Os teus escondidos
@@ -1752,6 +1753,36 @@
 - **Apelo:** ao idoso e enfermo: o Senhor promete carregá-lo até a velhice e nunca abandoná-lo.
 
 **Frase:** "Vocês devem ser divorciados de si mesmos antes de poderem se casar com Cristo."
+
+---
+
+### Salmo 78:41 — De que maneiras você está limitando Deus?
+
+*[De que Maneiras você está Limitando Deus? | Sermão 272 | C. H. Spurgeon | Lucas 2:29,30](https://www.youtube.com/watch?v=zw4R-rbv9Y4) · 44:45 · Sermão nº 272 (número dado pelo canal; confira) · o texto pregado é Salmos 78:41, não Lucas 2:29-30*
+
+**Ideia central:** Limitar o Santo de Israel é pecado contra a primeira tábua da lei, e o cometemos ditando a Deus, desconfiando dele e desesperando da sua graça.
+
+**Esboço homilético**
+- **Título:** Não limites o Santo de Israel
+- **Proposição:** Deus é soberano, fiel e de graça sem medida; querer prendê-lo às nossas regras e medos é desonrá-lo.
+
+1. **Limitamos a Deus quando lhe ditamos ordens**
+   - Na oração que exige em vez de pedir; na medida e no tempo da bênção.
+   - A mãe que marca prazo para a conversão do filho; o buscador que exige ser salvo de certo modo.
+2. **Limitamos a Deus pela desconfiança**
+   - O crente que julga suas provações maiores que o poder de Deus ou exige os meios que escolheu (os três jovens na fornalha).
+   - A igreja que não espera grandes coisas; o pecador que acha seus pecados grandes demais ou o amor de Deus pequeno.
+3. **Limitamos a Deus pelo desespero obstinado**
+   - O que sabe que Cristo salva, mas diz "isso não se aplica a mim".
+   - Isso não é só limitar, é difamar a Deus; ninguém pensa bem demais dele.
+
+**Aplicações**
+- **Para a vida pessoal:** terminar a oração com "nega isto, se for para tua glória" e esperar o tempo de Deus.
+- **Para a família:** não desistir de orar pelo filho afastado, enquanto a vida durar.
+- **Para a igreja:** pregar e orar esperando grandes bênçãos, porque o prometedor é grande.
+- **Apelo:** vir como está, confiar em Cristo e dar a Deus a honra de salvar até o pior dos pecadores.
+
+**Frase:** "Suas orações estão rendendo juros a uma taxa alta."
 
 ---
 

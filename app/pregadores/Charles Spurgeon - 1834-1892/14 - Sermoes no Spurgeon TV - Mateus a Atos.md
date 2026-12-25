@@ -1,0 +1,3343 @@
+# Sermões no Spurgeon TV: Mateus a Atos
+
+*100 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+
+*Em ordem de livro, capítulo e versículo.*
+
+**Índice**
+
+- Mateus 5:9 — O pacificador
+- Mateus 6:13 — Não nos deixes cair em tentação
+- Mateus 7:21 — Os que dizem "Senhor, Senhor"
+- Mateus 7:24-27 — Os dois construtores
+- Mateus 9:2 — Tem bom ânimo: os teus pecados estão perdoados
+- Mateus 9:9 — Viu um homem chamado Mateus
+- Mateus 10:16 — Ovelhas no meio de lobos
+- Mateus 10:30 — Até os cabelos estão contados
+- Mateus 11:30 — O meu jugo é suave
+- Mateus 12:20 — A cana quebrada e o pavio que fumega
+- Mateus 14:26 — "É um fantasma!"
+- Mateus 14:31 — Homem de pouca fé, por que duvidaste?
+- Mateus 14:31 e 15:28 — Pouca fé e grande fé
+- Mateus 15:25 — "Senhor, ajuda-me"
+- Mateus 19:30 — Deus não mede como nós medimos
+- Mateus 20:15 — A soberania de Deus na distribuição dos seus dons
+- Mateus 21:17-20 — A figueira cheia de folhas e sem frutos
+- Mateus 21:17-20 — O Rei procura figos
+- Mateus 22:5 — Os que não fizeram caso do banquete
+- Mateus 24:39 — Três regras sem exceção
+- Mateus 25:30 — Servo inútil: três veredictos
+- Mateus 27:22-23 — "Seja crucificado": o retrato do coração humano
+- Mateus 27:30 — E cuspiram nele
+- Mateus 27:46 — "Deus meu, Deus meu, por que me desamparaste?"
+- Marcos 5:33 — Contou-lhe toda a verdade
+- Marcos 7:27-28 — A fé nunca discute com Deus
+- Marcos 8:22-26 — Cristo cura do seu próprio jeito
+- Marcos 8:33 — Por que você é fraco no dia mau?
+- Marcos 8:33 — Por que não venço esse desejo pecaminoso?
+- Marcos 9:43 — Pecados da mão direita
+- Marcos 11:24 — Você já orou de verdade?
+- Marcos 15:21 — Há uma cruz para cada eleito
+- Lucas 2:29-30 — Prontos para partir em paz
+- Lucas 3:16 — Não sou digno de desatar as correias das sandálias
+- Lucas 5:8 — A oração de Pedro
+- Lucas 6:12 — Por que Jesus orava tanto?
+- Lucas 6:15 — Simão, o Zelote
+- Lucas 7:37-38 — A pecadora aos pés de Jesus: graça e amor
+- Lucas 7:37-38 — A pecadora perdoada: arrependimento, amor e paz
+- Lucas 7:42-43 — Qual deles o amará mais?
+- Lucas 7:50 — "A tua fé te salvou"
+- Lucas 8:4-8 — Os quatro ouvintes da parábola do semeador
+- Lucas 9:11 — "Curou os que precisavam de cura"
+- Lucas 10:38-42 — O espírito de Marta e o espírito de Maria
+- Lucas 11:9-10 — Pedi, buscai, batei
+- Lucas 11:21 — A paz do diabo e a paz de Deus
+- Lucas 11:21-26 — O valente, a casa varrida e o mais valente
+- Lucas 12:1 — Guardai-vos do fermento da hipocrisia
+- Lucas 13:24 — Esforçai-vos por entrar pela porta estreita
+- Lucas 18:1-8 — A viúva insistente: orar sempre e não desfalecer
+- Lucas 22:32 — Satanás pediu para peneirar, mas Cristo rogou
+- Lucas 22:47-48 — A traição com um beijo
+- Lucas 22:60-62 — O olhar que restaurou Pedro
+- Lucas 23:27-31 — Não choreis por mim, chorai por vós
+- Lucas 23:34 — Pai, perdoa-lhes: ignorância não é inocência
+- Lucas 23:39-43 — A grande fé do ladrão que orou
+- Lucas 23:40-42 — Quando o próprio Deus prega um sermão
+- Lucas 23:42-43 — Senhor, lembra-te de mim
+- Lucas 24:16 — Quando o Senhor está perto e não o reconhecemos
+- Lucas 24:36 — Paz seja com vocês
+- Lucas 24:41 — Incrédulos por causa da alegria
+- João 3:7 — O novo nascimento é uma mudança completa
+- João 3:7 — Tudo se fez novo em você?
+- João 3:8 — O vento do Espírito
+- João 4:48 — Os três estágios da fé
+- João 6:37 — Todo o que o Pai me dá virá a mim
+- João 6:39-40 — Se Deus começou, Deus terminará
+- João 7:46 — Nunca homem algum falou como este homem
+- João 10:16 — Tenho ainda outras ovelhas
+- João 11:14-15 — Alegro-me por não ter estado lá
+- João 11:28 — O Mestre está aqui e te chama
+- João 12:28 — Pai, glorifica o teu nome
+- João 12:31-33 — Agora é o juízo deste mundo
+- João 14:1-4 — Não se turbe o vosso coração
+- João 14:16-17 — O Espírito Santo é uma pessoa
+- João 14:26 — O Espírito Santo, nosso mestre
+- João 14:26 — O Consolador que não falha
+- João 14:26 — O outro Paracleto: mestre e advogado
+- João 16:13 — O Espírito nos guia em toda a verdade
+- João 16:22 — A alegria que ninguém tira
+- João 16:26-27 — Pedir em nome de Jesus a um Pai que nos ama
+- João 16:33 — Cristo, vencedor do mundo
+- João 16:33 — Paz em Cristo, aflição no mundo
+- João 17:2 — Poder sobre toda a carne, vida para os eleitos
+- João 17:17 — Santifica-os na verdade
+- João 17:24 — Isto é o céu: estar com Cristo
+- João 17:25-26 — Pai justo: o conhecimento que gera amor
+- João 17:26 — O amor com que o Pai ama o Filho, em nós
+- João 20:28 — Senhor meu e Deus meu
+- João 21:15-17 — "Tu me amas?": a pergunta que examina o coração
+- João 21:17 — A tristeza de Pedro e a resposta do amor
+- Atos 4:13 — "Tinham estado com Jesus": o retrato de Cristo no cristão
+- Atos 7:58 — Estêvão e Saulo: as vestes aos pés de um jovem
+- Atos 9:5 — Duro é recalcitrar contra os aguilhões
+- Atos 9:11 — "Eis que ele ora"
+- Atos 9:18 — As escamas que caíram dos olhos de Saulo
+- Atos 11:18 — Arrependimento para a vida
+- Atos 12:9 — Pedro liberto: "pensava que via uma visão"
+- Atos 16:13-14 — A conversão de Lídia: "o Senhor lhe abriu o coração"
+- Atos 20:19 — Servindo ao Senhor com toda a humildade
+
+---
+
+### Mateus 5:9 — O pacificador
+
+*[O Pacificador | Mateus 5:9 | C. H. Spurgeon | Sermão 422](https://www.youtube.com/watch?v=ktm_e94oNF8) · 46:34 · Sermão nº 422 (número dado pelo canal; confira)*
+
+**Ideia central:** O filho de Deus é primeiro puro e depois pacífico, e a maior paz que ele promove é a reconciliação dos homens com Deus por Cristo.
+
+**Esboço homilético**
+- **Título:** Bem-aventurados os pacificadores
+- **Proposição:** Quem foi reconciliado com Deus vive em paz com os homens e trabalha para trazê-los à paz com Deus.
+
+1. **O retrato do pacificador** — puro antes de pacífico; a paz nunca é pacto com o pecado.
+   - Como cidadão e como homem: ira sem pecado, suporta insultos, evita processos.
+   - Como vizinho e membro da igreja: aplaca brigas e trabalha pela unidade.
+2. **A sua bem-aventurança** — tríplice aprovação.
+   - É abençoado por Deus e tem paz na própria alma.
+   - É filho de Deus e se parece com o Pai.
+   - Será chamado filho de Deus até pelos ímpios.
+3. **O pacificador no trabalho** — o sal que dá sabor à vida cristã.
+   - Perdoar e reconciliar-se em casa e na igreja.
+   - Orar, ensinar e falar de Cristo para ganhar almas.
+4. **O pregador como pacificador** — a embaixada de paz ao pecador.
+   - O ímpio está em guerra com a consciência, com a lei e com Deus.
+   - Cristo oferece a paz: deponha as armas, creia e viva.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de se defender de uma ofensa, entregue-a a Deus, como o puritano que escreveu sobre as cartas de insulto: "Libelos. Pai, perdoa-lhes."
+- **Para a família:** repreender com a ternura de um pai, não com a dureza de um juiz.
+- **Para a igreja:** se há dois irmãos brigados, que hoje digam um ao outro: "Se você me ofendeu, está perdoado; se eu o ofendi, confesso."
+- **Apelo:** "Você quer ter Cristo ou não?" Dê uma resposta hoje; ele recebe o coração sujo e duro.
+
+**Frase:** "Não houve uma paz ruim e nunca uma guerra boa."
+
+---
+
+### Mateus 6:13 — Não nos deixes cair em tentação
+
+*[Deus nos conduz para a Tentação? | Sermão 509 | C. H. Spurgeon | Lucas 23:34](https://www.youtube.com/watch?v=TumbXT-6B2Q) · 53:00 · Sermão nº 509 (número dado pelo canal; confira) · O título cita Lucas 23:34; o texto pregado é Mateus 6:13.*
+
+**Ideia central:** Deus não tenta ninguém, mas em sua providência nos conduz a lugares de prova; por isso o perdoado ora todos os dias para não cair e ser livre do mal.
+
+**Esboço homilético**
+- **Título:** A oração do perdoado contra a tentação
+- **Proposição:** Quem conhece o perdão deseja a santidade e, sabendo-se fraco, pede para ser guardado da tentação.
+
+*Introdução:* o Pai Nosso é uma "oração dos degraus": adoção, adoração, missão, dependência, perdão e santificação.
+
+1. **Uma objeção respondida** (Tg 1:13)
+   - Não se muda o texto: ele não diz "não nos tentes".
+   - Deus não seduz ao pecado, mas pode nos conduzir ao campo de batalha para nos provar e fortalecer.
+   - Tentações vencidas nos preparam para ajudar outros.
+2. **O sentido da oração** — ao levantar, lembrando as quedas de ontem: "não me leves onde serei tentado; e, se for preciso, livra-me do mal".
+   - Deus conduz à tentação pela pobreza, pela perseguição e pelas adversidades (Jó).
+   - Também pela prosperidade e pelas posições altas, que são mais perigosas.
+   - E até pelo dever (Jonas) e pelos sacrifícios que pede (Abraão).
+3. **Exortação a orar com seriedade**
+   - Pelo nosso coração: quem carrega pólvora evita faíscas.
+   - Por tantos que caíram e pela tristeza que fica: Davi não dançou mais depois de Bate-Seba.
+   - Pelo dano à honra de Cristo e da igreja quando um crente cai.
+
+**Aplicações**
+- **Para a vida pessoal:** Comece o dia pedindo guarda; não vá aos lugares de onde você não poderia pedir a Deus que o preserve.
+- **Para a família:** Os mais velhos orem pelos jovens, que estão muito expostos.
+- **Para a igreja:** Trate com caridade quem caiu: sob a mesma pressão, você poderia ter caído pior.
+- **Apelo:** O não convertido ainda vive dentro da tentação; peça antes o perdão, que está pronto hoje.
+
+**Frase:** "Deus tenta os homens para aprovação, mas nunca para perdição."
+
+---
+
+### Mateus 7:21 — Os que dizem "Senhor, Senhor"
+
+*[Falsos Mestres, Falsos Crentes | Mateus 7:21 | C. H. Spurgeon | Sermão 1158](https://www.youtube.com/watch?v=GfKVKHaN3LQ) · 40:57 · Sermão nº 1158 (número dado pelo canal; confira)*
+
+**Ideia central:** Chamar Jesus de Senhor é certo, mas só entra no Reino quem, crendo nele, faz a vontade do Pai.
+
+**Esboço homilético**
+- **Título:** Nem todo o que diz "Senhor, Senhor"
+- **Proposição:** A fé verdadeira não fica na boca: ela confia em Cristo e obedece a ele na vida inteira.
+
+1. **Uma expressão digna de louvor** — "Senhor, Senhor" é o modo certo de falar de Jesus.
+   - Reconhece a sua divindade: "Senhor meu e Deus meu".
+   - Reconhece que ele é o único Mestre e legislador da igreja.
+2. **Hipócritas que usavam essa expressão** — o falso cristão sempre existiu, até entre os Doze.
+   - O formalista, que se contenta com a casca da religião.
+   - O que usa a religião para calar a consciência, e o orgulhoso da própria ortodoxia.
+   - O ativo que busca aplauso, o interesseiro e o cristão só de domingo.
+3. **Onde eles falharam** — não faziam a vontade do Pai.
+   - A vontade do Pai é que se creia no Filho.
+   - A fé verdadeira produz obediência, amor aos irmãos, honestidade, pureza e sobriedade.
+
+**Aplicações**
+- **Para a vida pessoal:** examine-se sem medo: a sua fé está só no culto ou também nos negócios, nas contas e na bebida?
+- **Para a família:** a religião do pai que não ama nem se esforça por levar os filhos acaba afastando os filhos do culto.
+- **Para a igreja:** prove todo púlpito e todo livro pela Palavra; e sirva no oculto, não só onde há plateia.
+- **Apelo:** quem se reconheceu hipócrita, venha à cruz e peça um coração novo; o crente fraco e trêmulo, que confia só em Jesus, não se condene.
+
+**Frase:** "Que nossa religião não seja um manto ou casaco a ser removido, mas se integre ao próprio tecido do nosso ser."
+
+---
+
+### Mateus 7:24-27 — Os dois construtores
+
+*[O Pior engano da Mente | Mateus 7:24-27 | C. H. Spurgeon | Sermão 918](https://www.youtube.com/watch?v=buPfO3PnqiQ) · 51:23 · Sermão nº 918 (número dado pelo canal; confira)*
+
+**Ideia central:** O que separa a fé verdadeira da falsa fica escondido no alicerce, e só a tempestade o revela.
+
+**Esboço homilético**
+- **Título:** Na rocha ou na areia?
+- **Proposição:** Não basta ouvir e saber; é preciso cavar fundo até Cristo, porque toda casa será provada.
+
+1. **Os dois construtores** — muito parecidos por fora.
+   - Ambos sentem a necessidade de abrigo e são decididos.
+   - Ambos sabem a teoria da salvação e terminam a obra.
+2. **As duas casas** — a diferença está no que não se vê.
+   - A da areia sobe rápido e com menos esforço; a da rocha custa suor e demora.
+   - A falsa racha e dá mais trabalho para manter, e quanto mais alta, mais perigosa.
+   - O alicerce: verdadeiro senso de pecado, fé genuína, a verdade gravada no coração e santidade.
+3. **A prova comum** — o juízo começa pela casa de Deus.
+   - A chuva: aflições que vêm do céu.
+   - As enchentes: perseguição e zombaria do mundo.
+   - Os ventos: tentações, dúvidas e o desânimo lançado pelo maligno.
+4. **Os resultados diferentes** — nesta vida, na morte e no juízo.
+   - O que está na rocha canta dentro de casa durante a tempestade.
+   - A casa da areia cai, e a sua queda é grande e sem volta.
+
+**Aplicações**
+- **Para a vida pessoal:** se a sua paz chega devagar, não se aflija; vale mais construir lento e seguro do que rápido sobre a areia.
+- **Para a igreja:** cargo, oração pública e púlpito sem graça no coração só tornam a queda maior; peça a Deus que sonde o seu coração.
+- **Apelo:** "Senhor, mostra-me o pior do meu caso": descubra o engano agora, não no leito de morte, e firme-se em Cristo, a Rocha.
+
+**Frase:** "O cristão sólido é como uma pedra; o professo insincero é como uma esponja."
+
+---
+
+### Mateus 9:2 — Tem bom ânimo: os teus pecados estão perdoados
+
+*[O Segredo da Felicidade - Mateus 9:2 | Charles Spurgeon | Sermão nº 3227](https://www.youtube.com/watch?v=h1kUzniDBRg) · 39:51 · Sermão nº 3227 (número dado pelo canal; confira)*
+
+**Ideia central:** Jesus deu ao paralítico motivo de alegria antes de curá-lo: o perdão dos pecados basta para ser feliz em qualquer circunstância.
+
+**Esboço homilético**
+- **Título:** O segredo da felicidade
+- **Proposição:** Quem tem os pecados perdoados tem a maior razão do mundo para ter bom ânimo, e quem não tem não possui alegria verdadeira.
+
+1. **O perdão do pecado traz verdadeira felicidade** — é a maior das bênçãos.
+   - É sinal certo do favor de Deus e prova da eleição; riqueza e sucesso não são.
+   - Muda a posição do homem: de condenado e rebelde a filho recebido nos braços do Pai.
+   - Reverte a sentença, restaura o que se perdeu e torna possível servir a Deus.
+2. **Os perdoados devem ser felizes** — a aplicação da primeira parte.
+   - É apropriado: o pródigo não fica chorando no banquete.
+   - Temos a melhor razão: pobre, doente ou à morte, "ainda assim estou perdoado".
+   - É uma fonte que não seca: vale no monte e no "castelo da dúvida", e na hora de morrer.
+3. **Não há felicidade para quem não foi perdoado** — advertência solene.
+   - A aflição do ímpio é só o começo da tempestade; a riqueza ele terá de deixar.
+   - Reformar a vida não basta: é preciso cair diante do trono da graça.
+
+**Aplicações**
+- **Para a vida pessoal:** no abatimento, volte ao Calvário e contemple o sangue que fala de paz; Spurgeon dizia que ali podia chorar, mas não sem cantar.
+- **Para a igreja:** que o mundo não diga que somos um povo triste; que perguntem qual é o segredo da nossa alegria, para respondermos: o perdão.
+- **Apelo:** confesse a culpa agora, enquanto o cetro da misericórdia está estendido; confie em Jesus e saia daqui perdoado.
+
+**Frase:** "E se sou pobre, ainda assim estou perdoado. E se sou enfermo, ainda assim estou perdoado."
+
+---
+
+### Mateus 9:9 — Viu um homem chamado Mateus
+
+*[Como saber se Deus me Chamou? | Sermão 2493 | C. H. Spurgeon | Mateus 9:9](https://www.youtube.com/watch?v=rMoyeEhEtxk) · 42:29 · Sermão nº 2493 (número dado pelo canal; confira)*
+
+**Ideia central:** A conversão de Mateus, contada por ele com modéstia logo depois da cura do paralítico, é um milagre da graça soberana, e cada crente pode pôr o próprio nome no texto.
+
+**Esboço homilético**
+- **Título:** "Siga-me": o chamado de um homem chamado Mateus
+- **Proposição:** Cristo chama soberanamente, sem ser buscado, e o seu chamado transforma o pecador e abre a porta para outros.
+
+1. **Um chamado que parecia acidental e improvável** — "enquanto Jesus passava".
+   - O que os homens chamam de acaso estava no propósito eterno de Deus.
+2. **Um chamado inesperado e não buscado** — Mateus estava no lucro, não em oração.
+   - Não fomos nós que buscamos Cristo primeiro: ele nos buscou.
+3. **Um chamado com pleno conhecimento e grande condescendência** — "viu um homem".
+   - Jesus viu todo o pecado e também o que a graça faria dele: a pena do cobrador escreveria um Evangelho.
+   - Chamou um publicano desprezado, como depois chamou John Newton.
+4. **Um chamado simples e imediatamente eficaz** — "e ele se levantou e o seguiu".
+   - É a palavra do Rei; não pede sinais nem cerimônias.
+   - O convertido rompe de vez com o negócio errado.
+5. **Uma porta de esperança para outros** — a festa na casa de Mateus.
+   - Ele usou a casa para levar os velhos amigos a Jesus.
+
+**Aplicações**
+- **Para a vida pessoal:** veja a sua conversão como um milagre e fale dela com modéstia: "se o seu trompetista morreu, guarde a trombeta".
+- **Para a família:** comece pelos de perto: filhos, cônjuge, irmãos.
+- **Para a igreja:** cada um alcance o seu círculo: colegas de escola, de fábrica, de salão.
+- **Apelo:** ouça hoje o "siga-me" de Cristo e levante-se sem demora; e os crentes venham à mesa daquele que ainda come com pecadores.
+
+**Frase:** "Você não foi o primeiro a procurar Cristo, mas Cristo foi o primeiro a procurar você."
+
+---
+
+### Mateus 10:16 — Ovelhas no meio de lobos
+
+*[Te envio como Ovelha no meio de Lobos | Mateus 10:16 | C. H. Spurgeon | Sermão 1370](https://www.youtube.com/watch?v=VMh1qJILUmk) · 52:02 · Sermão nº 1370 (número dado pelo canal; confira)*
+
+**Ideia central:** O Bom Pastor envia as suas ovelhas, de propósito, para o meio dos lobos, e as manda vencer com prudência e inocência, não com armas.
+
+**Esboço homilético**
+- **Título:** Prudentes como serpentes, simples como pombas
+- **Proposição:** Todo crente é enviado por Cristo a um mundo hostil, e vence sofrendo, como o Cordeiro venceu.
+
+1. **A vocação** — "Eu vos envio".
+   - Primeiro ser ensinado aos pés de Cristo, depois ensinar.
+   - Curar, limpar leprosos, ressuscitar mortos e expulsar demônios no sentido espiritual, pelo evangelho.
+   - A igreja é um quartel, não um dormitório.
+2. **O perigo** — "como ovelhas no meio de lobos".
+   - Gente sem simpatia pela obra, que calunia e se opõe; Caim continua matando Abel.
+   - Somos indefesos, mas as ovelhas se multiplicam e os lobos desaparecem.
+   - A prova revela se a paciência vem da natureza ou da graça, e ensina a comunhão com o Cristo sofredor.
+3. **A autoridade** — quem envia é Cristo.
+   - O Senhor da seara, o Pastor que nos comprou e o Cordeiro que já venceu.
+4. **As instruções** — prudência e inocência.
+   - Como a serpente: evitar a companhia dos ímpios e as discussões inúteis, agir sem alarde, achar a fresta para chegar a cada coração.
+   - Como a pomba: sem armas nem malícia, gentil, pura e confiante; a verdade é a arma mais forte.
+
+**Aplicações**
+- **Para a vida pessoal:** não discuta religião com quem está bêbado ou irado; espere a hora certa e procure o ponto sensível do coração.
+- **Para a família:** antes de ir longe, cuide de que os filhos da própria casa sejam ensinados no caminho da vida.
+- **Para a igreja:** tirar da parede os escudos parados e levar cada membro à obra durante a semana.
+- **Apelo:** "Vão em frente": publiquem o evangelho, pela cruz e do jeito de Cristo, no poder do Espírito.
+
+**Frase:** "A maior arte em todo o mundo é lançar fora toda a arte."
+
+---
+
+### Mateus 10:30 — Até os cabelos estão contados
+
+*[Providência | Mateus 10:30 | C. H. Spurgeon | Sermão 187](https://www.youtube.com/watch?v=knI3rV5Dtfo) · 41:52 · Sermão nº 187 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus governa as coisas grandes e também as mínimas, e cuida do seu povo com um zelo maior que o de uma mãe.
+
+**Esboço homilético**
+- **Título:** A providência que conta os cabelos
+- **Proposição:** Se até os cabelos estão contados, nada na vida do crente é acaso, e ele pode viver sem medo e em paz.
+
+1. **A minúcia da providência** — Deus é Deus dos montes e também dos vales.
+   - Crer na providência nas grandes coisas exige crer nela nas pequenas.
+   - A história de José: cada elo "por acaso" era necessário à corrente.
+   - Deus é pontual (os ismaelitas, a sunamita, o capitão que salvou Paulo) e governa até a vontade dos homens (o decreto de César levou Maria a Belém).
+2. **O cuidado amoroso de Deus pelo seu povo** — mais terno que o de uma mãe.
+   - Guarda a vida dos seus antes da conversão.
+   - Afasta a tentação na hora da fraqueza.
+   - Dirige os caminhos: o desencontro que tirou Spurgeon da faculdade; e o pão de cada dia.
+3. **Que tipo de pessoas devemos ser** — a conclusão prática.
+   - Corajosos na tempestade, na doença e nas notícias ruins.
+   - Consolados no luto: o dono do jardim colheu a rosa.
+   - De espírito equilibrado, sem multiplicar os males de amanhã.
+
+**Aplicações**
+- **Para a vida pessoal:** ao lembrar uma "coincidência" que o livrou, dê graças em vez de dizer que foi sorte; e não sofra hoje pelos males de amanhã.
+- **Para a família:** no luto por um filho ou cônjuge, diga como o jardineiro: "o Senhor o levou; bendito seja".
+- **Apelo:** para quem não teme a Deus, tudo está contra ele; busque primeiro o Reino e a paz com Deus.
+
+**Frase:** "Aquele que dá asas a um anjo guia um pardal."
+
+---
+
+### Mateus 11:30 — O meu jugo é suave
+
+*[Esse Fardo não é de Cristo - Mateus 11:30 | Charles Spurgeon | Sermão nº 2832](https://www.youtube.com/watch?v=qUcpFNVmQtg) · 40:57 · Sermão nº 2832 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo põe um jugo e um fardo sobre os seus, mas o jugo que é dele é suave e o fardo que é dele é leve; o peso vem do que nós mesmos acrescentamos.
+
+**Esboço homilético**
+- **Título:** Esse fardo não é de Cristo
+- **Proposição:** Quem vem a Cristo, toma o jugo dele e aprende dele descobre, por experiência, que servi-lo é descanso.
+
+1. **O contexto explica o texto** (v. 28-29) — a ordem importa.
+   - Primeiro "vinde a mim": o descanso dado de graça ao cansado.
+   - Depois "tomai o meu jugo": prove o açúcar em vez de discutir se é sal.
+   - Por fim "aprendei de mim": o aprendiz se acostuma, como as mulheres de Menton com o cesto na cabeça.
+2. **Uma pequena palavra: "meu"** — é o jugo de Cristo que é suave.
+   - Comparado ao jugo da lei, do mundo e do pecado, ele é leve.
+   - Fica duro quando resistimos: quem luta na água se afoga.
+   - Ansiedade, ambição e cobiça são jugos que nós mesmos fabricamos.
+3. **A experiência prova que é verdade** — o testemunho dos anos.
+   - O hábito santo, como o boi acostumado ao arado.
+   - O amor como motivo, a nova natureza e o auxílio da Trindade.
+   - O proveito da aflição e a glória que virá depois.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de reclamar do peso, pergunte: "Isto é jugo de Cristo ou fui eu que o pus nas costas?"; lance a ansiedade sobre ele.
+- **Para a família:** em casa, o que se faz por amor não pesa; sirva assim.
+- **Para a igreja:** os crentes antigos testemunhem aos novos que o serviço fica mais leve com o tempo.
+- **Apelo:** como você vive sem Deus com os seus fardos? Comece pelo "vinde a mim" e receba descanso.
+
+**Frase:** "Muitas vezes senti como se o seu jugo fossem asas e o seu fardo, penas."
+
+---
+
+### Mateus 12:20 — A cana quebrada e o pavio que fumega
+
+*[O Coração Fraco, mas Sagrado | C. H. Spurgeon (1834-1892) Mateus 12.20](https://www.youtube.com/watch?v=T6gX7nihJRc) · 25:51 · o canal não dá o número do sermão; a narração parece trazer só a primeira parte do sermão*
+
+**Ideia central:** A fama esquece os mansos, e Jesus, o mais manso de todos, não despreza o que é fraco, sem valor e até repugnante: ele o sustenta e o torna útil.
+
+**Esboço homilético**
+- **Título:** Cristo não quebra a cana nem apaga o pavio
+- **Proposição:** Os fracos e os que se acham inúteis estão seguros nas mãos gentis de Jesus, que ainda fará deles instrumento da sua glória.
+
+1. **Coisas fracas** — a cana pisada e a fagulha quase apagada.
+   - Retratam o pecador convencido do pecado e a maioria do povo de Deus, tímida e frágil.
+   - Os "fortes" em si mesmos não terão força diante da morte e da tentação.
+2. **Coisas sem valor** — ninguém se abaixa para pegar uma cana quebrada.
+   - Quem se sente inútil: a mãe em casa e o pobre que trabalha o dia todo também glorificam a Deus.
+   - Isto não desculpa o preguiçoso que pode e não quer.
+3. **Coisas que ofendem** — o tubo rachado estraga a música; o pavio solta fumaça.
+   - O coração humano, visto como é, causa horror; mesmo assim Jesus diz: "Nem eu te condeno".
+4. **Coisas que ainda podem servir** — o valor está na mão do Artista.
+   - A cana consertada soará na orquestra do céu, como a voz de Maria Madalena e a do ladrão.
+   - Uma faísca de um pavio incendeia a pradaria inteira.
+
+**Aplicações**
+- **Para a vida pessoal:** quando disser "devia orar e não consigo, devia crer e não consigo", lembre que o texto é para você.
+- **Para a família:** a mãe que cria os filhos para o Senhor faz obra tão alta quanto a de um pregador famoso.
+- **Para a igreja:** não desprezar os fracos nem os que caíram; Deus pode acender uma nação pela oração de uma alma pobre.
+- **Apelo:** quem carrega pecados secretos, não se desespere: Jesus não quebra a cana pisada.
+
+**Frase:** "Deus pode fazer uma faísca incendiar o mundo."
+
+---
+
+### Mateus 14:26 — "É um fantasma!"
+
+*[Meu Medo, minha Ansiedade | Mateus 14:26 | C. H. Spurgeon | Sermão 957](https://www.youtube.com/watch?v=xjSC3MDsCi0) · 52:43 · Sermão nº 957 (número dado pelo canal; confira)*
+
+**Ideia central:** Os discípulos tiveram medo justamente de quem vinha salvá-los; nós também tornamos Cristo irreal, e daí nascem as nossas maiores angústias.
+
+**Esboço homilético**
+- **Título:** Não faça de Cristo um fantasma
+- **Proposição:** O pecado, a tempestade e a fraqueza são reais, mas Cristo é mais real que tudo isso, e a fé que o vê assim traz paz, adoração e obediência.
+
+1. **É comum fazermos de Cristo um fantasma** — tudo parece real, menos ele.
+   - O pecado é real; a purificação pelo sangue também é.
+   - As nossas falhas são reais; a justiça e a intercessão de Cristo também.
+   - A tentação, a provação, a morte e as dificuldades da igreja parecem reais; o Cristo presente parece sonho.
+2. **Erramos mais quando ele mais se revela** — em terra ninguém o tomou por fantasma.
+   - Cristo é mais ele mesmo no extraordinário: perdoa o grande pecado e socorre na maior aflição.
+   - "O Senhor proverá": a grande libertação é o jeito dele.
+3. **Daí vêm os nossos maiores sofrimentos** — um Salvador fantasma não ajuda.
+   - Uma ajuda imaginária para uma aflição real não serve de nada.
+   - Não é indiferente nem irado: sente cada dor do seu povo.
+4. **Curados desse mal, ele cresce em nossa estima** (v. 33).
+   - Os discípulos o confessaram Filho de Deus e o adoraram.
+   - Vêm obediência, humildade e paz no meio da tempestade.
+
+**Aplicações**
+- **Para a vida pessoal:** para cada pecado real, ponha diante de si o perdão real; não chore o pecado a ponto de esquecer que Jesus o anulou.
+- **Para a família:** o marido notou a lágrima da esposa por ele? Cristo nota cada dor sua.
+- **Para a igreja:** ao calcular as forças da igreja, não esqueça o principal: a onipotência do seu Cabeça.
+- **Apelo:** a fé não torna Jesus menos real do que a vista; salvos e não salvos, tomem o Cristo real.
+
+**Frase:** "Tudo é real, menos o Mestre caminhando sobre as ondas; no entanto, nada havia tão real quanto o Mestre."
+
+---
+
+### Mateus 14:31 — Homem de pouca fé, por que duvidaste?
+
+*[O Sr. Medroso Confortado | Mateus 14:31 | C. H. Spurgeon | Sermão 246](https://www.youtube.com/watch?v=eAlxLuVHT64) · 48:13 · Sermão nº 246 (número dado pelo canal; confira)*
+
+**Ideia central:** Pedro afundou porque olhou para o vento e as ondas, as causas secundárias, e tirou os olhos de Cristo, a causa primeira; assim nascem as nossas dúvidas.
+
+**Esboço homilético**
+- **Título:** Por que duvidaste?
+- **Proposição:** Quem duvida deve ter motivo para duvidar, e o crente não tem nenhum, se olhar para Cristo e não para as circunstâncias.
+
+1. **Dúvidas nas coisas desta vida** — perdas, negócios, falência, tarefas grandes demais.
+   - Você é servo de Cristo e está onde ele o pôs; ele não afoga os seus servos.
+   - Quem o pôs ali tem mãos feridas por você e está na onda com você.
+   - Quem o ajudou até agora o levará até o fim; o idoso que confiava nas suas 100 libras.
+2. **Dúvidas sobre a aceitação diante de Deus** — "acho que fui um hipócrita".
+   - Os pecados são grandes, mas o amor de Cristo cobre os montes como um dilúvio.
+   - O coração duro: "maior é Deus do que o nosso coração".
+   - A comunhão perdida: Jonas perdeu a planta, não o seu Deus.
+3. **Dúvidas sobre perseverar até o fim** — "o meu coração é uma pólvora".
+   - Se dependesse de você, cairia em minutos; a graça que o sustentou até aqui o sustentará.
+   - Se um filho de Deus perecesse, Satanás zombaria da promessa e da coroa de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** nas aflições, olhe menos para a vara e mais para a mão que a move; lance sobre Deus o cuidado de amanhã: não é preciso que dois se preocupem.
+- **Para a igreja:** acolher os crentes tímidos e os que perderam a alegria, e apontá-los para Cristo, não para os sentimentos.
+- **Apelo:** venha como está, sem obras nem bons sentimentos; abrace Cristo na cruz e diga: "Não tenho outro refúgio."
+
+**Frase:** "O coração que não pode produzir uma dúvida ainda não entendeu o significado de crer."
+
+---
+
+### Mateus 14:31 e 15:28 — Pouca fé e grande fé
+
+*[A FÉ Não Pede Sinais | Sermão 2173 | C. H. Spurgeon | Mateus 14:31](https://www.youtube.com/watch?v=EqBGLfxRJW8) · 56:45 · Sermão nº 2173 (número dado pelo canal; confira) · o sermão tem dois textos: Mateus 14:31 e 15:28*
+
+**Ideia central:** Entre a menor fé e a descrença há um abismo, mas entre a fé fraca e a forte há só uma estrada, e Cristo quer levar o crente de Pedro na água à mulher cananeia.
+
+**Esboço homilético**
+- **Título:** A fé não pede sinais
+- **Proposição:** A pouca fé merece uma censura leve e um elogio sincero, mas a grande fé, que crê na palavra sem sinais, é a que mais agrada a Cristo.
+
+1. **A pouca fé recebe uma leve censura** (14:31).
+   - Aparece onde se esperava mais: em Pedro, e em crentes antigos.
+   - Pede sinais ("Se és tu, manda-me") e confia demais em si mesma.
+   - Vive conforme o vento e os sentimentos, como um barômetro; esquece Cristo e fabrica os próprios sustos.
+2. **A pouca fé recebe um elogio amável** — não por ser pouca, mas por ser fé.
+   - É fé verdadeira, dom de Deus; a faísca também é fogo.
+   - Obedece à ordem, anda em direção a Jesus e, no aperto, ora: "Senhor, salva-me".
+   - Jesus a reconhece, a segura e a restaura.
+3. **A grande fé é muito mais digna de louvor** (15:28).
+   - Surge onde não se espera: numa mulher cananeia com a filha atormentada.
+   - Persevera diante do silêncio e da recusa: aceita ser "cachorrinho" e pede a migalha.
+   - Vê luz na escuridão, prevalece na oração e alegra o coração de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** não meça a salvação pela alegria do dia; descanse na promessa, que não muda com o tempo.
+- **Para a família:** pais com mais fé terão filhos levados a Jesus; quem honra a Deus confiando ensina os filhos a honrar.
+- **Para a igreja:** evangelistas e professores da escola dominical peçam como os apóstolos: "Aumenta-nos a fé".
+- **Apelo:** traga todos os fardos aos pés de Cristo, para que ele diga: "Grande é a tua fé".
+
+**Frase:** "Não há lógica em ser um crente fraco em um Cristo forte."
+
+---
+
+### Mateus 15:25 — "Senhor, ajuda-me"
+
+*[Orando Quando Você Não Aguenta Mais - Mateus 15:25 | Charles Spurgeon](https://www.youtube.com/watch?v=mwTuRi747r8) · 36:48 · Sermão nº 2597 (número dito na narração, não no título; confira)*
+
+**Ideia central:** A mulher cananeia, recusada três vezes, prostrou-se e fez a oração mais curta e completa: "Senhor, ajuda-me", e foi atendida.
+
+**Esboço homilético**
+- **Título:** Orando quando você não aguenta mais
+- **Proposição:** Quem vem diretamente a Cristo, com insistência e sem enfeites, pedindo que ele faça tudo, não sai sem a bênção.
+
+1. **A sua insistência** — maiores obstáculos que os nossos.
+   - Jesus não lhe respondeu palavra; nós temos um livro cheio das palavras dele.
+   - Os discípulos queriam mandá-la embora; hoje há crentes prontos a ajudar quem busca.
+   - "Não fui enviado senão às ovelhas de Israel": não deixe a dúvida sobre a eleição pará-lo; lance-se aos pés de Cristo.
+2. **O seu recurso ao próprio Senhor** — "veio e adorou".
+   - Não clamou aos discípulos nem aos santos, mas ao Mestre.
+   - Se não havia estrada aberta, abriu uma; e não ditou a Cristo como agir.
+3. **A sua identificação com a filha** — não "ajuda a minha filha", mas "ajuda-me".
+   - Como Eliseu sobre o menino: assim se ora pelos alunos e pelo rebanho.
+4. **A sua oração** — curta, abrangente e prática.
+   - "Ajuda" quer dizer: "Senhor, faze tudo"; a salvação é obra de Cristo do início ao fim.
+   - Une "Senhor" e "me"; serve na doença, na insônia, no desemprego, na tentação e na hora da morte.
+
+**Aplicações**
+- **Para a vida pessoal:** tenha esta oração à mão: ao levantar, ao abrir a loja, num emprego novo, numa noite sem sono.
+- **Para a família:** a mãe que ora pelo filho perdido ponha o caso dele no próprio coração, como se fosse seu.
+- **Para a igreja:** professores e pastores se identifiquem com os seus alunos e ouvintes; quem busca a Cristo deve encontrar irmãos à saída do culto.
+- **Apelo:** da menina ao idoso de bengala, ore agora: "Filho de Davi, Senhor, ajuda-me", e ele ajudará.
+
+**Frase:** "Jesus Cristo me salvou e eu fiz tudo o que pude para impedir isso."
+
+---
+
+### Mateus 19:30 — Deus não mede como nós medimos
+
+*[Deus Não Mede Como Você Mede - Mateus 19:30 | Charles Spurgeon](https://www.youtube.com/watch?v=FxzLdelXYzo) · 47:23 · Sermão nº 2221 (dito na narração; confira) · texto pregado: Mateus 19:30 e 20:16*
+
+**Ideia central:** No serviço a Cristo tudo é graça, e por isso o Senhor recompensa os seus servos com a sua própria medida, não com a nossa.
+
+**Esboço homilético**
+- **Título:** Os últimos serão os primeiros
+- **Proposição:** Salvos pela graça, servimos pela graça, e Deus avalia esse serviço pelo seu critério de graça.
+
+1. **No serviço do Senhor a graça livre se manifesta** — não servimos para ganhar, mas porque já recebemos tudo.
+   - Todo o nosso serviço já é devido a Deus, e ainda assim é imperfeito.
+   - A capacidade, o chamado, a oportunidade, a disposição e o sucesso vêm dele.
+2. **O Senhor tem a sua própria maneira de medir** (Mt 20:1-16) — um denário para doze horas e para uma hora.
+   - Não mede por tempo, área, dons, cargo, fama, opinião própria nem sucesso aparente.
+   - Mede pelo desejo ardente, pela proporção, pelo espírito humilde, pelo amor, pela fé, pela oração e pelo que sobrou depois de dar.
+3. **Instruções para o nosso espírito como trabalhadores** — duas regras.
+   - Não se orgulhe: quem está em primeiro pode estar entre os últimos.
+   - Não desanime: a avaliação de Deus não é a sua; e no corpo de Cristo a honra de um é de todos.
+
+**Aplicações**
+- **Para a vida pessoal:** Faça o serviço de hoje para Cristo, com oração e amor, sem contar horas nem comparar resultados.
+- **Para a família:** A mãe que cria os filhos para Deus em casa pode estar entre os primeiros diante dele.
+- **Para a igreja:** Alegre-se quando outro irmão é mais usado; dedique-se ao lugar atual antes de pedir um campo maior.
+- **Apelo:** Quem não é salvo não pode servir a Deus; não descanse até poder dizer que Cristo o salvou e o enviou ao seu serviço.
+
+**Frase:** "Não para recebermos algo, mas porque recebemos tudo. Salvos servimos."
+
+---
+
+### Mateus 20:15 — A soberania de Deus na distribuição dos seus dons
+
+*[Os Dons de Deus | Sermão nº 77 | C. H. Spurgeon | Mateus 20:15 | @JosemarBessa](https://www.youtube.com/watch?v=E1sHkzP-nPE) · 42:27 · Sermão nº 77 (número dado pelo canal; confira)*
+
+**Ideia central:** Toda bênção é dom, e Deus tem o direito de dar a quem quiser, na medida que quiser, sem dever nada a ninguém.
+
+**Esboço homilético**
+- **Título:** Não me é lícito fazer o que quero do que é meu?
+- **Proposição:** O Deus que amamos é o Deus no trono, soberano em tudo o que concede.
+
+1. **Os dons temporais** — corpo, saúde, inteligência, posição e duração da vida.
+   - As diferenças entre os homens só se explicam pela vontade de Deus.
+   - Não se glorie no que recebeu; quem tem menos tem fardo mais leve.
+2. **Os dons salvíficos** — o ponto que mais desperta oposição.
+   - Deus salvou homens e não os anjos caídos; escolheu Israel; dá o evangelho a uns povos e não a outros.
+   - Na mesma congregação, uma irmã é tomada e a outra deixada: a glória é de Deus.
+   - A graça não é algo que usamos, mas poder que nos usa e nos dá vida.
+3. **Os dons honoríficos** — conhecimento, ofício e eloquência.
+   - Não inveje; busque crescer e lance a honra aos pés do Salvador.
+4. **Os dons de utilidade** — podemos içar as velas, mas não fazer o vento soprar.
+   - Cada pregador tem o seu dom; o mesmo sermão ora fere, ora nada produz.
+5. **Os dons consoladores** — fé forte, alegria, comunhão com Cristo.
+   - O que ele dá, pode tomar de volta, e não devemos murmurar.
+
+**Aplicações**
+- **Para a vida pessoal:** Use para Deus o talento que tem, sem orgulho e sem enterrá-lo; agradeça tanto pelo que ele dá quanto pelo que retém.
+- **Para a igreja:** Não despreze o irmão de dom diferente; o pé não diz à cabeça que não precisa dela.
+- **Apelo:** A soberania não leva à preguiça, mas à humildade: clame "tem misericórdia de mim", creia em Cristo, e quem vem a ele não será lançado fora (Jo 6:37).
+
+**Frase:** "Graça não é uma coisa que eu uso; graça é algo que me usa."
+
+---
+
+### Mateus 21:17-20 — A figueira cheia de folhas e sem frutos
+
+*[Quando tua Salvação é uma Ilusão | Sermão 2107 | C. H. Spurgeon | Mateus 21:17-20](https://www.youtube.com/watch?v=Dq9mX5AZiI4) · 53:55 · Sermão nº 2107 (número dado pelo canal; confira)*
+
+**Ideia central:** Profissão de fé sem fruto é uma mentira que Cristo examina e que termina secando desde a raiz.
+
+**Esboço homilético**
+- **Título:** Nada senão folhas
+- **Proposição:** Jesus vem à árvore que mostra folhas procurando figos, e só a vida real do Espírito o satisfaz.
+
+1. **Há casos de profissão promissora, porém infrutífera** — milagre e parábola encenada sobre Israel, as igrejas e cada um de nós.
+   - Na figueira o fruto vem antes das folhas: realidade antes da confissão, união com Cristo antes da união com a igreja.
+   - Essas pessoas atraem os olhares e a amizade dos bons; não julgue o outro, desconfie de si mesmo.
+2. **Esses casos serão inspecionados pelo Rei Jesus** — o último Adão procura figos, não folhas.
+   - Ele tem o direito de esperar fruto de quem professa o seu nome.
+   - Ele tem fome do nosso fruto, pelo qual morreu, e examina sem se enganar.
+3. **O resultado da inspeção será terrível** — "nada senão folhas" é "nada senão mentiras".
+   - A sentença confirma o estado: continue como está; e a árvore seca desde a raiz.
+   - Melhor o golpe de aviso do machado do que secar em silêncio.
+
+**Aplicações**
+- **Para a vida pessoal:** Ore: "Senhor, faze-me ser de fato o que professo"; não fuja da confissão pública, peça frutos.
+- **Para a igreja:** Pregadores, presbíteros, diáconos e professores devem ser os primeiros a se sondar; membros e números sem piedade não valem nada.
+- **Apelo:** Como a vara seca de Arão, coloque-se diante do Senhor para brotar, florescer e frutificar; o primeiro figo pode ser: "Deus, tem misericórdia de mim, pecador".
+
+**Frase:** "Precisamos ter figos antes de folhas, atos antes de declarações."
+
+---
+
+### Mateus 21:17-20 — O Rei procura figos
+
+*[Existe fé Genuína em você? | C. H. Spurgeon ( 1834 -1892 ) Mateus 21:17-20](https://www.youtube.com/watch?v=03dWsCdyYTQ) · 26:04 · versão resumida do Sermão nº 2107 (a figueira estéril): traz só a 2ª e a 3ª divisões e o fecho; confira*
+
+**Ideia central:** Cristo virá a cada um de nós procurando fruto verdadeiro, e folhagem religiosa sem vida não o satisfaz.
+
+**Esboço homilético**
+- **Título:** Existe fé genuína em você?
+- **Proposição:** Quem professa a fé será examinado pelo Rei, e só o fruto do Espírito passa nessa inspeção.
+
+1. **Todos seremos inspecionados pelo Rei Jesus** — o primeiro Adão buscou folhas; o último Adão busca figos.
+   - Frequência à igreja, ceias e sermões podem ser só folhagem.
+   - Ele tem direito de esperar fruto, pois quem mostra folhas anuncia figos.
+2. **O fruto é o que o Senhor deseja ardentemente** — ele teve fome.
+   - Morreu para ter um povo santo e zeloso de boas obras.
+   - Examina sem se enganar e não despreza o figo pequeno que acabou de brotar.
+3. **O resultado será terrível para a profissão vazia** — nada senão folhas é nada senão mentiras.
+   - A sentença confirma o estado: continue sem graça; a árvore seca desde a raiz.
+4. **Palavras mais suaves** — não é duro pedir que sejamos leais ao que professamos.
+   - Não arranque as folhas da confissão; peça frutos.
+
+**Aplicações**
+- **Para a vida pessoal:** Ore pedindo que Jesus lance sobre você o olhar que sonda, corrija os erros e nutra as graças.
+- **Para a igreja:** O pregador, o professor e o líder de jovens são os primeiros de quem ele espera fruto.
+- **Apelo:** Como a vara seca de Arão diante do Senhor, peça que ele faça brotar, florescer e frutificar, começando pelo figo "Deus, tem misericórdia de mim, pecador".
+
+**Frase:** "A profissão de fé sem a graça divina é a pompa funerária de uma alma morta."
+
+---
+
+### Mateus 22:5 — Os que não fizeram caso do banquete
+
+*[Você Realmente Se Importa? - Mateus 22:5 | Charles Spurgeon](https://www.youtube.com/watch?v=Ee0hUeG5cIY) · 47:00 · Sermão nº 98 (dito na narração; confira)*
+
+**Ideia central:** Menosprezar o evangelho é pecado grave, porque é desprezar o banquete, o Filho e o próprio Rei.
+
+**Esboço homilético**
+- **Título:** Eles, porém, não fizeram caso
+- **Proposição:** Quem trata o evangelho com indiferença insulta a Deus e despreza a própria alma.
+
+1. **O que o pecador menospreza** — a festa das bodas do Filho.
+   - O mensageiro, o banquete (perdão, sangue, Espírito, promessas), o Filho do Rei e o próprio Rei.
+   - Menospreza também o céu e o inferno, e o valor da própria alma.
+2. **Como os homens o menosprezam** — sem precisar zombar.
+   - Ouvindo sem atenção, ou chorando e enxugando logo as lágrimas.
+   - Dando a Cristo só parte do coração, confiando na justiça própria, ou professando sem viver e usando a igreja por interesse.
+3. **Por que o menosprezam** — várias causas.
+   - Ignorância, orgulho, incredulidade e mundanismo ("não tenho tempo para a minha alma").
+   - Irreflexão, presunção e o fato de o evangelho ser tão comum.
+4. **Advertência final** — o leito de morte, o juízo e o "apartai-vos".
+
+**Aplicações**
+- **Para a vida pessoal:** Examine se Cristo está no centro do coração ou dividido com o mundo; leia a Bíblia ao menos tanto quanto o livro de contas e o jornal.
+- **Para a família:** Quem cresceu ouvindo a Bíblia do pai e da mãe corre o risco de ouvi-la por hábito e não se importar.
+- **Para a igreja:** Os membros precisam de uma peneirada: há quem entre pelos pães e peixes, não por Cristo.
+- **Apelo:** Ouça e creia hoje: crer é colocar a confiança em Cristo; quem crer será salvo, quem não crer já está condenado.
+
+**Frase:** "Se você despreza o evangelho de Deus, você equivale a 10.000 maníacos em um."
+
+---
+
+### Mateus 24:39 — Três regras sem exceção
+
+*[Comer, Beber e Casar ( Mateus 24:39 ) - C. H. Spurgeon - Sermão 823](https://www.youtube.com/watch?v=2syGZ1beMsc) · 43:46 · Sermão nº 823 (número dado pelo canal; confira)*
+
+**Ideia central:** Como no dilúvio, tudo depende de uma só pergunta: dentro ou fora da arca, que é Cristo.
+
+**Esboço homilético**
+- **Título:** E os levou a todos
+- **Proposição:** As regras de Deus não têm exceção: fora de Cristo todos perecem; em Cristo todos são salvos.
+
+1. **O dilúvio levou a todos os que estavam fora da arca** — destruição universal.
+   - Nem riqueza nem pobreza, nem sabedoria nem ignorância, nem religião exterior nem profanação livraram ninguém.
+   - Os zombadores, os críticos da arca, os simpatizantes que adiavam ("ainda não me casei") e até os operários que ajudaram a construí-la pereceram.
+2. **O dilúvio encontrou todos comendo, bebendo e casando** — a indiferença também é universal entre os homens naturais.
+   - Indiferença pela alma, a parte mais nobre do homem.
+   - Incredulidade: ninguém creu em Noé.
+   - Mundanismo: ocupados com o ventre, a festa e o casamento às vésperas do afogamento.
+3. **Todos os que estavam na arca foram salvos** — ninguém caiu fora nem morreu dentro.
+   - Animais limpos e impuros, a lebre tímida e o caramujo lento: salvos por onde estavam, não pelo que eram.
+   - Quanto mais subiam as águas, mais a arca se aproximava do céu.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte-se sem rodeio: estou em Cristo? Quase convencido é o mesmo que perdido.
+- **Para a família:** Pais e avós podem ter embalado netos e ainda assim estar fora da arca; filhos jovens não terão a desculpa da idade.
+- **Para a igreja:** Diácono, pastor e quem trabalha na "embarcação do evangelho" precisam estar, eles mesmos, em Cristo por uma fé viva.
+- **Apelo:** Venham para a arca hoje, antes que a porta, ainda aberta, se feche.
+
+**Frase:** "Uma porta que está quase fechada está aberta; alguém que seja quase salvo está condenado."
+
+---
+
+### Mateus 25:30 — Servo inútil: três veredictos
+
+*[Vida Espiritual Verdadeira ou Falsa? | Sermão 1541 | C. H. Spurgeon | Mateus 25:30](https://www.youtube.com/watch?v=6jCsMhAC1js) · 47:14 · Sermão nº 1541 (número dado pelo canal; confira) · três textos: Mateus 25:30, Lucas 17:10 e Mateus 25:21*
+
+**Ideia central:** Entre o desleixo e o desânimo há um caminho estreito: servir com fidelidade, confessar-se servo inútil e esperar o "muito bem" pela graça.
+
+**Esboço homilético**
+- **Título:** Servo inútil ou servo bom e fiel?
+- **Proposição:** O servo verdadeiro trabalha com fidelidade, não se gloria no que fez e descansa só na graça do seu Senhor.
+
+1. **O veredicto da justiça** (Mt 25:30) — o servo que enterrou o talento.
+   - Era servo, não roubou nem esbanjou; mas pensava mal do senhor e o serviço lhe era um peso.
+   - Não se achava culpado: culpou o senhor; não fazer nada já é ser "mau e negligente".
+   - Foi condenado a continuar como era: nas trevas que já escolhera.
+2. **O veredicto da auto-humilhação** (Lc 17:10) — "somos servos inúteis".
+   - Tudo o que fazemos é dívida, e mesmo assim imperfeito; o que há de bom é obra da graça.
+   - Spurgeon conta a carta anônima que o chamava de servo inútil, quando estava doente, e o alívio que achou neste texto.
+3. **O veredicto da graça** (Mt 25:21) — "muito bem, servo bom e fiel".
+   - Elogia a fidelidade, não o brilho; o mesmo elogio para dois e para cinco talentos.
+   - É graça: fiel no pouco, posto sobre o muito.
+
+**Aplicações**
+- **Para a vida pessoal:** Se errou no serviço, não se esconda chorando num canto: confesse e faça duas coisas boas para compensar uma falha.
+- **Para a família:** Quem usa todos os dons só para si e para a própria casa, por mais decente que seja, é servo inútil.
+- **Para a igreja:** Melhor ser fiel numa cabana com meia dúzia do que infiel num grande auditório.
+- **Apelo:** Sirvam com toda a força e, ao fim, deponham os frutos aos pés do Redentor dizendo: "Sou um servo inútil".
+
+**Frase:** "No outro mundo, a permanência da santidade é o céu, e a do mal é o inferno."
+
+---
+
+### Mateus 27:22-23 — "Seja crucificado": o retrato do coração humano
+
+*[O Grito Que Revelou o Coração Humano - Mateus 27:22-23 | Charles Spurgeon | Sermão nº 3457](https://www.youtube.com/watch?v=kXFQiCKZHM8) · 38:04 · Sermão nº 3457 (número dado pelo canal; confira)*
+
+**Ideia central:** O grito "crucifica-o" desmente a dignidade do homem natural, fecha a porta às desculpas e chama o perdoado a coroar a Cristo.
+
+**Esboço homilético**
+- **Título:** Do "crucifica-o" ao "coroa-o"
+- **Proposição:** Diante da cruz, o coração humano se revela culpado, e só olhando para o Traspassado ele é salvo.
+
+1. **A suposta dignidade da natureza humana** — o hosana virou "crucifica-o".
+   - Não conheceu o seu Deus, embora as profecias o anunciassem.
+   - Odiou a bondade na sua forma mais bela, humilde e amável.
+   - Matou o seu melhor amigo e o seu melhor mestre; deixou-se levar pelos sacerdotes e feriu um indefeso.
+2. **A porta fechada às desculpas da justiça própria** — "eu não teria feito isso".
+   - Nas mesmas circunstâncias, faríamos o mesmo, ou lavaríamos as mãos como Pilatos.
+   - Zombar dos crentes, confiar nas próprias obras, ignorar a Bíblia ou duvidar de que ele quer perdoar também é crucificá-lo.
+3. **Uma palavra aos perdoados, à mesa do Senhor** — os nossos pecados foram os cravos.
+   - Arrependimento profundo e santa vigilância: matar os pecados que o mataram.
+   - Resolução de coroá-lo: fazer por ele algo novo, sem alarde.
+
+**Aplicações**
+- **Para a vida pessoal:** Não confie nos aplausos nem tema as vaias do mundo; o hosana de hoje é o "crucifica" de amanhã.
+- **Para a igreja:** Venha à ceia com lágrimas e saia decidido a servir; o membro ocioso deve pedir a Deus um novo desejo de honrá-lo.
+- **Apelo:** Quem confessa a sua parte na morte de Cristo, olhe para ele, como Israel para a serpente, e viva.
+
+**Frase:** "Disseram eles: crucifica-o, crucifica-o. Então nossa voz será ainda mais alta: coroa-o, coroa-o."
+
+---
+
+### Mateus 27:30 — E cuspiram nele
+
+*[Cuspindo na Santidade - Mateus 27:30 | Charles Spurgeon | Sermão nº 3404](https://www.youtube.com/watch?v=YHBg737O2bk) · 32:55 · Sermão nº 3404 (número dado pelo canal; confira)*
+
+**Ideia central:** O cuspe no rosto de Cristo mostra o fundo do pecado humano e, ao mesmo tempo, a vergonha que ele carregou para nos limpar e honrar.
+
+**Esboço homilético**
+- **Título:** O rosto que suportou o cuspe
+- **Proposição:** A vergonha de Cristo revela a nossa depravação, remove a nossa vergonha e nos chama a sofrer e a coroá-lo.
+
+1. **A profunda depravação da raça humana** — a criatura cuspindo no Criador.
+   - Um ato gratuito, sem ordem de ninguém: o pecado viu a perfeição e cuspiu nela.
+   - Essa é a nossa natureza: zombamos dos santos, empurramos a Bíblia para um canto, desprezamos os ministros.
+   - Mas ele não cuspiu em nós: beijou-nos e perdoou.
+2. **Por que o seu rosto ficou manchado** — ele se fez semelhante a nós.
+   - Suas manchas tiraram as nossas; agora ele diz da igreja: "não há mancha em ti".
+   - A vergonha eterna seria a nossa porção; ele a levou, e nos espera a honra.
+3. **Se formos como ele, cuspirão em nós** — comunhão nos sofrimentos.
+   - Receber a zombaria com alegria e sair do arraial levando o seu opróbrio.
+4. **Louvem-no e coroem-no** — como a igreja antiga honrava os seus mártires.
+   - Não só cantar "coroai", mas coroá-lo com o coração e as mãos.
+
+**Aplicações**
+- **Para a vida pessoal:** Olhe para o rosto de Cristo como espelho da sua alma e chore pelo pecado; depois alegre-se no perdão.
+- **Para a família:** Quem enfrenta riso de parentes e antigos amigos por seguir a Cristo não deve ouvir o "cântico de Satanás" para voltar atrás.
+- **Para a igreja:** Que a nossa conversa, em casa e nos cultos, ressoe com a honra deste Redentor.
+- **Apelo:** Cada remido, por menor que seja, coloque a sua coroa sobre a cabeça daquele que nos lavou no seu sangue.
+
+**Frase:** "A vergonha de Cristo removeu a sua vergonha."
+
+---
+
+### Mateus 27:46 — "Deus meu, Deus meu, por que me desamparaste?"
+
+*[O Grito Mais Terrível da História - Mateus 27:46 | Charles Spurgeon | Sermão nº 2133](https://www.youtube.com/watch?v=lxuFZ-n2CsA) · 44:59 · Sermão nº 2133 (número dado pelo canal; confira)*
+
+**Ideia central:** Na cruz, o Filho santo foi de fato desamparado pelo Pai, porque estava em nosso lugar, e por isso o crente nunca será desamparado.
+
+**Esboço homilético**
+- **Título:** O brado nas trevas
+- **Proposição:** A profundidade da dor de Cristo mede a altura do seu amor e garante a nossa segurança.
+
+1. **O fato: o que ele sofreu** — Deus o desamparou.
+   - Abandono real, não delírio; e a fé não falhou: "Deus meu, Deus meu".
+   - Singular e terrível: nenhum anjo veio, nenhuma comunhão foi sentida, e para o santo isso é dor sem medida.
+2. **A pergunta: por que ele sofreu** — um brado de alma piedosa.
+   - Tirado das Escrituras (Sl 22), dirigido a Deus e cheio de fé.
+   - Mostra submissão e determinação, e olha para o propósito que o sustentava.
+3. **A resposta: o que resultou** — "está consumado".
+   - Ele estava em nosso lugar; a separação de Deus é a morte que o pecado merece.
+   - A lei foi honrada diante do universo, e ele foi aperfeiçoado para se compadecer de nós.
+
+**Aplicações**
+- **Para a vida pessoal:** Se um dia sentir que Deus o deixou, não feche a Bíblia, não pare de orar, não largue a fé: diga "Deus meu" e lance duas âncoras.
+- **Para a igreja:** Quem vem adorar no dia do Senhor não pode guardar debaixo da língua o pecado que matou Cristo.
+- **Apelo:** Descanse inteiro em Jesus, atrás do muro da substituição; e expulse do coração o ídolo mais amado, para adorar só a ele.
+
+**Frase:** "Ele nunca me abandonará porque ele abandonou seu filho em meu favor."
+
+---
+
+### Marcos 5:33 — Contou-lhe toda a verdade
+
+*[Você Precisa Contar Tudo - Marcos 5:33 | Charles Spurgeon | Sermão nº 514](https://www.youtube.com/watch?v=qel6EH9bOhY) · 51:04 · Sermão nº 514 (número dado pelo canal; confira)*
+
+**Ideia central:** A mulher curada ensina o penitente a confessar tudo a Jesus e o discípulo secreto a confessar Jesus diante de todos.
+
+**Esboço homilético**
+- **Título:** A mulher que pregou duas vezes
+- **Proposição:** Uma fé fraca, mas real, salva; e quem foi tocado por Cristo deve contar tudo a ele e contar tudo sobre ele.
+
+**Introdução:** Jesus cura no caminho para a casa de Jairo; a fé da mulher era ignorante e tímida, mas verdadeira: "melhor ir mancando para o céu do que correndo para o inferno".
+
+1. **Ao penitente: confissão completa** — orar é contar ao Senhor toda a verdade, sem eloquência.
+   - A doença: o pecado chamado pelo nome, sem termos delicados, com os agravantes.
+   - Os sofrimentos, os outros "médicos" (Moisés, as boas obras, os ritos) que só pioraram.
+   - As esperanças e os medos, ditos todos a ele.
+   - Por quê: ele já sabe, a confissão aprofunda a convicção e traz alívio.
+2. **Ao convertido: confissão pública** — "Quem me tocou?"
+   - Para a glória de Cristo: a graça não deve ser escondida, como a natureza não esconde a sua beleza.
+   - Para o bem de outros, como Jairo, que precisava de fé.
+   - Para o bem dela mesma: a cura não ficaria parecendo roubada; e confessar no caminho de Cristo, pelo batismo do crente, como Spurgeon insiste.
+
+**Aplicações**
+- **Para a vida pessoal:** No quarto, diga a Deus exatamente o que fez; se não achar palavras, deixe os gemidos falarem.
+- **Para a família:** Que você e a sua casa sirvam ao Senhor, deixando os outros fazerem o que quiserem.
+- **Para a igreja:** Quem frequenta há anos e conhece o Senhor deve unir-se à igreja; o testemunho de um anima os fracos.
+- **Apelo:** Penitentes, contem tudo a Jesus; vocês que já o acharam, contem tudo ao mundo.
+
+**Frase:** "Melhor ir mancando para o céu do que correndo para o inferno."
+
+---
+
+### Marcos 7:27-28 — A fé nunca discute com Deus
+
+*[A Fé Nunca Discute com Deus | Sermão 1309 | C. H. Spurgeon | Marcos 7:27,28](https://www.youtube.com/watch?v=6DBpFc6Urss) · 57:19 · Sermão nº 1309 (número dado pelo canal; confira) · Spurgeon junta Mateus 15:26-27 e Marcos 7:27-28*
+
+**Ideia central:** A mulher cananeia mostra a fé que não se cala, não contesta, argumenta com as palavras do próprio Senhor e vence.
+
+**Esboço homilético**
+- **Título:** "Sim, Senhor, mas os cachorrinhos..."
+- **Proposição:** A fé verdadeira concorda com tudo o que Cristo diz e faz disso o seu argumento para receber a graça.
+
+1. **A boca da fé não pode ser fechada** — nem pelo silêncio de Jesus.
+   - Nem pela frieza dos discípulos, nem pela doutrina que parece excluí-la ("só às ovelhas de Israel").
+   - Nem pelo senso de indignidade, nem pelas palavras mais duras.
+2. **A fé nunca discute com Deus** — diz "sim, Senhor".
+   - Aceita ser chamada de cachorrinho, a ordem "primeiro os filhos" e a soberania de Deus.
+   - Adora em tudo e não pede que o plano de Deus mude por sua causa.
+3. **A fé argumenta poderosamente** — com as premissas do próprio Senhor.
+   - Os cachorrinhos estão debaixo da mesa, perto dos filhos, e têm um dono.
+   - Na mesa do Rei há fartura; o que ela pede é só uma migalha para ele.
+4. **A fé vence a sua causa** — "Ó mulher, grande é a tua fé".
+   - Elogio pela fé e pela palavra; a filha curada; "seja-te feito como queres".
+
+**Aplicações**
+- **Para a vida pessoal:** Se você ora há meses sem resposta, não duvide do poder e da bondade de Cristo; agarre-se à cruz.
+- **Para a família:** Pais e mães, orem pelos filhos com o amor que torna corajoso o mais tímido, até ouvir "o demônio já saiu".
+- **Para a igreja:** Não chame nenhum bairro ou classe de caído demais para conversões; e não trate com aspereza quem busca a Cristo.
+- **Apelo:** Você que se sente excluído e sem esperança, venha a Jesus e confie a vida às mãos dele.
+
+**Frase:** "A tua mesa tem mais do que o suficiente para os teus filhos, e ainda é bastante também para mim."
+
+---
+
+### Marcos 8:22-26 — Cristo cura do seu próprio jeito
+
+*[O Livre-arbítrio de Cristo - Marcos 8:22-26 | Charles Spurgeon | Sermão nº 2892](https://www.youtube.com/watch?v=E1AwZUDiDu0) · 43:33 · Sermão nº 2892 (número dado pelo canal; confira)*
+
+**Ideia central:** Os amigos do cego pediram que Jesus o tocasse; ele o curou, mas do seu modo, para que confiemos nele e não no método.
+
+**Esboço homilético**
+- **Título:** Não dite a Cristo o caminho
+- **Proposição:** Cristo honra a fé, mas não se deixa prender aos meios que escolhemos, porque o poder está nele, não no instrumento.
+
+**Introdução:** Os amigos creram, levaram o cego e oraram de modo direto, mas prescreveram o método: "que o tocasse".
+
+1. **É fraqueza comum da fé esperar a graça por um caminho fixo** — no livramento, na santificação, na conversão.
+   - Esperar a paz num certo pregador, sala ou livro.
+   - O jovem convertido pela história dos porcos e das ervilhas de Rowland Hill, o pregador que os amigos temiam.
+2. **O Senhor impede a desonra que isso lhe traria** — o toque que não curou.
+   - Levou-o para fora da multidão, para curá-lo a sós.
+   - Curou aos poucos ("homens como árvores") e por meios inesperados, como na história do pai que morreu angustiado e cujos filhos se converteram.
+3. **Ele honra a fé mesmo ao corrigir a sua fraqueza** — conduziu o cego pela mão.
+   - Deixou a multidão por um só homem e o curou com delicadeza e por completo.
+4. **Corrigido o erro, ele honra os meios** — dois toques curaram.
+   - Quem para de confiar na pregação e confia em Cristo passa a ouvi-la com dobrado proveito.
+
+**Aplicações**
+- **Para a vida pessoal:** Deixe o "como" e o "quando" com Deus; diga "sim, Pai, porque assim te agradou".
+- **Para a família:** Ore pelos filhos e amigos pelo nome, com fé e de modo direto, como quem descreve os sintomas ao médico.
+- **Para a igreja:** Pregadores e professores, ponham as pessoas em contato com Cristo e não exijam ver o fruto; muitos são curados sem que saibamos.
+- **Apelo:** Pecador, ajoelhe-se e não se levante até encontrar Jesus; confie nele, e não no método.
+
+**Frase:** "Ele tem seus próprios caminhos e métodos de agir. Portanto, vocês devem confiar nele e não no método."
+
+---
+
+### Marcos 8:33 — Por que você é fraco no dia mau?
+
+*[Por que Você é Fraco no Dia Mau? | C. H. Spurgeon | Marcos 8:33 | @JosemarBessa](https://www.youtube.com/watch?v=zK43-06X3XA) · 20:58*
+
+Não é sermão de Spurgeon: é um texto devocional moderno (sobre coragem alimentada pela fé nas promessas, com a ilustração do fogo e do óleo de *O Peregrino*, de Bunyan), lido pelo canal com o nome de Spurgeon; não trata de Marcos 8:33.
+
+---
+
+### Marcos 8:33 — Por que não venço esse desejo pecaminoso?
+
+*[Por que não venço esse desejo Pecaminoso? | C. H. Spurgeon | Marcos 8:33 | @JosemarBessa](https://www.youtube.com/watch?v=PsvsA4jYlD0) · 20:56*
+
+Não é sermão de Spurgeon: é um texto devocional moderno sobre a autoindulgência e a abnegação (Marcos 8:31-38, com citação de Jonathan Edwards e linguagem sobre a cultura individualista de hoje), lido pelo canal com o nome de Spurgeon.
+
+---
+
+### Marcos 9:43 — Pecados da mão direita
+
+*[Pecados da Mão Direita - Marcos 9:43 | Charles Spurgeon | Sermão nº 3415](https://www.youtube.com/watch?v=eB7_eprTJmI) · 36:40 · Sermão nº 3415 (número dado pelo canal; confira)*
+
+**Ideia central:** Quem é salvo é liberto do poder do pecado; por isso todo pecado querido, e tudo o que leva a ele, deve ser cortado de vez.
+
+**Esboço homilético**
+- **Título:** Corta-a!
+- **Proposição:** A salvação é só pela graça, mas o salvo, como fruto da fé, rompe de vez com o pecado que ele mais ama.
+
+1. **Tudo o que ofende a Deus deve ofender-nos** — o amor odeia o que o amado odeia.
+   - É sinal de que amamos a Deus e de alguma semelhança com ele.
+   - É prova prática de comunhão, melhor que êxtases passageiros.
+2. **Há pecados queridos que devem ser tratados de modo sumário** — "corta-a", não "enfaixa-a".
+   - Pecados que parecem necessários ao sustento ou parte de nós mesmos.
+   - O corte é completo, vigoroso e final: "não existe manter o diabo numa gaiola".
+3. **O que nos leva a ofender também deve ser abandonado** — para o crente.
+   - Companhias que esfriam a oração; a reputação; o lucro desonesto.
+   - O amor ao conforto e o cristianismo cômodo, sem autoexame.
+4. **Razões para cortar o braço direito**
+   - Ao não convertido: o pecado é gangrena; é melhor perder o membro que a vida.
+   - Ao crente: o que se entrega a Cristo volta com juros; ninguém perde por ele.
+
+**Aplicações**
+- **Para a vida pessoal:** identificar o pecado "da mão direita" e romper com ele hoje, sem negociar limites.
+- **Para a família:** virar "os copos de cabeça para baixo": tirar de casa o que alimenta o vício.
+- **Para a igreja:** fugir de lugares que dão vantagem a Satanás e vencer a preguiça espiritual no serviço.
+- **Apelo:** desatar o cinto de ouro do pecado, que faz afundar, e nadar para a vida eterna em Cristo.
+
+**Frase:** "Tu e teus pecados devem se separar ou Deus e tu devem se separar."
+
+---
+
+### Marcos 11:24 — Você já orou de verdade?
+
+*[Você Já Orou de Verdade? - Marcos 11:24 | Charles Spurgeon](https://www.youtube.com/watch?v=vXaWUWqnJuk) · 50:40 · Sermão nº 328 (dito na narração; confira)*
+
+**Ideia central:** A oração que prevalece tem alvo definido, desejo fervoroso, fé firme e expectativa de quem já recebeu.
+
+**Esboço homilético**
+- **Título:** Crede que o recebereis
+- **Proposição:** Deus prometeu ouvir, e a oração feita com fé na promessa é o maior poder dado ao seu povo.
+
+1. **Olhem para o texto: quatro marcas da oração que vence**
+   - Objetos definidos: nomear pessoas e coisas, como o arqueiro que vê o alvo.
+   - Desejo fervoroso e fé firme: "orações frias pedem uma negação".
+   - Expectativa real: contar as bênçãos antes de chegarem (Daniel 10).
+2. **Olhem ao redor: as reuniões de oração**
+   - Fugir das frases herdadas e das orações longas sem alvo.
+   - Três minutos de oração sincera valem mais que trinta de "pregação".
+3. **Olhem ao redor: o quarto de oração**
+   - Pressa, sono, lábios sem coração e incredulidade.
+4. **Olhem para cima**
+   - Chorar por termos deixado parada uma arma tão poderosa.
+   - Alegrar-se: o Mestre está acordado à meia-noite (Agostinho).
+   - Corrigir a oração: vê-la como poder e prazer reais.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de orar, decidir o que pedir; ficar numa petição até tê-la pleiteado, como John Bradford.
+- **Para a família:** fazer de tudo "uma questão de oração", das pequenas provações às necessidades da casa.
+- **Para a igreja:** orar nas reuniões com palavras simples e próprias, por nomes e por avivamento.
+- **Apelo:** ao pecador, clamar pelo sangue de Cristo, mas abandonar o pecado que segura na mão.
+
+**Frase:** "Há sempre um ouvido aberto se você tiver uma boca aberta."
+
+---
+
+### Marcos 15:21 — Há uma cruz para cada eleito
+
+*[Há uma Cruz para cada Eleito | Marcos 15:21 | C. H. Spurgeon | Sermão 1853](https://www.youtube.com/watch?v=P88Cf4jkm7k) · 48:14 · Sermão nº 1853 (número dado pelo canal; confira)*
+
+**Ideia central:** Simão de Cirene, forçado a levar a cruz atrás de Jesus, retrata cada crente chamado a carregar a cruz do seu Senhor.
+
+**Esboço homilético**
+- **Título:** Um certo Simão
+- **Proposição:** Só Cristo fez a expiação, mas ele chama os seus para levar a cruz atrás dele, e esse fardo é bênção.
+
+1. **Pessoas inesperadas são chamadas a levar a cruz** (v. 21)
+   - Um desconhecido, de longe, que veio com outro propósito e só passava.
+   - A providência o pôs ali na hora exata; seus filhos se tornaram conhecidos na igreja.
+2. **A cruz ainda pode ser carregada hoje**
+   - Tornando-se cristão e confessando Cristo publicamente, sem covardia.
+   - Trabalhando para ele, protestando contra o pecado e aceitando a providência onde Deus nos pôs.
+3. **Há motivos nobres que nos obrigam**
+   - O amor de Cristo nos constrange; a vida consagrada é a única vida nobre.
+   - A necessidade dos que perecem, a causa da verdade desprezada e o coração sem descanso.
+4. **Levar a cruz é ocupação abençoada**
+   - Põe-nos perto de Cristo e nos seus passos.
+   - Une-nos à sua obra e nos dá o seu olhar e a sua glória.
+
+**Aplicações**
+- **Para a vida pessoal:** deixar de ser seguidor secreto e confessar Cristo diante de todos.
+- **Para a família:** viver para Cristo no papel de filha, esposa ou mãe; ficar em casa difícil como luz.
+- **Para a igreja:** escolher a igreja pela verdade pregada, não pela reputação, e começar a anunciar o evangelho onde ele falta.
+- **Apelo:** "certo Simão" que só passava, curva o ombro hoje e segue a Cristo até receber a coroa.
+
+**Frase:** "Afinal é uma cruz de madeira e não de ferro."
+
+---
+
+### Lucas 2:29-30 — Prontos para partir em paz
+
+*[Quando Mente e Coração estão Preparados | Sermão 1014 | C. H. Spurgeon | Lucas 2:29,30](https://www.youtube.com/watch?v=czg3caAkPNQ) · 52:27 · Sermão nº 1014 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Simeão, todo crente que viu a salvação de Deus pode partir em paz, e a graça o torna disposto a ir.
+
+**Esboço homilético**
+- **Título:** Agora, Senhor, despede o teu servo
+- **Proposição:** A morte do crente é uma libertação ordenada e abençoada por Deus, segundo a sua palavra.
+
+1. **Todo crente partirá em paz** (v. 29)
+   - Viu a salvação pela fé, já tem paz com Deus, é servo e tem a mesma palavra.
+   - Partir é sair da gaiola e deixar o trabalho; só quando o Senhor manda, e com a sua bênção.
+2. **Alguns crentes sentem prontidão especial para partir**
+   - Quando a fé, a esperança, o amor e a humildade estão fortes, e há certeza da salvação.
+   - Quando a comunhão com Cristo é íntima (Rutherford) e o coração está desmamado do mundo.
+   - Quando o trabalho está feito e veem a igreja prosperar.
+3. **Segundo a tua palavra: textos que dão coragem**
+   - Sete passagens: Salmos 23:4; 37:37; 116:15; Isaías 57:2; 1 Coríntios 3:22; 15:54-57; Apocalipse 14:13.
+   - Aos incrédulos, a palavra também fala: os injustos não herdarão o reino.
+
+**Aplicações**
+- **Para a vida pessoal:** firmar a certeza da salvação e guardar versículos para a hora da partida.
+- **Para a família:** ver a perda de entes queridos e as tristezas como Deus soltando as cordas que nos prendem à terra.
+- **Para a igreja:** trabalhar enquanto é dia e orar pela paz de Jerusalém; o preguiçoso teme encontrar o Senhor.
+- **Apelo:** quem não crê, cujos pecados estão na lista de 1 Coríntios 6, corra a Jesus e arrependa-se.
+
+**Frase:** "Ninguém pode partir em paz se não viveu em paz."
+
+---
+
+### Lucas 3:16 — Não sou digno de desatar as correias das sandálias
+
+*[Servindo a Deus ou ao meu Ego? ( Lucas 3:16 ) - C. H. Spurgeon - Sermão 1044](https://www.youtube.com/watch?v=BVlOuyWt-mE) · 50:49 · Sermão nº 1044 (número dado pelo canal; confira)*
+
+**Ideia central:** João Batista, grande e bem-sucedido, se via indigno do serviço mais humilde a Cristo; essa visão alta de Cristo deve ser imitada.
+
+**Esboço homilético**
+- **Título:** As correias das sandálias
+- **Proposição:** Nenhum serviço a Cristo é pequeno; somos indignos até do menor, e isso deve nos mover, não nos parar.
+
+1. **Nenhum serviço sagrado deve ser feito com leviandade**
+   - As pequenas tarefas mostram o coração de filho e são necessárias (o prego da ferradura).
+   - Provam a conversão, dão contato pessoal com Cristo e Deus as aceita (as rolinhas, a viúva).
+2. **Nossa indignidade aparece em todo serviço verdadeiro**
+   - Pelo que éramos e pelo que ainda somos; o serviço pede um coração melhor que o nosso.
+   - Escolhemos tarefas que nos honram; o orgulho espreita até no bem feito.
+   - Por mais baixo que desçamos, Cristo desceu mais.
+3. **A indignidade deve estimular, não desanimar**
+   - João pregou, advertiu e batizou sem descanso.
+   - Exemplos de quem se fez escravo ou entrou entre leprosos para ganhar almas.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer hoje algo pequeno para Cristo, que ninguém veja, e falar a uma pessoa sobre a sua alma antes do pôr do sol.
+- **Para a família:** valorizar ensinar uma criança a cantar e conhecer Jesus; pode ser o começo de um ministério.
+- **Para a igreja:** aceitar os postos humildes: porta, últimas fileiras, os pobres, os desprezados.
+- **Apelo:** resolver diante de Deus: "vou desatar as suas sandálias", fazendo tudo como ao Senhor.
+
+**Frase:** "Para o Senhor não há nada que seja considerado insignificante."
+
+---
+
+### Lucas 5:8 — A oração de Pedro
+
+*[A Oração de Pedro - Lucas 5:8 | Charles Spurgeon | Sermão nº 3407](https://www.youtube.com/watch?v=BBF5js9kK48) · 34:53 · Sermão nº 3407 (número dado pelo canal; confira)*
+
+**Ideia central:** "Afasta-te de mim, Senhor" nasce da humildade, mas o pecador deve antes orar: "aproxima-te de mim, porque sou pecador".
+
+**Esboço homilético**
+- **Título:** Afasta-te ou aproxima-te?
+- **Proposição:** O senso de indignidade deve nos levar para perto de Cristo, não para longe dele.
+
+1. **A oração no pior sentido**
+   - O ímpio que manda o evangelho embora para guardar o pecado.
+   - O crente que, pela negligência, entristece o Espírito; a igreja dividida, presa a livros humanos ou fria na oração.
+2. **Uma oração que podemos desculpar e quase recomendar**
+   - Pedro era homem: assombro diante da glória divina.
+   - Era pecador: alarme diante da santidade; e era humilde: "sobe mais alto, Senhor".
+   - Assim sentimos diante de um grande serviço, de grande alegria (Flavel, Welsh) ou da grandeza do perdão.
+3. **Uma oração que precisa ser corrigida**
+   - "Aproxima-te de mim, porque sou pecador": só ele purifica.
+   - "Porque sou homem fraco": só ele fortalece e dá fruto ao trabalho.
+   - Nossa fraqueza é espaço para o poder de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** quando sentir que não sabe orar, orar o dobro; cada pecado e fraqueza deve levar a Deus.
+- **Para a família:** como os filhos que correm aos pais justamente quando estão sujos ou com fome.
+- **Para a igreja:** guardar a unidade, a Bíblia acima de todo livro e a oração viva, para que o Senhor não se retire.
+- **Apelo:** ao pecador que se acha culpado demais: "aqui há espaço para o principal dos salvadores"; confie em Jesus.
+
+**Frase:** "Aquilo que um homem usa como razão para vir, outro usa como razão para ficar longe."
+
+---
+
+### Lucas 6:12 — Por que Jesus orava tanto?
+
+*[Por que Jesus orava tanto? | Lucas 6:12 | C. H. Spurgeon | Sermão 798](https://www.youtube.com/watch?v=ea67oERxJ-E) · 49:59 · Sermão nº 798 (número dado pelo canal; confira)*
+
+**Ideia central:** Se o Cristo sem pecado passou a noite em oração, nós e a igreja precisamos de oração constante e de tempos especiais com Deus.
+
+**Esboço homilético**
+- **Título:** A noite inteira em oração
+- **Proposição:** O exemplo de Jesus ensina o crente e a igreja a orar sempre e a separar tempos extraordinários de oração.
+
+1. **O exemplo de devoção extraordinária de Jesus** (v. 12)
+   - O lugar: a solidão do monte, longe de interrupção e ostentação.
+   - O tempo: a noite, sem roubar o dever do dia; a duração: a noite toda, como Jacó em Jaboque.
+   - O modo: "a Deus", diretamente e com toda a força.
+2. **As ocasiões para oração especial**
+   - Quando somos caluniados ou provados; antes de grandes obras (a escolha dos doze).
+   - Ao entrar na igreja, casar, mudar de vida, perder um filho ou não entender a Escritura.
+3. **Aplicação à igreja**
+   - A igreja que quer bênção nos tempos especiais deve orar sempre; ela é a boca do mundo diante de Deus.
+   - Tem necessidades especiais, o Espírito a move e Deus selou esses tempos.
+   - Vir como filhos e sacerdotes, com zelo pela glória do Pai e amor pelas almas.
+
+**Aplicações**
+- **Para a vida pessoal:** separar de vez em quando uma noite ou um dia inteiro para buscar a Deus a sós.
+- **Para a família:** levar a Deus o casamento, a mudança, o negócio novo e o filho doente antes de decidir.
+- **Para a igreja:** frequentar a reunião de oração o ano todo, não só nas semanas especiais, e orar pelos que caíram, pelos jovens e pelos que pregam.
+- **Apelo:** lutar juntos em oração até que o fogo desça do céu sobre o sacrifício, como no tempo de Elias.
+
+**Frase:** "Sua oração sem seu trabalho será hipocrisia; seu trabalho sem sua oração será presunção."
+
+---
+
+### Lucas 6:15 — Simão, o Zelote
+
+*[Fanatismo | Lucas 6:15 | C. H. Spurgeon | Sermão 639](https://www.youtube.com/watch?v=QxQzFi4pXMQ) · 48:53 · Sermão nº 639 (número dado pelo canal; confira)*
+
+**Ideia central:** Numa época sonolenta, o cristão deve merecer o nome de zelote, com um zelo puro, nascido do Espírito e do amor a Cristo.
+
+**Esboço homilético**
+- **Título:** Simão, chamado Zelote
+- **Proposição:** O zelo sem graça engana e fere; o zelo cristão, aceso por Cristo, é o que Deus usa para avançar o seu reino.
+
+1. **O zelote não convertido**
+   - Tem zelo por política, ciência ou negócios, e ninguém o chama de fanático.
+   - Na religião é vaidoso (Jeú), ignorante, parcial (coa o mosquito e engole o camelo), perseguidor, interesseiro e passageiro.
+   - Ainda assim, convertido pela graça, pode virar um Paulo ou um Bunyan.
+2. **Como o zelo cristão se mostra**
+   - Na vida a sós com Deus e no arrependimento; em orações que batem até a porta se abrir.
+   - No ciúme pela honra de Deus (Elias, Moisés, Fineias) e no muito trabalho e generosidade.
+   - Na angústia por almas perdidas e no amor pessoal a Cristo.
+3. **Como o zelo é mantido**
+   - Pelo Espírito Santo; pela visão dos perdidos, da cidade e das nações.
+   - Pela gratidão, pela eternidade, pelo amor de Cristo e por uma vida interior forte.
+4. **Em louvor do zelo**
+   - Deus é zeloso, Cristo se vestiu de zelo e os anjos são labaredas de fogo.
+
+**Aplicações**
+- **Para a vida pessoal:** cuidar primeiro da vida secreta com Deus, onde o zelo nasce; servir sem buscar aplausos.
+- **Para a família:** buscar com mais fervor a conversão dos filhos.
+- **Para a igreja:** não deixar esfriar o zelo das reuniões de oração; ser cristão primeiro e negociante depois.
+- **Apelo:** quem ainda não se converteu creia no Senhor Jesus, e então tenha zelo por ele.
+
+**Frase:** "Temos a lenha, temos o altar, temos o sacrifício, mas precisamos do fogo."
+
+---
+
+### Lucas 7:37-38 — A pecadora aos pés de Jesus: graça e amor
+
+*[Meu Coração Está Frio? - Lucas 7:37-38 | Charles Spurgeon | Sermão nº 801](https://www.youtube.com/watch?v=f5x80xSVUJg) · 49:05 · Sermão nº 801 (número dado pelo canal; confira)*
+
+**Ideia central:** A mulher pecadora mostra a graça que escolhe e transforma os piores, e o amor que nasce do perdão.
+
+**Esboço homilético**
+- **Título:** Dois sinos de prata: graça e amor
+- **Proposição:** Onde o pecado abundou, a graça superabundou, e quem é muito perdoado ama muito.
+
+1. **A graça é glorificada em seu objeto** — Deus escolheu uma pecadora pública, não o fariseu respeitável.
+   - A graça escolhe os casos mais improváveis para mostrar que é graça.
+   - Quem se descobre escolhido pergunta: "Por que eu, Senhor?"
+2. **A graça é engrandecida em seus frutos** — a mulher se torna serva humilde de Cristo.
+   - Lágrimas de arrependimento, humildade atrás dele, coragem diante do fariseu.
+   - Religião prática: deu o que tinha de mais caro.
+3. **A graça aceita e defende** — Jesus recebe a oferta e se faz advogado dela.
+   - Ele aceita de nós o que é imperfeito e não nos repreende.
+   - Diante de Satanás temos um advogado junto ao Pai.
+4. **A graça dá mais** — "Teus pecados estão perdoados... vai em paz" (v. 48, 50): plena certeza.
+5. **O amor** — fonte na graça, chega pela fé, alimenta-se da lembrança do pecado perdoado.
+   - Serviço espontâneo, pessoal (a ele), fervoroso e imediato.
+
+**Aplicações**
+- **Para a vida pessoal:** Se o coração está frio, lembre de onde Deus o tirou e do que Cristo sofreu; isso acende o amor.
+- **Para a igreja:** Sirva Cristo nos bastidores, sem aplauso; ensine a classe e evangelize por amor a ele, não pelo sorriso dos homens.
+- **Apelo:** Novos convertidos, não esperem anos: no dia da conversão tragam sua oferta a Jesus e usem o pouco de fé que têm.
+
+**Frase:** "A graça não escolhe um homem e o deixa como está."
+
+---
+
+### Lucas 7:37-38 — A pecadora perdoada: arrependimento, amor e paz
+
+*[Arrependimento, Perdão e Paz - Lucas 7:37-38 | Charles Spurgeon | Sermão nº 3359](https://www.youtube.com/watch?v=pTlExkH-JWc) · 47:27 · Sermão nº 3359 (número dado pelo canal; confira)*
+
+**Ideia central:** Um pecador perdoado é a maior maravilha da graça, e mostra isso em amor humilde, pessoal e prático a Cristo.
+
+**Esboço homilético**
+- **Título:** Do poço da vergonha aos pés de Jesus
+- **Proposição:** Por mais caído que alguém esteja, a graça pode salvá-lo e fazer dele um servo amoroso que vai para casa em paz.
+
+1. **O caráter anterior da mulher** — pecadora conhecida, de muitos pecados.
+   - Jesus sabia de tudo, melhor do que ela, e não a lançou fora.
+   - Quando entrou na casa já era pecadora crente e perdoada.
+2. **O ato de amor que mostrou o novo caráter** (v. 37-38)
+   - Interesse por Jesus, ideia original e prontidão: não deixou o frasco guardado "lá em cima".
+   - Coragem com humildade, contrição com lágrimas, amor que se expressa em atos.
+   - Serviço pessoal (sem substituto), dirigido ao próprio Senhor, sério e alheio às críticas.
+3. **O tratamento que o Salvador lhe deu**
+   - Aceitou em silêncio, olhou para ela e a defendeu diante de Simão.
+   - Confirmou o perdão: "Seus pecados estão perdoados" (v. 48).
+   - Deu uma direção: "Vai em paz" (v. 50).
+
+**Aplicações**
+- **Para a vida pessoal:** Pare de admirar suas boas intenções; traga hoje o "frasco de alabastro" que você vem adiando.
+- **Para a família:** Volte para casa e deixe a família ver o que a graça faz; torne santo pelo exemplo o lar que o pecado entristeceu.
+- **Para a igreja:** Sirva com as próprias mãos, sem se importar com quem sorri ou franze a testa.
+- **Apelo:** Vá em paz, apegue-se a Cristo e prove o que a graça e o Espírito podem fazer para elevar.
+
+**Frase:** "O amor recusa fiadores."
+
+---
+
+### Lucas 7:42-43 — Qual deles o amará mais?
+
+*[Deus me amou na Eternidade? | Sermão 2127 | C. H. Spurgeon | Lucas 7:42,43](https://www.youtube.com/watch?v=a5_PMAcWUKQ) · 49:48 · Sermão nº 2127 (número dado pelo canal; a narração diz "2027"; confira). O sermão trata do amor que nasce do perdão, não da eleição eterna.*
+
+**Ideia central:** Quem é perdoado ama a Deus, e quanto mais sente a dívida perdoada, mais ama.
+
+**Esboço homilético**
+- **Título:** O amor dos perdoados
+- **Proposição:** O perdão sempre gera amor; onde não há amor a Deus, ainda não houve perdão.
+
+1. **Os pecadores perdoados amarão** (v. 42) — a pergunta não é "qual amará", mas "qual amará mais".
+   - Até os animais são gratos (Is 1:3); a ingratidão ao perdão seria pior que bestial.
+   - O Espírito que perdoa também muda o coração: não há justificação sem amor.
+   - Sinais de quem não ama: não pensa em Deus, nada faz por ele, despreza seu dia, sua casa, seu livro e seu povo.
+2. **Há graus de amor** — como na fé, há amor grande e pequeno, verões e invernos.
+   - Não despreze o pouco amor verdadeiro que o Espírito já gerou.
+   - Cresça usando o amor que tem e chegando perto do sol, Cristo.
+3. **A pergunta: qual deles o amará mais?** (v. 43) — "aquele a quem mais perdoou".
+   - Os grandes pecadores perdoados devem estar na primeira fila do amor.
+   - Mas é a compreensão do pecado e do preço do Calvário que aumenta o amor.
+   - Não fazer do passado motivo de glória: falar dele com vergonha santa.
+
+**Aplicações**
+- **Para a vida pessoal:** Examine se pensa em Deus, se faz algo por ele e se ama seus filhos; olhe para o Getsêmani e o Calvário para amar mais.
+- **Para a igreja:** Uma igreja que ama muito ora, dá com alegria e envia missões; testemunhos de conversão sem exibir o pecado.
+- **Apelo:** Se você acha que o ama mais que todos, faça mais que todos, humilde, atrás dele, sem cessar e com entusiasmo.
+
+**Frase:** "Onde não há amor não há perdão."
+
+---
+
+### Lucas 7:50 — "A tua fé te salvou"
+
+*[Cristo Não Disse: Talvez - Lucas 7:50 | Charles Spurgeon](https://www.youtube.com/watch?v=Ae1ii8G7yIg) · 48:54 · Sermão nº 1162 (número dito na narração; confira). Textos pregados: Lucas 7:50 e 18:42 (a pecadora e o cego de Jericó).*
+
+**Ideia central:** Cristo salva, mas coroa a fé, porque ela é a mão que recebe e nunca toma a glória para si.
+
+**Esboço homilético**
+- **Título:** A tua fé te salvou
+- **Proposição:** Quem crê em Jesus está salvo e deve viver e falar como salvo, sem "talvez".
+
+1. **O que salvou essas duas pessoas** — a fé, não o amor, o arrependimento, a humildade ou as orações.
+   - O amor é o fruto; a fé é a raiz.
+   - Deus escolheu a fé "para que seja pela graça" e ninguém se glorie.
+   - A fé é a boca da alma e o olhar para a serpente de bronze.
+2. **Que tipo de fé as salvou: o que tinham em comum**
+   - Fixada só em Jesus, com senso de indignidade.
+   - Venceu a oposição (Simão; a multidão que mandava calar).
+   - Foi confessada abertamente.
+3. **As diferenças na manifestação**
+   - A mulher, em silêncio, deu e chorou pelo passado; o cego falou, mendigou e pediu pelo presente.
+   - Não meça sua experiência pela de outro: as flores de Deus não têm todas a mesma cor.
+4. **O que isso ensina sobre a fé**
+   - A fé é de suma importância; o principal é a pessoa em quem se crê.
+   - Não exigir a mesma experiência de cada convertido.
+   - Quem crê está salvo: fale e viva como salvo.
+
+**Aplicações**
+- **Para a vida pessoal:** Troque o "espero que sim" por confiança na palavra de Cristo; ele não mente.
+- **Para a família:** Pais, não exijam dos filhos uma conversão igual à de outro; olhem se eles repousam em Cristo.
+- **Para a igreja:** Sirva na sua esfera e no seu jeito; não force todos ao púlpito nem ao mesmo molde.
+- **Apelo:** Se você creu, desça dos salgueiros, tome a harpa e vá em paz.
+
+**Frase:** "Se ele fala a verdade, nunca duvideis dele."
+
+---
+
+### Lucas 8:4-8 — Os quatro ouvintes da parábola do semeador
+
+*[A Tragédia de Uma Fé Sem Raízes - Lucas 8:4–8 | Charles Spurgeon](https://www.youtube.com/watch?v=lrTVSoDPqOg) · 51:20 · Sermão nº 308 (número dito na narração; confira)*
+
+**Ideia central:** A mesma semente cai em todos, mas só o coração arado pela graça dá fruto; cada ouvinte deve perguntar qual solo ele é.
+
+**Esboço homilético**
+- **Título:** Que tipo de solo é você?
+- **Proposição:** O pregador semeia em todos; o fruto depende do coração que Deus preparou.
+
+1. **O caminho: os meros ouvintes** (v. 5)
+   - Coração pisado pelo tráfego do pecado, dos negócios e dos prazeres.
+   - Endurecido até pelo próprio evangelho ouvido sem resposta.
+   - As aves (o diabo e seus ajudantes) roubam a semente logo à saída.
+2. **A rocha: a impressão passageira** (v. 6)
+   - Choram, recebem com alegria, mas sem convicção de pecado nem raiz.
+   - Diante do riso e da oposição, voltam atrás (o caso de "Tom").
+3. **Os espinhos: a boa impressão sufocada** (v. 7)
+   - Solo fértil, gente que entende e até professa a fé.
+   - Cuidados, riquezas enganosas e prazeres sufocam o trigo.
+4. **A boa terra: os que frutificam** (v. 8)
+   - Boa não por natureza, mas arada pela convicção do Espírito.
+   - Fruto a cem, a sessenta, a dez: cada um segundo o que recebeu.
+
+**Aplicações**
+- **Para a vida pessoal:** Não saia do culto direto para o que rouba a semente; leve a palavra ao quarto e ore. Peça com Agur: nem pobreza nem riqueza.
+- **Para a igreja:** O pregador responde pela fidelidade, não pelo resultado; semeia em todos os solos. Cuidado ao contar como fruto o que é só emoção.
+- **Apelo:** Fuja para Jesus antes que a morte o alcance; quem deseja misericórdia, creia e será salvo.
+
+**Frase:** "É possível sentar sobre sermões até que seu coração se torne morto."
+
+---
+
+### Lucas 9:11 — "Curou os que precisavam de cura"
+
+*[O Teu Pior Não Assusta Jesus - Lucas 9:11 | Charles Spurgeon](https://www.youtube.com/watch?v=43KSrpBQGF8) · 49:55 · Sermão nº 889 (número dito na narração; confira)*
+
+**Ideia central:** Jesus cura males reais, e a gravidade da sua doença espiritual é justamente o que o coloca entre os que ele veio curar.
+
+**Esboço homilético**
+- **Título:** O teu pior não assusta Jesus
+- **Proposição:** Nenhum caso derrotou Cristo; quem precisa de cura deve apenas confiar nele.
+
+1. **Os salvos confessam que precisavam de salvação**
+   - Pela corrupção natural: o coração tende ao mal como a pedra cai do penhasco.
+   - Pelos pecados dominantes e pelos pecados cometidos antes da conversão ("tais fostes alguns de vós").
+   - Pela teimosia contra os convites, e pela necessidade diária de graça até o fim.
+2. **Vocês, não salvos, também precisam de cura**
+   - Inclinados ao mal, quebram cada dia os mandamentos, a começar pelo amor a Deus.
+   - Não sentem o pecado, não conseguem orar, esfriam depressa.
+   - Ora se desculpam, ora se desesperam: as duas coisas desonram a Deus.
+   - Lágrimas e convicções não salvam sem fé em Jesus.
+3. **Jesus pode salvar você**
+   - Há no Evangelho um caso igual ao seu, e nenhum caso em que ele falhou.
+   - Ele é Deus, é manso para receber pecadores, e derramou o sangue que purifica.
+   - Ele pede a sua confiança: duvidar dele é chamá-lo de mentiroso.
+
+**Aplicações**
+- **Para a vida pessoal:** Não espere sentir-se "pior" ou "melhor" para vir; venha como está e deixe-o fazer o que você não pode.
+- **Para a igreja:** Os salvos testemunhem com humildade que foram tão vis quanto os que ainda buscam, para dar esperança a eles.
+- **Apelo:** Lance-se em Cristo, "afundando ou nadando"; envolto na bandeira do sangue dele, ninguém pode destruí-lo.
+
+**Frase:** "O pior de Satanás é logo desfeito pelo melhor de Jesus."
+
+---
+
+### Lucas 10:38-42 — O espírito de Marta e o espírito de Maria
+
+*[O Ego deve diminuir e Cristo ser Tudo | Lucas 10:38-42 | C. H. Spurgeon | Sermão 927](https://www.youtube.com/watch?v=6-t_gyyHtFw) · 49:10 · Sermão nº 927 (número dado pelo canal; confira)*
+
+**Ideia central:** O serviço só agrada a Cristo quando nasce de sentar-se aos seus pés; trabalho sem comunhão infla o ego e estraga a obra.
+
+**Esboço homilético**
+- **Título:** Aos pés de Jesus antes de servir
+- **Proposição:** Marta e Maria amavam a Cristo, mas a parte de Maria é a fonte da consagração mais nobre.
+
+1. **O espírito de Marta é muito comum na igreja**
+   - Busca de boa aparência: prédios, música e programas.
+   - Desprezo pela doutrina como coisa "não prática".
+   - Achar necessárias muitas coisas (fundos, comitês, diplomas).
+   - Contentar-se com a atividade e valorizar o visível mais que o secreto.
+2. **O espírito de Marta prejudica o verdadeiro serviço**
+   - Traz a Cristo a oferta menos querida; ele prefere o coração.
+   - Põe o ego em evidência e faz pensar que Jesus precisa de nós.
+   - Gera orgulho, inquietação incrédula e vontade de forçar os outros.
+3. **O espírito de Maria gera a consagração mais nobre** (v. 42)
+   - Enche a fonte: o fruto demora, mas vem forte (a unção em Betânia).
+   - Refina a ação, gera originalidade e serviço espiritual guardado para a hora certa.
+4. **Aplicações gerais** — a igreja, as missões e os avivamentos começam aos pés do Mestre.
+
+**Aplicações**
+- **Para a vida pessoal:** Não corte a meia hora de oração e Bíblia por causa do serviço; é como esporear o cavalo sem alimentá-lo.
+- **Para a igreja:** Mais graça, não só mais dinheiro ou missionários; o avivamento começa nas reuniões de oração, não em métodos.
+- **Apelo:** Cuide primeiro da própria alma: aqueça o coração em Cristo e depois vá servir.
+
+**Frase:** "Jesus ficaria mais satisfeito com um grão de amor do que com uma pilha de serviço ostensivo."
+
+---
+
+### Lucas 11:9-10 — Pedi, buscai, batei
+
+*[Por Que Orar Se Deus Já Determinou Tudo? - Lucas 11:9-10 | Charles Spurgeon](https://www.youtube.com/watch?v=U3Z-5S3nlMA) · 48:46 · Sermão nº 1091 (número dito na narração; confira)*
+
+**Ideia central:** A palavra de Cristo encerra toda dúvida sobre a oração: quem pede recebe, quem busca encontra, a quem bate se abre.
+
+**Esboço homilético**
+- **Título:** Três golpes nas dúvidas sobre a oração
+- **Proposição:** Pela autoridade de Jesus, pela sua promessa e pelo fato comprovado, a verdadeira oração é ouvida.
+
+1. **A autoridade de Cristo: "Eu vos digo"** (v. 9)
+   - Contra as "leis da natureza": quem fala é o Criador e sustentador de tudo.
+   - Contra os decretos: as orações estão dentro da predestinação, e quem fala conhece o coração do Pai.
+   - Contra o medo da nossa pequenez e pecado: ele é Deus e homem, e orou no monte, no Getsêmani e na cruz, e foi ouvido.
+2. **A promessa para várias formas de oração**
+   - Pedir, buscar, bater: declaração, argumento, insistência (fé pede, esperança busca, amor bate).
+   - Cada forma tem promessa própria; nenhuma exige estudo ou eloquência.
+   - Orações simples, sem enfeites: mendigo não pede em discurso bonito.
+3. **O fato certificado: "todo o que pede recebe"** (v. 10)
+   - Limites: pedidos frívolos ou para os próprios desejos.
+   - Deus ouviu até Acabe e Nínive; o publicano, Manassés e Jonas foram ouvidos.
+   - Ninguém no juízo dirá: "Bati e não me abriram".
+
+**Aplicações**
+- **Para a vida pessoal:** Se você pede salvação há tempos, creia em Cristo: quem crê já está salvo; ore com louvor, não só com pedidos.
+- **Para a família:** Continue orando pelos filhos com esperança; respostas vêm até depois da morte de quem orou (o pai cujo enterro levou os filhos à cruz).
+- **Para a igreja:** Nas reuniões de oração, guarde as figuras de linguagem para os homens; diante de Deus, fale simples.
+- **Apelo:** Se duvida, experimente; se já experimentou, tente de novo: peça, busque, bata.
+
+**Frase:** "Se não houver resposta à oração, a oração é uma monstruosa absurdidade."
+
+---
+
+### Lucas 11:21 — A paz do diabo e a paz de Deus
+
+*[Nem Toda Paz Vem de Deus - Lucas 11:21 | Charles Spurgeon | Sermão nº 2133](https://www.youtube.com/watch?v=J-C77KO3Muo) · 47:01 · Sermão nº 2133 no título; a narração diz "2157" (confira). Textos pregados: Lucas 11:21 e Salmo 29:11.*
+
+**Ideia central:** Satanás falsifica a paz para manter a alma presa; a verdadeira paz só vem de Deus, por Cristo, ao seu povo.
+
+**Esboço homilético**
+- **Título:** Duas pazes
+- **Proposição:** É melhor ter a falsa paz quebrada agora do que acordar no juízo; busque a paz que suporta exame.
+
+1. **A paz do diabo** (Lc 11:21) — o valente armado guarda o palácio que tomou.
+   - Muitas vezes só de fachada ou bravata; não há paz para os ímpios.
+   - Nasce da ignorância, do descuido (a Bíblia como carta não aberta) e da segurança carnal ("paz e segurança").
+   - Nasce da superstição (batismo e ceia sem fé, como Joabe no altar), da incredulidade e das más companhias.
+   - É a calma antes da última tempestade.
+2. **A paz do Senhor** (Sl 29:11)
+   - É bênção em si e nos frutos: humildade, gratidão, coragem, paciência.
+   - Vem só de Deus, por Jesus, pelo Espírito; não se fia das próprias obras.
+   - É só para o seu povo, comprado com sangue.
+   - É paz na tempestade e depois dela; uma promessa sempre renovável, como um cheque sem limite.
+3. **Conclusão: examinar o fundamento**
+   - Não aceite consolo que não ousa provar.
+   - Trate pessoalmente com Deus pelo Mediador e busque certeza.
+
+**Aplicações**
+- **Para a vida pessoal:** Ore: "Senhor, faze-me saber o pior do meu caso". Bíblia e cultos não substituem ir ao próprio Deus.
+- **Para a família:** Leve a Deus os cuidados com os filhos que nascem e a dor dos que morrem; ele abençoa com paz.
+- **Para a igreja:** Pregadores que viram moralistas servem ao diabo; o evangelho deve perturbar a falsa paz.
+- **Apelo:** Venha hoje ao Pai pelo Filho e obtenha uma esperança que resista à morte e ao juízo.
+
+**Frase:** "Satanás é o macaco de imitação astuto de Deus."
+
+---
+
+### Lucas 11:21-26 — O valente, a casa varrida e o mais valente
+
+*[Sem acordos com Satanás | Lucas 11:21-26 | C. H. Spurgeon | Sermão 613](https://www.youtube.com/watch?v=MOWgkHA_9Xk) · 48:47 · Sermão nº 613 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo não faz trégua com Satanás; reforma sem conversão deixa a casa vazia, mas o Mais Valente vence, despoja e ocupa o coração.
+
+**Esboço homilético**
+- **Título:** Varrido ou lavado?
+- **Proposição:** Só a conquista de Cristo liberta de verdade; mudar de vida sem mudar de coração termina pior que o começo.
+
+1. **O homem em seu estado natural** (v. 21)
+   - O coração, feito para trono de Deus, virou palácio de Satanás.
+   - O inimigo é forte, armado de mentiras e prazeres, com armadura de dureza e hábito, e vigia sem dormir.
+   - Ele reclama o homem como seu bem e reina como rei; e a casa está "em paz".
+2. **A reforma parcial** (v. 24-26)
+   - O espírito sai por vontade própria, sem luta, convicção nem lágrimas.
+   - Volta e acha a casa vazia (Cristo não está), varrida (não lavada) e adornada (imitações de fé e de graças).
+   - Traz sete piores: o apóstata fica mais duro do que antes.
+3. **A verdadeira conversão** (v. 22)
+   - Vem um mais forte: Cristo pelo Espírito, não o livre-arbítrio do homem.
+   - Há conflito, mas ele vence (a experiência de Spurgeon: "Olhai para mim").
+   - Tira a armadura, expulsa o inimigo e divide os despojos: lava com sangue e marca cada cômodo como seu.
+
+**Aplicações**
+- **Para a vida pessoal:** Examine se houve só mudança de hábitos ou novo coração; queime a vassoura e busque lavagem no sangue.
+- **Para a igreja:** Não receber como convertido quem só "pulou para a religião" sem convicção; vigiar quando o Espírito age, pois o inimigo redobra a guarda.
+- **Apelo:** Clame ao Mais Valente e olhe para Jesus: a fé vence a batalha.
+
+**Frase:** "Os homens podem ser condenados com bom gosto e ir para o inferno respeitavelmente."
+
+---
+
+### Lucas 12:1 — Guardai-vos do fermento da hipocrisia
+
+*[Hipocrisia | Lucas 12:1 | C. H. Spurgeon | Sermão 237](https://www.youtube.com/watch?v=E1B5niqfb6E) · 47:33 · Sermão nº 237 (número dado pelo canal; confira). A narração do canal atualiza alguns exemplos para os dias de hoje.*
+
+**Ideia central:** Em tempos em que ser religioso dá honra, a hipocrisia cresce; o remédio é viver lembrando que Deus vê tudo e tudo será revelado.
+
+**Esboço homilético**
+- **Título:** O fermento dos fariseus
+- **Proposição:** Cada crente deve examinar a si mesmo, porque o hipócrita é o último a suspeitar de si.
+
+1. **O caráter do hipócrita** (a partir de Mt 23)
+   - Diz e não faz: as mãos desmentem os lábios.
+   - Faz o bem para ser visto e ama títulos e honras.
+   - Coa o mosquito e engole o camelo: rigor nas miudezas, descaso com o essencial.
+   - Limpa o exterior do copo; sua piedade muda com o lugar e a hora.
+   - É severo com os outros e indulgente consigo (a trave e o argueiro).
+2. **A conta do hipócrita**
+   - Lucros: crédito, honra, prosperidade nos negócios, cargos na igreja, consciência tranquila diante dos sermões.
+   - Perdas: medo constante de ser descoberto, consciência inquieta, abominação de Deus e um lugar especial entre os condenados.
+3. **A cura da hipocrisia** (v. 2-3)
+   - Nada há encoberto que não venha a ser revelado.
+   - Lembrar que Deus está presente e vê o secreto.
+   - Perguntar antes de agir: posso suportar que isso seja anunciado nos telhados?
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte a si mesmo: "Nasci de novo? Tenho comunhão secreta com Cristo?". Ore: "Senhor, faze-me sincero".
+- **Para a igreja:** Não caçar hipócritas nos outros, que é obra de Deus; cada um olhe para si. A admissão na igreja não garante a salvação.
+- **Apelo:** Se não é um trabalho sólido, derrube-o agora, antes que venham as enchentes; busque graça e fé verdadeiras.
+
+**Frase:** "Falar é fácil, mas agir é difícil."
+
+---
+
+### Lucas 13:24 — Esforçai-vos por entrar pela porta estreita
+
+*[Não Confie no Teu Coração - Lucas 13:24 | Charles Spurgeon](https://www.youtube.com/watch?v=6TEUtFsfa-M) · 49:10 · Sermão nº 475 (número dito na narração; confira)*
+
+**Ideia central:** Muitos que professam a fé estão enganados, e o engano pode durar até o juízo; por isso cada crente deve examinar-se agora.
+
+**Esboço homilético**
+- **Título:** Muitos tentarão e não conseguirão
+- **Proposição:** Não é a segurança, mas a segurança carnal, que precisa morrer: faça um trabalho seguro para a eternidade.
+
+1. **Muitos professos são enganados**
+   - Parábolas: virgens insensatas, bodes no rebanho, solos ruins, escória e palha.
+   - Fatos: Judas, Ananias e Safira, Simão Mago, Demas, Laodiceia.
+2. **Não admira que haja falsos professos**
+   - A piedade exterior é fácil de imitar; até arrependimento e fé têm imitações (Balaão, Acabe).
+   - O coração é parcial, o diabo diz "está tudo bem", e os pecados dos santos servem de desculpa.
+   - A alma recebe só as sobras do dia.
+3. **O engano pode durar a vida inteira**
+   - Joio e trigo, rede, convidado sem veste nupcial, servo inútil.
+   - Há mortes tranquilas que não são sinal dos justos (a Ignorância de Bunyan às portas do céu).
+4. **O engano pode ter bons argumentos**
+   - Reputação limpa, lâmpada acesa sem óleo na vasilha.
+   - Frequência aos meios de graça e muita atividade religiosa: "nunca vos conheci".
+5. **Mas tudo será desfeito**
+   - Sozinho diante de Deus, com a consciência desperta e Deus tratando com você.
+
+**Aplicações**
+- **Para a vida pessoal:** Separe tempo para o autoexame; dê à alma o melhor do dia, não as sobras.
+- **Para a igreja:** Nem o rol de membros nem a atividade garantem a salvação; o que decide é a união viva com Cristo pela fé.
+- **Apelo:** Cristãos tímidos, agarrem-se de novo à cruz: ninguém que se agarra a ela perece. Professos orgulhosos, derrubem o que está na areia.
+
+**Frase:** "Cabelos grisalhos podem esconder corações negros."
+
+---
+
+### Lucas 18:1-8 — A viúva insistente: orar sempre e não desfalecer
+
+*[Ore até prevalecer | Lucas 18:1-8 | C. H. Spurgeon | Sermão 856](https://www.youtube.com/watch?v=c14UM6YKx64) · 47:09 · Sermão nº 856 (número dado pelo canal; confira)*
+
+**Ideia central:** Se a insistência de uma viúva venceu um juiz injusto, quanto mais a oração perseverante dos filhos vencerá diante do Pai.
+
+**Esboço homilético**
+- **Título:** Ore até prevalecer
+- **Proposição:** Os homens devem orar sempre e não desfalecer, porque Deus fará justiça depressa aos seus escolhidos.
+
+1. **O propósito da parábola: orar sempre** (v. 1)
+   - Estar sempre no espírito de oração, como o farol com a lenha seca, pronto (orações rápidas, como Neemias).
+   - Fazer da vida e do trabalho comum oração e louvor.
+   - Perseverar, sobretudo pelas bênçãos espirituais e pelas almas, e ter horas marcadas (Daniel, Davi).
+2. **Os dois personagens** (v. 2-5)
+   - O juiz: injusto, sem temor de Deus, movido só pelo conforto; nós vamos a um Pai que ama.
+   - A viúva: estranha, sem advogado, sem promessa, sem acesso, irritando o juiz.
+   - Nós: noiva amada, com Cristo intercessor, com promessas, com acesso a toda hora; nossas orações agradam a Deus, a causa é dele e oramos juntos.
+3. **O poder que triunfou: a insistência**
+   - Não a eloquência: só oito palavras, "faze-me justiça contra o meu adversário".
+   - Não o mérito do caso: não é a nossa justiça, mas a nossa miséria e insistência.
+   - Ela voltava sempre, no tribunal, na rua e à porta.
+
+**Aplicações**
+- **Para a vida pessoal:** Não bata no portão da misericórdia e fuja; continue, com o sangue de Jesus como argumento. Ore antes de cada negócio e decisão.
+- **Para a família:** Pais e esposas, não parem de orar por filhos e maridos nem depois de vinte anos (o pai cuja morte converteu os filhos).
+- **Para a igreja:** Orações públicas curtas e cheias de desejo; a oração unida cerca o trono.
+- **Apelo:** Nunca desista de orar enquanto houver fôlego: Deus fará justiça, embora pareça demorar.
+
+**Frase:** "Muitas vezes uma abundância de palavras revela uma escassez de desejos."
+
+---
+
+### Lucas 22:32 — Satanás pediu para peneirar, mas Cristo rogou
+
+*[Satanás pediu para Te Peneirar - Lucas 22:32 | Charles Spurgeon | Sermão nº 2620](https://www.youtube.com/watch?v=xJjIIM9upL0) · 39:58 · Sermão nº 2620 (número dado pelo canal; confira)*
+
+**Ideia central:** Satanás mira a fé do crente, mas a intercessão de Cristo a guarda de desfalecer por completo.
+
+**Esboço homilético**
+- **Título:** Eu roguei por ti
+- **Proposição:** A fé é o alvo principal do inimigo, e a oração de Jesus é a defesa que não falha.
+
+1. **O grande ponto do ataque de Satanás** — Jesus põe a defesa onde o inimigo ataca: a fé.
+   - A fé é o ponto vital que nos une a Cristo; sem ela é impossível agradar a Deus.
+   - É a líder das graças, alimenta o amor e a esperança e é o escudo que cobre toda a armadura.
+   - Satanás a odeia porque Deus a ama; diante de uma fé verdadeira ele foge.
+2. **O perigo peculiar da fé** — "para que a tua fé não desfaleça".
+   - A fé de Pedro desfaleceu em parte, não por completo: ele chorou ao olhar de Jesus.
+   - Judas confessou aos sacerdotes e se enforcou; Pedro voltou para João e correu ao sepulcro.
+   - Se não podes vir como santo, vem como pecador; nunca abandones a fé.
+3. **A grande defesa do crente** — "Eu roguei por ti".
+   - A intercessão de Cristo é prevalecente, preveniente (vem antes da tentação) e pertinente (vai ao ponto).
+   - O pedido de Cristo se opõe ao pedido do adversário.
+   - É certa de sucesso: "quando te converteres, fortalece teus irmãos".
+
+**Aplicações**
+- **Para a vida pessoal:** Na hora da dúvida, responda ao sussurro do inimigo com "para trás de mim" e apegue-se a Cristo, mesmo como pecador que pede migalhas.
+- **Para a igreja:** Quem passou pela peneira ganha a ternura necessária para pastorear e fortalecer os irmãos.
+- **Apelo:** Apegue-se à sua fé; o desviado volte e busque perdão, e o idoso cansado diga: "Ainda que Ele me mate, nEle confiarei".
+
+**Frase:** "Pode ser encharcado, mas nunca serás afogado."
+
+---
+
+### Lucas 22:47-48 — A traição com um beijo
+
+*[Traição | Lucas 22:47-48 | C. H. Spurgeon | Sermão 494](https://www.youtube.com/watch?v=U88wH5obpk8) · 47:02 · Sermão nº 494 (número dado pelo canal; confira)*
+
+**Ideia central:** Jesus foi traído por um amigo íntimo, e Judas é um alerta solene contra a religião movida pelo amor ao dinheiro.
+
+**Esboço homilético**
+- **Título:** Judas, com um beijo trais o Filho do Homem?
+- **Proposição:** O Senhor bebeu até a traição do amigo, e ninguém está livre de vendê-lo se o lucro reina no coração.
+
+1. **Jesus, o traído** (v. 47-48) — por que tinha de ser entregue por um amigo.
+   - Cumpriu a Escritura (Sl 41 e 55; José, Sansão, Davi e Aitofel) e mostrou o pecado humano no seu auge.
+   - Completou a expiação: o homem traiu seu Deus, e o Substituto foi traído.
+   - Tornou-o um Sumo Sacerdote que se compadece de nós na calúnia e na ingratidão.
+2. **A negrura da traição e a brandura do Senhor** — servo de confiança, tesoureiro, contado como "o outro eu" de Cristo.
+   - Jesus respondeu com calma, fruto da oração: "Amigo, a que vieste?"
+3. **Judas, o traidor: posição e caráter** — pregador, apóstolo, fazia milagres, vida pública sem mancha.
+   - Nenhum dom garante a graça; boa reputação com coração falso é estar à beira do inferno.
+   - Seu pecado: a avareza, que o mundo não condena e chama de prudência.
+4. **Os alertas e a persistência no mal** — pés lavados, "um de vós me trairá", "ai daquele homem".
+   - Ele procurou a tentação: "Que me quereis dar?"
+   - Os apóstatas sempre traem com um beijo.
+5. **O arrependimento que leva à morte** — chorou as consequências, não o pecado.
+   - O pecado se mede pelo ato, não pelo resultado.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte "Senhor, sou eu?" e veja se você segue a Cristo por amor ou pelo que ganha; não troque o culto pelo lucro do domingo.
+- **Para a igreja:** Líderes e oficiais não confiem no respeito dos irmãos; examinem o próprio coração.
+- **Apelo:** Há um Salvador disposto a receber agora: voltemos à fonte e digamos: "Se estou errado, endireita-me".
+
+**Frase:** "Ter uma boa reputação, mas um coração falso é estar à beira do inferno."
+
+---
+
+### Lucas 22:60-62 — O olhar que restaurou Pedro
+
+*[O Olhar Que Restaurou Pedro - Lucas 22:60-62 | Charles Spurgeon | Sermão nº 2034](https://www.youtube.com/watch?v=guemOjNfc_A) · 51:56 · Sermão nº 2034 (número dado pelo canal; confira)*
+
+**Ideia central:** Um só olhar do Senhor fez o que sermões, livros e aflições não fazem: quebrou o coração de Pedro e o trouxe de volta.
+
+**Esboço homilético**
+- **Título:** O Senhor voltou-se e olhou para Pedro
+- **Proposição:** O olhar amoroso de Cristo desperta, quebranta e restaura o discípulo caído.
+
+*Introdução:* a queda veio da presunção, da covardia e da falta de vigilância; Deus usou o canto do galo e o olhar do Senhor, o meio humilde e o poder divino.
+
+1. **O Senhor que olhou** (v. 61) — preso e ferido, pensava em Pedro.
+   - Amor atencioso, condescendência sem limite e terna sabedoria: não o expôs com palavras.
+   - Poder divino: "olhou e tudo se fez".
+   - Lição: não despreze o irmão caído; busque restaurá-lo com mansidão.
+2. **O que havia no olhar** — memória, advertência, apelo e amor.
+   - Lembrou a pesca, o mar, o monte e a palavra: "três vezes me negarás".
+   - Disse: "Ainda te amo, Pedro"; o amor imutável é o martelo que quebra a rocha.
+   - Os olhos se encontraram: Pedro ainda olhava para Jesus.
+3. **Pedro depois do olhar** (v. 62) — despertado e sem presunção.
+   - Saiu do lugar do perigo e buscou a solidão.
+   - Chorou amargamente, lágrimas de fé que aliviam.
+   - Nunca mais teve vergonha de Cristo: o osso quebrado ficou mais forte (Pentecostes).
+
+**Aplicações**
+- **Para a vida pessoal:** Fuja do lugar onde você caiu, ainda que deixe para trás o "fogo confortável"; se pecou com Pedro, chore com Pedro.
+- **Para a igreja:** Não corte relações com o irmão que se desviou; a pior coisa é deixá-lo continuar no desvio.
+- **Para a igreja:** Quem evangeliza é como o galo: canta pobremente, mas o Senhor olha junto.
+- **Apelo:** Que Jesus olhe e que o pecador olhe: há vida num olhar para o Crucificado.
+
+**Frase:** "O amor imutável é aquele martelo divino que despedaça a rocha."
+
+---
+
+### Lucas 23:27-31 — Não choreis por mim, chorai por vós
+
+*[A Terrível Profecia | Lucas 23:27-31 | C. H. Spurgeon | Sermão 1320](https://www.youtube.com/watch?v=zJbO4KPvnZY) · 50:28 · Sermão nº 1320 (número dado pelo canal; confira)*
+
+**Ideia central:** As lágrimas pelo sofrimento de Cristo são boas, mas o que ele pede são lágrimas pelo pecado e pelo juízo que vem sobre os impenitentes.
+
+**Esboço homilético**
+- **Título:** Filhas de Jerusalém, chorai por vós mesmas
+- **Proposição:** Jesus fecha o canal das lágrimas de pena e abre outro mais largo: o choro pelo pecado e pelos perdidos.
+
+*Introdução:* o último discurso de Jesus antes da cruz mostra que ele se esquece de si e fala com majestade de rei e juiz.
+
+1. **"Não choreis" — o que o Salvador conteve** (v. 28)
+   - As mulheres não foram repreendidas: o choro delas era legítimo, corajoso e esperançoso.
+   - Mas é só emoção natural: passageira, sem força para mudar a vida e às vezes enganosa.
+   - Chorar pelo Salvador que morre é lamentar o remédio; mais sábio é lamentar a doença.
+2. **"Chorai" — o que o Salvador ordenou** (v. 28-30)
+   - Chorar pelo pecado que o levou à cruz: "que o sangue dele caia sobre nós".
+   - Chorar pelo castigo: a queda de Jerusalém, figura do dia do juízo.
+   - Os perdidos pedirão aos montes que os cubram e desejarão não ter nascido.
+3. **O lenho verde e o lenho seco** (v. 31)
+   - Se o inocente sofreu assim, o que será do culpado?
+   - Cristo não tinha remorso, nem paixões más, e sofria por outros com esperança; os perdidos sofrem sem nada disso.
+   - A morte de Cristo é o aviso mais terrível aos impenitentes.
+
+**Aplicações**
+- **Para a vida pessoal:** Não confunda lágrimas no culto com obra do Espírito; chore pelo seu pecado e corra para Cristo.
+- **Para a família:** Pense nos filhos não convertidos e não dê descanso ao céu até vê-los firmes na Rocha.
+- **Para a igreja:** Peça ternura pelos pecadores, mostrada em oração, esforço e simpatia pelos desviados.
+- **Apelo:** Arrependa-se e corra para Cristo antes do dia em que os montes não esconderão ninguém.
+
+**Frase:** "Chorar por um Salvador moribundo é lamentar o remédio; seria mais sábio lamentar a doença."
+
+---
+
+### Lucas 23:34 — Pai, perdoa-lhes: ignorância não é inocência
+
+*[Ignorância Não é Inocência - Lucas 23:34 | Charles Spurgeon | Sermão nº 3558](https://www.youtube.com/watch?v=mTrEVAOXNhs) · 33:47 · Sermão nº 3558 (número dado pelo canal; confira)*
+
+**Ideia central:** Na primeira palavra da cruz, Jesus mostra seu amor orando pelo perdão dos que pecam sem saber, e por isso o pecado de ignorância também precisa de perdão.
+
+**Esboço homilético**
+- **Título:** Pai, perdoa-lhes
+- **Proposição:** A oração de Cristo na cruz revela seu amor, ensina o valor da oração e oferece perdão completo aos que reconhecem sua culpa.
+
+1. **O amor do Salvador pelos pecadores** — na última hora, ainda pensa neles.
+   - Cuspido, açoitado e pregado, seu amor não vira ira.
+2. **Como o amor se mostra: pela oração**
+   - A intercessão é "uma maçã de ouro da cruz".
+   - Se Jesus diz "perdoa-lhes", diga você: "Pai, perdoa-me".
+3. **O que ele pede: perdão**
+   - Serve ao pior pecador e ao melhor santo, até nossas melhores orações precisam de perdão.
+   - Como um recibo, cobre a dívida toda, seja grande ou pequena.
+4. **Por quem ele ora e o que a oração admite**
+   - "Eles" e "fazem" são amplos: incluem todo aquele que se vê culpado.
+   - Pecado de ignorância é pecado: a ignorância da lei não desculpa quem a quebra.
+5. **A oração adverte e convida**
+   - Há quem peque sabendo, de novo e de novo, até o coração endurecer e nunca se arrepender.
+   - Ao ignorante, Jesus diz: "Venha a mim".
+
+**Aplicações**
+- **Para a vida pessoal:** Viva perto da cruz, "a universidade dos santos"; peça perdão também pelos pecados que você nem percebeu.
+- **Para a vida pessoal:** Não brinque com a luz recebida: ouvir no domingo e voltar ao pecado na segunda endurece o coração.
+- **Para a igreja:** Quem foi perdoado e quer ser útil deve ficar perto da cruz e falar muito dela.
+- **Apelo:** Junte sua oração à de Jesus e olhe para ele na cruz: quem confia nele achará que ele salva completamente.
+
+**Frase:** "Fique na cruz, amado. Não há ar tão saudável e revigorante quanto o que se respira ali."
+
+---
+
+### Lucas 23:39-43 — A grande fé do ladrão que orou
+
+*[A Grande Fé quando Ora - Lucas 23:39-43 | Charles Spurgeon | Sermão nº 3363](https://www.youtube.com/watch?v=ht69RmeZSzI) · 39:49 · Sermão nº 3363 (número dado pelo canal; confira)*
+
+**Ideia central:** O ladrão na cruz teve talvez a maior fé que já houve: viu Cristo na maior vergonha e ainda o chamou de Senhor e Rei.
+
+**Esboço homilético**
+- **Título:** Senhor, lembra-te de mim
+- **Proposição:** A fé verdadeira se lança só sobre Cristo, confessa-o com coragem, ora com humildade e recebe salvação imediata.
+
+*Introdução:* o ponto principal não é a conversão na última hora; Deus transformou a vergonha de morrer entre ladrões em troféu da graça e manteve o testemunho de Cristo vivo quando os apóstolos fugiram.
+
+1. **A sua fé** — obra do Espírito, apesar do passado (talvez antes também insultasse).
+   - Creu vendo de perto a nudez, a dor e a vergonha de Jesus.
+   - Clara: não ofereceu obras nem sofrimentos, só o coração de Cristo.
+   - Trouxe paz: depois da promessa, morreu em silêncio satisfeito.
+2. **A sua confissão de fé** (v. 40-41)
+   - Falou com santa indignação diante da blasfêmia e a ouvidos sem simpatia.
+   - Confessou o próprio pecado: "nós, com justiça".
+   - Honrou a Cristo e buscou a alma do companheiro.
+3. **A sua oração de fé** (v. 42)
+   - Orou a Jesus como divino e como Rei de um reino, quando ele morria.
+   - Pediu bênção espiritual, não alívio, e só pediu para ser lembrado.
+   - Veio sem convite, à beira da morte, com fé valente.
+4. **A resposta à sua fé** (v. 43) — "hoje estarás comigo no paraíso".
+   - A salvação é imediata e completa para quem crê.
+
+**Aplicações**
+- **Para a vida pessoal:** Não fique calado quando o nome de Cristo é zombado; diga onde você está.
+- **Para a família:** Conte aos seus que você foi salvo; uma mãe espera essa alegria.
+- **Para a igreja:** Muitos membros de anos nunca falaram a alguém de Cristo como esse ladrão falou em minutos.
+- **Apelo:** Não espere outra ocasião; quem confia em Jesus agora é salvo agora.
+
+**Frase:** "O silêncio é o degelo da alma, embora seja a geada da boca."
+
+---
+
+### Lucas 23:40-42 — Quando o próprio Deus prega um sermão
+
+*[Quando o próprio Deus prega um Sermão | Lucas 23:40-42 | C. H. Spurgeon | Sermão 1881](https://www.youtube.com/watch?v=4_xx_Vrqy5A) · 51:54 · Sermão nº 1881 (número dado pelo canal; confira)*
+
+**Ideia central:** O ladrão não é só exemplo de salvação na última hora: foi convertido sem pregador, pela visão de Jesus, teve uma fé esplêndida e mostrou nela os frutos do discípulo.
+
+**Esboço homilético**
+- **Título:** O sermão que Deus pregou na cruz
+- **Proposição:** Olhar para Cristo crucificado pode gerar uma fé que confessa, repreende, se arrepende, defende, ora e adora.
+
+*Introdução:* a história não deve servir para adiar o arrependimento, mas pode consolar qualquer pessoa, de qualquer idade.
+
+1. **Os meios singulares da conversão** — nenhum sermão, convite ou reunião de oração.
+   - Jesus a caminho da cruz e o "Pai, perdoa-lhes".
+   - A inscrição sobre a cruz, lida com Isaías 53 e o Salmo 22.
+   - A zombaria "salvou os outros" e, acima de tudo, o rosto de Jesus.
+2. **A fé singular** (v. 42)
+   - Creu vendo Cristo morrer como criminoso, quando os discípulos tinham fugido.
+   - Creu sozinho e sob tortura extrema.
+   - Viu longe: a vida futura, o reino de Cristo, e pediu com humildade só para ser lembrado.
+3. **O resultado da fé** (v. 40-41)
+   - Confessou Cristo publicamente e repreendeu o pecado do companheiro.
+   - Confessou a própria culpa e defendeu Jesus: "este nenhum mal fez".
+   - Orou e adorou: ser lembrado por Cristo lhe bastava.
+4. **A promessa especial** (v. 43) — "hoje estarás comigo no paraíso".
+   - Nós ficamos aqui porque ainda há trabalho a fazer.
+
+**Aplicações**
+- **Para a vida pessoal:** Mostre suas cores desde o primeiro dia no trabalho; quem tenta agradar o mundo e a Cristo vive dividido.
+- **Para a vida pessoal:** Silêncio diante do pecado pode ser cumplicidade; repreenda com espírito certo.
+- **Para a igreja:** Se Deus nos deixa na terra, justifiquemos isso servindo com todas as forças.
+- **Apelo:** Venha com todo o seu pecado e abrace Cristo com as duas mãos da fé; ninguém que confiou nele se afogou.
+
+**Frase:** "Tomou o café da manhã com o diabo, mas almoçou com Cristo na terra e jantou com ele no paraíso."
+
+---
+
+### Lucas 23:42-43 — Senhor, lembra-te de mim
+
+*[Senhor, Lembra-te de Mim | Sermão 2078 | C. H. Spurgeon | Lucas 23:42,43](https://www.youtube.com/watch?v=2br-PaFvkUY) · 44:34 · Sermão nº 2078 (número dado pelo canal; confira)*
+
+**Ideia central:** A salvação do ladrão não é exceção, mas amostra: se Cristo, no seu ponto mais baixo, salvou um criminoso, hoje, reinando, salva qualquer pecador que confia nele.
+
+**Esboço homilético**
+- **Título:** O último companheiro e o primeiro no paraíso
+- **Proposição:** Jesus salva por completo e de imediato quem, sem nada a oferecer, se lança sobre ele.
+
+1. **O último companheiro de Cristo na terra** — um ladrão condenado.
+   - Um pecador no fundo da culpa, que reconheceu a sentença como justa.
+   - Recém-despertado, que talvez antes zombasse; num instante creu e viveu.
+   - Na miséria e já sem poder fazer boas obras: salvo só pela confiança e por uma oração humilde.
+2. **O primeiro companheiro de Cristo na porta do paraíso**
+   - Não entrou com ele um apóstolo ou mártir, mas um pecador salvo pela graça.
+   - O lugar: paraíso; a companhia: "comigo"; a rapidez: "hoje".
+   - A majestade e a certeza: "em verdade te digo".
+3. **O sermão que o Senhor nos prega com isso**
+   - Não ouça o diabo: um ladrão foi salvo para ninguém se desesperar; o outro se perdeu para ninguém presumir.
+   - Cristo está pronto a salvar até no último momento, e a fé se apropria dele: "lembra-te de mim".
+   - O céu e o inferno estão perto; quem crê já está pronto para o céu.
+   - O caso foi registrado de propósito: o todo será igual à amostra.
+
+**Aplicações**
+- **Para a vida pessoal:** Não basta saber tudo sobre Jesus; a confiança é o ato que salva: tome-o como seu.
+- **Para a vida pessoal:** Não use a paciência de Deus como desculpa para adiar; você não sabe se vai se arrepender.
+- **Para a igreja:** Não se afaste dos caídos para guardar a reputação; diante de Deus somos pecadores como eles.
+- **Apelo:** Venha agora, cansado e oprimido; quem crê nesta manhã é salvo nesta manhã.
+
+**Frase:** "Um ladrão foi salvo, e portanto não podemos nos desesperar; o outro está perdido, e portanto não podemos nos vangloriar."
+
+---
+
+### Lucas 24:16 — Quando o Senhor está perto e não o reconhecemos
+
+*[Quando Deus Parece Um Estranho - Lucas 24:32 | Charles Spurgeon](https://www.youtube.com/watch?v=CwstWtpRWeU) · 41:44 · Sermão nº 1180 (número dito na narração; confira) · O título cita Lucas 24:32; o texto pregado é Lucas 24:16.*
+
+**Ideia central:** Cristo pode estar ao lado dos seus sem que eles o percebam; mas o coração que arde por ele já é sinal de que ele está perto.
+
+**Esboço homilético**
+- **Título:** O Estranho no caminho de Emaús
+- **Proposição:** Mesmo sem perceber o Senhor, o crente deve agir como os discípulos de Emaús, até que seus olhos se abram.
+
+*Introdução:* Abraão, Jacó e Josué também estiveram com o Senhor sem saber.
+
+1. **Por que os santos não o reconhecem**
+   - Por causa deles: olhos fechados pela tristeza, pela incredulidade e pela ignorância das Escrituras.
+   - Por causa dele: aparece "em outra forma", às vezes como refinador ou com o chicote no templo; não é outro Cristo.
+   - Ele dá leite aos pequenos e alimento sólido aos que devem crescer.
+2. **Como se portam enquanto não o reconhecem**
+   - Ficam tristes: só a coruja se sente em casa no escuro.
+   - Conversam entre si sobre ele e se abrem a quem se aproxima.
+   - Confessam sua esperança, aceitam a repreensão e querem aprender.
+   - Retêm o mestre ("fica conosco") e não deixam o culto e a mesa.
+3. **O que fazem quando o descobrem** (v. 31-35)
+   - Percebem que o coração ardendo já era prova da presença dele.
+   - Contam um ao outro e andam de noite para contar aos irmãos.
+   - Lembram com gratidão o meio que Deus usou: o partir do pão.
+
+**Aplicações**
+- **Para a vida pessoal:** Não se acostume a viver longe da comunhão com Cristo; deseje-o até achá-lo.
+- **Para a igreja:** Fale das alegrias que o Senhor deu, não só das faltas; trate bem os ministros que Deus envia.
+- **Para a igreja:** Não abandone a reunião do povo de Deus na hora da tristeza.
+- **Apelo:** O pecador que deseja Cristo já tem sinal de que ele está perto: busque-o enquanto se pode achar e confie nele.
+
+**Frase:** "Se você puder ser feliz sem o seu mestre, você é da noite."
+
+---
+
+### Lucas 24:36 — Paz seja com vocês
+
+*[Paz seja com vocês! - Lucas 24:36 | Charles Spurgeon | Sermão nº 3456](https://www.youtube.com/watch?v=kwk6LcFPYLs) · 30:03 · Sermão nº 3456 (número dado pelo canal; confira)*
+
+**Ideia central:** O Cristo ressuscitado, que não muda, ainda vem ao meio do seu povo reunido e lhe diz "paz", mesmo quando está indigno e despreparado.
+
+**Esboço homilético**
+- **Título:** Jesus no meio deles
+- **Proposição:** A palavra de paz do Ressuscitado abençoa, declara, decreta e perdoa, e sua presença transforma os discípulos.
+
+*Introdução:* como Jesus não muda, o que ele fazia com os seus no primeiro dia da semana podemos esperar que faça hoje.
+
+1. **O que ele disse: "Paz seja com vocês"**
+   - Uma saudação e bênção: seu desejo e sua oração pelo bem deles.
+   - Uma declaração: o sacrifício está consumado, a guerra com Deus acabou.
+   - Um decreto, como "haja luz", e uma absolvição: aos que fugiram e negaram, só disse "paz".
+2. **Quando ele veio**
+   - Quando eram indignos e estavam despreparados, sem esperá-lo.
+   - Quando precisavam muito dele, quase abandonando a fé.
+   - Quando estavam reunidos, ouvindo o testemunho de Emaús e sentindo a falta dele.
+3. **O que resultou da sua vinda**
+   - Baniu as dúvidas e os maus pensamentos: "por que estais perturbados?"
+   - Revelou-se: "vede as minhas mãos e os meus pés"; abriu o entendimento e avivou a memória.
+   - Mostrou que eram suas testemunhas e encheu-os de alegria.
+
+**Aplicações**
+- **Para a vida pessoal:** Venha ao culto mesmo indigno, perturbado ou despreparado; seu despreparo não tranca a porta para Cristo.
+- **Para a vida pessoal:** Estude as Escrituras com Cristo "virando as páginas"; a proximidade dele é a melhor escola.
+- **Para a igreja:** Reúnam-se e deem testemunho do que o Senhor fez; ele gosta de vir onde amamos estar em seu nome.
+- **Apelo:** Saia dizendo "eu vi o Senhor" e seja testemunha dele na família, na rua e na cidade.
+
+**Frase:** "O médico vem não somente quando é chamado, mas quando sabe que é necessário."
+
+---
+
+### Lucas 24:41 — Incrédulos por causa da alegria
+
+*[A Alegria que Faz Duvidar - Lucas 24:41 | Charles Spurgeon | Sermão 425](https://www.youtube.com/watch?v=bN-KcTc2Z7M) · 40:30 · Sermão nº 425 (número dado pelo canal; confira)*
+
+**Ideia central:** Muitos não conseguem crer no evangelho porque ele parece bom demais para ser verdade; mas a grandeza da graça é justamente a marca de que ela vem de Deus.
+
+**Esboço homilético**
+- **Título:** Bom demais para ser verdade?
+- **Proposição:** A alegria que faz duvidar deve ser vencida pela grandeza de Deus e virar motivo para buscar a salvação com mais vontade.
+
+1. **A tentação explicada**
+   - A grandeza das bênçãos: perdão pleno, justificação, adoção e coroa.
+   - O senso de indignidade: o arrependido vê seu pecado maior que o dos outros.
+   - Os termos simples ("crê e serás salvo") e a rapidez: todos os pecados vão de uma vez, como o título de dívida queimado.
+   - O sonho de Misericórdia em Bunyan: ela riu de tão favorecida.
+2. **Razões para não alimentar essa dúvida**
+   - É um grande Deus quem dá, e dá como Rei (Araúna; Alexandre).
+   - A grandeza prova a origem: ninguém acha que o homem fez o sol ou os Alpes.
+   - A providência que alimenta pardais e peixes, e a chuva que cai sobre o ímpio, mostram uma graça larga.
+   - Só uma grande misericórdia serve ao seu caso; e quem obedece à ordem de crer não perece.
+3. **A própria dúvida como incentivo** — se pensar no perdão já alegra, quanto mais possuí-lo!
+   - A alegria do perdoado supera a do escravo libertado.
+   - A fonte está aberta na estrada: venha como está.
+
+**Aplicações**
+- **Para a vida pessoal:** Não meça Deus pelo seu tamanho; tenha pensamentos altos sobre ele e o laço da dúvida se quebra.
+- **Para a vida pessoal:** Não espere se reformar, estudar ou se sentir digno para vir; venha e reforme-se depois.
+- **Apelo:** Creia e confesse sua fé: "quem crer e for batizado será salvo".
+
+**Frase:** "Senhor, dá-me grande misericórdia ou nenhuma misericórdia." (citando Baxter)
+
+---
+
+### João 3:7 — O novo nascimento é uma mudança completa
+
+*[O Segredo de uma Mudança completa | C. H. Spurgeon | João 3:7](https://www.youtube.com/watch?v=ZjRlsW2g9pc) · 18:39 · trecho inicial do sermão nº 1455, "Tudo se fez novo em você?" (confira)*
+
+**Ideia central:** Nascer de novo não é melhorar a vida velha nem trocar de opinião, mas receber de Deus uma vida nova.
+
+**Esboço homilético**
+- **Título:** Mais que uma mudança: uma criação
+- **Proposição:** Ninguém entra no reino de Deus sem uma vida nova, criada pelo Espírito Santo.
+
+1. **A urgência do assunto** — Diante de quem perece, cuida-se primeiro do necessário.
+   - A necessidade mais urgente da alma é a regeneração.
+   - Muitos ouvem há anos e ainda não entraram na "rede do Evangelho".
+2. **O que o novo nascimento não é** — Não é lavar, melhorar ou elevar a vida antiga.
+   - Não é trocar de opinião religiosa nem deixar vícios por esforço próprio.
+   - Não é cerimônia: batizados que não creem também precisam nascer de novo.
+3. **O que o novo nascimento é** — Uma vida nova, tão nova quanto a luz da criação.
+   - Nova experiência: arrependimento, fé, alegria e esperança novos.
+   - Novo mundo: o que se amava perde o valor; o que se desprezava passa a ser tudo.
+   - Nova força: nasce um trabalhador para Deus.
+4. **Não é brincadeira de criança** — Sentir-se tocado por um sermão não basta.
+   - Há quem pareça apóstolo e seja "filho da perdição".
+
+**Aplicações**
+- **Para a vida pessoal:** não confiar em criação piedosa, batismo ou bons hábitos; perguntar a si mesmo se recebeu de fato uma vida nova.
+- **Para a igreja:** pregar o novo nascimento como assunto de vida ou morte, e não apenas trocar membros de uma igreja para outra.
+- **Apelo:** é preciso conhecer na própria alma a obra sobrenatural do Espírito, ou não se entra no reino.
+
+**Frase:** "O Novo Nascimento é o processo mais radical e integral concebível. É de fato algo mais que uma mudança: é uma criação."
+
+---
+
+### João 3:7 — Tudo se fez novo em você?
+
+*[Tudo se fez Novo em Você? | Sermão 1455 | C. H. Spurgeon | João 3:7](https://www.youtube.com/watch?v=gMGiYY55giE) · 52:46 · Sermão nº 1455 (número dado pelo canal; confira), pregado em 26 de janeiro de 1879*
+
+**Ideia central:** O novo nascimento é completo, misterioso, visível, indispensável e pessoal.
+
+**Esboço homilético**
+- **Título:** Necessário vos é nascer de novo
+- **Proposição:** Sem a vida nova que só o Espírito Santo cria, ninguém vê nem entra no reino de Deus.
+
+1. **Uma mudança completa** — Não é reforma nem troca de opinião, é nova criação.
+   - Nova vida, nova experiência, novo mundo e nova força.
+   - Nenhuma cerimônia ou "água benta" produz isso.
+2. **Uma mudança misteriosa** — "O vento sopra onde quer": não sabemos como, mas sabemos que acontece.
+   - É sobrenatural: o mesmo poder que ressuscitou Jesus.
+   - Faz de nós filhos de Deus, irmãos e coerdeiros de Cristo.
+3. **Uma mudança visível** — Quando nasce uma criança, a casa toda percebe (como em Bunyan).
+   - Três sinais: arrependimento do pecado, fé só no sangue de Cristo e vida de oração.
+   - A vida nova se expressa; quem a tem não consegue ficar calado.
+4. **Uma mudança indispensável** — Sem ela não há vida, capacidade nem herança espiritual.
+   - O não regenerado é como pedra dura que o orvalho não penetra.
+5. **Uma mudança pessoal** — Ninguém nasce no lugar de outro.
+   - Nem pais piedosos, nem padrinhos, nem sacerdote podem responder por nós.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se pelos três sinais: tenho dor pelo pecado, confio só em Cristo, oro de coração?
+- **Para a família:** lembrar que à mesa podem estar parentes "mortos espiritualmente" e orar por eles com mais força.
+- **Para a igreja:** deixar a alegria da vida nova aparecer (o "amém" sincero) e falar de Cristo aos outros.
+- **Apelo:** deixar de olhar para o próprio esforço, desesperar de si mesmo e receber a Jesus, que dá o poder de ser feito filho de Deus.
+
+**Frase:** "Nosso primeiro nascimento nos faz filhos de Adão; nosso segundo nascimento nos faz filhos de Deus."
+
+---
+
+### João 3:8 — O vento do Espírito
+
+*[O Espírito Santo - O Vento sopra onde quer | João 3:8 | C. H. Spurgeon | Sermão 1356](https://www.youtube.com/watch?v=TtFC7EIKtlc) · 52:18 · Sermão nº 1356 (número dado pelo canal; confira), pregado em 27 de maio de 1877*
+
+**Ideia central:** O Espírito Santo é livre, se faz ouvir e é misterioso como o vento, e quem nasce dele se parece com ele.
+
+**Esboço homilético**
+- **Título:** O vento sopra onde quer
+- **Proposição:** Quem não pode comandar o Espírito deve valorizá-lo, ouvi-lo e entregar-se a ele.
+
+Introdução: a Escritura equilibra as verdades; João 3 une a fé em Cristo e o novo nascimento pelo Espírito.
+
+1. **O Espírito como o vento: sua liberdade** — Sopra onde quer, sobre nações, pessoas e pregadores.
+   - Livre, mas não arbitrário: sua vontade é sabedoria perfeita.
+   - Gosta de agir onde há verdade pregada e oração de fé.
+2. **O Espírito como o vento: sua voz** — "Ouves a sua voz": o ouvido é o primeiro a percebê-lo.
+   - Uns só ouvem a pregação; outros sentem a consciência perturbada.
+   - No salvo, o vento derruba, murcha o orgulho, vivifica, derrete e espalha o perfume das graças.
+3. **O Espírito como o vento: seu mistério** — Não sabemos de onde vem nem para onde vai.
+   - A palavra semeada voa longe (a carta do Brasil, a Boêmia, Carey, Whitefield).
+4. **O nascido do Espírito se parece com ele** (v. 8b) — É livre, é ouvido e é um mistério.
+   - Pode orar, louvar e clamar "Aba, Pai".
+   - O mundo ouve sua vida, mas não sabe onde ele busca a paz.
+
+**Aplicações**
+- **Para a vida pessoal:** não entristecer o Espírito; quando ele agir, "levantar as velas" e não dormir com a âncora lançada.
+- **Para a igreja:** ficar de vigia como a paróquia do moinho: "O vento está soprando!", e trabalhar mais; pregar Cristo crucificado e orar.
+- **Para a família:** quando um parente se converte, é o vento passando perto; não endurecer o coração.
+- **Apelo:** não ficar só ouvindo a voz, como Nicodemos no começo; entregar-se ao vento que pode levar até Cristo.
+
+**Frase:** "Levantem as velas quando o vento favorecer. Você não pode comandá-lo; portanto, valorize-o cuidadosamente."
+
+---
+
+### João 4:48 — Os três estágios da fé
+
+*[Sem vida de oração tua fé é uma ilusão | João 4.48 | C. H. Spurgeon | Sermão 317](https://www.youtube.com/watch?v=Fo4vi2ENfyo) · 55:46 · Sermão nº 317 (número dado pelo canal; confira), pregado em 27 de maio de 1860*
+
+**Ideia central:** No oficial do rei a fé cresce de buscar para confiar e de confiar para a plena certeza, e a fé verdadeira ora, obedece e abençoa a casa.
+
+**Esboço homilético**
+- **Título:** Da fé que busca à fé que tem certeza
+- **Proposição:** A fé verdadeira começa pequena, cresce crendo na palavra de Cristo e se mostra na oração, na obediência e no lar.
+
+1. **Três estágios da fé** (v. 47-53)
+   - A fé que busca: faz orar com insistência ("Senhor, desce"), mas quer ditar a Deus o modo de agir.
+   - A fé que confia: "Vai, o teu filho vive"; o homem crê sem prova e volta em paz, sem pressa.
+   - A fé com plena certeza: confirma a hora da cura, e "creu ele e toda a sua casa".
+2. **Três doenças da fé**
+   - Deixar de orar quando a resposta demora.
+   - Querer sinais e maravilhas (sonhos, nuvens, desmaios) em vez de confiar na Palavra.
+   - Não observar a mão de Deus na providência e nas orações respondidas.
+3. **Três perguntas sobre a sua fé**
+   - Ela o leva a orar, em secreto e ao longo do dia?
+   - Ela o faz obedecer e ser honesto nos negócios?
+   - Ela abençoa a sua casa?
+
+**Aplicações**
+- **Para a vida pessoal:** não exigir de Deus uma experiência especial; crer na palavra de Cristo mesmo sem sentir nada, e anotar as misericórdias recebidas.
+- **Para a família:** lembrar a promessa "tu e a tua casa" e não descansar até ver filhos e netos salvos, orando como o oficial.
+- **Para a igreja:** buscar avivamento à maneira de Deus, sem depender de gritos e desmaios.
+- **Apelo:** quem não ora tem uma fé que é ilusão; comece de novo, confie em Cristo e clame: "Senhor, desce antes que meu filho morra".
+
+**Frase:** "Quem nunca se ajoelha na terra jamais poderá colocar-se de pé no céu."
+
+---
+
+### João 6:37 — Todo o que o Pai me dá virá a mim
+
+*[Todo que o Pai me dá virá a mim | João 6.37 | C. H. Spurgeon (1834 - 1892 )](https://www.youtube.com/watch?v=Okf9b-umNaQ) · 45:22*
+
+**Ideia central:** A eleição de Deus e o convite a todo aquele que vem não se contradizem; a rocha do propósito eterno protege a baía tranquila da misericórdia.
+
+**Esboço homilético**
+- **Título:** A rocha e a baía
+- **Proposição:** Deus certamente salva os seus, e ninguém que vem a Cristo será lançado fora.
+
+1. **O propósito eterno** — "Todo o que o Pai me dá virá a mim".
+   - Não é muro com grampos para afastar, mas porta aberta: alguns virão; por que não eu?
+   - Os que vêm, vêm por algo que o Pai e o Filho fazem, não por bondade própria.
+   - Todos, até os eleitos, são salvos só vindo a Cristo; vir a ele é a prova da eleição.
+2. **Generoso quanto às pessoas** — "O que vem": nenhum pecado é grande demais.
+   - Moralistas, filhos de crentes, afastados e os piores pecadores.
+   - Como Naamã, o velho pecador pode ficar como uma criança.
+3. **Generoso quanto ao modo de vir** — Correndo ou devagar, "o caracol alcançou a arca".
+   - Um olhar claro ou fraco, se for para Cristo, salva.
+4. **Generoso quanto à idade e ao tempo** — Crianças e idosos de mais de 80 anos.
+   - A porta da misericórdia não se fecha durante a vida.
+5. **Certo e pessoal** — "De modo nenhum": nunca, por nenhum motivo.
+   - Passa do "todo" para o "o que vem": é para cada um.
+
+**Aplicações**
+- **Para a vida pessoal:** não perder tempo querendo saber se é eleito; vir a Cristo agora, lançando-se nos braços dele.
+- **Para a família:** levar as crianças a Cristo cedo; elas têm idade para pecar e para crer.
+- **Para a igreja:** pregar a soberania de Deus como convite, nunca como muro, e não desistir dos idosos.
+- **Apelo:** como o navio no Amazonas, você já está no rio da graça: "lança o balde" e beba; traga o cesto vazio à árvore carregada.
+
+**Frase:** "A doutrina do propósito divino não é um espinho para nos afastar da árvore da vida; é uma porta aberta."
+
+---
+
+### João 6:39-40 — Se Deus começou, Deus terminará
+
+*[Se Deus Começou, Deus Terminará - João 6:39,40 | Charles Spurgeon | Sermão nº 1117](https://www.youtube.com/watch?v=Bvt7LL3YrX0) · 44:23 · Sermão nº 1117 (número dado pelo canal; confira), pregado em 1877*
+
+**Ideia central:** A vontade do Pai é a salvação: do lado divino, Cristo não perde nada dos que lhe foram dados; do lado humano, todo aquele que vê o Filho e crê tem a vida eterna.
+
+**Esboço homilético**
+- **Título:** Esta é a vontade do Pai
+- **Proposição:** Os dois lados da salvação vêm da mesma vontade de Deus e devem ser cridos juntos.
+
+Introdução: não espiar os segredos de Deus; o evangelho é o "extrato" da sua vontade. A verdade não está entre os extremos, está nos dois.
+
+1. **O lado divino** (v. 39)
+   - Uma vontade soberana e imutável, e essa vontade é misericórdia.
+   - Cristo, servo obediente, recebeu do Pai um povo certo e responde por ele.
+   - "Nada" se perderá: nem a alma nem o corpo, ressuscitado no último dia.
+2. **Essa doutrina não é perigosa** — Só os tolos a torcem.
+   - Ela gera gratidão e obediência de filho, não de escravo.
+3. **O lado humano** (v. 40)
+   - O mesmo selo: "esta é a vontade daquele que me enviou".
+   - "Todo aquele que vê o Filho e crê": sem exceção de cor, classe ou passado.
+   - A vida eterna é dada já, e não pode morrer.
+4. **As duas verdades se encontram** — Quem crê de verdade foi dado pelo Pai a Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** não perguntar se o nome está no livro da vida; agir como a mulher que tocou a orla e o ladrão na cruz; e fazer o bem por gratidão de quem já está salvo, e não por medo.
+- **Para a igreja:** pregar o evangelho a toda criatura, sem escolher ouvintes.
+- **Apelo:** quem crê pode ir em paz, pois Deus não pode falhar; quem ainda não creu não descanse até fugir para Cristo.
+
+**Frase:** "Nunca temas que haja algo nos propósitos secretos de Deus que possa contradizer as promessas abertas de Deus."
+
+---
+
+### João 7:46 — Nunca homem algum falou como este homem
+
+*[Eu sou teu amor, teu Deus, teu tudo! | João 7:46 | C. H. Spurgeon | Sermão 951](https://www.youtube.com/watch?v=OJ2zMKEvUow) · 55:18 · Sermão nº 951 (número dado pelo canal; confira), pregado em 18 de setembro de 1870*
+
+**Ideia central:** Os guardas enviados para prender Jesus foram presos pela palavra dele; a voz de Cristo não tem igual, no passado, no presente e no futuro.
+
+**Esboço homilético**
+- **Título:** O Príncipe dos pregadores
+- **Proposição:** Quem ouviu a voz de Cristo no coração confessa que ninguém fala como ele, e um dia todos o confessarão.
+
+Introdução: a igreja que se apoia no poder do mundo está fraca; o poder espiritual vence o físico; Deus tira testemunhas dos lugares mais improváveis.
+
+1. **As qualidades da sua palavra**
+   - Simples e profunda: ovelhas, moedas e velas, sem enfeites de retórica.
+   - Com autoridade e humildade: "em verdade vos digo", sem orgulho.
+   - Fiel e terna, zelosa e prudente, cheia de amor verdadeiro, sem doçura falsa.
+   - Fala à mente e ao coração: fere a consciência e consola.
+2. **Recordações dos que creem**
+   - A primeira voz: "Vinde a mim"; depois a persuasão, a palavra de poder e o perdão.
+   - A comunhão: promessas antigas que o Espírito torna palavra viva para nós.
+3. **O que ainda vamos ouvir**
+   - A palavra que fará nações nascerem; a voz junto ao leito de morte.
+   - O "Vinde, benditos" no último dia.
+   - Para quem o rejeitar: o "Apartai-vos", que também ninguém dirá como ele.
+
+**Aplicações**
+- **Para a vida pessoal:** ouvir a voz de Cristo na Bíblia, como ovelha que conhece o pastor, e lembrar as palavras que ele já falou ao seu coração.
+- **Para a igreja:** não buscar força no governo nem na cultura; pregar com clareza, fidelidade e amor, sem açúcar falso; o poder está na voz de Cristo, não na nossa.
+- **Apelo:** render-se hoje ao "Vinde a mim", para não ter de confessar com terror, no fim, que nunca homem algum falou assim.
+
+**Frase:** "Ele era um pregador cuja mente estava em seu coração e cujo coração estava em sua mente."
+
+---
+
+### João 10:16 — Tenho ainda outras ovelhas
+
+*[O Maior Conforto para Mentes Aflitas | Sermão 1713 | C. H. Spurgeon | João 10:16](https://www.youtube.com/watch?v=eI-u_Tiiiu8) · 54:38 · Sermão nº 1713 (número dado pelo canal; confira), pregado em 25 de março de 1883*
+
+**Ideia central:** O Pastor que deu e retomou a vida não morreu em vão: ele guarda o seu pequeno rebanho, tem outras ovelhas, há de trazê-las e fará um só rebanho.
+
+**Esboço homilético**
+- **Título:** Um rebanho e um Pastor
+- **Proposição:** Em tempos difíceis, a morte e a ressurreição de Cristo garantem que o seu propósito com as ovelhas será cumprido.
+
+Introdução: "dou a minha vida pelas ovelhas" e "para a retomar" (v. 15, 17) são a âncora da igreja.
+
+1. **Cristo guardou seu rebanho nos piores tempos** — Religião falsa, oposição feroz, e ainda assim um aprisco.
+   - Pequeno, separado do mundo e protegido pelo Pastor.
+   - Mas não exclusivo: ele lhes falou das "outras ovelhas".
+2. **Cristo tem outras ovelhas ainda desconhecidas** — "Tenho", não "terei".
+   - Escolhidas, compradas e garantidas por ele, mesmo perdidas (como Saulo).
+   - "Tenho muito povo nesta cidade": um mandado de busca para nós.
+3. **Cristo as conduzirá** — "Me importa conduzir": o Rei se obriga.
+   - O meio é a voz dele, o evangelho pregado.
+   - A soberania não tira o zelo; é o maior motivo para pregar.
+4. **Haverá um só rebanho e um só Pastor** — A unidade é espiritual, não a fusão de organizações.
+   - A união vem de todos seguirem o único Pastor, de mãos furadas.
+
+**Aplicações**
+- **Para a vida pessoal:** não se desesperar com "os tempos terríveis"; a noite não é mais escura que no primeiro advento.
+- **Para a igreja:** sair do jardim murado para buscar as ovelhas perdidas; com Cristo à frente, "três zeros" valem mil; e buscar a unidade seguindo Jesus de perto, sem abrir mão da verdade em nome da caridade.
+- **Apelo:** quem sente que "precisa" vir a Cristo, venha: essa confiança é a marca de que ele o chama.
+
+**Frase:** "Se ele ficar à frente de todos nós, então seremos milhares."
+
+---
+
+### João 11:14-15 — Alegro-me por não ter estado lá
+
+*[Como ver Deus na tua aflição | João 11:14-15 | C. H. Spurgeon | Sermão 585](https://www.youtube.com/watch?v=GIKa3kVNpIc) · 57:38 · Sermão nº 585 (número dado pelo canal; confira), pregado em 7 de agosto de 1864*
+
+**Ideia central:** Jesus valoriza tanto a nossa fé que não nos poupa das provações que a fortalecem.
+
+**Esboço homilético**
+- **Título:** A aflição que faz crer
+- **Proposição:** Cristo não se alegra com a dor, mas com o fruto dela: "para que creiais".
+
+Introdução: a casa feliz de Betânia, a doença, a demora de Jesus e a surpresa: "eu me alegro".
+
+1. **Para fortalecer a fé dos apóstolos**
+   - A provação: fé sem prova fica anã; tira a segurança carnal, mostra que as criaturas falham e nos leva a Deus.
+   - O livramento: Lázaro já cheirava mal, e Cristo o chamou; nenhum pecador ou igreja é caso perdido.
+2. **Para fortalecer a fé da família**
+   - Marta e Maria creram, mas duvidaram do amor e do poder dele.
+   - Os mais amados recebem mais poda, mas também visita, comunhão e livramento especiais: "Jesus chorou".
+3. **Para dar fé a outros** (v. 45)
+   - A aflição dá tempo para pensar (a cama do hospital) e impede o pecado (o nevoeiro na montanha).
+   - Põe o homem diante da morte; o livramento gera gratidão e mais oração.
+
+**Aplicações**
+- **Para a vida pessoal:** ver a provação como "mensageira do Rei"; dizer "seja feita a tua vontade", e a aflição terá cumprido sua missão.
+- **Para a família:** não criar os filhos longe de toda dificuldade; Deus também deixa os seus tropeçarem para aprenderem a andar.
+- **Para a igreja:** quem já passou pelas águas pode consolar os irmãos provados com a própria experiência.
+- **Apelo:** quem foi tocado por uma dor ou um livramento, creia hoje em Cristo, que levou a ira no lugar do pecador.
+
+**Frase:** "Nenhuma fé é tão preciosa quanto aquela que vive e triunfa na adversidade."
+
+---
+
+### João 11:28 — O Mestre está aqui e te chama
+
+*[Você escolheu a melhor parte? | João 11:28 | C. H. Spurgeon | Sermão 1198](https://www.youtube.com/watch?v=bScuIz4p3tg) · 50:23 · Sermão nº 1198 (número dado pelo canal; confira), pregado em 18 de outubro de 1874*
+
+**Ideia central:** "O Mestre" era o nome que Maria preferia para Jesus; ele merece o título, Maria o reconheceu como discípula, e o nome é doce para nós.
+
+**Esboço homilético**
+- **Título:** Meu Mestre
+- **Proposição:** Quem tem Jesus como único Mestre aprende a seus pés, obedece com alegria e descansa na vontade dele.
+
+1. **Por que o título lhe cabe** — Ele é o Mestre-professor.
+   - Mente de mestre, experiência de mestre (tentado em tudo) e dom de ensinar com clareza e amor.
+   - Ele é a própria lição: palavra e vida concordam.
+   - É o único mestre da igreja: nem Lutero, Calvino, Whitefield nem o Estado legislam sobre a fé.
+2. **Como Maria o reconheceu** (Lc 10:39-42)
+   - Sentou-se a seus pés, discípula dele e de mais ninguém.
+   - Ouvia de boa vontade, perseverava apesar de Marta e se achegava com humildade.
+3. **Por que o nome é doce para nós**
+   - Como o menino de rua e seu professor: ele nos lavou e vestiu; é por seu ensino que somos salvos.
+   - O pregador entrega a mensagem do Mestre e leva a ele as dificuldades.
+   - Na aflição: "foi o patrão que levou a rosa".
+   - Servir é alegria agora e será o céu.
+
+**Aplicações**
+- **Para a vida pessoal:** ler, pesar e digerir cada palavra de Jesus, sentado perto dele; escolher o que Deus escolhe, como o pastor de ovelhas que "nunca tem um mau dia".
+- **Para a família:** quando ele levar alguém querido, dizer "seja feita a vontade do Mestre".
+- **Para a igreja:** não ter outro padrão de doutrina além de Cristo e da sua Palavra.
+- **Apelo:** quem serve ao pecado deve fugir já desse senhor, sem avisar, como o pródigo, e afundar o "navio velho" para receber de Cristo um novo.
+
+**Frase:** "Para a verdadeira igreja, Cristo é a teologia sistemática."
+
+---
+
+### João 12:28 — Pai, glorifica o teu nome
+
+*[Seja profundo na Oração | João 12:28. | C. H. Spurgeon | Sermão 1391](https://www.youtube.com/watch?v=kUWnoQpUsOY) · 49:04 · Sermão nº 1391 (número dado pelo canal; confira), pregado em 30 de dezembro de 1877*
+
+**Ideia central:** Na angústia diante da cruz, Jesus venceu o conflito com "Pai, glorifica o teu nome", e essa deve ser a nossa oração para cada ano e para a vida toda.
+
+**Esboço homilético**
+- **Título:** O lema de uma vida
+- **Proposição:** Quem ora "Pai, glorifica o teu nome" encerra o conflito, entrega-se a Deus e passa a ter como maior cuidado a glória dele.
+
+Introdução: os gregos querem ver Jesus; ele vê a colheita das nações e o grão de trigo que precisa morrer (v. 20-24).
+
+1. **A oração na boca de Cristo**
+   - A angústia da alma (v. 27): um "Getsêmani ensaiado em público"; conflito sem pecado, e ele não o escondeu.
+   - A firme decisão: não pediu para fugir da hora; veio para ela.
+   - A intenção mais profunda: a glória do Pai, onde justiça, sabedoria e amor brilham juntos.
+   - A resposta: "Já o glorifiquei e ainda o glorificarei", um eco que cresce até o fim.
+2. **A oração na nossa boca**
+   - Encerra o conflito: a criança perdida que vê o pai já não está perdida.
+   - Entrega de si: deixar o eu ser enterrado como o grão; servir e seguir.
+   - Um novo cuidado: a glória de Deus acima de tudo, mesmo num tempo que ataca a Bíblia.
+   - Tira o peso de nós: não "ajuda-me a glorificar", mas "glorifica tu".
+
+**Aplicações**
+- **Para a vida pessoal:** diante de um ano incerto (perdas, doenças, morte), orar: "se eu perder, se eu sofrer, se eu morrer, glorifica o teu nome"; e não sufocar a tristeza; contá-la a alguém, como Jesus fez.
+- **Para a igreja:** valorizar o servo que se esquece de si; o doente paciente na cama pode glorificar a Deus mais que muitos.
+- **Apelo:** como o semeador que "perde" o trigo e colhe, entregar a vida a Jesus; quem vive para si perde tudo.
+
+**Frase:** "Seja nada e você viverá."
+
+---
+
+### João 12:31-33 — Agora é o juízo deste mundo
+
+*[Agora é o Juízo deste Mundo | João 12: 31-33 | C. H. Spurgeon | Sermão 2338](https://www.youtube.com/watch?v=sGKATNdKd3I) · 37:40 · Sermão nº 2338 (número dado pelo canal; confira), pregado em 6 de outubro de 1889*
+
+**Ideia central:** A morte de Cristo julga o mundo, expulsa Satanás e se torna o grande ímã que atrai os homens a Cristo.
+
+**Esboço homilético**
+- **Título:** O tríplice fruto da cruz
+- **Proposição:** Na cruz, onde parecia derrotado, Cristo foi exaltado e começou a vencer.
+
+Introdução: a alegria pelos gregos, a alma perturbada (v. 27) e a voz do Pai que o anima.
+
+1. **O mundo é julgado** (v. 31a) — A cruz é a "crise", o ponto decisivo da história.
+   - O mundo é declarado culpado: odeia a pureza e matou o Filho de Deus.
+   - O mundo é sentenciado: se o inocente foi ferido, o culpado não escapará.
+   - Quem rejeita Cristo até o fim fecha a única janela do céu.
+2. **O príncipe deste mundo é expulso** (v. 31b)
+   - A cruz cala o acusador: "mas Jesus morreu".
+   - Há um povo livre: como a escrava liberta, "não sirvo mais ao velho senhor".
+   - Resistam: a cruz é o estandarte da vitória.
+3. **Cristo atrai todos a si** (v. 32) — De todas as nações e épocas.
+   - Atrai pelo amor mostrado na cruz e pelas bênçãos dela: perdão e vida eterna.
+   - Inflama os discípulos a levar o evangelho a toda a terra.
+4. **A morte descrita no texto** (v. 33)
+   - Ele a viu com clareza e não recuou.
+   - Viu nela sua exaltação: a cruz era um trono.
+   - Viu-se vivo depois dela, atraindo multidões.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o diabo acusar ou empurrar ao pecado, responder com a cruz e resistir como filho livre; e ter uma fé firme, "nem paralisia nem convulsões", pronta para perdas e zombaria.
+- **Para a igreja:** atrair as pessoas só pregando Cristo crucificado, não com música, oratória ou prédios.
+- **Apelo:** que o ímã da cruz atraia hoje os corações relutantes; não fique do lado do mundo condenado.
+
+**Frase:** "A cruz de Cristo fecha a boca do acusador."
+
+---
+
+### João 14:1-4 — Não se turbe o vosso coração
+
+*[Não se Turbe o Vosso Coração | Sermão 1741 | C. H. Spurgeon | João 14:1-4](https://www.youtube.com/watch?v=npPEMUGibVk) · 54:38 · Sermão nº 1741 (número dado pelo canal; confira), pregado em 23 de setembro de 1883*
+
+**Ideia central:** Indo para a cruz, Jesus consolou os discípulos: creiam em mim, vou para a casa do Pai, prepararei lugar, voltarei e vos levarei comigo.
+
+**Esboço homilético**
+- **Título:** Águas amargas e águas doces
+- **Proposição:** Toda tristeza do povo de Cristo se cura crendo nele e olhando para onde ele foi e de onde voltará.
+
+Introdução: Jesus não quer seus servos tristes; na véspera da própria agonia, cuidou das lágrimas dos outros e se pôs ao lado de Deus como objeto de confiança.
+
+1. **As águas amargas** — As tristezas dos discípulos, que se repetem hoje.
+   - Ver o Senhor sofrer (hoje: Cristo desprezado e negado).
+   - Ficar sem ele, como ovelhas sem pastor.
+   - Ser traído por Judas e negado por Pedro (hoje: pastores que minam a fé e crentes que se calam).
+2. **As águas doces** (v. 1-4)
+   - O remédio: "crede, crede também em mim", como se crê em Deus, mesmo sem vê-lo.
+   - Ele foi para a casa do Pai, como rei vitorioso, e ninguém o tira do trono.
+   - Há "muitas moradas", que não ficarão vazias: ele não perde o fruto da sua morte.
+   - Foi preparar lugar: abrir o caminho, interceder e reinar; um lugar real, para corpo e alma.
+   - "Virei outra vez" e "vos levarei": estaremos onde ele está.
+   - "Sabeis o caminho": a cruz é o caminho, não o fim.
+
+**Aplicações**
+- **Para a vida pessoal:** contra cada medo, crer em Jesus mais e mais, "crede, crede, crede".
+- **Para a família:** como a mãe que vê o filho partir sabendo que ele volta, ver a morte do crente como ida para casa.
+- **Para a igreja:** não temer a incredulidade da época nem os traidores; o Rei reina e voltará.
+- **Apelo:** seguir o Mestre valente com fé alegre, sem desanimar, esperando sua vinda: "não se atrase, ó nosso Senhor, venha logo".
+
+**Frase:** "Cristo na cruz, Cristo no sepulcro não é o fim, mas o caminho."
+
+---
+
+### João 14:16-17 — O Espírito Santo é uma pessoa
+
+*[O Mistério do Espírito Santo | C. H. Spurgeon ( 1834 -1892 ) João 14.16-17](https://www.youtube.com/watch?v=J6Wn4_y61lc) · 21:21*
+
+**Ideia central:** O Espírito Santo não é uma influência nem uma emanação, mas uma pessoa real, tanto quanto o Pai e o Filho.
+
+**Esboço homilético**
+- **Título:** O Consolador é alguém, não algo
+- **Proposição:** A Escritura mostra o Espírito Santo como pessoa divina, e o evangelho só fica de pé com a Trindade.
+
+1. **A prova do batismo e da bênção** — o nome do Espírito vem ao lado do Pai e do Filho.
+   - Batizamos "em nome", não "nos nomes", do Pai, do Filho e do Espírito Santo.
+   - A bênção apostólica distingue as três pessoas.
+2. **A prova das aparições** — uma influência não pode ser vista.
+   - Como pomba sobre Jesus no Jordão: pureza e mansidão.
+   - Como vento e línguas de fogo no cenáculo.
+3. **A prova das qualidades pessoais** — ele entende, quer e tem poder.
+   - Sonda as profundezas de Deus (1Co 2); reparte como quer (1Co 12:11); age com poder (Rm 15:13).
+4. **A prova dos atos** — só uma pessoa faz o que ele faz.
+   - Pairava sobre o caos na criação; moveu os profetas a falar.
+   - Separou Paulo e Barnabé, falou a Pedro, arrebatou Filipe; regenera, convence e preserva a vida da alma.
+5. **A prova dos sentimentos** — ele pode ser entristecido, resistido e tentado.
+   - Ef 4:30; Is 63:10; At 7:51; At 5:9.
+
+**Aplicações**
+- **Para a vida pessoal:** tratar o Espírito como pessoa presente: não entristecê-lo nem resistir-lhe, e depender dele para a vida da alma.
+- **Para a igreja:** firmar-se na doutrina da Trindade; o pregador depende do poder do Espírito, que dá ao sermão força que não vem dele.
+- **Apelo:** apegue-se às três pessoas em um só Deus; abandonar a Trindade é soltar o cordame do navio, e o mastro não se firma.
+
+**Frase:** "Um evangelho sem a Trindade é uma pirâmide construída sobre o seu pico."
+
+---
+
+### João 14:26 — O Espírito Santo, nosso mestre
+
+*[Como o Espírito age na Mente | Sermão 315 | C. H. Spurgeon (1834 - 1892) | João 14:26 @JosemarBessa](https://www.youtube.com/watch?v=RffERxTxTFs) · 49:21 · Sermão nº 315 (número dado pelo canal; confira)*
+
+**Ideia central:** A cruz de nada nos vale sem o Espírito Santo, que é o grande mestre dos filhos de Deus e nos ensina tudo o que precisamos saber e fazer.
+
+**Esboço homilético**
+- **Título:** Na escola do Espírito Santo
+- **Proposição:** O Espírito ensina o povo de Deus de modo soberano, eficaz, infalível e contínuo, até a glória.
+
+1. **O que ele ensina** — tudo o que fazemos e sabemos de verdade.
+   - A chorar ("Aba, Pai"), a falar ("Jesus é o Senhor"), a andar e a agir; até a pregação e o louvor.
+   - O peso do pecado, a nossa ruína, o caráter de Deus (justo e justificador), Cristo e as bênçãos da aliança.
+2. **Como ele ensina** — por caminhos misteriosos, mas perceptíveis.
+   - Desperta o interesse e dá um espírito ensinável.
+   - Ilumina a verdade e o entendimento, como quem ajusta o foco do telescópio.
+   - Reaviva a memória (v. 26) e faz sentir o que ensina, como o doce que se prova.
+3. **Como é o seu ensino** — diferente de todo ensino humano.
+   - Soberano: ensina a quem quer, quando quer e como quer.
+   - Eficaz e infalível: ninguém é expulso da sua escola, e ele nunca erra.
+   - Contínuo: ensina "todas as coisas", até vermos o Mestre face a face.
+
+**Aplicações**
+- **Para a vida pessoal:** entregar-se cada dia ao ensino do Espírito, com humildade, aceitando lições duras para o orgulho.
+- **Para a igreja:** o sermão feito só de talento e lógica é perda de tempo; o pregador deve pregar no poder do Espírito e o ouvinte deve julgar tudo pela Palavra inteira.
+- **Apelo:** estudo e diploma não fazem ninguém cristão; você está nas mãos de Deus: baixe as armas, renda-se ao Espírito e creia em Cristo para viver.
+
+**Frase:** "Em vão flui o sangue se o dedo do Espírito não aplicá-lo em nossa consciência."
+
+---
+
+### João 14:26 — O Consolador que não falha
+
+*[Cuidado com Falsos Consoladores | C. H. Spurgeon ( 1834 -1892 ) João 14.26](https://www.youtube.com/watch?v=bOfvqTb62bQ) · 14:08*
+
+**Ideia central:** Os consoladores deste mundo falham, enganam ou erram o remédio, mas o Espírito Santo é o Consolador perfeito para o crente aflito.
+
+**Esboço homilético**
+- **Título:** Cuidado com os falsos consoladores
+- **Proposição:** As qualidades do Espírito Santo mostram que ele é o único consolo seguro para a alma.
+
+1. **Um Consolador amoroso** — só o amor alcança o coração enlutado.
+   - Palavras de um estranho escorrem como óleo no mármore.
+   - O amor do Espírito não se mede: amou desde sempre e amará para sempre.
+2. **Um Consolador fiel e incansável** — não abandona nos dias escuros.
+   - Visita no leito de doença; nem o pecado o separa do seu amor.
+   - Mesmo quando fugimos do remédio, ele continua a nos buscar.
+3. **Um Consolador sábio e seguro** — nunca erra o diagnóstico.
+   - Os amigos de Jó deram o remédio errado; o Espírito acha a raiz da dor.
+   - O mundo oferece festas e distrações, e o diabo oferece presunção em lugar de segurança: consolo que destrói.
+4. **Um Consolador ativo, bem-sucedido e sempre presente** — conforta com ações.
+   - Intercede, dá promessas, graça e poder; nunca precisa ser chamado de longe.
+
+**Aplicações**
+- **Para a vida pessoal:** na aflição, não buscar alívio no mundo nem em vozes que dizem "paz" sem arrependimento; ir ao Espírito, confessar que o entristeceu e receber de novo o seu consolo.
+- **Para a igreja:** quem visita os aflitos deve ter cuidado para não confundir a doença e dar consolo errado, como os amigos de Jó.
+- **Apelo:** pare de desconfiar; ele é fiel e está perto: beba do cálice da sua consolação até o fundo.
+
+**Frase:** "O amor é o único lenço que pode enxugar as lágrimas."
+
+---
+
+### João 14:26 — O outro Paracleto: mestre e advogado
+
+*[Aprendendo a verdade no colégio de Satanás? | C. H. Spurgeon ( 1834 -1892 ) João 14.26](https://www.youtube.com/watch?v=u08UxQdgdG0) · 14:49*
+
+**Ideia central:** Jesus partiu para cumprir a redenção, mas não nos deixou órfãos: mandou o Paracleto, que é nosso mestre infalível e nosso advogado.
+
+**Esboço homilético**
+- **Título:** Não vos deixarei órfãos
+- **Proposição:** O Espírito Santo faz por nós o que Cristo fazia na terra: ensina a verdade e defende a causa de Deus e a nossa.
+
+1. **Por que Jesus precisava ir** — convinha que ele partisse.
+   - Para morrer como propiciação, dormir no sepulcro, ressuscitar e subir levando cativo o cativeiro.
+   - Mesmo carregando tudo isso, consolou os seus: "outro Consolador".
+2. **O Paracleto como mestre** — o professor oficial da igreja.
+   - Cristo não deixou um papa nem concílios como oráculo, mas o Espírito, que explica as Escrituras.
+   - Sem ele, até a doutrina da eleição vira veneno: há quem aprenda a verdade "no colégio de Satanás" e a use para viver no pecado.
+3. **O Paracleto como advogado** — ele defende a causa de três maneiras.
+   - Na terra, contra os inimigos da cruz: deu ousadia a Paulo e aos pregadores fiéis.
+   - No coração do pecador: convence do pecado, da justiça e do juízo.
+   - Diante de Cristo: intercede por nós com gemidos que não se podem dizer.
+
+**Aplicações**
+- **Para a vida pessoal:** não descansar em sistemas, comentaristas nem na autoridade de homens, mas pedir que o Espírito ensine; pedir também que ele fale alto na consciência quando pecarmos.
+- **Para a igreja:** o pregador não tira sua ousadia nem sua mensagem do seminário, mas do Espírito; somos advogados fracos, mas a causa está nas mãos de um Advogado que vence.
+- **Apelo:** quando a oração vira só um gemido, confie: o Espírito leva esse gemido a Cristo, e Cristo o leva ao Pai.
+
+**Frase:** "Há uma maneira de aprender a verdade no colégio de Satanás."
+
+---
+
+### João 16:13 — O Espírito nos guia em toda a verdade
+
+*[A Bíblia Que Seus Olhos Não Conseguem Ver - João 16:13 | Charles Spurgeon](https://www.youtube.com/watch?v=SMJrfPim-34) · 44:47 · Sermão nº 50 (número dito na narração; confira)*
+
+**Ideia central:** Conhecer toda a verdade é precioso e difícil, e por isso Deus nos deu o Espírito da verdade como guia que nos leva para dentro dela.
+
+**Esboço homilético**
+- **Título:** A Bíblia iluminada
+- **Proposição:** Só o Espírito Santo, guia infalível e sempre presente, nos conduz a uma verdade inteira e coerente.
+
+1. **Uma conquista: o conhecimento de toda a verdade** — vale muito.
+   - A alma salva tem fome de doutrina; a verdade traz consolo (justificação, perseverança).
+   - Guarda do pecado (doutrina falsa gera vida falsa) e torna o crente útil aos aflitos.
+2. **Uma dificuldade: precisamos de guia** — a verdade não nasce conosco.
+   - O caminho é estreito: um passo à direita ou à esquerda e caímos.
+   - O erro imita a verdade como moeda falsa; e somos ovelhas que fogem pelo buraco da cerca.
+3. **Uma pessoa: o Espírito da verdade** — o guia adequado.
+   - Infalível e onipresente: quando o comentário falha, dobre os joelhos e ore sobre o texto.
+   - Não só mostra a doutrina, mas nos faz entrar nela, como o caracol vive dentro da concha.
+4. **Um modo: "ele vos guiará"** — como o guia de uma caverna com a tocha.
+   - Por sugestão, por direção dos pensamentos e por iluminação da Bíblia.
+5. **Um sinal: unidade e universalidade** — "toda a verdade", uma só.
+   - Não prega "sim e não"; não rasga a túnica sem costura.
+   - Leva, aos poucos, à verdade inteira.
+
+**Aplicações**
+- **Para a vida pessoal:** quem se sente ignorante não desanime: o Espírito ensina até o mais simples; leia a Bíblia orando.
+- **Para a igreja:** com irmãos que não veem uma verdade, menos polêmica e mais oração: "guia-o na verdade, como me guiaste".
+- **Apelo:** ao indiferente: só a verdade da graça salva; creia em Jesus, e a verdade o libertará.
+
+**Frase:** "Não apenas segurar a verdade, mas deixar que a verdade nos segure."
+
+---
+
+### João 16:22 — A alegria que ninguém tira
+
+*[Alegria que Vence qualquer Tristeza | Charles Spurgeon - João 16:22 | Sermão nº 2525](https://www.youtube.com/watch?v=lrslvjaNNuk) · 39:13 · Sermão nº 2525 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo entra nas nossas tristezas e cria em nós uma alegria profunda e permanente, porque ele vive, reina e nos vê.
+
+**Esboço homilético**
+- **Título:** Agora tristeza, depois alegria
+- **Proposição:** O crente tem tristeza só "agora"; a alegria que Cristo dá ninguém pode tirar.
+
+Introdução: a alegria é o estado normal do crente: ele tem matéria, motivo, medida e reserva de alegria.
+
+1. **O Senhor entra nas nossas tristezas** (v. 20-22) — ele as conhece de perto.
+   - Vê como somos rápidos para sofrer antes da hora: "mastigamos as pílulas em vez de engoli-las".
+   - Aprova a tristeza por causa dele (sua ausência, seu nome blasfemado) e marca o seu limite: é só "agora".
+   - Olha para o resultado: como a dor de parto, a tristeza do crente dá à luz alegria.
+2. **O Senhor cria a nossa alegria** (v. 22) — "outra vez vos verei".
+   - Toca o centro da dor e faz o curativo maior que a ferida: não só "me vereis", mas "eu vos verei".
+   - Age com eficácia: não diz "tentarei", mas "o vosso coração se alegrará"; uma alegria do coração, não da boca.
+3. **A alegria é permanente** — "ninguém a tirará".
+   - Cristo ressuscitou, reina por nós, intercede e voltará.
+   - Testemunho: depois da tragédia do Surrey Gardens, Fp 2:9 levantou Spurgeon "da vala".
+
+**Aplicações**
+- **Para a vida pessoal:** não sofrer por antecedência; viver na verdade do que Cristo fez (morreu, foi sepultado, ressuscitou, reina), não nos altos e baixos dos sentimentos.
+- **Para a família:** o amor aos nossos custa dores; leve-as a Cristo, que transforma a tristeza em alegria.
+- **Para a igreja:** é lícito e belo entristecer-se com a falsa doutrina e com os que abandonam Cristo; o Senhor vê essa tristeza.
+- **Apelo:** aos jovens: não adiem o casamento com Cristo; digam hoje: "Senhor, eu creio".
+
+**Frase:** "Nossas tristezas são peixes que vêm até nós com dinheiro na boca."
+
+---
+
+### João 16:26-27 — Pedir em nome de Jesus a um Pai que nos ama
+
+*[A Arte da Oração Fervorosa | João 16:26-27 | C. H. Spurgeon | Sermão 2800](https://www.youtube.com/watch?v=UvKDgcy4dx4) · 47:54 · Sermão nº 2800 (número dado pelo canal; confira)*
+
+**Ideia central:** Na era do Espírito, o crente vive pedindo em nome de Jesus, com o Espírito para movê-lo, o Filho para interceder e o próprio Pai que o ama.
+
+**Esboço homilético**
+- **Título:** O próprio Pai vos ama
+- **Proposição:** Quem tem o Espírito, o nome de Cristo e o amor do Pai deve orar muito e com fé.
+
+1. **O exercício diário do crente: pedir** (v. 26) — "naquele dia pedireis".
+   - Deus não manda merecer nem comprar, mas pedir; com palavras simples, como um filho.
+   - Pedir "em meu nome" é mais que "por amor de Jesus": é usar a autoridade dele, sem fins egoístas.
+   - "Naquele dia": na perseguição, quando o Espírito ensina e quando a tristeza vira alegria.
+2. **A posição privilegiada do crente** (v. 26-27) — três razões para orar.
+   - O Espírito nos move e nos diz o que pedir; a oração verdadeira é o eco do propósito de Deus.
+   - Cristo nos deu o seu nome e intercede, limpando nossas orações.
+   - O Pai não precisa ser convencido: "o próprio Pai vos ama", com amor de compaixão e também de agrado.
+3. **A conclusão natural do crente** — que poder temos no trono da graça.
+   - Orar crendo, não como quem tenta comover um coração duro.
+   - Usar esse poder pelos filhos, parentes, pela igreja e pelo pregador; contar as respostas recebidas.
+
+**Aplicações**
+- **Para a vida pessoal:** orar como se respira, por necessidade e amor, não por horário; desconfiar de toda "luz" que faz orar menos.
+- **Para a família:** orar pelos filhos e parentes pelo nome e contar, junto à lareira, as respostas de Deus às novas gerações.
+- **Para a igreja:** o futuro depende das orações de hoje; orar como Elias no Carmelo pelo derramar de chuva.
+- **Apelo:** quem nunca ora ore agora; depois que a porta se fechar, como o rico no Hades, será tarde.
+
+**Frase:** "As chaves do céu balançam no cinto do homem que sabe como orar."
+
+---
+
+### João 16:33 — Cristo, vencedor do mundo
+
+*[Que mundo Deus amou? Que mundo Jesus venceu? | João 16:33 | C. H. Spurgeon | Sermão 1327](https://www.youtube.com/watch?v=XsT6BmDS1CM) · 58:26 · Sermão nº 1327 (número dado pelo canal; confira)*
+
+**Ideia central:** Para consolar os seus, Jesus apontou para si mesmo: ele venceu o mundo na vida, na morte, na ressurreição e no reinado,.
+
+**Esboço homilético**
+- **Título:** Tende bom ânimo: eu venci o mundo
+- **Proposição:** A vitória de Cristo sobre o mundo é a garantia de que o menor dos seus também vencerá.
+
+Introdução: Jesus consolou falando de si mesmo; só alguém divino diria isso a caminho da cruz.
+
+1. **Que mundo é este** — não a criação, mas o poder do mal na humanidade não regenerada.
+   - Jaz no maligno e odeia a Cristo e aos seus, com seus costumes e desejos.
+   - Dele virão aflições: provações, tentações e perseguição.
+2. **Como Cristo o venceu em sua vida** — o mundo nunca ditou a sua agenda.
+   - Esperou trinta anos a hora do Pai; nunca mudou a verdade para agradar.
+   - Ficou calmo no aplauso e na fúria; nunca viveu para si; recusou espada, suborno e Estado.
+   - Não temeu a elite religiosa e amou até o fim: "Pai, perdoa-lhes".
+3. **Como o venceu na morte, na ressurreição e no reinado** — a vitória completa.
+   - A cruz feriu o egoísmo, alma do mundo: fomos comprados por preço.
+   - Ressuscitado, reina para o bem da igreja, como José no Egito; e pelo Espírito avança a "pedra cortada sem mãos".
+4. **Que ânimo isso nos dá** — venceremos nele.
+   - Ele venceu nas piores condições; o leão já está velho e ferido.
+   - Ele venceu como nosso cabeça: onde está a cabeça, estarão os membros.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se: vivo para riquezas, fama, moda e opinião dos outros? Quem é de Cristo diz: "soltaste as minhas ataduras".
+- **Para a igreja:** o reino avança só com amor, verdade e Espírito, nunca com espada ou poder do Estado; esperar a hora de Deus em vez de correr na frente.
+- **Apelo:** voltem às tribulações sem medo: maior é o que está em vocês, e a vitória que vence o mundo é a nossa fé.
+
+**Frase:** "O mundo inteiro juntamente com o inferno não pode vencer o menor bebê na família do Senhor."
+
+---
+
+### João 16:33 — Paz em Cristo, aflição no mundo
+
+*[Doce Paz para Mentes Aflitas | João 16:33 | C. H. Spurgeon | Sermão 1994](https://www.youtube.com/watch?v=agAzFPIZ-2k) · 48:34 · Sermão nº 1994 (número dado pelo canal; confira)*
+
+**Ideia central:** O crente vive em dois lugares ao mesmo tempo: em Cristo tem paz, no mundo tem aflição, e, estando no mundo e em Cristo, tem vitória.
+
+**Esboço homilético**
+- **Título:** Para que em mim tenhais paz
+- **Proposição:** A paz do crente não está nele mesmo nem nas circunstâncias, mas em Cristo, que já venceu o mundo.
+
+1. **O crente em Cristo: paz** — "para que em mim tenhais paz".
+   - Cristo tinha paz perfeita, vivendo na presença do Pai, até no Getsêmani; e quer os seus nem agitados nem abatidos, firmes como estrelas.
+   - Para dar paz, falou: anunciou as provações, explicou por que partia, prometeu o Consolador, o poder da oração e o amor do Pai, e firmou a fé deles.
+   - Paz só "nele": não no temperamento, nem nos ritos, nem nas dúvidas cultivadas.
+2. **O crente no mundo: aflição** — "no mundo tereis aflições".
+   - Não estamos isentos de dor, pobreza ou doença; a cruz é "o melhor móvel da casa".
+   - O mundo não nos ama; cuidado com o mundo que bajula: é o beijo de Judas.
+   - A aflição nos desapega da terra e volta os olhos para a cidade de Deus.
+3. **O crente no mundo e em Cristo: vitória** — "eu venci o mundo".
+   - Jesus disse isso pela fé, à beira da cruz; e venceu de fato as seduções e os terrores do mundo.
+   - Ele é nosso cabeça: sua vitória é nossa; cada batalha é nova ocasião de vitória.
+
+**Aplicações**
+- **Para a vida pessoal:** esperar as provações como se espera a chuva; não pedir aflição, mas agradecer quando Deus poupa e quando não poupa; orar quando tudo se agita.
+- **Para a igreja:** pregar de modo claro e prático, como Jesus, que deixou explícita a aplicação; a força do Espírito é calma, como pomba, não alvoroço.
+- **Apelo:** sem Cristo, a vida é derrota certa e um inferno que leva a outro; creia no Senhor Jesus e seja salvo.
+
+**Frase:** "Não deveríamos ser como ondas, mas fixos como estrelas."
+
+---
+
+### João 17:2 — Poder sobre toda a carne, vida para os eleitos
+
+*[Um Grande Mistério Revelado - João 17:2 | Charles Spurgeon - Sermão 566](https://www.youtube.com/watch?v=mNdo881ONwc) · 51:27 · Sermão nº 566 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo tem poder sobre todos os homens, por isso o evangelho é oferecido a todos; mas o propósito desse poder é dar vida eterna aos que o Pai lhe deu.
+
+**Esboço homilético**
+- **Título:** Um poder geral com um propósito especial
+- **Proposição:** Deus age de modo amplo para cumprir um alvo definido; creia e pregue as duas verdades.
+
+Introdução: o texto une autoridade universal e propósito especial; os sete pontos de Spurgeon vão agrupados.
+
+1. **O princípio na natureza** — Deus dá mais do que o alvo parece exigir.
+   - Cuida da folha, embora o alvo seja a semente; a chuva cai também no mar; violetas e cristais brilham onde ninguém os vê.
+2. **O princípio na providência e nos milagres** — meios gerais, alvo particular.
+   - A tempestade de Jonas sacode todos os navios; o recenseamento leva todos a Belém.
+   - O sol de Josué; a calmaria para outros barcos; as correntes de todos os presos.
+3. **O princípio nos fatos e nas Escrituras** — o evangelho abençoa nações e salva os escolhidos.
+   - A Grã-Bretanha e a Reforma receberam mil bênçãos, mas o alvo era chamar os eleitos.
+   - Há textos de alcance universal e de amor especial (Ef 5:25): crer nos dois.
+4. **O princípio e a natureza de Deus** — ele age como Rei, não como quem economiza.
+   - Na coroação, as fontes corriam com vinho: magnificência, não desperdício.
+5. **O princípio como regra para nós** — pregar a toda criatura.
+   - O decreto de Deus é travesseiro de descanso; o mandamento é a espada da luta.
+
+**Aplicações**
+- **Para a vida pessoal:** orar pedindo com confiança o que em Cristo já é nosso.
+- **Para a igreja:** não pregar só a eleição, como pés presos em sapatos chineses; pregar a soberania e a responsabilidade; apoiar as missões, mesmo imperfeitas.
+- **Apelo:** diga a cada pessoa que há vida em olhar para o Crucificado e que quem vem a ele não será lançado fora.
+
+**Frase:** "Aquele que é consistente com a Escritura é consistente com a perfeita sabedoria."
+
+---
+
+### João 17:17 — Santifica-os na verdade
+
+*[O Livro Que Mata o Pecado - João 17:17 | Charles Spurgeon | Sermão nº 1890](https://www.youtube.com/watch?v=WeCdiw0uCoc) · 50:21 · Sermão nº 1890 (número dado pelo canal; confira)*
+
+**Ideia central:** No coração da sua oração sacerdotal, Jesus pede ao Pai a santificação dos seus, e o Pai a opera somente por meio da verdade da sua Palavra.
+
+**Esboço homilético**
+- **Título:** A oração de Cristo pela nossa santidade
+- **Proposição:** Os salvos precisam crescer em santidade, obra que só Deus faz, e que ele faz pela Escritura.
+
+1. **O que ele pede: "santifica-os"** — mais do que "guarda-os do mal".
+   - Consagração: como os levitas e os utensílios do templo, somos de Deus e só para ele.
+   - Separação do mundo (não da igreja imperfeita).
+   - Santidade de caráter: mais que moralidade; vida espiritual, comunhão com Deus.
+2. **Por quem ele pede** — pelos que já são dele, até os apóstolos.
+   - A justificação é completa de uma vez; a santificação cresce a vida toda.
+   - Sem santidade não há serviço ("um ministro não santificado é um ministro não enviado"), nem unidade, nem céu.
+3. **A quem ele pede: o Pai santo** — só Deus santifica.
+   - É criação e ressurreição: do começo ao fim, obra do Espírito.
+   - Alegrias, dores e perdas são remédios de Deus para esse fim.
+4. **Como ela é feita: "na tua verdade"** — a Palavra é a verdade.
+   - O cristianismo é uma vida que nasce da verdade; o erro leva ao pecado.
+   - Nada de novas revelações, sonhos ou vozes: a Bíblia é suficiente e fixa.
+
+**Aplicações**
+- **Para a vida pessoal:** crer em Cristo para a santificação como se creu para o perdão; estudar a Escritura com cuidado e deixá-la cortar o pecado, usando a lâmina, não o cabo.
+- **Para a família:** a casa deve ser ordenada pela graça; a fé verdadeira aparece no lar, nos negócios e na fala.
+- **Para a igreja:** separar-se do mundo sem rasgar o corpo de Cristo; a maior derrota de uma igreja é a falta de santidade dos membros.
+- **Apelo:** se não vivemos o que professamos, é melhor abandonar a profissão; clamemos: "Santifica-nos na tua verdade".
+
+**Frase:** "O cristianismo é uma vida que cresce a partir da verdade."
+
+---
+
+### João 17:24 — Isto é o céu: estar com Cristo
+
+*[Isto é o céu, de fato. | João 17:24 | C. H. Spurgeon | Sermão 188](https://www.youtube.com/watch?v=9OCTCMO5ecQ) · 37:49 · Sermão nº 188 (número dado pelo canal; confira)*
+
+**Ideia central:** A última petição da oração sacerdotal mostra o que é o céu: estar com Cristo, contemplar a sua glória e ser glorificado com ele.
+
+**Esboço homilético**
+- **Título:** Pai, quero que estejam comigo
+- **Proposição:** O céu é Cristo, e o seu "eu quero" garante que os que o Pai lhe deu estarão lá.
+
+1. **O estilo da oração** — "Pai, quero".
+   - Na terra ele orava com súplicas; aqui, com a obra consumada, pede com autoridade.
+   - Por isso a oração é como promessa que será cumprida; nós, porém, dizemos sempre "seja feita a tua vontade".
+2. **As pessoas por quem ele ora** — "aqueles que me deste".
+   - Os eleitos, dados pelo Pai antes da fundação do mundo.
+   - Em vez de discutir decretos, pergunte: "Entreguei-me a Cristo? Sou do meu Amado?" Para quem crê, a doutrina é rocha de onde brota água.
+3. **Os pedidos: o melhor do céu** — três coisas.
+   - A maior alegria: "estejam comigo onde eu estou"; um céu sem Cristo seria harpa sem cordas. Aqui a comunhão é breve e interrompida; lá, face a face e para sempre.
+   - A ocupação mais doce: "vejam a minha glória", a do rosto desfigurado agora no trono, a do reinado futuro e a do dia do juízo.
+   - O maior privilégio: ser semelhantes a ele, reinar e ser glorificados com ele.
+
+**Aplicações**
+- **Para a vida pessoal:** valorizar as horas de comunhão com Cristo e afastar, como Abraão espantava as aves, o que se mete entre nós e ele; viver perto do Mestre agora.
+- **Para a igreja:** pregar a esperança do céu como Cristo, não como lugar vago, mas como estar com ele; essa esperança purifica do pecado.
+- **Apelo:** vale a pena perder o céu por esta pobre terra? Pare e pense; e você que tem essa esperança, segure-a firme.
+
+**Frase:** "Estar com Cristo é o cerne e a essência do céu."
+
+---
+
+### João 17:25-26 — Pai justo: o conhecimento que gera amor
+
+*[A Maior Oração, a Maior Benção | João 17:25,26 | C. H. Spurgeon | Sermão 1378](https://www.youtube.com/watch?v=sbgBm3wia8M) · 53:07 · Sermão nº 1378 (número dado pelo canal; confira)*
+
+**Ideia central:** Jesus nos ensina a conhecer Deus como "Pai justo", e esse conhecimento existe para que o amor do Pai pelo Filho habite em nós, com o próprio Cristo.
+
+**Esboço homilético**
+- **Título:** O Pai justo e o amor que habita em nós
+- **Proposição:** Só quem conhece Deus como justo e Pai ao mesmo tempo, unidos na cruz, prova o amor com que o Pai ama o Filho.
+
+1. **Um conhecimento peculiar** (v. 25) — "Pai justo" é o nome que serve de teste.
+   - O mundo pagão e o "mundo cristão" não o conhecem: querem amor sem justiça e rejeitam a expiação.
+   - Quem o conhece se curvou à justiça de Deus e confia no seu amor.
+2. **Um conhecimento consolador** — justiça e paternidade se beijam no Calvário.
+   - Deus é tão justo ao perdoar quanto seria ao punir: nossa posição em Cristo é inatacável.
+   - Esse conhecimento nos dá comunhão com Jesus, que morreu para manter esse nome.
+3. **O Mestre que declara o nome** (v. 26) — "Eu lhes declarei o teu nome e o declararei".
+   - Em sua vida sem pecado e cheia de compaixão.
+   - Em sua morte, quando o Pai o desamparou; e hoje, pelo Espírito Santo.
+4. **O amor que habita e o Senhor que habita** — "para que o amor... esteja neles, e eu neles".
+   - O Pai nos ama como ama o Filho: desde a eternidade, com amor de deleite.
+   - Esse amor vem por Cristo em nós: pelo Espírito, pela fé e pela união vital, como a seiva no ramo.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar com honestidade: "Eu conheço o Senhor?"; se o tema do amor de Deus parece árido, é sinal de que falta o Espírito de Cristo.
+- **Para a igreja:** não se cansar de ouvir a doutrina da substituição; ela precisa ser declarada sempre, para manter viva a gratidão.
+- **Apelo:** buscar Cristo e confiar só nele, para que ele esteja em nós e o amor do Pai seja desfrutado.
+
+**Frase:** "O juiz é tão justo como se não fosse amor e o pai é tão amoroso como se a justiça nunca tivesse sido ofendida."
+
+---
+
+### João 17:26 — O amor com que o Pai ama o Filho, em nós
+
+*[O Amor Que Não Nasceu em Nós - João 17:26 | Charles Spurgeon](https://www.youtube.com/watch?v=NXU9wYUAZTY) · 49:01 · Sermão nº 1667, pregado em 2/7/1882 (número dito na narração; confira)*
+
+**Ideia central:** A última petição da oração de Jesus é que o próprio amor do Pai por ele esteja em nós, alimentado pelo conhecimento de Deus e acompanhado da presença de Cristo.
+
+**Esboço homilético**
+- **Título:** Amor e eu: o fim da oração de Jesus
+- **Proposição:** Jesus nos dá a conhecer o nome do Pai para que o amor do Pai por ele habite em nós, e ele mesmo com esse amor.
+
+1. **O alimento do amor: o conhecimento** — "Eu lhes declarei o teu nome e continuarei a declará-lo".
+   - Não amamos um Deus que não conhecemos; é conhecimento dado por Cristo, pelo Espírito, e cresce aos poucos.
+   - O nome: "Pai justo" (entendido na cruz) e todo o seu caráter: santo, bom, misericordioso, amor.
+2. **O próprio amor** — "para que o amor com que me amaste esteja neles".
+   - Não é o amor de Deus colocado sobre nós (esse é eterno), mas sentido dentro de nós.
+   - Quatro coisas: sentir o amor do Pai pelo Filho; saber que ele nos ama com esse mesmo amor; devolver esse amor a Jesus, como a lua reflete o sol; e deixá-lo transbordar para os irmãos e para todos.
+   - Efeitos: expulsa o pecado, repele a tentação, dá força e alegria.
+3. **O companheiro do amor** — "e eu neles".
+   - Onde há amor há vida, o Espírito, fé e o próprio Deus; e ali está Cristo.
+   - Cristo em nós: poder ("tudo posso"), segurança (não seremos separados) e alegria contínua.
+
+**Aplicações**
+- **Para a vida pessoal:** se o coração está frio e murmurando, pedir ao Espírito "combustível fresco": ler as Escrituras e ouvir a Palavra.
+- **Para a família:** a felicidade não vem da renda maior, mas de estar cheio do amor de Deus, mesmo na pobreza.
+- **Para a igreja:** o amor do Pai em nós deve sair em direção a toda a família da fé e buscar o bem de todos.
+- **Apelo:** voltar para casa e viver no poder do "eu neles", não só no domingo, mostrando ao mundo uma alegria maior que a dele.
+
+**Frase:** "Cristo não morreu para tornar seu Pai amoroso, mas porque seu Pai é amoroso."
+
+---
+
+### João 20:28 — Senhor meu e Deus meu
+
+*[A Mente que Duvida e a Mente Iluminada ( Lucas 3:16 ) - C. H. Spurgeon - Sermão 1775](https://www.youtube.com/watch?v=xoQc9TvcrqE) · 48:50 · Sermão nº 1775 (número dado pelo canal; confira) · o texto pregado é João 20:28, não Lucas 3:16*
+
+**Ideia central:** O Senhor, paciente com o mais incrédulo, levou Tomé à confissão mais alta: Jesus é Senhor e Deus.
+
+**Esboço homilético**
+- **Título:** O credo curto de Tomé
+- **Proposição:** Quem encontra o Cristo ressuscitado o confessa e adora como seu Senhor e seu Deus.
+
+1. **A declaração de Tomé**
+   - Confissão clara da divindade de Cristo, aceita por ele; não foi exclamação profana.
+   - Santa surpresa, deleite ("meu" duas vezes), mudança de mente, lealdade e adoração.
+2. **Como Tomé chegou a ela**
+   - Jesus repetiu os seus pensamentos; o passado voltou à memória.
+   - A majestade da presença e as feridas de um corpo vivo apesar da ferida mortal.
+3. **Como nós chegamos a ela**
+   - Pelo Espírito, na conversão ("Olhai para mim e sede salvos", Isaías 45:22).
+   - Nas tentações vencidas, aflições suportadas, comunhão, orações respondidas e conversões.
+   - Na hora da morte e, por fim, no céu, onde todos dirão "Senhor meu e Deus meu".
+
+**Aplicações**
+- **Para a vida pessoal:** parar e adorar: aquele que morreu por mim é Deus acima de tudo.
+- **Para a família:** perseverar em oração pelos filhos; quando dizem "encontrei o Senhor", ele é reconhecido como Deus.
+- **Para a igreja:** não deixar de congregar, pois Jesus se mostra na reunião dos seus; cuidar dos que ficam para trás na fé.
+- **Apelo:** confessar de coração, agora, que o Cristo crucificado é "Senhor meu e Deus meu".
+
+**Frase:** "A glória do Senhor também protege a retaguarda."
+
+---
+
+### João 21:15-17 — "Tu me amas?": a pergunta que examina o coração
+
+*[Meu amor por Cristo é Verdadeiro? | C. H. Spurgeon | João 21:15-17](https://www.youtube.com/watch?v=sNVN89h9FM0) · 27:59*
+
+**Ideia central:** Jesus pergunta a Pedro sobre o amor, não sobre obras nem sentimentos, porque o amor é a evidência mais clara da vida com Deus; e devemos ouvir essa pergunta para nós.
+
+**Esboço homilético**
+- **Título:** Simão, tu me amas?
+- **Proposição:** O amor a Cristo é a prova mais brilhante da piedade, e o cristão deve examinar-se com essa pergunta, respondendo como Pedro.
+
+1. **A natureza da pergunta** (v. 15) — Cristo ressuscitado continua o mesmo e cuida da alma de Pedro.
+   - Pergunta sobre o amor, não sobre a fé: a fé é a raiz, mas o amor é a graça que mais se vê.
+   - Não pergunta pelas obras nem pelas lágrimas: obras sem amor não valem.
+2. **Razões para fazermos a pergunta a nós mesmos** — um exame da última semana.
+   - Os pecados: palavras irritadas, murmuração, tempo desperdiçado.
+   - A mundanidade: Jesus empurrado para um canto pelos negócios.
+   - A frieza na oração e a falta de comunhão: deixamos o Senhor partir sem segurá-lo.
+3. **A resposta de Pedro** (v. 17) — "Senhor, tu sabes tudo; tu sabes que eu te amo".
+   - Não diz que ama mais que os outros: fala da qualidade, não da quantidade.
+   - Não apresenta obras nem sentimentos como prova: apela ao conhecimento de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer do autoexame um hábito diário, sobretudo depois de um pecado; e lembrar que a fé forte se apoia no amor de Cristo por nós, não no nosso amor por ele.
+- **Para a vida pessoal:** levar Cristo para o trabalho, a loja e o mercado, em vez de deixá-lo "em casa".
+- **Apelo:** se pode responder com sinceridade, bendiga a Deus e peça que esse amor cresça "de uma faísca a uma chama".
+
+**Frase:** "Se o amor estiver errado, tudo mais estará errado."
+
+---
+
+### João 21:17 — A tristeza de Pedro e a resposta do amor
+
+*[A Pergunta Que Revela Tudo - João 21:17 | Charles Spurgeon](https://www.youtube.com/watch?v=NzlqMzZ1Wnk) · 32:18 · Sermão nº 3524, inverno de 1875 (número dito na narração; confira)*
+
+**Ideia central:** "Tu me amas?" é a pergunta central da vida cristã; ela fere, mas quem pode responder como Pedro tem a prova de que é amado para sempre.
+
+**Esboço homilético**
+- **Título:** A pergunta que revela tudo
+- **Proposição:** Todo discípulo precisa ouvir muitas vezes a pergunta "Amas-me?", aceitar a tristeza que ela traz e responder com sinceridade, mostrando o amor na obediência.
+
+1. **Uma pergunta necessária para todos** — Jesus a repete três vezes nos seus poucos dias após a ressurreição.
+   - Saber que amo a Cristo é mais importante que decifrar profecias ou controvérsias.
+   - Membros da igreja visível podem se enganar: crentes sólidos não temem o exame ("Sonda-me, ó Deus").
+   - Amor que não alimenta cordeiros e ovelhas é pobre.
+2. **Uma pergunta que entristece** — "Pedro entristeceu-se".
+   - Por orgulho ferido e por vergonha: a pergunta o fez ouvir de novo o galo.
+   - Por medo de estar iludido, e também por amor: quem ama sofre quando seu amor é posto em dúvida.
+3. **Uma resposta doce** — "Tu sabes todas as coisas; tu sabes que eu te amo".
+   - Nosso amor é uma gota do amor eterno dele e garantia de que nada nos separará.
+   - O amor se mostra em guardar os mandamentos: santidade, batismo, Ceia, cuidar do rebanho.
+
+**Aplicações**
+- **Para a vida pessoal:** não fugir do autoexame nem se irritar quando a sinceridade é questionada; se o medo assombrar, correr para a cruz.
+- **Para a família:** como a esposa que sofre se o marido duvida do seu amor, assim o amor verdadeiro sente a pergunta de Cristo.
+- **Para a igreja:** cuidar para não dar ao mundo desculpa para o pecado com uma vida frouxa ("Jerusalém consoladora de Sodoma").
+- **Apelo:** a quem ainda não ama, confiar naquele que esteve na cruz; salvo, o amará porque ele amou primeiro.
+
+**Frase:** "O homem que sabe que tem ouro puro para vender não teme o ácido com o qual o ourives o testa."
+
+---
+
+### Atos 4:13 — "Tinham estado com Jesus": o retrato de Cristo no cristão
+
+*[O Segredo do Poder e Ousadia Espiritual | C. H. Spurgeon | Atos 4:13](https://www.youtube.com/watch?v=bsjv5u04NDE) · 27:47*
+
+**Ideia central:** A ousadia de pescadores sem letras só se explica por terem estado com Jesus; o cristão deve ser um retrato vivo de Cristo, a ponto de o mundo reconhecer isso.
+
+**Esboço homilético**
+- **Título:** Eles estiveram com Jesus
+- **Proposição:** Quem anda com Jesus passa a se parecer com ele, e essa semelhança é fruto da graça, não da lei.
+
+1. **O fundamento: semelhança que nasce da graça** — não pregamos obras como meio de salvação.
+   - Obedecemos constrangidos pelo amor do Calvário, não pelo medo do Sinai.
+   - Como o pintor que imita o mestre, buscamos a perfeição sabendo que não a alcançaremos aqui (Fp 3).
+2. **Como Cristo na ousadia** (v. 13) — Jesus nunca bajulou os poderosos.
+   - Em Nazaré pregou a soberania de Deus (Lc 4:25-27), mesmo sob ódio; enfrentou escribas e fariseus.
+   - Não esconder nenhuma doutrina bíblica porque a cultura a acha ofensiva.
+3. **Como Cristo no amor** — a coragem é o bronze; o amor, o ouro.
+   - Jesus acolheu crianças, a viúva de Naim e os enfermos; viveu para os outros e deu a vida.
+   - Contra o cristão amargo, "iceberg" de quem ninguém se aproxima: falar e agir com gentileza.
+4. **Como Cristo na humildade e em tudo** — ele lavou os pés dos discípulos e andou com os pobres.
+   - Na igreja não há classe social; considerar os outros superiores a si (Fp 2:3).
+   - Santidade, zelo, oração, paciência e, acima de tudo, perdoar os inimigos (Lc 23:34).
+
+**Aplicações**
+- **Para a vida pessoal:** quando a raiva aflorar, "puxar as rédeas" e pagar o mal com o bem; não perder tempo, andar fazendo o bem.
+- **Para a igreja:** acolher pobres e ricos sem distinção; unir firmeza na verdade com mansidão no trato.
+- **Apelo:** viver de tal maneira que até os inimigos digam: "Ele esteve com Jesus".
+
+**Frase:** "Que a coragem seja o bronze e o amor o ouro."
+
+---
+
+### Atos 7:58 — Estêvão e Saulo: as vestes aos pés de um jovem
+
+*[Estêvão e Paulo - Atos 7:58 | Charles Spurgeon | Sermão nº 2948](https://www.youtube.com/watch?v=a-RKsQW8PNM) · 48:56 · Sermão nº 2948, pregado em 13/5/1875 (número dado pelo canal; confira)*
+
+**Ideia central:** As vestes deixadas aos pés de Saulo ensinam sobre contraste, conversão, sucessão de servos, humildade e a direção soberana de Deus.
+
+**Esboço homilético**
+- **Título:** Um jovem chamado Saulo
+- **Proposição:** Deus registra o pecado de Saulo para mostrar que transforma perseguidores em apóstolos e nunca deixa a sua igreja sem servos.
+
+1. **Um contraste notável** — dois homens sinceros e zelosos.
+   - Saulo: justiça própria e formalismo; Estêvão: só Cristo e culto espiritual.
+   - Não há neutralidade: quem "guarda as vestes" dos que zombam está contra Cristo.
+2. **Uma primeira apresentação à fé verdadeira** — Saulo viu o melhor cristão, o melhor sermão e uma morte triunfante, e endureceu.
+   - Não desanimar se o primeiro contato termina mal.
+   - Às vezes há mais esperança no opositor declarado do que no indiferente.
+3. **A garantia da verdadeira sucessão** — a igreja perdeu Estêvão e ganhou Paulo.
+   - Deus tem servos em toda parte, até entre os inimigos (Huss e Lutero).
+4. **Um memorial do pecado perdoado** — Deus registra o passado de Saulo.
+   - Para mantê-lo humilde, aumentar seu amor e firmá-lo nas doutrinas da graça.
+   - Para dar esperança: quem converteu Saulo pode converter um Nero.
+5. **Um exemplo da direção soberana de Deus** — do mal, Deus tira o bem.
+   - "Se Estêvão não tivesse orado, Paulo jamais teria pregado" (Agostinho, citado por Spurgeon).
+   - O discurso de Estêvão foi semente da teologia de Paulo.
+
+**Aplicações**
+- **Para a vida pessoal:** não esquecer de onde fomos tirados, como quem guarda a rede à vista.
+- **Para a família:** não se angustiar com "o que será dos meus quando eu partir".
+- **Para a igreja:** nunca desesperar da causa de Cristo; trazer os perdidos para ouvir o evangelho.
+- **Apelo:** ao ouvir alguém blasfemar ou pecar, orar por ele; quanto pior, mais fervorosamente, pois pode virar um grande santo.
+
+**Frase:** "O Senhor nunca fica sem homens para servi-lo."
+
+---
+
+### Atos 9:5 — Duro é recalcitrar contra os aguilhões
+
+*[Quando Deus marca um encontro | Atos 9:5 | C. H. Spurgeon | Sermão 709](https://www.youtube.com/watch?v=iKZY8A3Fx-w) · 46:50 · Sermão nº 709, pregado em 9/9/1866 (número dado pelo canal; confira)*
+
+**Ideia central:** Com ternura, Jesus mostra a Saulo, e a todo pecador rebelde, que resistir a Deus só fere a si mesmo; o sábio é parar e render-se.
+
+**Esboço homilético**
+- **Título:** O boi, o aguilhão e o coice
+- **Proposição:** Deus aguilhoa o pecador para salvá-lo, e lutar contra ele só aumenta a dor; a saída é submeter-se ao jugo suave de Cristo.
+
+1. **O boi** — retrato do pecador.
+   - Rebaixado pelo pecado, mas valioso: comprado por alto preço.
+   - Depende do dono, foi feito para servir, é teimoso; e, domado, é muito útil (Paulo, Bunyan, John Newton).
+2. **O aguilhão** — Deus fala antes de ferir, mas fere para salvar.
+   - A disciplina dos pais, o conselho de amigos cristãos, a Palavra pregada.
+   - As aflições (doença, perdas, luto) e o toque do Espírito na consciência.
+3. **Os coices** — a rebeldia contra o aguilhão.
+   - Zombar de quem aconselha; discutir pontos de doutrina para fugir do que o sermão tocou.
+   - Culpar o pregador em vez de si mesmo; abafar o Espírito.
+4. **O resultado** — "duro é para ti".
+   - Infelicidade agora; lembranças amargas mesmo depois de convertido.
+   - Remorso sem fim se morrer sem conversão: o aguilhão vira espada.
+5. **O bom conselho** — parar.
+   - Ao menos pensar; não lutar contra o evangelho, que é bigorna que quebra o martelo.
+   - Confiar em Jesus: ele não lança fora quem vem a ele.
+
+**Aplicações**
+- **Para a vida pessoal:** ver nas perdas e na inquietação da consciência um chamado de Deus, não um acaso.
+- **Para a família:** a disciplina dos pais é aguilhão de amor; os vícios de um pai cobrem os filhos de farrapos.
+- **Para a igreja:** olhar o perseguidor com compaixão, não com orgulho farisaico, e orar por sua conversão.
+- **Apelo:** "Senhor, que queres que eu faça?": render-se agora e confiar em Cristo de todo o coração.
+
+**Frase:** "O Salvador olha para o pecado através da lente da compaixão."
+
+---
+
+### Atos 9:11 — "Eis que ele ora"
+
+*[Tua vida de Oração está viva ou Morta? | C. H. Spurgeon | Atos 9:11](https://www.youtube.com/watch?v=XcUGIJQhz70) · 24:08*
+
+**Ideia central:** A primeira oração verdadeira de Saulo foi notada no céu, alegrou o céu, espantou os homens e foi novidade para ele mesmo; Deus ouve o gemido sincero do pecador.
+
+**Esboço homilético**
+- **Título:** Eis que ele ora
+- **Proposição:** Quando um pecador ora de coração, Deus o vê, o céu se alegra e começa uma vida nova.
+
+1. **Um fato notado no céu** — Deus sabia a rua, a casa, o nome e a origem de Saulo.
+   - Um suspiro ou uma lágrima são ouvidos; Deus as guarda no seu "odre".
+   - Ninguém é pequeno demais: "antes que clamem, eu responderei".
+2. **Um fato que alegra o céu** — o próprio Jesus se alegra com a ovelha achada.
+   - Os anjos fazem festa por um pecador que se arrepende.
+   - Os crentes que já partiram e os pastores que oraram por nós: "ele respira, está vivo!"
+3. **Um fato que espanta os homens** — Ananias se surpreendeu.
+   - Deus muitas vezes salva quem menos se espera: o velho marinheiro que "afundou o navio do diabo".
+   - Mais estranho ainda é que nós mesmos sejamos cristãos.
+4. **Um fato novo para o próprio Saulo** — ele orava no templo duas vezes ao dia, mas nunca tinha orado.
+   - Orações de forma, decoradas ou para parecer espiritual não chegam a Deus.
+   - "Senhor, tem misericórdia de mim, pecador" vale mais que dez mil orações bonitas.
+
+**Aplicações**
+- **Para a vida pessoal:** não pensar "Deus não me notaria"; orar no quarto, ao lado da cama, com as palavras que tiver.
+- **Para a família:** pais e avós que consagraram os filhos a Cristo e oraram por eles se alegram quando eles se voltam a Deus.
+- **Para a igreja:** os pastores carregam o peso das almas; a conversão de um ouvinte é como ver respirar alguém tirado da água.
+- **Apelo:** quem nunca orou de verdade não entrará no céu com uma oração formal; clamar hoje, do coração.
+
+**Frase:** "Uma oração sincera é melhor do que dez mil formas de oração rebuscada."
+
+---
+
+### Atos 9:18 — As escamas que caíram dos olhos de Saulo
+
+*[O Homem Que Pensava Enxergar - Atos 9:18 | Charles Spurgeon | Sermão nº 3205](https://www.youtube.com/watch?v=dSrtWWrKiYI) · 38:15 · Sermão nº 3205, inverno de 1873 (número dado pelo canal; confira)*
+
+**Ideia central:** Saulo era sincero, mas cego; Deus trouxe para fora as escamas que ele não via, usou um discípulo simples para tirá-las, e então Saulo viu a Cristo.
+
+**Esboço homilético**
+- **Título:** O homem que pensava enxergar
+- **Proposição:** Muitos são sinceros na direção errada por causa de escamas interiores, e Deus as remove pela glória de Cristo e pelo ministério de crentes comuns.
+
+1. **Escamas que não se percebem** — estão do lado de dentro.
+   - O eu e a justiça própria; a ignorância erudita; o preconceito.
+   - A incredulidade, o hábito do pecado e a mundanidade (o amor ao louvor dos homens).
+2. **O que traz as escamas para fora** — saber-se cego já é meio caminho.
+   - A glória de Cristo e a pergunta sem resposta: "Por que me persegues?"
+   - O espanto e o tremor, e três dias de oração.
+3. **O instrumento que as tira** — não um anjo nem um apóstolo, mas Ananias.
+   - Um homem bom, pronto ("Eis-me aqui"), entendido nas marcas da graça e cuidadoso.
+   - Obediente e fraterno ("Irmão Saulo"), e falou de Jesus primeiro.
+4. **O que Saulo viu** (v. 18) — "logo tornou a ver".
+   - O rosto de um irmão; Jesus como Salvador; o Espírito para enchê-lo.
+   - O dever do batismo, cumprido logo: "levantando-se, foi batizado".
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar-se qual escama impede de ver Cristo: orgulho, preconceito, hábito, medo da opinião dos outros.
+- **Para a igreja:** cada membro pode ser um Ananias: acolher visitantes, falar pessoalmente depois do culto, mesmo errando a pessoa muitas vezes; mulheres e gente sem estudo também.
+- **Para a igreja:** não consolar sem discernimento; alguns precisam ser feridos antes de curados.
+- **Apelo:** não demorar: confiar em Cristo e confessá-lo publicamente no batismo, sem vergonha.
+
+**Frase:** "O grande eu precisa cair antes que o grande Salvador seja visto."
+
+---
+
+### Atos 11:18 — Arrependimento para a vida
+
+*[Arrependimento para a vida | Atos 11:18 | C. H. Spurgeon | Sermão 44](https://www.youtube.com/watch?v=3s5WhjnDp0w) · 39:02 · Sermão nº 44, pregado em 23/9/1855 (número dado pelo canal; confira)*
+
+**Ideia central:** Há arrependimentos que enganam; o verdadeiro traz vida, aparece em tristeza, prática e perseverança, e é dom de Deus, recebido olhando para Jesus.
+
+**Esboço homilético**
+- **Título:** O arrependimento que leva à vida
+- **Proposição:** Só o arrependimento dado por Deus, que odeia o pecado e se volta para ele, garante a vida eterna.
+
+1. **Arrependimentos falsos** — parecem vida, mas são como um corpo recém-morto.
+   - Tremer ao ouvir a Palavra (Félix); quase ser persuadido (Agripa).
+   - Humilhar-se por um tempo (Acabe); confessar sem odiar o pecado.
+   - Até devolver o dinheiro e confessar, como Judas, e perecer.
+2. **Dois enganos a corrigir** — antes dos sinais verdadeiros.
+   - Não é preciso ter terrores do inferno: Deus abre uns com a marreta da lei, outros com a chave da graça.
+   - Não é preciso um arrependimento perfeito: o menor, se sincero, salva; ele cresce a vida toda.
+3. **Sinais do verdadeiro arrependimento**
+   - Alguma tristeza real pelo pecado (lágrima, suspiro ou gemido).
+   - Prática: frutos e restituição (o homem que devolveu a enxada roubada).
+   - Permanência; e odiar o pecado mesmo que não houvesse inferno.
+4. **A bondade de Deus que o concede** (v. 18) — "Deus concedeu o arrependimento para a vida".
+   - Deus não só prepara o banquete: convence e traz os convidados.
+   - O caminho é olhar para Jesus ferido, e não forçar o sentimento.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar se o medo é do inferno ou do pecado; restituir o que foi tomado e deixar o vício, não só lamentar.
+- **Para a vida pessoal:** quem acha que não se arrepende o bastante deve parar de se medir e meditar na cruz.
+- **Para a igreja:** alegrar-se, como os crentes de Jerusalém, quando a graça alcança os de fora.
+- **Apelo:** olhar para Jesus na cruz e pedir a ele o arrependimento que só ele dá.
+
+**Frase:** "A forma de se arrepender é crer e pensar em Jesus."
+
+---
+
+### Atos 12:9 — Pedro liberto: "pensava que via uma visão"
+
+*[A Onipotência da Oração - Atos 12:9 | Charles Spurgeon - Sermão 526](https://www.youtube.com/watch?v=-5U39woojxc) · 48:14 · Sermão nº 526, inverno de 1863 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus livrou Pedro na última hora em resposta à oração da igreja, e a salvação do pecador, de tão grande, parece um sonho; mas é real, e o que é sonho é a falsa religião.
+
+**Esboço homilético**
+- **Título:** Real demais para parecer verdade
+- **Proposição:** Quando a causa está nas mãos de Deus pela oração, ele liberta no tempo certo, e a grandeza da libertação é prova de que vem dele.
+
+1. **Lições da narrativa** (At 12:1-17)
+   - O inimigo, quando prende um cristão, não tem misericórdia: andar com cuidado diante do mundo.
+   - O caso entregue a Deus ele resolve na hora certa: Pedro dorme em paz na última noite; a fé não pergunta "como?".
+   - Os obstáculos só aumentam a glória de Deus: correntes, guardas e o portão de ferro que se abre sozinho.
+   - A oração é onipotente: a igreja não tinha outra arma.
+2. **Por que a salvação parece um sonho** (v. 9)
+   - É vista pela fé, não pelos olhos; e não veio de planos nossos: estávamos "dormindo".
+   - A simplicidade da graça, sem sinais nem grandezas, e a rapidez e grandeza da mudança.
+3. **Por que não é ilusão**
+   - Deus não faz pequenos atos de graça: dá grandes misericórdias a grandes pecadores.
+   - O sangue do Filho não foi derramado por ninharias; a prova se faz ao pé da cruz.
+4. **O quadro invertido: sonhos tomados por realidade**
+   - Um Deus e um Cristo da própria imaginação; paz sem perdão, céu sem santidade.
+
+**Aplicações**
+- **Para a vida pessoal:** não "tomar emprestada" a tristeza de amanhã nem temer o portão de ferro antes de chegar a ele.
+- **Para a família:** levar a Deus em oração os filhos e a casa; o nó que não se desata, cortá-lo com a oração.
+- **Para a igreja:** voltar às reuniões de oração; foi orando que a igreja viu bênçãos.
+- **Apelo:** confiar em Cristo agora, pois não se ousa morrer com os pecados como pedras de moinho ao pescoço: "Olhai e vivei".
+
+**Frase:** "A fé nunca diz como. Deus disse será. A fé crê que será."
+
+---
+
+### Atos 16:13-14 — A conversão de Lídia: "o Senhor lhe abriu o coração"
+
+*[Você Sabe Por Que Creu? - Atos 16:13-14 | Charles Spurgeon](https://www.youtube.com/watch?v=EE9iAmSyNU0) · 45:43 · Sermão nº 544, pregado em 13/12/1863 (número dito na narração; confira)*
+
+**Ideia central:** A conversão de Lídia, comparada com a do carcereiro, mostra que Deus converte de muitas maneiras, mas sempre pela providência, pela Palavra e pela graça que abre o coração.
+
+**Esboço homilético**
+- **Título:** O Senhor abriu o coração
+- **Proposição:** Só Deus abre o coração, mas o faz pela Palavra pregada, e os frutos mostram a conversão verdadeira.
+
+1. **A conversão de Lídia em si**
+   - A providência levou Lídia de Tiatira a Filipos e Paulo de Trôade até o rio, na mesma hora.
+   - A graça preparou o solo: ela adorava a Deus e conhecia as Escrituras.
+   - Aconteceu no uso dos meios: numa pequena reunião de oração.
+   - Obra de Deus ("o Senhor lhe abriu"), por meio da pregação de Paulo; com frutos: batismo da casa e hospitalidade.
+2. **Em contraste com o carcereiro**
+   - Ele sem preparo nem lugar de oração; ela no lugar certo.
+   - Ele por terremoto e terror; ela pela voz mansa. Deus é o Deus da diversidade.
+3. **Em comparação: no essencial, iguais**
+   - Providência, graça, Palavra pregada e os mesmos frutos: batismo, amor aos irmãos, bens consagrados.
+4. **Modelo para hoje** — o que significa abrir o coração.
+   - Remover o preconceito; despertar o desejo; iluminar o entendimento.
+   - Acender as afeições por Cristo; e então a fé e todas as outras graças.
+
+**Aplicações**
+- **Para a vida pessoal:** não duvidar da própria conversão por não ter sido igual à de outro; examinar os frutos.
+- **Para a família:** orar pelos filhos que já têm contato com a Palavra, para que Deus complete neles a obra.
+- **Para a igreja:** amar a reunião de oração e não desprezar a pregação; uma conversão que não toca os bens dá fraca evidência.
+- **Apelo:** não é preciso obra nem sentimento elevado: confiar em Jesus tal como está, e ele salvará agora.
+
+**Frase:** "Nosso Deus é o Deus da diversidade."
+
+---
+
+### Atos 20:19 — Servindo ao Senhor com toda a humildade
+
+*[Mente Humilde x Mente Orgulhosa | Atos 20:19 | C. H. Spurgeon | Sermão 365](https://www.youtube.com/watch?v=igRnUPVDDNw) · 48:10 · Sermão nº 365, pregado em 17/3/1861 (número dado pelo canal; confira)*
+
+**Ideia central:** Paulo serviu "com toda a humildade": antes, durante e depois do serviço; a humildade é provada em toda situação e nasce de olhar para nós, para Cristo e para a graça.
+
+**Esboço homilético**
+- **Título:** Toda a humildade
+- **Proposição:** O orgulho tem muitas formas e se infiltra em qualquer posição; só a graça, olhando para Cristo, nos mantém humildes no serviço.
+
+1. **A abrangência da humildade** — "toda" a humildade.
+   - Contra o orgulho do herege, do que confia em méritos, do curioso, do perseguidor e do impenitente.
+   - Humildade antes do serviço (não buscar aplauso nem o lugar de honra), durante (não roubar a coroa: "Não a nós") e depois (somos servos inúteis).
+2. **As provas da humildade**
+   - Muitos talentos, e também poucos; o sucesso, e também o fracasso.
+   - A longa alegria, e também as longas dúvidas: não é o lugar, é o coração.
+3. **Argumentos para a humildade**
+   - Em nós: somos mortais, depravados e pecadores ("Ali estaria John Bradford, não fosse a graça").
+   - Em Cristo: ele lavou os pés dos discípulos e se humilhou até a cruz.
+   - Na graça: eleição e redenção devem nos pôr no pó; "que tens que não recebeste?"
+4. **Efeitos práticos**
+   - Entrar na obra admirados com o que Deus faz, não dizendo "eis a grande Babilônia".
+   - Ser gentil com pobres e necessitados; quem se abaixa não bate a cabeça.
+
+**Aplicações**
+- **Para a vida pessoal:** desconfiar de quem se acha humilde, a começar de si; pensar nos próprios erros em vez de se congratular.
+- **Para a igreja:** professores, diáconos e pastores: não falar muito do próprio trabalho; aceitar o serviço menor.
+- **Apelo:** a humildade é flor da raiz da fé: ir a Jesus como está e confiar só nele.
+
+**Frase:** "Aquele que não será humilde será humilhado."
