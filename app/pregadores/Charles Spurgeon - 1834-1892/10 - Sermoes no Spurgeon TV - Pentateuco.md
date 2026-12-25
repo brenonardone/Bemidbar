@@ -1,0 +1,1405 @@
+# Sermões no Spurgeon TV: Pentateuco
+
+*41 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+
+*Em ordem de livro, capítulo e versículo.*
+
+**Índice**
+
+- Gênesis 1:1-5 — Luz natural e espiritual
+- Gênesis 3:1 — A astúcia de Satanás
+- Gênesis 7:1 — Justo diante de Deus
+- Gênesis 8:9 — A pomba que voltou para a arca
+- Gênesis 8:21 — Depravação humana e misericórdia divina
+- Gênesis 9:16 — O arco na nuvem
+- Gênesis 12:5 — Saíram para Canaã e a Canaã chegaram
+- Gênesis 15:1 — Eu sou o teu grandíssimo galardão
+- Gênesis 15:11 — Enxotando as aves do sacrifício
+- Gênesis 17:1-2 — Anda diante de mim e sê perfeito
+- Gênesis 19:15 — Os anjos apressaram Ló
+- Gênesis 19:27-28 — A fumaça de Sodoma vista do lugar da oração
+- Gênesis 21:19 — Quando Deus abre os olhos
+- Gênesis 21:19 — Visão espiritual: "Deus lhe abriu os olhos"
+- Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
+- Gênesis 22:2 — A prova das provas: oferecer Isaque
+- Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
+- Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
+- Gênesis 39:2 — "O Senhor era com José"
+- Gênesis 46:1-4 — "Não temas descer ao Egito"
+- Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
+- Êxodo 8:1 — Deixa ir o meu povo
+- Êxodo 9:27 — "Eu pequei": confissão verdadeira ou falsa
+- Êxodo 10:26 — Nem uma unha ficará para trás
+- Êxodo 11:7 — O Senhor faz diferença entre o Egito e Israel
+- Êxodo 11:7 — Separando o precioso do vil
+- Êxodo 12:8 — Com ervas amargas o comerão
+- Êxodo 14:15 — Por que clamas a mim?
+- Êxodo 16:4 — O maná: pão do céu a cada dia
+- Êxodo 28:36-38 — A iniquidade das coisas santas
+- Êxodo 30:7-8 — O incenso e as lâmpadas
+- Êxodo 33:18 — Mostra-me a tua glória
+- Números 6:22-27 — A bênção sacerdotal
+- Números 6:23-27 — O Senhor te abençoe e te guarde
+- Números 13:32; 14:6-7 — Os espias
+- Deuteronômio 7:19-20 — Os vespões que Deus envia
+- Deuteronômio 8:3 — Nem só de pão (sermão 418)
+- Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
+- Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
+- Deuteronômio 32:5 — A marca dos filhos de Deus
+- Deuteronômio 33:25 — Como os teus dias, a tua força
+
+---
+
+### Gênesis 1:1-5 — Luz natural e espiritual
+
+*[Ligth, Natural and Spiritual ( Genesis 1:1-5 ) - C. H. Spurgeon - Sermon 660](https://www.youtube.com/watch?v=ksB_rSmTeI8) · 53:53 · Sermão nº 660 (número dado pelo canal; confira) · vídeo em inglês*
+
+**Ideia central:** O primeiro dia da criação retrata a nova criação: Deus faz brilhar a luz no coração em trevas.
+
+**Esboço homilético**
+- **Título:** "Haja luz" no coração
+- **Proposição:** Assim como criou a luz no caos, Deus cria a luz espiritual no pecador, cuida dela e a separa das trevas.
+
+1. **A ordem divina** (v. 3) — "Haja luz": a luz é obra só de Deus.
+   - Necessária e a primeira obra: mostra o pecado e mostra o Salvador.
+   - Vem pela Palavra, sem ajuda nem pedido das trevas.
+   - É instantânea e irresistível, como em Saulo de Tarso.
+2. **O olhar divino** (v. 4) — "Viu Deus a luz": ele vê com carinho a graça que pôs em nós.
+   - Satanás vê a luz para apagá-la; Deus a vê para guardá-la.
+   - Melhor que eu veja a graça em mim é Deus vê-la.
+3. **A aprovação divina** (v. 4) — "Era boa": boa na origem, na semelhança com Deus e nos efeitos.
+   - Glorifica a Deus e é a mesma vida que entrará no céu.
+4. **A separação divina** (v. 4) — Deus separa luz e trevas.
+   - Dentro: a luta entre a carne e o espírito (Romanos 7).
+   - Fora: separação do mundo e amor aos irmãos.
+5. **Os nomes dados por Deus** (v. 5) — Chamar dia ao dia e noite à noite.
+   - Pecado tem de ser chamado pelo nome, sem nome suave.
+   - O crente é chamado pelo que predomina: filho da luz.
+
+**Aplicações**
+- **Para a vida pessoal:** Confessar o pecado pelo nome, como o irmão que só achou paz quando disse "eu me embriaguei".
+- **Para a igreja:** Pregar a Palavra e Cristo, pois só a Palavra de Deus traz luz; e orar, pois só Deus diz "haja luz".
+- **Apelo:** "Importa-vos nascer de novo": quem não é nova criação não sobreviverá ao fogo que virá.
+
+**Frase:** "Os cristãos não são feitos pela educação; são feitos pela criação."
+
+---
+
+### Gênesis 3:1 — A astúcia de Satanás
+
+*[A Astúcia de Satanás contra tua Mente - Gênesis 3:1 | Charles Spurgeon | Sermão nº 2707](https://www.youtube.com/watch?v=7zWImjeLotw) · 40:14 · Sermão nº 2707 (número dado pelo canal; confira)*
+
+**Ideia central:** Satanás é mais astuto do que qualquer criatura; só a Palavra e o próprio Cristo nos guardam dele.
+
+**Esboço homilético**
+- **Título:** O inimigo mais astuto
+- **Proposição:** Conhecer as astúcias do diabo nos leva a buscar a verdadeira sabedoria: a Escritura e Cristo.
+
+1. **Por que ele é tão astuto** — Malícia, natureza de anjo e milênios de prática com a alma humana.
+   - "Conhece a alma melhor que um anatomista conhece o corpo."
+2. **A astúcia nos ataques** — Ele mira o ponto fraco e escolhe armas e agentes.
+   - Ataca onde não vigiamos (John Knox, tentado com justiça própria ao morrer).
+   - Usa textos da Bíblia e nosso passado contra nós.
+   - Usa pessoas queridas: Dalila, o amigo íntimo, Pedro.
+3. **A astúcia nos momentos e nas retiradas** — Ataca quando estamos fracos e às vezes se afasta para nos deixar dormir.
+   - Na doença, incredulidade; na saúde, orgulho.
+   - A calmaria espiritual (o "terreno encantado" de Bunyan) é pior que a tempestade.
+4. **Como vencê-lo** — Não com esperteza nem com razão, mas com a verdadeira sabedoria.
+   - A sabedoria revelada: a Escritura, "está escrito".
+   - A sabedoria encarnada: ficar perto de Cristo, o Pastor.
+   - No fim, toda a astúcia dele será frustrada (a perseguição espalhou a igreja).
+
+**Aplicações**
+- **Para a vida pessoal:** Fazer da Bíblia alimento diário e vigiar justamente o ponto onde nos julgamos fortes.
+- **Para a família:** Cuidar para que o diabo não use a pessoa amada ("muitos tiveram a cabeça quebrada pela própria costela").
+- **Para a igreja:** Não emprestar a língua ao diabo contra irmãos; buscar a união que nem o inferno perde.
+- **Apelo:** Não temas: resiste-lhe firme na fé e prevalecerás.
+
+**Frase:** "As ovelhas nunca estão tão seguras contra o lobo como quando estão perto do pastor."
+
+---
+
+### Gênesis 7:1 — Justo diante de Deus
+
+*[Quando Deus Pesa o Coração do Homem - Gênesis 7:1 | Charles Spurgeon | Sermão nº 3196](https://www.youtube.com/watch?v=hgPQjNQMamY) · 36:08 · Sermão nº 3196 (número dado pelo canal; confira)*
+
+**Ideia central:** Noé foi justo não só aos olhos dos homens, mas diante de Deus, pela fé e pela graça.
+
+**Esboço homilético**
+- **Título:** Justo diante de Deus nesta geração
+- **Proposição:** O teste que importa é o de Deus, e só passa nele quem está em Cristo e vive para agradar a Deus.
+
+1. **A grandeza do caráter de Noé** (v. 1) — Justo, reto e andando com Deus numa geração violenta.
+   - "Quanto mais escura a noite, mais brilham as estrelas."
+   - Quase sozinho, como peixe vivo que nada contra a corrente.
+2. **Os tribunais pelos quais passamos** — Antes do tribunal de Deus há outros.
+   - A opinião pública e a dos colegas de trabalho.
+   - O lar: esposa, marido, filhos, empregados.
+   - Os inimigos (como Daniel) e a própria consciência.
+3. **Em que estava a justiça de Noé** — Justiça que vem da fé, olhando para o sacrifício de Cristo.
+   - Deus o viu em Cristo; a vida reta foi o fruto disso.
+   - Justo "com respeito a Deus": fez conforme Deus ordenou, não para agradar aos homens.
+4. **A recompensa** — Spurgeon diz que não teve tempo de tratar deste ponto; fica a pergunta: "Somos justos?"
+
+**Aplicações**
+- **Para a vida pessoal:** Não ter vergonha de ser o único crente da rua ou da oficina, mas viver de modo que ninguém ache falha.
+- **Para a família:** A fé deve aparecer primeiro em casa; nem o gato e o cachorro deveriam ficar sem provar dela (frase de Rowland Hill).
+- **Para a igreja:** Spurgeon fala aos diáconos, presbíteros e antigos membros: que ninguém confie no que parece ser diante dos outros.
+- **Apelo:** Orar "Sonda-me, ó Deus" e agarrar-se à cruz, como a lapa à rocha, lavando-se no sangue de Cristo.
+
+**Frase:** "Não sejais servos dos homens, mas servos de Deus. Recebei vossas ordens dele e somente dele."
+
+---
+
+### Gênesis 8:9 — A pomba que voltou para a arca
+
+*[Você é uma Pomba ou um Corvo? | Gênesis 8:9 | C. H. Spurgeon | Sermão 637](https://www.youtube.com/watch?v=ZPOfeKnw7Vk) · 47:23 · Sermão nº 637 (número dado pelo canal; a narração diz "367"; confira)*
+
+**Ideia central:** Como a pomba, a alma do crente pode voar longe, mas só acha descanso em Cristo.
+
+**Esboço homilético**
+- **Título:** Só na arca há pouso
+- **Proposição:** O crente não encontra repouso fora de Cristo, e Cristo o recebe de volta mesmo sujo.
+
+1. **A pomba sai da arca** — Estava segura e alimentada, e mesmo assim voou.
+   - Tinha asas: imaginação e razão inquietas.
+   - Lembrava o velho pombal: a velha natureza.
+   - Noé a enviou: Deus permite a prova para nos ensinar.
+2. **A pomba não acha descanso** — Nada na terra serve de pouso.
+   - O intelecto não descansa na filosofia; o coração, em ídolos; a consciência, em obras.
+   - Salomão provou tudo e concluiu: "vaidade de vaidades".
+   - Não foi falta de vontade, de vista ou de asas: foi por ser pomba (a nova natureza).
+3. **A pomba volta** — Olha para a arca e voa direto, mesmo enlameada.
+   - Como Pedro, que voltou ao cruzar o olhar do Senhor.
+   - Não tenta se limpar antes: "somente volta".
+4. **Noé a recolhe** — Estende a mão e a puxa para dentro.
+   - A graça nos puxa quando não temos forças.
+
+**Aplicações**
+- **Para a vida pessoal:** Fazer o teste: estou satisfeito sem Cristo, ou com "Cristo e mais alguma coisa"? Se sim, cuidado; se só ele me basta, há sinal de vida nova.
+- **Para a família:** Amar esposa, filhos e amigos, sem fazer deles ídolos no lugar de Cristo.
+- **Apelo:** Ao desviado e ao maior pecador: "somente volta"; a porta da arca não está fechada, e quem vem a Cristo não é lançado fora.
+
+**Frase:** "Ainda que esteja enlameado e abatido, você, pomba de Deus, volte ao Salvador."
+
+---
+
+### Gênesis 8:21 — Depravação humana e misericórdia divina
+
+*[Depravação Humana e Misericórdia Divina - Gênesis 8:21 | Charles Spurgeon - Sermão 615](https://www.youtube.com/watch?v=J6Ss8pijRFw) · 48:36 · Sermão nº 615 (número dado pelo canal; confira)*
+
+**Ideia central:** O coração do homem é mau desde a infância, mas, por causa do sacrifício, Deus faz disso uma porta para a misericórdia.
+
+**Esboço homilético**
+- **Título:** O coração mau e o doce aroma
+- **Proposição:** Nossa natureza não tem conserto; só o sacrifício de Cristo e o novo nascimento nos salvam.
+
+1. **Um fato doloroso** (v. 21) — A natureza humana é incurável: o dilúvio não a mudou.
+   - "Somente mau, continuamente, toda imaginação" (6:5): desde a raiz e desde a infância.
+   - A Bíblia (Romanos 3), os santos (Davi, Paulo) e a observação o confirmam.
+2. **Um raciocínio extraordinário de Deus** — Antes destruiu porque o homem era mau; agora não destrói "porque" é mau.
+   - A diferença: "o Senhor sentiu o doce aroma" do sacrifício.
+   - Caímos em Adão, como raça; Deus pode nos salvar em outro, Cristo.
+   - Como a rainha que procurou um motivo para perdoar.
+3. **Conclusões práticas** — O que isso exige de nós.
+   - Ninguém entra no céu como nasceu; reforma de fora não basta.
+   - É preciso nova natureza, e só o Espírito pode dá-la.
+   - A marca do vaso feito por Deus é a cruz: confiar só em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** Não chamar a depravação de desculpa para o pecado; ela agrava a culpa e nos manda a Cristo.
+- **Para a família:** Os pais sabem que os filhos não nascem inocentes; a mentira cedo precisa de correção sábia e firme.
+- **Apelo:** Examinar-se: estou confiando somente em Cristo? Quem crê que Jesus é o Cristo é nascido de Deus.
+
+**Frase:** "Cada vaso que sai das mãos de Deus tem uma cruz nele."
+
+---
+
+### Gênesis 9:16 — O arco na nuvem
+
+*[O Arco do Deus Todo-Poderoso | Gênesis 9:16 | C. H. Spurgeon | Sermão 517](https://www.youtube.com/watch?v=hhqB2jxeBn4) · 47:30 · Sermão nº 517 (número dado pelo canal; confira)*
+
+**Ideia central:** A aliança com Noé retrata a aliança da graça, e o arco-íris retrata Cristo, o sinal dela.
+
+**Esboço homilético**
+- **Título:** O arco de Deus sobre a nuvem
+- **Proposição:** A aliança da graça é toda de Deus e para sempre, e Cristo é o seu sinal visível para o crente.
+
+1. **O teor da aliança** — Como a de Noé, é aliança de pura graça.
+   - Só promessa: "Eu farei", sem nenhum "se".
+   - Cumprida até hoje; o mundo nunca mais foi inundado.
+   - Não depende da nossa memória: "eu o verei para me lembrar".
+   - Eterna (Isaías 54).
+2. **Quando se vê o sinal** — Só quando há nuvem, chuva e sol.
+   - Nuvem: no Calvário, na consciência pesada, na aflição.
+   - Chuva: só vemos Cristo quando a dor é real.
+   - Sol: o Espírito derrama o amor de Deus no coração.
+3. **O que o sinal mostra** — Cristo, em quem Deus se revela.
+   - Beleza que nenhum pintor consegue reproduzir.
+   - Um arco pendurado, sem corda e sem flecha: a justiça satisfeita e a paz feita.
+   - Todas as cores juntas: justiça, verdade, misericórdia e amor em harmonia.
+4. **Como agir diante do sinal** — Como crianças diante do arco-íris.
+   - Olhar, buscar e alcançar Cristo.
+   - Louvar a cada dia e confessar o pecado com humildade.
+
+**Aplicações**
+- **Para a vida pessoal:** Na nuvem da aflição, não se contentar sem uma visão de Jesus; correr à Rocha e pedir que ele confirme a aliança.
+- **Para a igreja:** Pregar o evangelho ao pecador como pecador, sem exigir preparo, e firmar o santo caído na aliança da graça.
+- **Apelo:** Quem ainda não crê não tem parte na aliança: crer em Cristo é colocar-se debaixo do arco.
+
+**Frase:** "Não é o meu apego à aliança, mas o apego da aliança a mim."
+
+---
+
+### Gênesis 12:5 — Saíram para Canaã e a Canaã chegaram
+
+*[Quando Deus Começa, Deus Termina - Gênesis 12:5 | Charles Spurgeon](https://www.youtube.com/watch?v=R-mtunTFeto) · 43:56 · Sermão nº 843 (número dito na narração; confira)*
+
+**Ideia central:** O chamado de Abraão retrata o chamado eficaz de Deus e a perseverança dos que ele chama.
+
+**Esboço homilético**
+- **Título:** Quando Deus chama, a alma chega
+- **Proposição:** O chamado verdadeiro vem de Deus, separa do mundo e leva até o fim todos os que o recebem.
+
+1. **O chamado eficaz retratado em Abraão** — Como Deus chama.
+   - Por graça soberana: tirou Abraão de uma casa idólatra ("um sírio quase perecendo").
+   - Aplicado pelo próprio Deus: "O Deus da glória apareceu".
+   - Pessoal e de separação: "sai da tua parentela"; a parada em Harã.
+2. **A obediência que o chamado produz** — O que custou a Abraão.
+   - Sacrifício: nenhum laço de família acima de Cristo.
+   - Fé: partiu sem saber para onde, com mais de 70 anos.
+   - Firmada numa promessa enorme: "em ti serão benditas".
+3. **O falso chamado** — Chamados de homem, pela eloquência ou pela emoção, que não perseveram.
+   - Como a mulher de Ló e o Flexível de Bunyan; querem Canaã e Harã juntos.
+4. **A perseverança final** — "À terra de Canaã chegaram."
+   - Quem nasceu de Deus não pode morrer: sabemos para onde, por que e que vamos.
+   - Ação enérgica, entendimento claro, resolução firme e perseverança até o fim.
+
+**Aplicações**
+- **Para a vida pessoal:** Não se contentar em ouvir na multidão; deixar a Palavra falar a mim, e não parar até estar de fato em Cristo.
+- **Para a família:** Não entrar em jugo desigual no casamento; aos parentes não convertidos, mais amor e bondade, mas nunca ceder ao pecado para agradá-los.
+- **Apelo:** Não basta tentar crer e tentar se arrepender: venha a Cristo e entre pela porta estreita.
+
+**Frase:** "Os homens não são salvos enquanto dormem. Não há viagem ao céu em camas de penas."
+
+---
+
+### Gênesis 15:1 — Eu sou o teu grandíssimo galardão
+
+*[Eu Sou teu Galardão - Gênesis 15:1 | Charles Spurgeon | Sermão nº 2814](https://www.youtube.com/watch?v=CgEiFSI3EPI) · 39:48 · Sermão nº 2814 (número dado pelo canal; confira)*
+
+**Ideia central:** A recompensa do crente não são as coisas que Deus dá, mas o próprio Deus.
+
+**Esboço homilético**
+- **Título:** O próprio Deus é a recompensa
+- **Proposição:** Quem perde algo por Deus não perde nada, porque Deus mesmo é a sua porção.
+
+1. **As circunstâncias do texto** — Quando Deus disse isso a Abraão.
+   - Depois de Ló perder tudo por escolher pela vista.
+   - Depois de recusar os bens do rei de Sodoma e de dar o dízimo a Melquisedeque.
+   - Sem um palmo de terra: estrangeiro, mas com Deus por herança.
+2. **Qual é a recompensa** (v. 1) — "Eu", o próprio Senhor, como a porção dos levitas.
+   - Conhecer a Deus e vê-lo em tudo; amá-lo; saber-se amado por ele.
+   - Possuí-lo: todos os seus atributos a nosso favor.
+   - Ser feito semelhante a ele e ter comunhão com ele.
+3. **A excelência dessa recompensa** — Por que é tão grande.
+   - Infinita, espiritual e eterna.
+   - Enobrece e satisfaz a alma por inteiro.
+4. **As conclusões** — O que se segue disso.
+   - É pela graça: ninguém jamais mereceu a Deus.
+   - É posse segura: ninguém nos tire o galardão.
+   - Deve ser desfrutada: na solidão, na perda, na doença e na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** Não buscar recompensa nos homens; o professor da escola dominical e o pastor ingrato com a igreja ainda têm a Deus.
+- **Para a igreja:** Ser fiel no dízimo e na mordomia; o dinheiro de Deus retido nas mãos do mordomo empobrece.
+- **Apelo:** Responder a Deus como o salmista: "Quem tenho eu no céu senão a ti?"
+
+**Frase:** "Como podem ser pobres tendo um pai tão rico?"
+
+---
+
+### Gênesis 15:11 — Enxotando as aves do sacrifício
+
+*[Os Dardos Inflamados do Diabo | Gênesis 15:1 | C. H. Spurgeon | Sermão 420](https://www.youtube.com/watch?v=djHBTA0UKbE) · 53:20 · Sermão nº 420 (número dado pelo canal; confira) · o título do vídeo diz 15:1, mas o texto pregado é Gênesis 15:11*
+
+**Ideia central:** Como Abraão enxotou as aves de rapina do sacrifício, o crente deve afastar os pensamentos que estragam a adoração.
+
+**Esboço homilético**
+- **Título:** Fora, aves, do sacrifício!
+- **Proposição:** Para adorar a Deus de coração, é preciso reconhecer, combater e espantar as distrações.
+
+1. **As aves que descem sobre a adoração** (v. 11) — Os intrusos de sempre.
+   - Pensamentos ímpios e pensamentos do trabalho (o livro-caixa no lugar da Bíblia).
+   - Ansiedades da incredulidade.
+   - Irritações da vaidade (o chapéu, o banco ocupado) e preocupações com a igreja.
+2. **Por que é preciso enxotá-las** — Cinco razões.
+   - Para o nosso próprio bem: a mente precisa de descanso ("afiar o machado").
+   - Para a semana ir melhor: o domingo é o "dia de mercado" da alma.
+   - Pelo caráter do dia: luz, ressurreição, Pentecostes; "Está consumado".
+   - Para não entristecer o Espírito e porque o hábito cresce.
+3. **Como enxotá-las** — Os meios.
+   - Decidir de coração e preparar-se em casa antes do culto.
+   - Clamar ao Espírito por socorro e lembrar em que presença se está.
+   - Exercitar a fé e frequentar um ministério cheio de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** Guardar o domingo e as horas de oração como descanso em Cristo, não como lei, mas pela graça, deixando de lado trabalho e preocupações.
+- **Para a família:** Pais e mães não trazerem para o culto todo o peso dos filhos e da casa, mas entregá-lo a Deus.
+- **Para a igreja:** Chegar preparado como solo arado, não só esperar preparo do pregador; não se irritar com pequenas falhas da grande assembleia.
+- **Apelo:** Quem não é convertido nunca teve um dia do Senhor: creia em Cristo e terá descanso.
+
+**Frase:** "Encontre-se com Deus em tua casa e você o encontrará na casa dele."
+
+---
+
+### Gênesis 17:1-2 — Anda diante de mim e sê perfeito
+
+*[Tua necessidade é uma vida consagrada | Gênesis 17:1-2 | C. H. Spurgeon | Sermão 845](https://www.youtube.com/watch?v=cFAcSg3-DJA) · 47:10 · Sermão nº 845 (número dado pelo canal; confira)*
+
+**Ideia central:** Depois do chamado e da justificação vem a consagração: viver todo para o Deus todo-suficiente.
+
+**Esboço homilético**
+- **Título:** A vida consagrada
+- **Proposição:** A santidade não salva, mas brota de quem já foi salvo, e se firma no Deus Todo-Poderoso e na sua aliança.
+
+1. **O modelo da vida consagrada** (v. 1) — O que Deus disse a Abraão depois de 13 anos de silêncio (o caso de Agar).
+   - "Eu sou o Deus Todo-Poderoso": o pecado nasce de pensar pouco de Deus.
+   - "Anda diante de mim": viver sempre na presença de Deus.
+   - "Sê perfeito": a perfeição é o alvo; no sentido comum, ser íntegro, sem dupla intenção.
+2. **A natureza da consagração** — Como ela se forma.
+   - Começa na comunhão: "caiu Abraão sobre o seu rosto, e Deus falou com ele".
+   - É alimentada pela aliança: pessoal ("contigo"), garantida por Deus ("farei") e eterna.
+   - É vida nova (Abrão passa a Abraão) e renúncia à carne (a circuncisão).
+3. **Os frutos da consagração** — O que se viu em Abraão (tratado de forma breve).
+   - Intercede pela família: "Oxalá viva Ismael diante de ti".
+   - É hospitaleiro e recebe o próprio Senhor.
+   - Intercede pelos outros, como por Sodoma.
+
+**Aplicações**
+- **Para a vida pessoal:** Ao pecar, não largar a fé para "se humilhar": continuar confiando em Cristo, que morreu pelos pecadores, pois só pelo sangue se vence o pecado.
+- **Para a família:** Não descansar enquanto os seus não forem salvos; seguir orando pelo "Ismael" de casa.
+- **Para a igreja:** Spurgeon defende o batismo dos que creem, com obediência ao sinal e ao que ele significa; e lembra que um homem santo que ora vale mais que um regimento.
+- **Apelo:** Descansar só na fé para a justificação, mas buscar com esforço a mais plena consagração.
+
+**Frase:** "Não é a santificação que salva, mas sim a salvação que santifica."
+
+---
+
+### Gênesis 19:15 — Os anjos apressaram Ló
+
+*[Apressando Ló - Gênesis 19:15 | Charles Spurgeon | Sermão nº 2944](https://www.youtube.com/watch?v=x_8bzW7T03E) · 45:36 · Sermão nº 2944 (número dado pelo canal; confira)*
+
+**Ideia central:** Como os anjos apressaram Ló, tanto os crentes lentos quanto os pecadores indecisos precisam ser apressados.
+
+**Esboço homilético**
+- **Título:** Apressa-te, Ló!
+- **Proposição:** Adiar o que Deus manda é desobedecer; por isso santos e pecadores precisam ser urgidos a agir agora.
+
+1. **Como os anjos fizeram a obra** (v. 15) — Um modelo para ganhar almas.
+   - Foram até a casa de Ló: é preciso chegar perto das pessoas.
+   - Disseram claramente o perigo, com amor e verdade.
+   - Insistiram e o pegaram pela mão.
+2. **Os justos precisam ser apressados** — Ló era justo, mas vagaroso.
+   - Nos deveres: "adiar a obediência é desobedecer" (o príncipe "de boas intenções").
+   - Na separação do mundo, sem esperar a hora conveniente.
+   - Em buscar a salvação dos filhos, do cônjuge e dos irmãos.
+3. **Por que os crentes são tão lentos** — O espírito está pronto, mas a carne é fraca.
+   - Cansaço, o "terreno encantado", excesso de negócios ou falta de ocupação.
+   - Tanto foi feito por nós, e produzimos tão pouco.
+4. **Os pecadores precisam ser apressados** — Também eles demoram.
+   - Ouvem do juízo, mas não creem de verdade.
+   - "Vou pensar nisso" é a maior rede de Satanás.
+   - Cada impressão resistida diminui a chance; a morte pode vir esta semana.
+
+**Aplicações**
+- **Para a vida pessoal:** Não dormir esta noite com um dever conhecido por cumprir, como o batismo adiado por 40 anos.
+- **Para a família:** A mãe falar hoje com a filha sobre a alma dela; a esposa suplicar ao marido não convertido; a irmã advertir o irmão que zomba.
+- **Para a igreja:** O pastor deve falar pessoalmente com os não convertidos, como o jovem que esperou e nunca ouviu uma palavra do seu ministro.
+- **Apelo:** "Agora ou nunca": receber Cristo agora, por um simples ato de fé.
+
+**Frase:** "Negligenciar o dever é um pecado contínuo."
+
+---
+
+### Gênesis 19:27-28 — A fumaça de Sodoma vista do lugar da oração
+
+*[Sodoma e Gomorra | Gênesis 19:27-28 | C. H. Spurgeon | Sermão 602](https://www.youtube.com/watch?v=MGgWg6_wo1A) · 45:41 · Sermão nº 602 (número dado pelo canal; confira)*
+
+**Ideia central:** Só do lugar da comunhão com Deus, ao pé da cruz, o crente pode olhar para a ira vindoura com o coração certo e sair dali para orar e salvar almas.
+
+**Esboço homilético**
+- **Título:** Olhando para Sodoma do lugar onde Deus falou
+- **Proposição:** A ira de Deus, vista do lugar da graça, desperta sentimentos santos, ensina lições sérias e nos leva a uma ira ainda maior: a que caiu sobre Cristo.
+
+1. **Os sentimentos de quem olha para a ira vindoura** (v. 27-28)
+   - Submissão: o Juiz de toda a terra faz o que é justo.
+   - Gratidão e humildade: "Tais éramos alguns de nós", mas fomos lavados.
+   - Santo temor e autoexame: professar a fé não é ser convertido.
+2. **As lições que a condenação dos ímpios ensina**
+   - O mal do pecado: o inferno é o pecado amadurecido.
+   - A justiça severa de Deus, que não poupa o culpado.
+   - O preço da redenção e a seriedade do ministério do evangelho.
+3. **A intercessão, como a de Abraão**
+   - Abraão não ficou mudo: encheu a boca de argumentos por Ló e pela cidade.
+   - A coragem para advertir os homens nasce de quem se apega a Deus.
+4. **Uma ira ainda mais admirável: o Calvário**
+   - Cristo bebeu o cálice até a última gota pelos seus.
+   - Quem crê nele não é condenado.
+
+**Aplicações**
+- **Para a vida pessoal:** examine-se ("Serei eu, Senhor?") e não trate o pecado como brincadeira; quando Satanás oferecer prazer, lembre a pena que vem junto.
+- **Para a igreja:** líderes e membros, sem se esconder atrás do cargo ou dos cabelos brancos, devem perder a apatia, orar sem cessar e falar com fervor aos que estão em perigo.
+- **Apelo:** olhe para a colina fora de Jerusalém; tenha parte no sofrimento de Cristo ou sofrerá por si mesmo para sempre. Confie nele agora.
+
+**Frase:** "O inferno não é senão o pecado amadurecido."
+
+---
+
+### Gênesis 21:19 — Quando Deus abre os olhos
+
+*[Quando Deus abre teus Olhos | Gênesis 21:19 | C. H. Spurgeon | Sermão 681](https://www.youtube.com/watch?v=T7qkG2w7HH0) · 49:26 · Sermão nº 681 (número dado pelo canal; confira) · texto pregado: Gênesis 21:19 com Lucas 24:31*
+
+**Ideia central:** A água estava aos pés de Agar e Cristo estava à mesa dos discípulos; o que falta não é a graça, mas olhos abertos por Deus.
+
+**Esboço homilético**
+- **Título:** A fonte estava ali
+- **Proposição:** Depois da queda, até o olhar da fé precisa ser dado por Deus; e ele abre os olhos de pecadores e de santos.
+
+1. **Agar preparada para a misericórdia** (Gn 21:19)
+   - Consciência da necessidade, desejo intenso e desespero de si mesma.
+   - Mas querer ser salvo não salva: é preciso ter Cristo.
+2. **A misericórdia preparada para Agar**
+   - A água já estava ali, perto e ao alcance da mão.
+   - A fé é simples: apoiar-se em Jesus, como o corpo se apoia no púlpito.
+3. **O impedimento: ela não via a água**
+   - Achar que é preciso fazer ou sentir algo especial antes de crer.
+   - Os terrores da lei e o conselho errado de "ir para casa e orar" antes de crer.
+4. **Deus remove o impedimento**
+   - Só ele abre os olhos, e usa a sua Palavra para isso.
+   - Como no incêndio da fábrica: meses de preparo, uma fagulha, e tudo arde.
+5. **Os discípulos de Emaús** (Lc 24:31)
+   - Conheciam Jesus, tinham as Escrituras e o testemunho, e não o viam: incredulidade.
+   - No partir do pão os olhos se abriram: não desprezar a Ceia nem os deveres claros.
+
+**Aplicações**
+- **Para a vida pessoal:** não espere um êxtase nem um coração melhor: confie em Cristo agora; e, se já crê, peça a Deus olhos para vê-lo e comece a andar com ele como Enoque.
+- **Para a igreja:** pregar fé em Cristo antes de tudo e valorizar a Ceia como meio de ver o Senhor.
+- **Apelo:** a taça está diante de você; beba já, sem limpar a boca nem trocar de roupa; venha a Jesus como está.
+
+**Frase:** "Querer ser salvo por si só não salva ninguém."
+
+---
+
+### Gênesis 21:19 — Visão espiritual: "Deus lhe abriu os olhos"
+
+*[Visão Espiritual | Sermão 1461B | C. H. Spurgeon | Gênesis 21:19 @JosemarBessa](https://www.youtube.com/watch?v=x9ARkDhEtak) · 39:47 · Sermão nº 1461B (número dado pelo canal; confira)*
+
+**Ideia central:** A fonte já estava ao lado de Agar; o Deus que divide o mar também faz a "pequena" obra de abrir os olhos, e é disso que o pecador e o santo precisam.
+
+**Esboço homilético**
+- **Título:** Olhos abertos por Deus
+- **Proposição:** O mesmo Deus das grandes obras se ocupa de abrir olhos, e com os olhos abertos vemos a salvação, o perigo do pecado e a nossa riqueza em Cristo.
+
+1. **Se os nossos olhos fossem mais abertos, veríamos maravilhas**
+   - O passado: as perdas e cruzes foram ordenadas para o nosso bem.
+   - O futuro: mesmo sem conhecê-lo, entregue o caminho ao Senhor.
+   - Os anjos ao redor e o céu tão perto.
+2. **Os olhos precisam ser abertos para a salvação** (v. 19)
+   - "Crê no Senhor Jesus e serás salvo" é claro, mas ninguém vê sem Deus.
+   - O que escurece o olhar: a dor pelo pecado, a incredulidade e o orgulho do eu.
+3. **Para alguns, é urgente agora**
+   - Ver aonde leva o caminho atual: jogo, festas, negócio desonesto.
+   - Um passo a mais pode ser a ruína: pare e volte para Deus.
+4. **Olhos abertos à mesa do Senhor**
+   - Ver Jesus perto, presente pelo Espírito.
+   - Ver o que somos nele: fracos em nós, fortes em Cristo.
+   - Ver o que seremos: a coroa e o descanso que estão perto.
+
+**Aplicações**
+- **Para a vida pessoal:** não se queixe da providência nem tente espiar o futuro; confie em Deus aconteça o que acontecer, e peça olhos para ver Cristo.
+- **Para a família:** as perdas de filhos, esposos e saúde estão nas mãos de quem "fez bem todas as coisas".
+- **Para a igreja:** chegar à Ceia pedindo para ver o Crucificado, não só os sinais.
+- **Apelo:** você está na fronteira da salvação; confie em Jesus agora e saia dizendo: "Deus me abriu os olhos."
+
+**Frase:** "O eu é um grande gerador de escuridão."
+
+---
+
+### Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
+
+*[Se é Tua Vontade, é minha vontade - Gênesis 22:1 | Charles Spurgeon | Sermão nº 2223](https://www.youtube.com/watch?v=O4eMB7I28Qo) · 47:37 · Sermão nº 2223 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus prova os que são seus porque os valoriza, e o crente formado pela graça responde a cada chamado: "Eis-me aqui".
+
+**Esboço homilético**
+- **Título:** Se é a tua vontade, é a minha vontade
+- **Proposição:** Neste versículo vemos como o Senhor trata com os crentes e como o crente trata com o Senhor.
+
+1. **O modo de o Senhor tratar com os crentes: ele prova** (v. 1)
+   - Prova o que é precioso: a moeda falsa não é testada.
+   - Prova o temor, a fé e o amor de Abraão: Isaque não podia virar ídolo.
+   - Prova de novo, "depois destas coisas", em obra e não só em palavras.
+2. **A prova traz bênção**
+   - Livrou Abraão da idolatria e deu certeza de que temia a Deus.
+   - Mostrou-lhe Cristo: o carneiro no lugar do filho, a substituição.
+   - Levou-o à comunhão com o Pai que entregou o seu Filho.
+3. **O modo de o crente tratar com o Senhor: "Eis-me aqui"**
+   - Honrado por ser chamado pelo nome.
+   - Pronto para aprender, obedecer, entregar e ser examinado.
+4. **A graça o tornou pronto e o mantém pronto**
+   - Deixar a terra, ceder a Ló, enfrentar os reis, recusar Sodoma, lançar fora a escrava, orar.
+   - Pronto até o fim: para a morte, as perdas e a volta do Senhor.
+
+**Aplicações**
+- **Para a vida pessoal:** ore "Sonda-me, ó Deus" e veja se há algum Isaque ocupando o lugar do Senhor; quando o dever for claro, obedeça custe o que custar.
+- **Para a família:** o filho mais amado é presente de Deus; entregá-lo a ele é a forma de recebê-lo de volta.
+- **Para a igreja:** fuja do espírito de crítica contra a Palavra; quem teme a Deus treme diante dela.
+- **Apelo:** nunca barganhe com Deus; diga hoje, sem reservas: "Se é a tua vontade, é a minha vontade."
+
+**Frase:** "Deus nos envia cartas de bordas negras, mas todas elas são cartas de amor."
+
+---
+
+### Gênesis 22:2 — A prova das provas: oferecer Isaque
+
+*[Quando Deus Prova tua Fé | Gênesis 22:2 | C. H. Spurgeon | Sermão 868](https://www.youtube.com/watch?v=PeKjv4P6SMQ) · 54:19 · Sermão nº 868 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus aumenta as provas à medida que a fé cresce, e a fé verdadeira obedece sem discutir, certa de que a ordem de Deus nunca anula a sua promessa.
+
+**Esboço homilético**
+- **Título:** Toma o teu filho
+- **Proposição:** Na maior prova de Abraão vemos o peso da prova, a conduta da fé e a bênção que vem depois.
+
+1. **A própria prova** (v. 2)
+   - Cada palavra fere: "teu filho, teu único filho, Isaque, a quem amas".
+   - Pela mão do próprio pai, depois de três dias de caminho para pensar.
+   - Parecia ir contra o afeto, a promessa, a alegria e o bom nome de Abraão.
+2. **A conduta de Abraão na prova**
+   - Submissão: não discute, não pede para ser poupado, não murmura.
+   - Prudência: não consulta carne e sangue quando a ordem é clara.
+   - Presteza, previsão e perseverança: madrugada, lenha rachada, fogo levado, altar erguido.
+   - Por trás de tudo, a fé: Deus pode ressuscitar Isaque.
+3. **A bênção que veio da prova**
+   - A prova foi removida e Isaque voltou: abra a mão e você retém.
+   - A aprovação de Deus ("agora sei que temes a Deus") e uma visão mais clara de Cristo, o Substituto.
+   - O nome Jeová-Jiré, a aliança jurada e a bênção maior.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o dever é claro, não peça para ser dispensado nem "enrole" a consciência: ela congela como um lago, camada por camada; obedeça logo.
+- **Para a família:** se Deus levou alguém mais querido que a vida, beije a vara e não deixe Isaque tomar o lugar de Deus.
+- **Para a igreja:** uma geração de crentes que tolera tudo menos o pecado, que não troca a consciência por emprego, lucro ou influência.
+- **Apelo:** ponha hoje tudo no altar, pela fé, e siga como uma flecha disparada do arco de Deus.
+
+**Frase:** "Entregue tudo e você acabará retendo tudo."
+
+---
+
+### Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
+
+*[O Cristão Sábio Segundo o Mundo - Gênesis 32:11-12 | Charles Spurgeon | Sermão nº 2717](https://www.youtube.com/watch?v=ZlCBiwNmQUo) · 37:51 · Sermão nº 2717 (número dado pelo canal; a narração diz 2817; confira)*
+
+**Ideia central:** O crente esperto aos olhos do mundo vive cheio de medos, mas a fé que se agarra à promessa ("Tu disseste") vence o medo.
+
+**Esboço homilético**
+- **Título:** Eu temo, mas tu disseste
+- **Proposição:** Em Jacó lutam medo e fé, natureza e graça; o medo deve ser levado a Deus, e a fé deve descansar só na promessa.
+
+1. **O homem: sábio segundo o mundo**
+   - Esperto como Labão, ao contrário de Abraão, que deixou Ló escolher.
+   - A força humana do seu caráter foi a sua fraqueza: "poucos e maus" foram os seus dias.
+2. **O medo de Jacó: não deve ser imitado** (v. 11)
+   - Veio logo depois do livramento de Labão e da visão dos anjos.
+   - Nasceu de pecados antigos: o osso quebrado que dói antes do mau tempo.
+3. **O que o medo produziu de bom**
+   - Levou-o à oração: conte o medo a Deus, não aos vizinhos.
+   - Levou-o a rever a vida: "Não sou digno da menor das misericórdias".
+   - Levou-o à promessa certa: a chave que serve na fechadura.
+4. **A fé de Jacó** (v. 12)
+   - Firmada na promessa: a oração começa e termina com "Tu disseste".
+   - Uma fé que luta, e que deve crescer até ser fé vitoriosa.
+
+**Aplicações**
+- **Para a vida pessoal:** o pecado perdoado pode ainda doer, mas não deve levar você a duvidar de Deus; revise a vida e lembre as misericórdias de ontem para confiar hoje.
+- **Para a família:** o medo de Jacó era pela "mãe com os filhos": entregue os seus a Deus em oração, citando a promessa.
+- **Para a igreja:** estudar as promessas antes da hora da necessidade, para não serem chaves enferrujadas.
+- **Apelo:** creia em qualquer coisa, menos que Deus possa mentir; e quem ainda não crê, descanse no sangue e na justiça de Cristo.
+
+**Frase:** "Nada é impossível para o homem para quem é impossível duvidar de seu Deus."
+
+---
+
+### Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
+
+*[Eu tenho o suficiente - Gênesis 33:9,11 | Charles Spurgeon | Sermão nº 2739](https://www.youtube.com/watch?v=8hEOsupGX-M) · 37:39 · Sermão nº 2739 (número dado pelo canal; confira)*
+
+**Ideia central:** Os dois irmãos disseram as mesmas palavras, mas o "suficiente" de Esaú era muito, sem Deus; o de Jacó era tudo, porque vinha de Deus.
+
+**Esboço homilético**
+- **Título:** Suficiente ou tudo?
+- **Proposição:** O contentamento pode existir sem Deus, mas só é bênção verdadeira quando o coração tem o próprio Deus como porção.
+
+1. **Um homem ímpio que diz ter o suficiente: Esaú** (v. 9)
+   - Há contentamento natural: temperamento fácil, ignorância ou descuido com o amanhã.
+   - Tem pontos bons: freia a cobiça e a inveja ("fica com o que é teu").
+   - Tem um lado terrível: ostentação e, pior, estar satisfeito sem Deus, como um mar parado que apodrece.
+2. **Um homem piedoso que diz ter o suficiente: Jacó** (v. 11)
+   - É triste o crente que murmura; piedade com contentamento é grande lucro.
+   - É melhor ainda ter mais que o suficiente e repartir com quem tem menos.
+   - O encanto: "Deus tem sido gracioso comigo"; tudo traz a marca da mão do Pai.
+3. **"Eu tenho tudo"**
+   - Quem tem Deus tem todas as coisas: o Pai, o Filho e o Espírito são nossos.
+   - Com o poema de Havergal: a força, a graça, a palavra, o amor e o próprio Cristo bastam.
+
+**Aplicações**
+- **Para a vida pessoal:** agradeça pela saúde e pela doença, pelos ganhos e pelas perdas; o que falta não é tirar o problema, mas vencer o eu.
+- **Para a família:** um espírito contente é conforto para a esposa e os filhos; a cobiça e a pressa por mais os ferem.
+- **Para a igreja:** quando o cálice transbordar, chame alguém para recolher o que sobra; sustente a pregação da verdade com seus recursos.
+- **Apelo:** quem está tranquilo fora de Cristo precisa de espinhos no travesseiro: venha ao grande Médico, pois não há paz para o ímpio.
+
+**Frase:** "O suficiente de Esaú era muito, mas o suficiente de Jacó era tudo."
+
+---
+
+### Gênesis 39:2 — "O Senhor era com José"
+
+*[Você quer uma Mente cheia de Deus? | Sermão 1610 | C. H. Spurgeon | Gênesis 39:2 @JosemarBessa](https://www.youtube.com/watch?v=EzQW0kqqXkU) · 51:27 · Sermão nº 1610 (número dado pelo canal; confira)*
+
+**Ideia central:** A biografia interior de José cabe numa linha: o Senhor estava com ele; e uma mente cheia de Deus é a mesma em casa, no poço, na prisão e no palácio.
+
+**Esboço homilético**
+- **Título:** Uma mente cheia de Deus
+- **Proposição:** Ter o Senhor conosco não nos livra das provas, mas nos guarda, nos faz fiéis e nos dá a verdadeira prosperidade.
+
+1. **O fato: o Senhor estava com José** (v. 2)
+   - Desde menino: a piedade precoce tende a ser piedade eminente.
+   - Vendido, escravo, tentado, preso, diante de Faraó e até a morte.
+2. **As evidências do fato**
+   - Vivia consciente de Deus: "Como pecaria contra Deus?"; "Não está em mim".
+   - Pureza de coração e diligência onde quer que estivesse.
+   - Ternura com os presos e os irmãos, e um silêncio sábio, sem queixa.
+   - Fiel à aliança: não virou egípcio e mandou levar os seus ossos.
+3. **O resultado do fato**
+   - Não o livrou do ódio, da tentação, da calúnia, da dor nem da decepção.
+   - Livrou-o do pecado, fez dele um servo excelente e alimentou o mundo.
+   - Uma vida feliz e porção dobrada: Efraim e Manassés.
+
+**Aplicações**
+- **Para a vida pessoal:** fuja da tentação como José; trabalhe bem onde você está, sem esperar o lugar ideal; deixe de procurar defeitos nos santos e aprenda a calar.
+- **Para a família:** comece cedo com Cristo e ensine os filhos; quem é fiel verá a mão do Senhor sobre os filhos e os netos.
+- **Para a igreja:** não abandone o povo simples de Deus ao prosperar; não se torne um "egípcio" à procura de uma igreja da moda.
+- **Apelo:** leve a cruz de Cristo e você usará a coroa; peça ao Emanuel que esteja com você de agora em diante.
+
+**Frase:** "Seria infinitamente melhor estar na prisão com Deus do que no trono de Faraó sem Deus."
+
+---
+
+### Gênesis 46:1-4 — "Não temas descer ao Egito"
+
+*[Como Deus Destrói meus Medos | Gênesis 46:1-4 | C. H. Spurgeon | Sermão 2116](https://www.youtube.com/watch?v=u2TibPVFmUQ) · 49:38 · Sermão nº 2116 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus rompe o silêncio para tirar o medo de um único velho a caminho do Egito: "Eu descerei contigo e te farei tornar a subir".
+
+**Esboço homilético**
+- **Título:** Não temas descer ao Egito
+- **Proposição:** O medo diante do desconhecido é natural, mas Deus não quer o seu servo escravo do medo, e o remove com promessas doces.
+
+1. **Começar com Deus em Berseba** (v. 1)
+   - Sacrifício para purificar a casa, dar graças por José vivo e pedir direção.
+   - Toda nova etapa (casa, negócio, viagem, dia) deve começar no altar.
+2. **O medo de Jacó era natural**
+   - Velho deixando a terra, rumo a um país idólatra e de más lembranças.
+   - Novas tentações para a família e o aviso das aflições da descendência.
+3. **O medo precisava ser removido** (v. 3)
+   - O medo nos faz infelizes e nos enfraquece para a obra.
+   - Quando a vontade de Deus é certa, ter medo é desconfiar dele.
+4. **O medo foi removido de forma muito doce** (v. 3-4)
+   - Deus o chamou pelo nome: "Jacó, Jacó"; e Jacó respondeu: "Eis-me aqui".
+   - "Eu sou o Deus de teu pai": o Deus da aliança; "lá farei de ti uma grande nação".
+   - "Eu descerei contigo", "te farei tornar a subir", "José porá a mão sobre os teus olhos".
+
+**Aplicações**
+- **Para a vida pessoal:** antes de uma mudança, pergunte o caminho a Deus; depois de saber, siga sem medo, pois o Egito com Deus é como Canaã.
+- **Para a família:** a doença longa e o luto podem ser bênção salvadora para a casa; não tema a noite, espere as estrelas.
+- **Para a igreja:** quem começa a pregar em lugar novo, viaja ou assume um serviço ouça o "não temas" da Palavra.
+- **Apelo:** na morte, Jesus porá a mão sobre os seus olhos; mas quem não tem Deus é miserável: venha a ele por Cristo hoje.
+
+**Frase:** "Não temam a noite, mas aguardem suas estrelas."
+
+---
+
+### Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
+
+*[Coração Estável, Mente Estável | Gênesis 49:4 | C. H. Spurgeon | Sermão 158](https://www.youtube.com/watch?v=B9XcKfiWZz8) · 45:57 · Sermão nº 158 (número dado pelo canal; confira)*
+
+**Ideia central:** Só Deus é perfeitamente estável; o homem instável como a água, seja crente, professo ou pecador, não se destaca, e precisa que Deus opere nele algo firme.
+
+**Esboço homilético**
+- **Título:** Instável como a água
+- **Proposição:** A palavra de Jacó a Rúben alcança quatro tipos de pessoas, e chama todas a buscar em Deus firmeza de coração.
+
+1. **A instabilidade comum de todos os cristãos**
+   - Altos e baixos de sentimento, de fé e de amor: hoje no Pisga, amanhã no calabouço.
+   - Estamos tão seguros chorando quanto cantando; espanta que Deus faça estrelas de manchas tão negras.
+2. **O cristão notoriamente instável**
+   - Muda de negócio, de doutrina, de igreja, de pastor e de amizades.
+   - Começa a escola dominical e a obra e logo desiste: "tudo por um tempo e nada por muito tempo".
+   - Perde peso moral e utilidade: a árvore mudada todo mês não dá fruto.
+3. **O professo instável: o hipócrita**
+   - Piedoso no domingo, outro homem na segunda: dois cálices.
+   - A morte arranca a máscara; ser condenado com os hipócritas é ser condenado duas vezes.
+4. **O pecador instável**
+   - "Não faço profissão" não é desculpa, é agravante.
+   - Votos feitos na febre, na tempestade e no sermão, e logo quebrados.
+
+**Aplicações**
+- **Para a vida pessoal:** estude mais a Palavra, saiba o que é certo, faça e continue fazendo; ore "Sonda-me, ó Deus".
+- **Para a família:** a fé de domingo deve ser a mesma em casa; o homem que se comoveu no culto e "não bateu na esposa naquele domingo" precisa de mudança real.
+- **Para a igreja:** permanecer na obra, na igreja e no ensino tempo suficiente para dar fruto; pastores e diáconos também se examinem: os carpinteiros de Noé não entraram na arca.
+- **Apelo:** Cristo foi punido pelos pecados de quem crê, e Deus não pune duas vezes; creia nele hoje e fique mais branco que a neve.
+
+**Frase:** "São tudo de vez em quando e nada por muito tempo."
+
+---
+
+### Êxodo 8:1 — Deixa ir o meu povo
+
+*[Deus Não Pede Permissão - Êxodo 8:1 | Charles Spurgeon](https://www.youtube.com/watch?v=lVnQCAx7FII) · 48:13 · Sermão nº 322 (número dado na narração; confira)*
+
+**Ideia central:** Deus ordena com autoridade ao pecado, a Satanás e à morte que soltem o seu povo, e a sua palavra cumpre o que diz.
+
+**Esboço homilético**
+- **Título:** Deus não pede permissão
+- **Proposição:** A ordem "Deixa ir o meu povo" é completa, justa, repetida até se cumprir e cheia do poder de Deus.
+
+1. **A plenitude da ordem** — Deus não pede alívio da escravidão, mas liberdade total.
+   - Cristo não veio tornar o pecado mais suportável, mas nos livrar dele.
+   - A liberdade é para sempre: Israel nunca voltou ao Egito.
+   - Na experiência ela é gradual: dureza do coração, culpa, maus hábitos e, por fim, a morte.
+2. **A justiça da ordem** — o direito está na palavrinha "meu".
+   - Deus criou e comprou com sangue o seu povo; Satanás não tem direito sobre ele.
+   - Por isso não se deve dar ninguém por perdido: a graça vai ao esgoto e traz uma joia.
+3. **A repetição da ordem** — Moisés voltou a Faraó várias vezes.
+   - O mundo zomba: "Vão para os seus tijolos".
+   - O diabo se contenta com uma parte; um pecado pequeno abre a porta dos fundos.
+   - A igreja deve repetir a mensagem em toda parte, pelas missões e pelos púlpitos.
+4. **A onipotência da ordem** — Faraó jurou que não os soltaria, mas Deus é mais forte.
+   - Assim todos os eleitos serão salvos, apesar de Satanás e dos homens maus.
+
+**Aplicações**
+- **Para a vida pessoal:** não dar lugar ao pecado "pequeno", porque ele abre a porta para o resto; e não desanimar se a liberdade ainda não é plena: Deus repete a ordem.
+- **Para a igreja:** pregar e enviar missionários com a consciência de falar em nome de Deus; orar pelos piores pecadores, sem escrever o nome de ninguém no "livro negro".
+- **Apelo:** quem se acha livre e é escravo, pare para pensar, confie no Cristo crucificado e seja livre agora.
+
+**Frase:** "O pecado é um faraó, mas Deus é Jeová."
+
+---
+
+### Êxodo 9:27 — "Eu pequei": confissão verdadeira ou falsa
+
+*[Tua Confissão é Verdadeira ou Falsa? | Sermão 113](https://www.youtube.com/watch?v=69awOu4quCo) · 42:24 · Sermão nº 113 (confira) · sermão com sete textos: Êx 9:27; Nm 22:34; 1Sm 15:24; Js 7:20; Mt 27:4; Jó 7:20; Lc 15:18*
+
+**Ideia central:** As mesmas palavras, "eu pequei", podem levar ao perdão ou a pecados piores; só a confissão sincera, de todo o coração, obra do Espírito, alcança misericórdia.
+
+**Esboço homilético**
+- **Título:** Sete homens que disseram "eu pequei"
+- **Proposição:** Deus não aceita qualquer confissão, mas a que nasce de um coração quebrantado que volta para o Pai.
+
+1. **Confissões sem valor** — palavras certas, coração não mudado.
+   - Faraó, o endurecido (Êx 9:27): confessa no meio do granizo e esquece quando o perigo passa.
+   - Balaão, o de duas mentes (Nm 22:34): fala como anjo e aconselha como demônio.
+   - Saul, o inconstante (1Sm 15:24): coração "de borracha", confessa com desculpas.
+2. **A confissão duvidosa** — Acã (Js 7:20).
+   - Confessa tudo, mas só na hora da morte; não se sabe se foi salvo.
+   - Arrependimentos de leito de morte são frágeis: é preciso fruto na vida.
+3. **A confissão do desespero** — Judas (Mt 27:4).
+   - É remorso, não arrependimento: confessa e vai se enforcar.
+4. **Confissões verdadeiras** — o santo e o pródigo.
+   - Jó (Jó 7:20): o filho de Deus que pecou e se humilha.
+   - O pródigo (Lc 15:18): "Pai, pequei", e o pai corre, abraça, beija e veste.
+
+**Aplicações**
+- **Para a vida pessoal:** cumprir os votos feitos na doença ou no perigo; confessar sem desculpas e sem duplicidade, mostrando o arrependimento na vida.
+- **Para a família:** pais e pastores não querem ficar junto à cama perguntando se o filho foi salvo; convertam-se agora, com evidências claras.
+- **Apelo:** como o pródigo, volte para casa: o Pai o verá de longe e nunca mandou embora quem veio a Cristo.
+
+**Frase:** "O arrependimento que nasceu na tempestade morreu na calmaria."
+
+---
+
+### Êxodo 10:26 — Nem uma unha ficará para trás
+
+*[Tudo que Jesus comprou, Ele terá | Êxodo 10:26 | C. H. Spurgeon | Sermão 309](https://www.youtube.com/watch?v=qselmgYQpLY) · 46:31 · Sermão nº 309 (confira)*
+
+**Ideia central:** Como Moisés não deixou no Egito nem um casco, Cristo não deixará nada do que comprou com o seu sangue nas mãos de Satanás.
+
+**Esboço homilético**
+- **Título:** Tudo o que Jesus comprou, ele terá
+- **Proposição:** Cristo não aceita parte: terá o homem inteiro, a igreja inteira, a herança inteira e o mundo inteiro.
+
+1. **Cristo terá o homem inteiro** — ele não divide o coração com o diabo.
+   - Nenhum pecado poupado, nenhum dever esquecido, nenhuma capacidade fora do altar.
+   - Matar seis ladrões e deixar um vivo na casa ainda é perigo.
+   - Até o corpo será ressuscitado: nem um osso fica para trás.
+2. **Cristo terá a igreja inteira** — o seu sacrifício não pode fracassar.
+   - Não perderá o sofredor, o forte, o fraco nem o que mais se desvia.
+   - "Dos que me deste, nenhum perdi."
+3. **Cristo reconquistará toda a herança perdida em Adão** — e mais.
+   - A imagem de Deus, o seu favor e a comunhão com ele.
+   - A felicidade, a vida, a dignidade de rei, a filiação e a justiça.
+4. **Cristo terá a terra inteira** — Satanás não ficará com nenhuma nação.
+   - Não haverá divisão do império: o evangelho alcançará os povos mais distantes.
+
+**Aplicações**
+- **Para a vida pessoal:** não guardar um "campo do diabo" no coração; orar: "Senhor, toma posse de todas as minhas forças, meus bens e meu tempo".
+- **Para a igreja:** enviar missionários e trabalhar sem aceitar que povo algum fique para o inimigo; consolar os fracos e os desviados: o Pastor não os abandona.
+- **Apelo:** a quem você pertence? Quem deseja ser de Cristo venha como está, confie nele e será dele no dia em que ajuntar as suas joias.
+
+**Frase:** "Cristo jamais dividiu o coração de alguém com o diabo."
+
+---
+
+### Êxodo 11:7 — O Senhor faz diferença entre o Egito e Israel
+
+*[Os Eleitos e os Não Eleitos | Êxodo 11:7 | C. H. Spurgeon | Sermão 305](https://www.youtube.com/watch?v=YSpP6_6dIe4) · 49:40 · Sermão nº 305 (confira)*
+
+**Ideia central:** Deus fez uma diferença eterna entre o seu povo e o mundo, e essa diferença precisa aparecer na vida de cada crente.
+
+**Esboço homilético**
+- **Título:** A diferença que Deus faz
+- **Proposição:** Há um abismo entre o filho de Deus e o ímpio; quanto mais clara a separação, melhor para a igreja e para o mundo.
+
+1. **Qual é a diferença** — não de aparência, mas de essência.
+   - Eterna: decidida na aliança, antes da fundação do mundo.
+   - De natureza: como entre a serpente e o anjo; é preciso nascer de novo.
+   - No trato e na providência: para o crente tudo coopera para o bem; no juízo, ovelhas e bodes.
+2. **Quando a diferença aparece** — em vários momentos da vida.
+   - Na pregação: o evangelho é como um ímã que separa o aço das cinzas.
+   - No batismo e na ceia, e na hora da perda e da tentação.
+   - No pecado: a ovelha se levanta da lama, o porco rola nela; e, sobretudo, na hora da morte.
+3. **Por que a diferença deve ser vista** — o ponto prático do sermão.
+   - A igreja prosperou quando foi separada do mundo (os mártires, Lutero) e decaiu quando se uniu a ele (Constantino).
+   - O testemunho só vale se a vida for diferente: cristãos que comerciam como o mundo ferem Cristo "na casa dos amigos".
+
+**Aplicações**
+- **Para a vida pessoal:** na perda, dizer "o Senhor deu, o Senhor tirou"; no negócio, preferir fechar a loja a ganhar desonestamente; ao cair, levantar-se logo e reparar o mal.
+- **Para a igreja:** não se misturar com o mundo nem apoiar práticas injustas (Spurgeon cita a escravidão e as mentiras do comércio); nadar contra a corrente, como peixe vivo.
+- **Apelo:** não há meio-termo, ou amigo ou inimigo de Deus; creia em Jesus agora e você será contado entre os justos.
+
+**Frase:** "O evangelho descobre o povo de Deus."
+
+---
+
+### Êxodo 11:7 — Separando o precioso do vil
+
+*[Separando lo Precioso de lo Vil | Éxodo 11: 7 | Como Deus separa os Eleitos Spurgeon - Sermón 305](https://www.youtube.com/watch?v=-zWWHWDcplc) · 51:32 · Sermão nº 305 (confira) · narração em espanhol; é o mesmo sermão da ficha 025*
+
+**Ideia central:** O Senhor faz diferença entre o Egito e Israel, e o crente deve tornar essa diferença cada vez mais visível no dia a dia.
+
+**Esboço homilético**
+- **Título:** Separando o precioso do vil
+- **Proposição:** A separação entre o povo de Deus e o mundo é obra eterna da graça, aparece na vida e precisa ser vista para a glória de Cristo.
+
+1. **A diferença** — a mais larga que existe entre os homens.
+   - Antiga: os nomes foram escritos na aliança eterna.
+   - Vital: nova natureza, não só frequência ao culto; "tens de nascer de novo".
+   - No trato de Deus: juiz para o ímpio, Pai para o justificado em Cristo; e no juízo final, trigo e joio.
+2. **Quando ela se vê** — nas horas de prova.
+   - Ao ouvir a Palavra: um esquece, outro é ferido e se converte.
+   - Na ruína do negócio: um se revolta, outro diz "bendito seja o nome do Senhor".
+   - Depois do pecado e no leito de morte: o crente se levanta e parte cantando.
+3. **Por que ela deve ser vista** — para o bem da igreja e do mundo.
+   - Nos tempos dos mártires e de Lutero a igreja floresceu; misturada ao Estado, secou.
+   - O mundo lê o cristão "da primeira à última letra" e aumenta cada falha.
+   - Cristãos que imitam o mundo sustentam males como a escravidão e as mentiras do comércio.
+
+**Aplicações**
+- **Para a vida pessoal:** viver de tal modo que o "tinido do ouro" da graça apareça na prova; não ser peixe morto que desce com a correnteza.
+- **Para a igreja:** guardar o batismo e a ceia como sinais da separação; examinar se a profissão de fé é verdadeira, pois a moeda falsa será pesada na balança de Deus.
+- **Apelo:** não há terceiro grupo: ou amigo ou inimigo de Deus; creia em Jesus e seja um dos justos.
+
+**Frase:** "Estas são as feridas que recebi na casa dos meus amigos."
+
+---
+
+### Êxodo 12:8 — Com ervas amargas o comerão
+
+*[De Deus vem o doce e o amargo - Êxodo 12:8 | Charles Spurgeon | Sermão nº 2727](https://www.youtube.com/watch?v=SiHSxNwaohA) · 44:19 · Sermão nº 2727 (confira)*
+
+**Ideia central:** O Cordeiro é sempre comido com ervas amargas: na vida cristã, o doce de Cristo vem junto com o amargo que nos humilha e nos faz desejar o céu.
+
+**Esboço homilético**
+- **Título:** O doce e o amargo vêm de Deus
+- **Proposição:** Cristo, nosso Cordeiro pascal, é recebido e desfrutado com ervas amargas, e essa mistura é para o nosso bem.
+
+1. **Assim Cristo é recebido no princípio** — fé alegre com arrependimento doloroso.
+   - Tristeza por ter causado a morte do Salvador: "fé de olhos secos" é suspeita.
+   - Desgosto pelos prazeres antigos; restituição do que foi tomado; reconciliação.
+   - Santa ansiedade de não entristecer o Mestre.
+2. **Assim continuamos a nos alimentar dele** — Cristo é mais doce quando somos pequenos aos nossos olhos.
+   - A falsa segurança orgulhosa é perigosa; melhor a humildade que treme.
+3. **Assim são todos os dons de Deus** — nenhum doce sem algo amargo.
+   - Davi e Salomão; sem o amargo construiríamos o ninho aqui.
+4. **Assim é a vida piedosa e o trabalho por almas** — perseguição, falhas e decepções.
+   - Quem é reto recebe ervas amargas do mundo e acha outras no próprio coração.
+   - Não há conversão sem agonia de oração; Deus quebra o orgulho de quem usa.
+5. **Assim será até o fim** — a morte é só o tempero do banquete do céu.
+   - As nuvens fazem a glória do pôr do sol.
+
+**Aplicações**
+- **Para a vida pessoal:** receber Cristo inteiro (Salvador e Rei), hoje, sem o fermento da hipocrisia; restituir o que for de outro.
+- **Para a família:** na formatura, no casamento ou no negócio, esperar também o amargo, que nos guarda de esquecer a Deus.
+- **Para a igreja:** pregar e ensinar na escola dominical com agonia de espírito, não de improviso.
+- **Apelo:** quem está triste tem as ervas amargas; venha agora e coma o Cordeiro.
+
+**Frase:** "Ninguém se afasta de um banquete por causa da salada que é servida com as iguarias."
+
+---
+
+### Êxodo 14:15 — Por que clamas a mim?
+
+*[Pare com esta Oração | Êxodo 14:15 | C. H. Spurgeon | Sermão 2851](https://www.youtube.com/watch?v=b4KZVgEJyK4) · 39:43 · Sermão nº 2851 (confira)*
+
+**Ideia central:** Há hora de orar e hora de agir; a oração não pode tomar o lugar da fé, da obediência e do arrependimento.
+
+**Esboço homilético**
+- **Título:** Pare de orar e marche
+- **Proposição:** Deus pergunta "por que clamas a mim?" quando a oração vira desculpa para não crer, não obedecer ou não receber o que ele já deu.
+
+1. **Quando a oração fica fora de hora** — chegou o tempo de receber, achar e entrar.
+   - Pedir segurança sobre uma promessa clara é duvidar de Deus; o certo é crer.
+   - "Orar sobre" um dever claro (batismo, membresia, culto doméstico) é fuga: vá e faça.
+2. **Respostas pobres à pergunta "por que oro?"** — examine a sua oração.
+   - Por costume aprendido da mãe: palavras de papagaio não salvam.
+   - Por achar que a oração tem mérito: isso empurra a cruz de Cristo para o fundo.
+3. **Respostas que revelam ignorância** — oração no lugar do evangelho.
+   - Orar em vez de abandonar o pecado: corte a mão, arranque o olho.
+   - Orar em vez de crer: Deus não fará outro caminho de salvação.
+   - Esperar ficar "apto": a única aptidão é a culpa, a sujeira e a necessidade.
+4. **Boas razões para orar** — a resposta do próprio Spurgeon.
+   - Oro porque não consigo deixar de orar; porque me deleito nisso; porque tenho grandes necessidades.
+   - Porque não sou nada e quero chegar ao grande "Eu Sou".
+
+**Aplicações**
+- **Para a vida pessoal:** parar de "orar sobre" o que já está claro na Palavra e obedecer hoje; ter uma vida de oração que suportaria ser ouvida, como a do soldado escocês.
+- **Para a família:** quem sabe que deve ter culto doméstico, comece, em vez de procurar uma brecha.
+- **Para a igreja:** crentes que ainda não foram batizados nem se uniram à igreja, deem o passo.
+- **Apelo:** não é para orar que ele exorta, mas para obedecer ao evangelho: creia no Senhor Jesus Cristo e siga perdoado.
+
+**Frase:** "Nunca pode ser presunção acreditar em Deus; é presunção duvidar dele."
+
+---
+
+### Êxodo 16:4 — O maná: pão do céu a cada dia
+
+*[Como Deus Capacita nossa Mente | Sermão nº 2332 | C. H. Spurgeon | Êxodo 16.4](https://www.youtube.com/watch?v=f4XEOXbBDy0) · 36:44 · Sermão nº 2332 (confira)*
+
+**Ideia central:** Pelo maná Deus ensinou a Israel quem ele é, provou a fé do povo e nos ensina a depender dele, no pão e na graça, dia após dia.
+
+**Esboço homilético**
+- **Título:** A escola do maná
+- **Proposição:** O pão diário do deserto revela o caráter de Deus e nos treina numa vida de dependência alegre.
+
+1. **O que Deus ensinou de si mesmo** — o maná como lição sobre Deus.
+   - Seu cuidado pessoal e diário: cada um tinha a sua medida, cada manhã.
+   - Sua grandeza e liberalidade: 40 anos de pão de graça, sem preço.
+   - Sua imutabilidade, sabedoria e bondade: sempre igual, na medida certa, doce como mel.
+2. **Como o maná provou o povo** — "para que eu o prove".
+   - Só o suficiente para o dia: sem reserva e sem lugar para a ganância.
+   - Na sexta, o dobro: uns não guardaram quando deviam, outros guardaram quando não deviam.
+   - Graça guardada "para seis semanas" cheira a orgulho.
+3. **O que o maná ensina sobre as coisas materiais**
+   - Tudo vem de Deus e ele não falhará; mas é preciso recolher e trabalhar; e estar contente.
+4. **O que o maná ensina sobre o alimento espiritual** — Cristo, o pão do céu.
+   - Buscá-lo cedo e todo dia; experiência velha é comida fria.
+   - Recolher de joelhos, mesmo pouco, e usar logo: orar a promessa, cumprir o dever.
+   - O domingo é a porção dobrada.
+
+**Aplicações**
+- **Para a vida pessoal:** levantar cedo para a Bíblia, mesmo que tire uma hora do sono; viver da graça de hoje, sem orgulho de reservas.
+- **Para a família:** no luto ou na falta de dinheiro, lembrar que "Jeová ainda vive" e que o maná não falhou em 40 anos.
+- **Para a igreja:** agradecer pelos domingos e ir à casa de Deus para voltar com o cesto cheio.
+- **Apelo:** quem nunca provou o pão do céu, que o Senhor o vivifique pelo seu Espírito.
+
+**Frase:** "A vida mais elevada é a vida de dependência de Deus."
+
+---
+
+### Êxodo 28:36-38 — A iniquidade das coisas santas
+
+*[O Pecado Que Veio Para Adorar - Êxodo 28:36-38 | Charles Spurgeon](https://www.youtube.com/watch?v=qvtM5W5HzWU) · 46:53 · Sermão nº 2153 (número dado na narração; confira)*
+
+**Ideia central:** Até as nossas orações e ofertas estão manchadas de pecado, mas Cristo, nosso Sumo Sacerdote, leva essa iniquidade e, por sua santidade, faz que nós e o nosso serviço sejamos aceitos.
+
+**Esboço homilético**
+- **Título:** Santidade ao Senhor na testa de Cristo
+- **Proposição:** Não é o que está na nossa testa, mas o que está na testa de Cristo, que nos torna aceitos diante de Deus.
+
+1. **Um assunto triste: a iniquidade das coisas santas** — mesmo o que é sagrado está manchado.
+   - São sagradas pela ordem de Deus e pela intenção sincera, mas há pecado em todas.
+   - Omissões, falta de vida e de reverência, pensamentos vagos, fervor fingido, incredulidade na oração.
+   - Orgulho do que fizemos e desprezo das "rolas" dos outros; sob o "microscópio" de Deus a agulha polida é ferro áspero.
+2. **Um assunto alegre: o Sumo Sacerdote que leva a iniquidade** — a lâmina de ouro.
+   - Cristo é perfeito, escolhido e ungido; dá-nos coração, ombros, pés e mente.
+   - Sua santidade é preciosa, permanente, gravada e "sempre sobre a testa".
+   - Deus nos aceita primeiro e depois aceita as nossas orações, lágrimas, ofertas e trabalho.
+3. **Lições do símbolo**
+   - Humildade: as nossas boas obras guardadas apodrecem como o maná.
+   - Perigo de ir a Deus sem o Sacerdote: a lepra subiu à testa de Uzias.
+   - Vestir-se de Cristo para servir; e conforto para o pecador.
+
+**Aplicações**
+- **Para a vida pessoal:** confessar as falhas até das melhores orações; não faltar ao culto por qualquer chuva ou dor de cabeça; amarrar os pensamentos à cruz durante a adoração.
+- **Para a igreja:** orar em público com verdade, não por "lista de mercadorias"; ir à escola dominical vestido de Cristo, não de si mesmo.
+- **Apelo:** pecador esfarrapado, esconda-se em Cristo, que ainda veste as suas belas vestes por você.
+
+**Frase:** "É terrível ser mais eloquente do que gracioso."
+
+---
+
+### Êxodo 30:7-8 — O incenso e as lâmpadas
+
+*[A Luz Não Brilha Sem Oração - Êxodo 30:7, 8 | Charles Spurgeon | Sermão nº 1710](https://www.youtube.com/watch?v=6NhTfaxs4S8) · 51:51 · Sermão nº 1710 (confira)*
+
+**Ideia central:** Deus uniu o incenso e a luz: a intercessão de Cristo e a obra do Espírito, a oração e o conhecimento, a oração e o ministério da Palavra.
+
+**Esboço homilético**
+- **Título:** A luz não brilha sem oração
+- **Proposição:** Como Arão acendia as lâmpadas e queimava incenso na mesma hora, nunca devemos separar a luz da verdade do perfume da oração.
+
+1. **A intercessão de Cristo e a obra do Espírito andam juntas** — o altar de ouro ao lado do candelabro.
+   - Juntas na história: Cristo subiu para interceder e o Espírito desceu no Pentecostes.
+   - Juntas hoje: Cristo advoga junto a Deus, o Espírito junto aos homens.
+   - Juntas na oração: o Espírito ensina o que pedir e Cristo a perfuma e apresenta.
+2. **Oração e conhecimento andam juntos**
+   - A oração precisa de conhecimento: de Deus, de Cristo, do pecado, das fraquezas e das promessas.
+   - O conhecimento precisa virar oração: cada verdade, cada descoberta do pecado e cada sermão.
+3. **Oração e ministério andam juntos** (v. 7-8)
+   - Ao preparar as lâmpadas: estudar e orar; o incenso cobre o cheiro do pavio.
+   - Ao acender as lâmpadas: a igreja ora enquanto o pregador prega, como no Pentecostes.
+
+**Aplicações**
+- **Para a vida pessoal:** transformar a leitura bíblica e cada sermão em oração; pleitear as promessas: "Faze como disseste".
+- **Para a igreja:** professores e pregadores, "estudem-se até a morte e depois orem-se vivos de novo"; membros, orem pelo culto, pelos que virão, pelo tema e pelos corações; evitar orações públicas repetidas e mecânicas.
+- **Apelo:** que sejamos uma igreja que ora, e então seremos uma igreja que cresce.
+
+**Frase:** "É necessária a Trindade para fazer uma oração cristã."
+
+---
+
+### Êxodo 33:18 — Mostra-me a tua glória
+
+*[Esconda-me na Fenda da Rocha - Êxodo 33:18 | Charles Spurgeon](https://www.youtube.com/watch?v=KLYQ9aBE5c8) · 38:45 · Sermão nº 3120 (número dado pela narração; confira)*
+
+**Ideia central:** Deus respondeu ao maior pedido de Moisés mostrando a sua bondade soberana, escondendo a sua face e protegendo o servo na fenda da rocha, que é Cristo.
+
+**Esboço homilético**
+- **Título:** Escondido na fenda da rocha
+- **Proposição:** Só quem está escondido em Cristo pode ver a glória de Deus e viver.
+
+1. **A oração** (v. 18) — o maior pedido que um homem já fez a Deus.
+   - Nasceu da comunhão íntima e da vitória na intercessão pelo povo.
+   - Moisés pediu antes o menor (v. 13: "mostra-me o teu caminho"); a fé cresce e pede cada vez mais.
+2. **Uma manifestação graciosa** (v. 19) — Deus mostra a sua bondade como a sua glória.
+   - Bondade na criação, com os homens e, acima de tudo, na cruz.
+   - Bondade unida à soberania: "terei misericórdia de quem eu tiver misericórdia".
+3. **Uma ocultação graciosa** (v. 20) — "ninguém verá a minha face e viverá".
+   - Há graça no que Deus não revela; não ir além da Escritura.
+   - O pecador não suporta a face do Juiz; nem o santo, na carne, suporta o seu brilho.
+4. **Uma proteção graciosa** (v. 22) — a fenda da rocha.
+   - A rocha é Cristo, ferido por nós; ali se vê Deus sem morrer.
+
+**Aplicações**
+- **Para a vida pessoal:** cultivar a oração secreta e voltar a Deus com pedidos cada vez maiores, animado pelas respostas passadas.
+- **Para a igreja:** pregar a graça soberana inteira, bondade e soberania juntas, sem medo de ofender.
+- **Apelo:** a morte vem no cavalo amarelo; deixe as suas obras e corra para a fenda da rocha, a cruz de Cristo.
+
+**Frase:** "A bondade de Deus é a glória de Deus."
+
+---
+
+### Números 6:22-27 — A bênção sacerdotal
+
+*[A Benção | Números 6:22-27 | C. H. Spurgeon | Sermão 2170](https://www.youtube.com/watch?v=R56f38G0bVU) · 48:49 · Sermão nº 2170 (número dado pelo canal; confira)*
+
+**Ideia central:** A bênção de Arão aponta para Cristo, o Sumo Sacerdote que abençoa o seu povo de verdade, em nome do Deus triúno, com a garantia do próprio Deus.
+
+**Esboço homilético**
+- **Título:** O Senhor te abençoe
+- **Proposição:** Em Cristo, o povo de Deus vive debaixo de uma bênção certa, contínua e pessoal.
+
+1. **O caráter geral da bênção** — o que ela é.
+   - Vem por um sacerdote e é selada com sangue: só há bênção pelo sacrifício de Cristo.
+   - É intercessão e é mais: um decreto pronunciado com autoridade.
+   - É certa (Deus escolheu o sacerdote e as palavras), contínua (de geração em geração) e frequente.
+2. **A bênção em si** (v. 24-26) — as três frases.
+   - Vem de Deus, não do homem; o nome do Senhor três vezes lembra o Pai, o Filho e o Espírito.
+   - "Te abençoe e te guarde": a guarda do Pai; "faça resplandecer o seu rosto": a graça do Filho; "levante o seu rosto e te dê a paz": a comunhão do Espírito.
+   - Está no singular: é para cada crente tomar como sua.
+3. **O amém divino** (v. 27) — "e eu os abençoarei".
+   - Deus põe o seu nome sobre o povo e confirma a bênção dos seus servos.
+   - Abençoa na aflição, na prosperidade, na velhice e na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** buscar a bênção de manhã, de noite e no meio do trabalho; não se contentar com a palavra de um homem, ir até o Mestre.
+- **Para a família:** pais e avós podem abençoar os filhos em nome de Deus, e Deus confirma essas bênçãos.
+- **Para a igreja:** cada crente pode ser um canal da bênção para os outros.
+- **Apelo:** quem não crê em Cristo está fora da bênção; que isso o leve a buscá-la nele.
+
+**Frase:** "Ser apoiado por Deus é melhor que ser elogiado por príncipes."
+
+---
+
+### Números 6:23-27 — O Senhor te abençoe e te guarde
+
+*[O Senhor te Abençoe e te Guarde - Nm 6:23-27 e 2 Co 13:14 | Charles Spurgeon | Sermão nº 3371](https://www.youtube.com/watch?v=_20TR7_nvVc) · 45:27 · Sermão nº 3371 (número dado pelo canal; confira) · dois textos: Números 6:23-27 e 2 Coríntios 13:14; pregado na última quinta-feira do ano*
+
+**Ideia central:** Para fechar o ano, Spurgeon põe lado a lado a bênção de Arão e a bênção apostólica: as duas trazem ao povo de Deus o Pai, o Filho e o Espírito.
+
+**Esboço homilético**
+- **Título:** Duas bênçãos para começar o ano
+- **Proposição:** Quem descansa em Cristo pode entrar no ano novo debaixo da bênção, da graça, do amor e da comunhão do Deus triúno.
+
+1. **A bênção de Arão** (Nm 6:24-26) — o nome do Senhor três vezes.
+   - "Te abençoe e te guarde": quando Deus abençoa, ele faz o bem; é ele quem nos guarda de cair em pecado.
+   - "Faça resplandecer o seu rosto e tenha misericórdia": Deus reconciliado conosco em Cristo, e daí a graça.
+   - "Levante o seu rosto e te dê a paz": o gozo consciente do seu favor e a paz que excede o entendimento.
+2. **A bênção do Novo Testamento** (2 Co 13:14) — na ordem da experiência.
+   - Começa pela graça de Cristo, porque é por ele que se chega ao Pai.
+   - Depois o amor do Pai, que não foi comprado na cruz, mas é fonte eterna.
+   - Por fim a comunhão do Espírito: parceria em tudo o que ele tem.
+3. **As duas comparadas** — a segunda é mais clara, mais profunda e mais ampla ("com todos vós").
+   - O silêncio de Zacarias anunciou que chegava o verdadeiro Sacerdote e a bênção maior.
+
+**Aplicações**
+- **Para a vida pessoal:** olhar para o ano novo com esperança, não com medo; desconfiar de si mesmo e pedir a Deus que guarde da queda.
+- **Para a igreja:** a bênção é "com todos vós"; receber a graça pensando nos irmãos, como na Ceia.
+- **Apelo:** levar os dois textos para casa como pão da alma e fazer da vida um cântico de gratidão.
+
+**Frase:** "Nunca somos tão fracos como quando pensamos ser fortes."
+
+---
+
+### Números 13:32; 14:6-7 — Os espias
+
+*[Os Espiões | Números 13:32 | C. H. Spurgeon | Sermão 197](https://www.youtube.com/watch?v=bMCXuDeZl5w) · 40:28 · Sermão nº 197 (número dado pelo canal; confira) · textos: Números 13:32 e 14:6-7*
+
+**Ideia central:** Canaã é figura da vida no evangelho; o mundo julga a terra pelo relatório que os cristãos trazem com a vida diária, e cada crente deve ser um Calebe ou um Josué.
+
+**Esboço homilético**
+- **Título:** Que relatório a sua vida dá da boa terra?
+- **Proposição:** O cristão fala bem ou mal do evangelho, não com a boca, mas com a vida.
+
+1. **Uma advertência ao mundo** — não há desculpa em julgar o evangelho só pelos outros.
+   - Deus deu a sua Palavra: "provai e vede", não espere pelo exemplo alheio.
+   - No juízo, cada um responde por si; Cristo nunca foi incoerente.
+2. **Os maus espias** (13:32) — os que difamam a terra.
+   - O crente sombrio, que só fala de leões e gigantes e entristece a casa.
+   - O hipócrita de grande profissão e vida torta nos negócios e no lar.
+   - Todos nós, quando caímos em ira, orgulho ou alguma falta.
+3. **Os bons espias** (14:6-7) — os que dizem "a terra é muitíssimo boa".
+   - O velho cego que serviu a Deus 56 anos e nunca o viu falhar; a enferma serena no leito.
+   - O comerciante honesto e generoso; a esposa mansa que ganhou o marido; o empregado que faz o trabalho bem feito.
+4. **Por que dar bom testemunho** — razões fortes.
+   - Cada incoerência desonra Cristo, não só a nós; o mundo repara mais nas nossas quedas.
+   - Um mau relatório desfaz muito do bem de dez fiéis.
+
+**Aplicações**
+- **Para a vida pessoal:** lavar o rosto da tristeza e mostrar a alegria do Senhor; ser íntegro nos negócios.
+- **Para a família:** pai que não torna o domingo pesado; esposa que, pela mansidão, prega ao marido.
+- **Para a igreja:** acolher o novo convertido com alegria, não com profecias de desgraça; vigiar, porque o Senhor vem.
+- **Apelo:** quem nunca professou a fé não tem desculpa; a sinceridade de não prometer nada não diminui a culpa.
+
+**Frase:** "Digam o que quiserem de nós, mas não abusem do nosso Mestre."
+
+---
+
+### Deuteronômio 7:19-20 — Os vespões que Deus envia
+
+*[Mate o Pecado ou ele te Matará | Sermão 673 | C. H. Spurgeon | Deuteronômio 7:19,20](https://www.youtube.com/watch?v=wrJwjb2P09o) · 55:54 · Sermão nº 673 (número dado pelo canal; confira)*
+
+**Ideia central:** A conquista de Canaã é figura da vida cristã: Cristo tem direito sobre todo o nosso ser, mas o pecado ainda está de posse; Deus manda os "vespões", as aflições diárias, para tirar os pecados escondidos.
+
+**Esboço homilético**
+- **Título:** Mate o pecado ou ele matará você
+- **Proposição:** O crente não faz trégua com nenhum pecado, e Deus usa até os problemas de cada dia para expulsá-los.
+
+1. **A guerra contra o pecado** — Cristo comprou corpo, alma e espírito.
+   - Nenhum pecado pode ser poupado com a desculpa de "é o meu temperamento"; o orgulho do cristão é repugnante.
+   - Sem desânimo: a obra maior, a saída do Egito, Cristo já fez na cruz.
+   - A santificação não é instantânea; a luta começa quando o pecado é perdoado e dura a vida toda.
+2. **Os pecados que ficam escondidos** (v. 20) — os que "se esconderam de vós".
+   - Incredulidade, orgulho, ira, descontentamento e idolatria ficam ocultos até a hora da prova.
+   - Não os vemos por amor-próprio, preguiça de nos examinar e o hábito de nos comparar com os outros.
+3. **O meio singular: os vespões** — os problemas diários.
+   - Vespões na família, nos negócios, no corpo; cada um tem a sua picada.
+   - Eles nos levam à oração e às promessas e trazem à tona o pecado que já estava lá.
+   - Vêm da mão de Deus, que pesa cada aflição.
+4. **Uma lição para examinar o coração** — descobrir o pecado pela vara.
+   - Perguntar: que pecado este vespão está apontando em mim?
+
+**Aplicações**
+- **Para a vida pessoal:** não dar outro nome ao pecado; examinar-se olhando para Cristo, não para os irmãos; agradecer a Deus pelos vespões.
+- **Para a família:** o filho difícil ou o lar que fere podem ser vespões que levam à oração e à humildade.
+- **Apelo:** pegar as armas e lutar até o fim; para quem não é salvo, as aflições só endurecem: que a graça mude o seu coração.
+
+**Frase:** "Os problemas do mundo não colocam o pecado no cristão, mas o trazem à tona."
+
+---
+
+### Deuteronômio 8:3 — Nem só de pão (sermão 418)
+
+*[Nem só de Pão Viverá o Homem - Deuteronômio 8:3 | Charles Spurgeon | Sermão 418](https://www.youtube.com/watch?v=91RBAFscSkY) · 51:38 · Sermão nº 418 (número dado pelo canal; confira)*
+
+**Ideia central:** O maná ensina que a vida, do corpo e da alma, não está no pão, mas no poder e na palavra de Deus.
+
+**Esboço homilético**
+- **Título:** Nem só de pão viverá o homem
+- **Proposição:** Deus sustenta o corpo do seu povo pela providência e a alma pela sua Palavra.
+
+1. **A lição da providência** — Israel no deserto, sem comida e sem saída, menos a porta do céu.
+   - A força do pão vem de Deus; as "leis da natureza" são Deus agindo.
+   - Deus não está preso a um meio: faz "milagres sem milagre" (o mártir alimentado pela esposa do juiz, as provisões que chegaram a Henry Erskine).
+   - Por isso nunca se deve pecar com a desculpa de "temos de viver".
+2. **A fome da alma** — o primeiro sinal da vida nova.
+   - É dolorosa, insaciável, impetuosa ("a fome não tem relógio") e crescente.
+   - O resultado é a humildade: o faminto ama ouvir de graça.
+3. **O pão do céu** — a Palavra, lida na Bíblia e servida na pregação.
+   - Necessária para manter a vida, crescer, ter força e ter alegria.
+   - Alimento rico, simples, saudável e abundante, que não enjoa.
+4. **Um privilégio e um dever** — recolher o maná.
+   - Ele caiu fora das tendas: cada um precisa sair e recolher, todo dia, fresco.
+   - Ouvir a Palavra olhando para o pão, não para o pé torto de quem o traz.
+
+**Aplicações**
+- **Para a vida pessoal:** abrir a Bíblia todas as manhãs pedindo o pão de cada dia; guardar um texto curto e ver como Deus o explica nos fatos do dia.
+- **Para a igreja:** não desprezar o púlpito; ir ao culto para ser alimentado, como passarinhos no ninho.
+- **Apelo:** melhor ter fome agora do que ter fome para sempre; o celeiro do céu está aberto: creia em Jesus e será salvo.
+
+**Frase:** "Posso morrer de fome, mas não posso pecar."
+
+---
+
+### Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
+
+*[Nem só de pão viverá o homem | Sermão nº 2577 | C. H. Spurgeon | Deuteronômio 8.3](https://www.youtube.com/watch?v=oy0myFHoVM4) · 45:47 · Sermão nº 2577 (o título diz 2577 e a narração diz 2557; confira)*
+
+**Ideia central:** A vida vem de Deus e não do pão; e a alma vive, cresce e chega ao céu alimentada de toda a palavra que sai da boca do Senhor.
+
+**Esboço homilético**
+- **Título:** De toda palavra que sai da boca de Deus
+- **Proposição:** A Palavra de Deus inteira é o alimento de que a alma vive, não um objeto de curiosidade ou de briga.
+
+1. **O sentido natural** — o sustento depende de Deus, não do pão.
+   - Na tentação, Jesus usou esta espada; melhor morrer do que pecar para "ter de viver".
+   - Deus usa os meios (pão, remédio), mas é ele quem age por eles ou sem eles.
+2. **A palavra de Deus** — o que ela é.
+   - Expressão da sua vontade (ele diz e acontece), da sua verdade (nunca falha) e de si mesmo: Cristo é o Verbo.
+   - Ler a Escritura como vinda fresca da boca do Pai; ela é inspirada até a letra.
+3. **O uso da palavra** — viver dela.
+   - Como o esquilo vive na sua árvore: casa, comida e remédio da alma.
+   - Não é para enfeite, para latir em discussões nem para especular sobre o futuro.
+   - Por ela nascemos, somos sustentados, crescemos e seremos aperfeiçoados.
+4. **A adaptação da palavra** — "toda" palavra.
+   - Doutrina (até o pó de diamante tem valor), preceitos, promessas (o talão de cheques da fé), histórias, profecias e até as advertências que ferem.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia toda, também o que ainda não entende; usar as promessas conforme a necessidade; quando esfriar, voltar a cear com Cristo.
+- **Para a igreja:** pregar doutrina e dever, e não usar a Bíblia como arma contra os irmãos.
+- **Apelo:** quem busca a vida eterna, busque-a na Palavra e olhe para o sangue de Cristo, para onde Deus está olhando.
+
+**Frase:** "O pior instrumento com que podem derrubar um homem é a Bíblia."
+
+---
+
+### Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
+
+*[Eleição, Santidade e Libertinagem | Deuteronômio 10:14-16 | C. H. Spurgeon | Sermão 303](https://www.youtube.com/watch?v=SiNOJOffkOM) · 50:04 · Sermão nº 303 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus, dono dos céus e da terra, escolheu livremente o seu povo, e essa escolha não leva ao pecado, mas exige e produz um coração circuncidado.
+
+**Esboço homilético**
+- **Título:** Escolhidos para ser santos
+- **Proposição:** A eleição é toda da graça, é justa e é verdadeira, e o seu fruto é a santidade.
+
+1. **A eleição explicada** (v. 14-15) — "tão somente o Senhor se afeiçoou a teus pais".
+   - É espantosa: deixou de lado os anjos caídos e escolheu homens rebeldes; passou por reis e escolheu mendigos.
+   - É livre: não há bondade original nem bondade prevista no eleito (Abraão, adorador de ídolos).
+   - É justa: ninguém merece nada de Deus; o evangelho é oferecido a todos e quem se perde, se perde por não querer vir.
+   - É verdadeira: todo crente a confessa quando ora pelos outros e quando canta "eu o amo porque ele me amou primeiro".
+2. **A eleição na prática** (v. 16) — "circuncidai o vosso coração".
+   - Não leva à libertinagem: os puritanos e reformadores que a creram foram os mais santos.
+   - Eleição é separação: quem foi separado se aparta do pecado.
+   - A nova natureza detesta o pecado; o amor eterno constrange a viver para Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** não ter vergonha desta doutrina, mas honrá-la com uma vida santa; não curvar o joelho a nenhuma pompa do mundo ligada ao vício.
+- **Para a igreja:** pregar toda a verdade, a eleição e a oferta livre do evangelho, sem tirar nem pôr para agradar a ninguém.
+- **Apelo:** a eleição não é desculpa para o incrédulo; quem confiar em Cristo será salvo; beije o Filho e receba hoje a sua misericórdia.
+
+**Frase:** "Se há diferença, quem faz a diferença é o Senhor."
+
+---
+
+### Deuteronômio 32:5 — A marca dos filhos de Deus
+
+*[Sou mesmo filho de Deus? - Deuteronômio 32:5 | Charles Spurgeon | Sermão nº 780](https://www.youtube.com/watch?v=1Pe12o7RdDM) · 42:43 · Sermão nº 780 (número dado pelo canal; confira)*
+
+**Ideia central:** Como a mãe reconhece o filho por uma marca escondida, o filho de Deus se reconhece por uma marca secreta que não se falsifica: a fé verdadeira em Cristo.
+
+**Esboço homilético**
+- **Título:** Sou mesmo filho de Deus?
+- **Proposição:** Roupa, fala e até obras podem enganar; só a fé que recebe Cristo é a marca segura do filho de Deus.
+
+1. **As marcas falsas** — o que muitos tomam por prova de salvação.
+   - Doutrina correta sem vida mudada; consciência do pecado sem fé (Judas também disse "pequei").
+   - Certeza sem exame ("paz, paz", quando não há paz); alegria emotiva, como a semente no solo pedregoso.
+   - Visões, vozes ou a lembrança de um dia especial, que não bastam sozinhas.
+2. **A marca verdadeira** — receber Cristo e crer no seu nome (Jo 1:12).
+   - "Todo aquele que crê que Jesus é o Cristo é nascido de Deus"; as ovelhas ouvem a voz do pastor e o seguem.
+   - É simples, e por isso é de Deus; sem fé, ofertas, lágrimas e orações são palha.
+3. **As manchas do pecado** — o pecado do crente não é igual ao do ímpio.
+   - O crente não peca por gosto nem com premeditação; cai como a ovelha na lama, e não rola nela como o porco.
+   - Não se lembra do pecado com prazer: o coração o fere e ele chora diante da cruz.
+   - Fica mais vigilante onde caiu e foge até da aparência do mal.
+4. **A exortação** — examinar-se diante da eternidade.
+   - Céu ou inferno dependem da resposta; o coração é enganoso, não confie nele cegamente.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer o exame de si mesmo todos os dias; não perguntar "até onde posso ir sem pecar", mas morar longe do mal.
+- **Para a igreja:** não se contentar com ortodoxia nem com emoção; procurar a fé que muda o caráter.
+- **Apelo:** desconfie de si e confie em Jesus; se nunca foi a ele, vá agora; se já foi, vá de novo.
+
+**Frase:** "Desconfie de si mesmo, mas confie em Jesus."
+
+---
+
+### Deuteronômio 33:25 — Como os teus dias, a tua força
+
+*[Como os teus Dias, será a Tua Força | Sermão 210 | C. H. Spurgeon | Deuteronômio 33:25](https://www.youtube.com/watch?v=fg9siX_6hNk) · 51:35 · Sermão nº 210 (número dado pelo canal; confira) · a narração abre com o título "O diabo e a porta secreta na tua mente"*
+
+**Ideia central:** Assim como a noite revela as estrelas, a nossa fraqueza abre espaço para a promessa de Deus: ele dá força na medida exata de cada dia.
+
+**Esboço homilético**
+- **Título:** Força para cada dia
+- **Proposição:** Quem conhece a própria fraqueza pode descansar na força que Deus dá dia após dia, até a morte e além dela.
+
+1. **A fraqueza que o texto supõe** — só a vê quem desce ao poço escuro.
+   - No dever: até o pregador se sente fraco no púlpito e no preparo do sermão.
+   - No sofrimento, no progresso na graça ("o Senhor nos faz crescer para baixo") e na tentação.
+   - Todos têm um calcanhar de Aquiles; Satanás conhece a passagem secreta do castelo, como achou a de Sansão.
+2. **A grande promessa** — "como os teus dias, assim será a tua força".
+   - Garantida: o Deus que fez e sustenta o mundo, que abriu o mar Vermelho, não falha.
+   - Limitada: força para os dias, não para os desejos nem para os medos; graça de segunda-feira na segunda-feira.
+   - Ampla: nos grandes dias, como o de Jó e o de Lutero em Worms, a graça cresce junto com o problema.
+   - Variável e longa: serve para sol e tempestade, para o rio da morte, a ressurreição e a visão de Deus.
+3. **As conclusões** — para os crentes e para os sem Deus.
+   - Crentes jovens e tímidos: não tenham medo de seguir e de se declarar.
+   - Sem Cristo, a força diminui enquanto os dias pesam, e ninguém fortalece na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de fabricar problemas em casa e de pedir graça para males que ainda não chegaram; pedir a força de hoje.
+- **Para a igreja:** quanto mais velho o cristão, menor ele se vê e mais confia em Deus; os veteranos animam os novos.
+- **Apelo:** "o que você fará nas enchentes do Jordão?"; prepare-se para encontrar Deus.
+
+**Frase:** "Não amamos as noites, mas amamos as estrelas."
