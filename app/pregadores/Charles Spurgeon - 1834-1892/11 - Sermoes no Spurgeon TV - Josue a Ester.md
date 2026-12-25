@@ -1,0 +1,1517 @@
+# Sermões no Spurgeon TV: Josué a Ester
+
+*45 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+
+*Em ordem de livro, capítulo e versículo.*
+
+**Índice**
+
+- Josué 1:5 — Como Deus fortalece a tua fraqueza
+- Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
+- Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
+- Juízes 7:13-14 — O pão de cevada que derrubou a tenda
+- Juízes 8:4 — Cansados, mas ainda perseguindo
+- Juízes 13:22-23 — O argumento da mulher de Manoá
+- Juízes 13:23 — Ânimo para os desanimados
+- Juízes 15:18 — A sede de Sansão depois da vitória
+- 1 Samuel 1:15 — Ana, mulher atribulada de espírito
+- 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
+- 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
+- 1 Samuel 15:22 — Obedecer é melhor do que sacrificar
+- 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
+- 1 Samuel 17:36-37 — Como pensa uma mente consagrada
+- 1 Samuel 17:36-37 — Vencendo a batalha mental
+- 2 Samuel 3:36 — A paz de deixar Deus escolher
+- 2 Samuel 3:39 — Ungido, mas fraco
+- 2 Samuel 6:20-22 — A alegria de quem foi escolhido
+- 2 Samuel 7:21 — Conforme o teu próprio coração
+- 2 Samuel 7:27 — A oração achada no coração
+- 2 Samuel 7:27 — Ore para orar
+- 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
+- 2 Samuel 23:5 — Quando o lar não é o que devia ser
+- 1 Reis 9:2-3 — Os pontos essenciais da oração
+- 1 Reis 17:8-9 — A viúva de Sarepta: quando você usa sua última carta
+- 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
+- 1 Reis 19:12-13 — A voz mansa e suave
+- 2 Reis 4:3 — Vasos vazios, e não poucos
+- 2 Reis 5:12 — O senhor Questionamento Maligno
+- 2 Reis 6:17 — Senhor, abre-lhe os olhos
+- 2 Reis 7:2 — Cuidado com a incredulidade
+- 2 Reis 7:19 — A incredulidade que estrangula as orações
+- 2 Reis 7:19 — A incredulidade, obra-prima de Satanás
+- 2 Reis 13:19 — O perigo de parar na terceira flecha
+- 2 Reis 17:25, 33-34 — A falsa conversão
+- 2 Reis 18:4-5 — Neustã: quebrando a serpente de bronze
+- 2 Reis 20:12-13 — O pecado de Ezequias diante dos babilônios
+- 1 Crônicas 13:8 — O fracasso, o temor e a alegria de Davi
+- 1 Crônicas 15:13 — A rotura por não buscar a Deus segundo a sua ordem
+- 2 Crônicas 6:28-30 — A oração e a nossa dor secreta
+- 2 Crônicas 28:23 — Ruínas: os deuses que arruinaram Acaz
+- 2 Crônicas 31:21 — De todo o coração
+- 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
+- Neemias 1:11 — Os servos que desejam temer o nome de Deus
+- Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
+
+---
+
+### Josué 1:5 — Como Deus fortalece a tua fraqueza
+
+*[Como Deus Fortalece tua Fraqueza | Sermão nº 1214 | C. H. Spurgeon | Josué 1.5](https://www.youtube.com/watch?v=Bbm1v60e1sY) · 49:12 · Sermão nº 1214 (número dado pelo canal; confira)*
+
+**Ideia central:** Quem está no caminho do dever pode tomar para si a promessa feita a Josué: Deus não deixa nem desampara os seus.
+
+**Esboço homilético**
+- **Título:** Não te deixarei nem te desampararei
+- **Proposição:** A presença fiel de Deus transforma a nossa fraqueza em força para a obra que ele nos deu.
+
+1. **O consolo oportuno para Josué** (v. 5) — a promessa veio na hora exata.
+   - Diante da própria fraqueza, depois de um homem como Moisés.
+   - Diante de gigantes, cidades muradas e de um povo infiel.
+2. **Quando a promessa é nossa** — o poço aberto para um serve a todos.
+   - Quando fazemos a obra de Deus, ou fazemos do trabalho comum uma obra para ele.
+   - Quando pomos Deus em nossos planos e andamos em obediência (v. 7).
+3. **O que a promessa não exclui** — não nos livra de tudo.
+   - Não dispensa o esforço nem o bom senso.
+   - Não impede derrotas (Ai), provas, sofrimento nem morte dura.
+4. **O que a promessa significa** — o trabalho não é em vão e não ficaremos sós.
+   - Um único convertido pode valer por mil.
+   - Na velhice e na doença, ele estará ao lado.
+5. **Por que ela se cumprirá** — a palavra, o caráter e o amor de Deus.
+   - Deus não abandona seus servos na linha de frente, como Davi fez com Urias.
+   - A honra do seu nome e o amor pelos filhos garantem o socorro.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de qualquer empreendimento, conte com a promessa de Deus e a direção do Espírito; e trabalhe com afinco.
+- **Para a família:** cuidar dos filhos e ensiná-los no temor do Senhor é servir a Deus tanto quanto liderar um exército.
+- **Para a igreja:** continue a obra discreta, a classe pequena, a pregação simples; nenhuma palavra do evangelho dita com fé cai por terra.
+- **Apelo:** a alma faminta é bem-vinda à mesa das promessas: venha, aceite a expiação de Cristo e comece uma vida de fé.
+
+**Frase:** "Trabalhar como se tudo dependesse de você, então confiar em Deus sabendo que tudo depende dele."
+
+---
+
+### Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
+
+*[Não consigo superar esse hábito pecaminoso | Josué 17:18 | C. H. Spurgeon | Sermão 2049](https://www.youtube.com/watch?v=Me06xY0jSxk) · 49:36 · Sermão nº 2049 (número dado pelo canal; confira)*
+
+**Ideia central:** O crente entrou na herança, mas ainda há cananeus na terra: todo pecado deve, pode e será expulso pela graça de Deus.
+
+**Esboço homilético**
+- **Título:** Os carros de ferro do pecado
+- **Proposição:** Nenhum pecado pode ser tolerado, porque Cristo morreu para nos livrar de todos eles.
+
+1. **Devemos expulsá-los** (v. 18) — é ordem de Deus; nenhum pecado pode ser poupado.
+   - Todo pecado é nosso inimigo e foi o punhal que matou o Salvador.
+   - Não se pode ter Cristo e abraçar um pecado; um só elo da corrente ainda prende.
+   - Os "carros de ferro": hábito antigo, temperamento, tentação repentina, medo da zombaria e a ideia de que certo pecado é irresistível.
+2. **Eles podem ser expulsos** — será um milagre, mas Deus já fez maiores.
+   - Fomos ressuscitados dos mortos e capacitados a crer.
+   - Já vencemos muitos pecados e vimos irmãos ásperos ficarem doces e maduros.
+   - Chame as reservas: o poder eterno está ao alcance da oração.
+3. **Eles serão expulsos** — a palavra do Rei dos reis garante.
+   - Cristo morreu para apresentar uma igreja sem mancha nem ruga.
+   - Cristo intercede, e o Espírito é dado para nos santificar.
+
+**Aplicações**
+- **Para a vida pessoal:** não diga "não consigo evitar" nem "é o meu jeito"; justamente por ser natural, vigie em dobro e concentre toda a força contra esse pecado.
+- **Para a igreja:** o batismo declara que estamos mortos para os velhos pecados; um evangelho que não nos torna santos nada fez por nós.
+- **Apelo:** apegue-se à promessa "pouco a pouco os expulsarei": vença um pecado hoje e outro amanhã, até o último cair aos pés de Cristo.
+
+**Frase:** "Você pode ter Cristo e abandonar seu pecado, mas não pode ter Cristo e abraçar seu pecado."
+
+---
+
+### Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
+
+*[Quando Deus nos ensina a orar | Juízes 1:12-15 | C. H. Spurgeon | Sermão 2312](https://www.youtube.com/watch?v=MgpDLv39_5Q) · 39:54 · Sermão nº 2312 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Acsa foi a Calebe pedir fontes de água, o filho de Deus pode ir ao Pai com pedidos claros, confiantes e cheios de gratidão.
+
+**Esboço homilético**
+- **Título:** Dá-me também fontes de água
+- **Proposição:** O Pai do céu se alegra em ouvir pedidos definidos e dá acima do que pedimos.
+
+1. **O preparo antes da oração** (v. 13-14) — ela sabia o que queria.
+   - Antes de orar, saiba o que você precisa.
+   - Busque quem ore com você: marido, esposa, irmãos.
+   - Lembre que vai a um Pai, com reverência e desejo nos olhos.
+2. **O encorajamento** (v. 14) — "Que queres?"
+   - É preciso saber o que queremos e pedir: Deus dá por meio do pedido.
+   - O Pai tem prazer em ouvir o filho pedir.
+3. **A oração em si** (v. 15) — "dá-me uma bênção".
+   - Gratidão misturada ao pedido: "pois me deste uma terra".
+   - Cada dádiva vira argumento para outra; a terra seca precisa de água.
+   - Pedido específico: fontes, um suprimento contínuo.
+4. **A resposta** (v. 15) — fontes superiores e inferiores.
+   - Deu o que ela pediu, em grande medida e sem repreensão.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de orar, defina o pedido; peça graça para usar bem o dinheiro e os talentos que Deus já deu.
+- **Para a família:** marido e esposa orem juntos pelos filhos; o pai peça fontes de graça para abençoar a casa, como Davi.
+- **Para a igreja:** o pregador e o professor da escola dominical agradeçam pelos ouvintes, mas clamem pelo poder do Espírito sobre a palavra.
+- **Apelo:** se sua herança está seca, vá ao Pai como Acsa; o pecador que só ousa pedir migalhas, venha a Jesus e confie nele.
+
+**Frase:** "Dar não empobrece e reter não enriquece; ele se deleita tanto em dar quanto o sol se deleita em brilhar."
+
+---
+
+### Juízes 7:13-14 — O pão de cevada que derrubou a tenda
+
+*[Vendo a Mão de Deus em Tudo | Juízes 7:13-14 | C. H. Spurgeon - Sermão 1873](https://www.youtube.com/watch?v=Va9UYT9cpgA) · 49:46 · Sermão nº 1873 (número dado pelo canal; confira)*
+
+**Ideia central:** No sonho do midianita, Deus mostra que governa até os detalhes e vence com meios desprezados, para que a glória seja só dele.
+
+**Esboço homilético**
+- **Título:** Um pão de cevada contra Midiã
+- **Proposição:** Deus usa instrumentos fracos e inesperados, e com eles vence completamente.
+
+1. **Uma providência impressionante** (v. 13) — Deus governa até os sonhos.
+   - O homem sonhou, contou o sonho, e Gideão chegou à tenda certa na hora certa.
+   - As rodas da providência estão "cheias de olhos" e trabalham pelo crente.
+2. **O conforto numa coisa pequena** — Gideão se animou com um sonho.
+   - Deus, com bondade, usa coisas simples para nos alegrar.
+   - Mas é pena precisar de sinais quando já temos a palavra e o sangue de Jesus.
+3. **A descoberta animadora** (v. 14) — o inimigo sonhava com a derrota.
+   - Os adversários da verdade são homens fracos e temem o evangelho.
+   - Não tremamos diante de quem treme por nossa causa.
+4. **O sonho e o seu sentido** — o pão de cevada é Gideão.
+   - Deus usa meios desprezados, inesperados e humildes, e fica com a glória.
+   - Seus meios são eficazes: a tenda caiu de vez.
+
+**Aplicações**
+- **Para a vida pessoal:** contra os "midianitas" do pecado no coração, use o pão de cevada da fé: creia em Jesus, que morreu por você.
+- **Para a igreja:** não espere os eruditos e famosos; o menor crente pode ser útil. A arma é a tocha do evangelho puro, a cruz, e a oração pelo Espírito.
+- **Apelo:** cada um com a tocha da verdade na mão e a trombeta do evangelho nos lábios, gritando "Cristo e sua obra na cruz".
+
+**Frase:** "Não somos nada, mas Deus conosco é tudo."
+
+---
+
+### Juízes 8:4 — Cansados, mas ainda perseguindo
+
+*[Cansados, mas não Desanimados | Juízes 8:4 | C. H. Spurgeon | Sermão 2343](https://www.youtube.com/watch?v=6tHEG1JhwLM) · 35:51 · Sermão nº 2343 (número dado pelo canal; confira)*
+
+**Ideia central:** Os trezentos de Gideão estavam exaustos, mas não pararam: a graça faz o crente cansado continuar até o fim da batalha.
+
+**Esboço homilético**
+- **Título:** Cansados, mas ainda perseguindo
+- **Proposição:** O cansaço mostra a fraqueza da carne; a perseverança mostra a força da graça.
+
+1. **A fraqueza da carne: cansados** (v. 4) — até os heróis se cansam.
+   - Perderam o descanso; há também uma "insônia espiritual" de quem se angustia demais.
+   - Fizeram um esforço extraordinário de fé, viveram a tensão da vitória e lutaram o dia todo.
+   - A longa duração cansa mais que a intensidade, e estavam sem alimento.
+2. **A força da graça: ainda perseguindo** — marchavam mais devagar, mas marchavam.
+   - Não desanimaram, não pediram substitutos, não descansaram sobre os louros.
+   - A esperança os movia: quem os trouxe até ali os levaria ao fim.
+   - Vale para o estudante da Palavra, quem luta contra o pecado, o obreiro, quem ora e quem testemunha.
+3. **As lições do exemplo** — como prosseguir.
+   - Sirva ao Senhor com toda a força, mesmo quando cada passo dói.
+   - Sirva quando as dificuldades se multiplicam e os amigos faltam.
+   - Anime-se com as vitórias passadas e espere mais quando estiver mais fraco.
+
+**Aplicações**
+- **Para a vida pessoal:** descanse em Cristo e alimente-se da Palavra; quem só dá e não recebe se esgota.
+- **Para a família:** continue orando pelo marido, pelo filho rebelde, pelo amigo; não solte o anjo antes da bênção.
+- **Para a igreja:** professor, pastor e líder são porta-bandeiras: muitos dependem de que não desmaiem.
+- **Apelo:** quem não pertence a Jesus serve a um senhor cujo salário é a morte; receba o dom gratuito da vida eterna.
+
+**Frase:** "Você nunca trabalhará como Cristo se não puder também descansar como Cristo."
+
+---
+
+### Juízes 13:22-23 — O argumento da mulher de Manoá
+
+*[A Sabedoria que vence minha Depressão | Juízes 13:22-23 | C. H. Spurgeon | Sermão 1340](https://www.youtube.com/watch?v=lH3SC_ZJpTE) · 49:04 · Sermão nº 1340 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando a alma abatida diz "certamente morreremos", a fé responde: se Deus quisesse nos matar, não teria aceitado o sacrifício nem nos mostrado tudo isso.
+
+**Esboço homilético**
+- **Título:** Se o Senhor quisesse nos matar
+- **Proposição:** O sacrifício aceito, as revelações e as promessas de Deus provam que ele não pretende destruir os seus.
+
+1. **Quatro observações sobre Manoá** (v. 22) — o medo depois da visão.
+   - Pedimos bênçãos que nos fazem tremer quando chegam; crescer em graça costuma vir com provação.
+   - A aflição profunda muitas vezes anuncia uma grande bênção.
+   - A fé forte também tem crises (Abraão, Elias).
+   - É uma misericórdia ter um cônjuge crente que nos anime.
+2. **Sacrifícios aceitos** (v. 23) — o fogo caiu sobre a oferta, não sobre eles.
+   - Deus aceitou Cristo em nosso lugar; a cruz não pode ser anulada.
+   - Também aceitou nossas orações, nossa consagração e nosso serviço.
+3. **Revelações graciosas** — "nem nos teria mostrado todas estas coisas".
+   - Mostrou nosso pecado, como uma vela num porão imundo, para limpá-lo.
+   - Mostrou a vaidade do mundo, a preciosidade de Cristo e nos deu sede de santidade.
+4. **Promessas preciosas** — "nem nos teria revelado tais coisas".
+   - Em toda depressão há uma promessa que chega ao fundo, como "não te deixarei".
+
+**Aplicações**
+- **Para a vida pessoal:** ao pedir santidade, peça aceitando o caminho que Deus escolher; na tristeza, lembre das orações já respondidas.
+- **Para a família:** jovens, escolham com cuidado o cônjuge; marido e mulher crentes se sustentam um ao outro.
+- **Para a igreja:** antes de usar o pregador ou a professora, Deus os esvazia e mostra a fraqueza deles.
+- **Apelo:** ao perturbado não convertido: Deus o trouxe a ouvir de Cristo; ore "Pai, perdoa-me por amor de Cristo" e confie no Filho.
+
+**Frase:** "Céus nublados prenunciam uma chuva de misericórdia."
+
+---
+
+### Juízes 13:23 — Ânimo para os desanimados
+
+*[Ânimo para os Desanimados | Juízes 13:23 | C. H. Spurgeon | Sermão 440](https://www.youtube.com/watch?v=fpRyDvQRZ1c) · 36:11 · Sermão nº 440 (número dado pelo canal; confira)*
+
+**Ideia central:** A fé mais forte vacila, mas o crente forte deve levantar o fraco com as mesmas razões da mulher de Manoá: o sacrifício aceito, o que Deus mostrou e o que ele prometeu.
+
+**Esboço homilético**
+- **Título:** Ele não nos teria mostrado tudo isso
+- **Proposição:** Quem foi aceito em Cristo não será abandonado, nem no aperto da vida, nem na luta da alma, nem na morte.
+
+1. **A fé mais forte tem horas de vacilação** (v. 22) — Manoá, que creu sem ver, teme morrer.
+   - Até Abraão e Elias mostraram a bandeira branca da incredulidade.
+2. **As vacilações vêm logo depois das alegrias** — do batismo de Jesus ao deserto.
+   - Deus não dá armas aos seus para brincar; o Cenáculo fica perto do Getsêmani.
+3. **Feliz quem tem alguém para levantá-lo** (v. 23) — a esposa foi ajudadora idônea.
+   - Use a sua fé forte como sais para quem desmaia ao seu lado.
+   - Console com sabedoria e mansidão; repreenda depois de tirar o irmão da vala.
+4. **Os consolos do texto para o provado** — três razões.
+   - Na aflição temporal: se confiou a ele a alma, confie a loja e a casa; você já passou por cinquenta ondas.
+   - Na aflição espiritual: ele nunca esvaziou uma alma que não quisesse encher.
+   - Perto da morte e após a conversão: ele está ligado pelo sangue da aliança.
+
+**Aplicações**
+- **Para a vida pessoal:** tenha um "talão de cheques" das promessas; na aflição, procure na Bíblia a promessa certa para o seu caso.
+- **Para a família:** marido, esposa, filha, irmão: fale com carinho ao familiar que anda na escuridão.
+- **Para a igreja:** seja um Barnabé, filho da consolação, para o irmão do banco ao lado; não empurre quem está caindo.
+- **Apelo:** jovem crente no pântano do desânimo: volte a Cristo como pecador perdido e lave-se de novo na fonte; creia e será salvo.
+
+**Frase:** "Se você hoje à noite está no primeiro estágio do desespero, você está no primeiro estágio da esperança."
+
+---
+
+### Juízes 15:18 — A sede de Sansão depois da vitória
+
+*[Você Não Chegou Até Aqui Para Morrer Agora - Juízes 15:18 | Charles Spurgeon | Sermão nº 3131](https://www.youtube.com/watch?v=_et_KkpBnRo) · 31:13 · Sermão nº 3131 (número dado pelo canal; confira)*
+
+**Ideia central:** O Deus que deu grandes vitórias no passado não deixará o seu servo morrer de sede no problema pequeno de hoje.
+
+**Esboço homilético**
+- **Título:** Tu deste esta grande vitória, e agora morrerei de sede?
+- **Proposição:** As libertações passadas são a garantia de que Deus nos livrará da dificuldade presente.
+
+1. **Vocês já tiveram grandes libertações** (v. 18) — "montes sobre montes".
+   - Os montes de pecados, todos mortos por Cristo.
+   - Os montes de medos, de tentações e de tristezas, dos quais o Senhor nos livrou.
+2. **Novos problemas virão e assustarão** — Sansão estava com sede.
+   - O braço que matou mil não abre uma fonte; um problema pequeno pode pesar mais.
+   - Depois da vitória vem a reação (Jacó mancando, Davi "hoje fraco"): Deus nos ensina a nossa pequenez.
+   - Que tolos somos: o céu é nosso, e choramos por um espinho no dedo.
+3. **Vocês ainda estão seguros** — duas razões tiradas do texto.
+   - Se Deus nos deixasse cair, os incircuncisos se alegrariam e o nome de Cristo seria desonrado.
+   - Deus já nos libertou e não muda; o oleiro não abandona a porcelana quase pronta.
+   - Até o "caso peculiar" é a trilha comum das ovelhas para o céu.
+
+**Aplicações**
+- **Para a vida pessoal:** caminhe pelo campo de batalha da sua vida, conte os inimigos já mortos e não deixe um aborrecimento pequeno roubar a alegria da salvação.
+- **Para a igreja:** antes da Ceia, lembre-se do que Deus fez e corra a se abrigar atrás dele como o filho atrás do pai.
+- **Apelo:** a quem vive sem Deus: o que fará quando a sede da morte chegar? Olhe para Cristo na cruz, no lugar do pecador, e confie nele.
+
+**Frase:** "Deus não terá obras inacabadas."
+
+---
+
+### 1 Samuel 1:15 — Ana, mulher atribulada de espírito
+
+*[Uma Mulher de Espírito Triste - 1 Samuel 1:15 | Charles Spurgeon | Sermão nº 1515](https://www.youtube.com/watch?v=xBZ8oPDB6cE) · 41:44 · Sermão nº 1515 (número dado pelo canal; confira)*
+
+**Ideia central:** Um espírito triste pode morar num coração piedoso, e Deus faz dessa dor uma fonte de oração, fé e bênção, como fez com Ana.
+
+**Esboço homilético**
+- **Título:** Muitas coisas preciosas num espírito abatido
+- **Proposição:** Na vida do crente, a tristeza consagrada por Deus produz frutos que a alegria fácil não produz.
+
+1. **Muito do que é precioso pode estar ligado a um espírito abatido** (v. 15) — tristeza não é sinal de desfavor.
+   - Ana era piedosa, amável para o marido e mansa diante de Penina e de Eli.
+   - Era ponderada e abençoada pelo Senhor.
+2. **Muito do que é precioso pode nascer de um espírito abatido** — a dor foi escola.
+   - Aprendeu a orar: levou a amargura a Deus, não a ouvidos humanos.
+   - Aprendeu a abnegação: pediu um filho para entregá-lo ao Senhor.
+   - Aprendeu a fé: creu na promessa e já não ficou triste; e conheceu muito de Deus (o cântico de 1Sm 2).
+3. **Muito do que é precioso será dado aos abatidos** — a recompensa.
+   - Oração respondida e graça para criar bem Samuel.
+   - O poder de engrandecer o Senhor, como a concha que aprendeu a música no mar.
+   - Mais filhos depois de Samuel, e a valentia de testemunhar.
+
+**Aplicações**
+- **Para a vida pessoal:** na dor, peça para não se tornar amargo nem estraga-prazeres; unja a cabeça e lave o rosto, e faça da aflição um chamado à oração.
+- **Para a família:** o plano de Deus é um homem e uma mulher; a mãe sábia, formada na dor, cria filhos para Deus.
+- **Para a igreja:** não julgue os tristes como se estivessem sob a ira de Deus; os sábios consideram os aflitos.
+- **Apelo:** se soubessem o que Deus guardou para vocês, não chorariam tanto: em breve rirão de alegria, como Sara.
+
+**Frase:** "Muitas das flores mais doces no jardim da graça crescem à sombra e florescem no gotejar."
+
+---
+
+### 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
+
+*[A Oração do Menino Samuel - 1 Samuel 3:9 | Charles Spurgeon | Sermão nº 586](https://www.youtube.com/watch?v=w_HpgqiDg68) · 47:30 · Sermão nº 586 (número dado pelo canal; confira)*
+
+**Ideia central:** A pequena oração que Eli ensinou a Samuel serve para toda a vida: na infância, na busca da salvação, na caminhada do crente e na hora da morte.
+
+**Esboço homilético**
+- **Título:** Fala, Senhor
+- **Proposição:** Quem ouve a voz de Deus com o coração pronto recebe dele direção, salvação e paz.
+
+1. **A oração de uma criancinha** (v. 9) — Samuel foi criado para ouvir.
+   - Eli cuidou do filho de Ana e descuidou dos próprios filhos.
+   - Ensine a criança a orar com as próprias palavras e nunca a dizer o que não é verdade.
+   - Creia na conversão das crianças: a graça precoce costuma virar graça eminente.
+2. **O clamor de uma alma ansiosa** — fala, Senhor, comigo, agora.
+   - A voz do pregador não basta; só a voz de Deus dá vida.
+   - O jovem, o adulto desviado e o velho devem clamar hoje.
+   - A mensagem é uma só: olhe para Cristo e viva.
+3. **A oração do crente fervoroso** — para direção e verdade.
+   - Nas decisões da vida, leve a dúvida a Deus e renuncie à própria vontade.
+   - Na doutrina e na prática, peça que sua opinião se ajuste à Palavra; Jesus é o único Mestre.
+4. **O espírito do santo que parte** — ouvindo o chamado "sobe aqui".
+   - O crente espera a voz do Mestre e morre em vitória pelo sangue do Cordeiro.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de uma decisão, abra a Bíblia e ore "fala, Senhor"; não pule as passagens que incomodam.
+- **Para a família:** pais, dediquem os filhos a Deus, orem com cada um em particular e ouçam suas orações simples.
+- **Para a igreja:** professores da escola dominical, encorajem o primeiro raio de luz nas crianças.
+- **Apelo:** ninguém além de Jesus: olhe para fora de si, das cerimônias e dos homens, para as feridas do Mestre, e confie só nele.
+
+**Frase:** "Uma onça de obediência vale mais que uma tonelada de aprendizado."
+
+---
+
+### 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
+
+*[Ebenézer! Até aqui nos ajudou o Senhor | 1 Samuel 7:12 | C. H. Spurgeon | Sermão 500](https://www.youtube.com/watch?v=m7qaVC85UuI) · 42:54 · Sermão nº 500 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Samuel ergueu a pedra de Ebenézer, o crente e a igreja devem registrar com gratidão a ajuda de Deus, dando toda a glória ao Senhor e ao Cordeiro.
+
+**Esboço homilético**
+- **Título:** A pedra da ajuda
+- **Proposição:** Quem olha para a mão de Deus no passado ergue um memorial de louvor e caminha confiante para o futuro.
+
+1. **O lugar onde a pedra foi erguida** (v. 12) — o campo da antiga derrota.
+   - Lembrar as derrotas, os pecados e as aflições faz brilhar a misericórdia.
+   - Mispá foi lugar de arrependimento, de clamor por Deus e de renovação da aliança.
+2. **A ocasião em que foi erguida** (v. 9-11) — o ataque ao povo desarmado.
+   - A vitória veio pelo cordeiro oferecido; perseguiram o inimigo até Bete-Car, "casa do cordeiro".
+   - Veio pela oração de Samuel e pelo trovão de Deus, não pela espada.
+3. **A inscrição da pedra** — lida de três modos.
+   - "O Senhor": o povo lutou, mas a glória é só de Deus.
+   - "Até aqui": olhar para trás e ver a longa alameda das misericórdias.
+   - "Até aqui": ainda há caminho, e quem ajudou até agora ajudará até o fim.
+
+**Aplicações**
+- **Para a vida pessoal:** reveja a sua história e reconheça os livramentos de Deus; ao louvar, chore também os próprios pecados.
+- **Para a igreja:** todo fruto, conversões, crescimento, pregadores enviados, nasceu do Cordeiro e da oração; a igreja que toma a glória para si deixa de ver Deus agir.
+- **Apelo:** derramem o óleo do louvor sobre a pedra; e que algum coração duro se entregue hoje a Cristo, a melhor forma de celebrar.
+
+**Frase:** "Vencemos pelo sangue do cordeiro. Que nosso Ebenézer seja erguido honrando-o."
+
+---
+
+### 1 Samuel 15:22 — Obedecer é melhor do que sacrificar
+
+*[Deus Não Aceita Trocas - 1 Samuel 15:22 | Charles Spurgeon](https://www.youtube.com/watch?v=5VjxY7AgtJk) · 40:26 · Sermão nº 686 (número dito na narração, não no título; confira)*
+
+**Ideia central:** Como Saul, muitos querem oferecer a Deus sacrifícios no lugar da obediência; mas o mandamento do evangelho é crer em Cristo, e nada o substitui.
+
+**Esboço homilético**
+- **Título:** Deus não aceita trocas
+- **Proposição:** Ouvir e obedecer a Deus vale mais que qualquer oferta, e para o pecador a obediência é confiar em Jesus.
+
+1. **Uma palavra aos crentes** (v. 22) — nenhuma religião exterior compensa a desobediência.
+   - O dever conhecido e adiado, como o batismo, não se paga com outras obras.
+   - O negócio duvidoso, a igreja infiel tolerada "por utilidade" ou o pecado de estimação anulam a oferta.
+2. **Deus deu um mandamento ao pecador** — "crê no Senhor Jesus Cristo".
+   - É o caminho que Deus escolheu, o único que serve ao culpado e que honra o Filho.
+3. **Em vez de obedecer, muitos oferecem sacrifícios** — a "gordura de carneiros".
+   - Largar prazeres, frequentar cultos e cerimônias, castigar-se, dar esmolas ou confiar em sacerdotes não salva.
+4. **Por que obedecer é melhor** — três razões.
+   - É mais humilde: o filho perdoado vem logo ao beijo do pai.
+   - É mais santo: o soldado que larga o posto para buscar flores falhou.
+   - É eficaz: Naamã só foi curado no Jordão.
+5. **Quem não obedece perece** — e é justo.
+   - Quem recusa comer, beber ou tomar o antídoto morre por si mesmo; mas em Deus está o socorro.
+
+**Aplicações**
+- **Para a vida pessoal:** encare a passagem que você evita e o pecado que defende; obedeça na coisa menor.
+- **Para a igreja:** não avalie as pessoas pelo que dão, mas por ouvirem a Deus; a doação não substitui o "ide e pregai".
+- **Apelo:** grande pecador, há um grande Salvador: olhe para Cristo sangrando na cruz e confie nele agora.
+
+**Frase:** "Deus pôs diante de você uma porta, uma porta aberta na qual está escrito: crê e vive."
+
+---
+
+### 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
+
+*[Vencendo raciocínios carnais](https://www.youtube.com/watch?v=P4we1GAqLlo) · 44:55 · Sermão nº 1253 (número dado pelo canal; confira)*
+
+**Ideia central:** o Deus que nos livrou no passado é o mesmo, e a lembrança dos livramentos é argumento para a fé enfrentar a prova de hoje.
+
+**Esboço homilético**
+- **Título:** O Deus do leão e do urso é o Deus do gigante
+- **Proposição:** quem lembra o que Deus fez e traça o paralelo com a prova presente vence o raciocínio da incredulidade.
+
+1. **Recordações** (v. 34-36) — Davi guardou na memória os livramentos de Deus.
+   - Foi provado no caminho do dever, mais de uma vez e de modos diferentes.
+   - Lutou sozinho, sem nada visível em que confiar, com simplicidade e toda a energia.
+2. **Raciocínio** (v. 37) — o caso do filisteu é igual ao do leão: Deus é o mesmo, o resultado será o mesmo.
+   - O erro é olhar as diferenças e não as semelhanças, ou viver dos feitos passados.
+   - Desculpas da incredulidade: "já não sou jovem", "foi sorte", "não é minha vocação", "os prudentes acham melhor não".
+3. **Resultados** — confiar só em Deus, arriscar tudo de novo e tirar a armadura de Saul.
+   - Voltar à simplicidade: funda e pedras, sem o peso das formalidades.
+   - A vitória: a cabeça de Golias na mão.
+
+**Aplicações**
+- **Para a vida pessoal:** escrever os livramentos de Deus "no mármore", não na água, e usá-los para encarar a dificuldade de hoje.
+- **Para a família:** responder com mansidão ao irmão que despreza, como Davi diante de Eliabe, e sair da discussão inútil.
+- **Para a igreja:** menos comissões e protocolos, mais obreiros simples e ousados; meia dúzia de Davis vale mais que milhares de sonolentos.
+- **Apelo:** ao não convertido, clamar como o cordeiro clama ao pastor: Jesus, o verdadeiro Davi, arranca a presa da boca do leão.
+
+**Frase:** "Escrevemos nossos benefícios na poeira e nossas injúrias no mármore."
+
+---
+
+### 1 Samuel 17:36-37 — Como pensa uma mente consagrada
+
+*[Como Pensa uma Mente Consagrada](https://www.youtube.com/watch?v=-VXVjLafI5w) · 54:15 · Sermão nº 1253 (número dado pelo canal; confira) · outra narração do mesmo sermão da ficha 013*
+
+**Ideia central:** a mente consagrada argumenta a partir dos fatos de Deus: o Senhor que me livrou do leão e do urso me livrará deste filisteu.
+
+**Esboço homilético**
+- **Título:** A lógica da fé diante do gigante
+- **Proposição:** quem lembra os livramentos, traça o paralelo e age com simplicidade vence a batalha da mente antes de vencer o gigante.
+
+1. **Lembranças** (v. 34-36) — Davi guardou fatos, não opiniões, e os opôs ao raciocínio carnal de Saul.
+   - Provações no caminho do dever, de vários tipos, enfrentadas sozinho.
+   - Confiança só no Deus invisível, com toda a energia, e a vitória contada para glória de Deus.
+2. **Argumentos** (v. 37) — mesmo rebanho indefeso, mesmo pastor, mesma força bruta, mesmo Deus: mesmo resultado.
+   - Não fixar os olhos nas diferenças ("agora sou mais velho", "foi um acaso feliz").
+   - Não usar a "falta de aptidão" nem o conselho dos medrosos como desculpa.
+3. **Resultados** — confiar só em Deus, arriscar tudo, tirar a armadura de Saul e voltar com a cabeça de Golias.
+   - Funda e pedras: naturalidade santificada, não artificialidade estudada.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer hoje mais do que se fazia na juventude da fé; o passado é trampolim, não aposentadoria.
+- **Para a família:** diante da crítica de parentes, responder com poucas palavras mansas e seguir o dever.
+- **Para a igreja:** pregar Cristo de forma simples, como os homens simples que estiveram com Jesus; cinco mil covardes não vencem, um exército de Davis vence.
+- **Apelo:** o pecador que não pode lutar contra o leão do abismo deve clamar como cordeiro ao verdadeiro Davi, Jesus.
+
+**Frase:** "Um homem que tem Deus como amigo é mais elevado do que um anjo."
+
+---
+
+### 1 Samuel 17:36-37 — Vencendo a batalha mental
+
+*[Vencendo a Batalha Mental](https://www.youtube.com/watch?v=xlaVnu5g26A) · 31:30 · trecho do Sermão nº 1253 (mesmo sermão das fichas 013 e 014; o vídeo traz só a introdução e o primeiro ponto)*
+
+**Ideia central:** antes de enfrentar o gigante, Davi venceu a batalha das palavras e da mente, lembrando o que Deus já tinha feito.
+
+**Esboço homilético**
+- **Título:** A batalha antes da batalha
+- **Proposição:** a memória dos livramentos de Deus vence o desânimo dos amigos e os medos do coração.
+
+1. **A batalha com os amigos** (v. 28-33) — mais difícil que a luta com Golias.
+   - Com Eliabe: poucas palavras mansas e retirada sábia; quem se cala primeiro vence.
+   - Com Saul: cortesia e humildade, mas fatos contra opiniões.
+2. **O que Davi lembrou** (v. 34-36) — já fora provado, e de várias maneiras.
+   - A prova veio no caminho do dever; dificuldade não é sinal de caminho errado.
+   - Arriscou tudo, lutou sozinho, sem nada visível em que confiar, só em Deus.
+3. **Como lutou e venceu** — táticas simples, toda a energia, confiança total.
+   - Lutou como se tudo dependesse dele, dependendo inteiramente de Deus.
+   - Falou dos feitos para glorificar a Deus e pedir um posto mais perigoso, não para descansar nos louros.
+
+**Aplicações**
+- **Para a vida pessoal:** escrever os livramentos de Deus no bronze, não na água, e trazê-los à mente na hora da prova.
+- **Para a família:** diante do irmão que despreza, não multiplicar palavras.
+- **Para a igreja:** não deixar a companhia dos amigos tornar o crente dependente de "braço de carne".
+- **Apelo:** vencer primeiro a batalha mental, para então enfrentar o gigante em nome do Senhor.
+
+**Frase:** "Você precisa vencer esta batalha mental antes de enfrentar esse gigante."
+
+---
+
+### 2 Samuel 3:36 — A paz de deixar Deus escolher
+
+*[A Paz de Deixar Deus Escolher](https://www.youtube.com/watch?v=kRHlSGMegIk) · 36:47 · Sermão nº 2420 (número dado pelo canal; confira)*
+
+**Ideia central:** quando o coração ama e conhece o Rei Jesus, tudo o que ele faz agrada ao seu povo, e aí está o descanso e a obediência.
+
+**Esboço homilético**
+- **Título:** Tudo o que o Rei faz nos agrada
+- **Proposição:** (texto: o povo aprovou Davi depois que Joabe matou Abner) o contentamento com tudo o que Cristo faz nasce do amor e do conhecimento e produz descanso e obediência.
+
+1. **O transbordar do amor** — o amor afasta a suspeita e inspira confiança sem barganhas.
+   - Gera reverência: não interrogamos o Rei como a um tirano.
+   - Une a nossa vontade à dele, como o riacho que se perde no grande rio.
+2. **A consequência do conhecimento** — não é amor cego.
+   - Conhecemos o caráter de Cristo, seus desígnios e seus modos de agir: o cenho franzido é sorriso encoberto.
+   - Conhecemos seus direitos: fomos comprados por preço.
+3. **O segredo do descanso** — ver a mão de Deus em tudo.
+   - O cão morde o pau; o filho olha para a mão que o segura.
+   - Deixar o futuro com ele: "escolhe tu, Senhor Jesus, por mim".
+4. **A fonte da obediência** — púlpito ou cozinha, servir ou sofrer, tanto faz.
+   - Ler "decepções" como "designações" dele.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de discutir com Deus na dor; chorar, sim, mas como criança no colo da mãe.
+- **Para a família:** no luto de um filho, não fazer para si um chicote mais pesado do que o que Deus põe (o pai que se rebelou).
+- **Para a igreja:** cuidar do testemunho, para não ser um Joabe que desonra o Rei; aceitar sem queixa o campo difícil.
+- **Apelo:** agradar-se do caminho de Deus para a salvação e receber Jesus agora, como ele é e como você está.
+
+**Frase:** "Se o Senhor deseja que eu jaza aqui e tussa, ficarei aqui e tossirei."
+
+---
+
+### 2 Samuel 3:39 — Ungido, mas fraco
+
+*[A Unção que Sustenta os Fracos](https://www.youtube.com/watch?v=cPamHSpMXms) · 47:39 · Sermão nº 334 (número dado pelo canal; confira)*
+
+**Ideia central:** todo crente é um rei ungido e, ainda assim, fraco em si mesmo; mas a sua fraqueza não impede o reinado que Deus prometeu.
+
+**Esboço homilético**
+- **Título:** "Estou hoje fraco, embora ungido rei"
+- **Proposição:** a fraqueza do crente está só na carne; a sua segurança está na fidelidade de Deus.
+
+1. **Podemos ser ungidos e ainda fracos** — fracos na fé, na esperança e no serviço.
+   - A fraqueza aparece mais numa posição nova: novas tentações e responsabilidades (Davi não puniu Joabe).
+   - "Onde há o mel da realeza, há as vespas das tentações."
+2. **O reino recém-conquistado é fraco** — não admira que o jovem cristão seja fraco.
+   - O velho Adão tem quarenta anos; o novo homem acaba de nascer.
+   - O Senhor não faz capitães dos seus meninos tocadores de tambor.
+3. **Fracos só na carne** — Davi, que enfrentou Golias em nome do Senhor, agora vivia pela vista.
+   - Deus não enfraquece; a igreja treme porque olha para os fundos e não para Deus.
+4. **Fracos onde a carne é forte** — os filhos de Zeruia eram a força e a fraqueza de Davi.
+   - A astúcia de Jacó o meteu em apuros; Gideão teve de mandar soldados embora.
+   - Gloriar-se nas fraquezas, para que o poder de Deus repouse sobre nós.
+5. **A fraqueza não impede o reinado futuro** — a perseverança dos santos.
+   - Se um crente pudesse perecer, sofreriam o poder, o amor, a sabedoria e a verdade de Deus.
+   - "Ninguém as arrebatará da minha mão" (Jo 10:28).
+
+**Aplicações**
+- **Para a vida pessoal:** ao mudar de posição na vida, vigiar o lado mais fraco; e não concluir que não é filho de Deus por ter pouca fé.
+- **Para a igreja:** contar com Deus antes de contar missionários e dinheiro; desconfiar dos próprios dons, que podem virar obstáculo.
+- **Apelo:** voar agora para o seio de Cristo; quem crê é salvo, e a vida eterna é realmente eterna.
+
+**Frase:** "Nunca somos fracos em nosso Deus. Sempre somos fracos em nós mesmos."
+
+---
+
+### 2 Samuel 6:20-22 — A alegria de quem foi escolhido
+
+*[A Alegria que só os Eleitos tem](https://www.youtube.com/watch?v=MbQUW3UbyPI) · 50:06 · Sermão nº 2031 (número dado pelo canal; confira)*
+
+**Ideia central:** Davi dançou "perante o Senhor que me escolheu"; quem sabe que foi escolhido por graça vive para Deus, com humildade e alegria.
+
+**Esboço homilético**
+- **Título:** Perante o Senhor que me escolheu
+- **Proposição:** a certeza da eleição não esfria o crente: põe Deus no centro, humilha o eu e acende o serviço e a alegria.
+
+1. **Faz de Deus o pensamento principal** (v. 21) — tudo "perante o Senhor".
+   - Ver a mão de Deus na natureza, na providência e na graça; adorar só a ele.
+   - "O povo do Senhor", não "o meu povo": Deus é o rei, nós somos servos.
+2. **Dá um santo desprezo pela opinião humana** — nem a multidão nem a elite (Mical na janela).
+   - Saul pedia "honra-me diante do povo"; Davi buscava só a aprovação de Deus.
+3. **Gera uma baixa opinião de si** (v. 22) — "ainda mais desprezível me farei".
+   - Nunca entenderemos por que fomos escolhidos: do menino pastor ao rei.
+4. **Cria fraternidade santa** — o rei vestido de levita entre o povo; honrado pelas servas.
+   - Só há duas classes: o povo do Senhor e os inimigos do Senhor.
+5. **Desperta serviço e entusiasmo** — serviço pessoal, alegre, ligado ao sacrifício, obediente, prático, em casa.
+   - A alma dançava, e o corpo dançou; a graça livre é força missionária (Whitefield, Edwards).
+
+**Aplicações**
+- **Para a vida pessoal:** depois de grande alegria com Deus, vigiar: o mundo mostra sua pior face ao que está mais perto do trono.
+- **Para a família:** como Davi voltou "para abençoar sua casa", ter oração diária no lar; "não há telhado numa casa sem oração".
+- **Para a igreja:** não deixar o ministro servir a Deus no lugar do membro; abolir toda casta e classe entre irmãos remidos pelo mesmo sangue.
+- **Apelo:** crer hoje em Jesus para a vida eterna e então dançar com Davi pela graça que escolhe.
+
+**Frase:** "Se o Senhor me escolheu, ele colocou um carrilhão de sinos no campanário da minha alma."
+
+---
+
+### 2 Samuel 7:21 — Conforme o teu próprio coração
+
+*[Deus Não Te Amou Por Causa de Você](https://www.youtube.com/watch?v=k2sVWmoOI6I) · 40:22 · Sermão nº 2641 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus fez grandes coisas por Davi, e faz por nós, não por causa de quem somos, mas por causa do seu próprio coração.
+
+**Esboço homilético**
+- **Título:** O coração de Deus, medida e motivo da graça
+- **Proposição:** (contexto: Deus recusou a Davi o templo, mas com bondade; a obediência também se vê no que não fazemos) a bondade de Deus tem o tamanho do coração dele e nasce só dele.
+
+1. **A medida da bondade é o coração de Deus** — ele dá como Deus, não conforme o nosso valor.
+   - O dom do Filho, a adoção ("eu lhe serei por pai"), a constância do amor, o futuro eterno e o reino.
+   - Na fé: nada é "bom demais para ser verdade"; Alexandre gostou do soldado que pediu muito.
+   - Na oração e na alegria: "abre bem a tua boca e eu a encherei"; mergulhar no Senhor.
+2. **O motivo da bondade está no coração de Deus** — "assim foi, Pai, porque assim te aprouve".
+   - Eleição, chamado e perdão: "por amor de mim" (Is 43), não por algo bom em nós.
+   - Para quem busca: parar de procurar razão em si e olhar para o coração de Deus.
+   - Para quem crê: apegar-se a Cristo pela mesma razão do primeiro dia e lançar sobre ele os cuidados.
+
+**Aplicações**
+- **Para a vida pessoal:** quando um projeto para Deus for recusado, dizer: "sou teu servo no fazer e no não fazer".
+- **Para a igreja:** pregar o homem para baixo e Deus para o mais alto; pedir coisas grandes em oração, sem limitar o Santo de Israel.
+- **Apelo:** o perdido que chegou ao fim de si mesmo deve olhar para Jesus na cruz: "a extremidade do homem é a oportunidade de Deus".
+
+**Frase:** "Se me amas, apoia-te com força. Serei feliz em sentir teu peso sobre mim."
+
+---
+
+### 2 Samuel 7:27 — A oração achada no coração
+
+*[Oração encontrada no coração](https://www.youtube.com/watch?v=NAkmvU-dods) · 38:27 · Sermão nº 2869 (número dado pelo canal; confira)*
+
+**Ideia central:** a oração verdadeira não vem do livro, da cabeça nem dos lábios, mas do coração, onde Deus mesmo a coloca.
+
+**Esboço homilético**
+- **Título:** "O teu servo achou em seu coração orar"
+- **Proposição:** Deus semeia a oração no coração renovado, e quem vive perto dele a encontra ali.
+
+1. **Onde Davi achou a oração** — no coração, depois de procurar nele.
+   - Não no livro, nem só na mente ou nos lábios: sem o coração, a oração está morta.
+   - Coração vivo, crente, sério e humilde; o orgulhoso não ora.
+   - Dizer orações não é orar (o homem de 70 anos com a oração da infância).
+2. **Como a oração chegou ao coração** — o Senhor a colocou ali.
+   - Instruindo pelo Espírito e inclinando o coração, pela dor ou pela alegria.
+   - Encorajando com a promessa ("por isso", v. 27): "abriste o ouvido do teu servo".
+   - Mostrando sua bondade, a cruz e as orações já respondidas.
+3. **Como achar orações no coração** — primeiro, o coração renovado em Cristo.
+   - Viver perto de Deus, examinar as próprias necessidades, ler muito a Palavra.
+   - Meditar nas promessas: elas são cheques para levar ao banco do céu.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o projeto para Deus for recusado, como o templo de Davi, não amuar: louvar e aceitar ser vaso "pendurado num prego na parede".
+- **Para a família:** a irmã que cuida das crianças pequenas também serve, onde o Comandante a pôs.
+- **Para a igreja:** quem ora em público vigie para que a língua não corra na frente do coração.
+- **Apelo:** quem nunca ora, comece agora crendo em Jesus; ninguém sabe qual será seu último momento.
+
+**Frase:** "Se você vive perto de Deus, você certamente orará."
+
+---
+
+### 2 Samuel 7:27 — Ore para orar
+
+*[Ore para orar, ore pela oração, ore pelo Espírito](https://www.youtube.com/watch?v=oSIVnCTqnwY) · 52:39 · Sermão nº 1412 (número dado pelo canal; confira)*
+
+**Ideia central:** quem foi impedido de servir de certo modo nunca está impedido de orar; e a oração achada no coração deve ser orada, não só dita.
+
+**Esboço homilético**
+- **Título:** Achar, entender e usar a oração do coração
+- **Proposição:** a oração nasce no coração de Deus, chega a nós pela promessa e volta a ele quando a oramos com fervor e ousadia.
+
+1. **É bom achar oração no coração** — as palavras são a concha; o desejo é a pérola.
+   - Ela prova um coração renovado, reconciliado (Davi não se zangou com o "não"), espiritual (rico sem esquecer Deus), esclarecido e vivo.
+   - Prova comunhão com Deus e aceitação: o peso por alguém ou por um lugar é presságio de bênção.
+   - Quando não se consegue orar: "ore para orar, ore pela oração, ore pelo Espírito".
+2. **É agradável ver como ela chegou lá** — pelo Espírito, por meio da promessa.
+   - Cada parte da meditação de Davi move a orar: bondade passada, promessa grande, graça livre, grandeza de Deus, amor pelo seu povo.
+   - Como a chuva: do céu à terra, e de volta ao céu em nuvem.
+3. **É proveitoso orar a oração achada** — "orar esta oração", não só dizê-la.
+   - Com fervor e persistência ("tiros incandescentes"), espiritualmente, a Deus e não ao auditório.
+   - Com pedido definido, com santa ousadia (Lutero) e prontamente.
+
+**Aplicações**
+- **Para a vida pessoal:** depois do luto ou da perda, continuar orando é sinal de submissão e paz com Deus.
+- **Para a família:** quando um filho pesa mais no coração, tomar isso como chamado a orar por ele.
+- **Para a igreja:** orar pela paz entre as nações, pelas missões e pelos que distribuem folhetos de aldeia em aldeia; e pelo pastor.
+- **Apelo:** quem nunca orou, examine-se: uma alma sem oração é uma alma sem Cristo.
+
+**Frase:** "As palavras são a concha da ostra. O desejo do coração é a pérola."
+
+---
+
+### 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
+
+*[Um cântico para o teu dia mais escuro](https://www.youtube.com/watch?v=vhtl0t0rVy8) · 56:18 · Sermão nº 19 (número dado pelo canal; confira)*
+
+**Ideia central:** mesmo com a casa longe do que devia ser diante de Deus, Davi morre cantando a aliança eterna, bem ordenada e segura, que é toda a sua salvação e todo o seu prazer.
+
+**Esboço homilético**
+- **Título:** "Ainda que a minha casa..., contudo..."
+- **Proposição:** a tristeza do lar é real, mas a aliança de Deus é maior e enche o coração.
+
+1. **Tristeza na casa** — toda vida tem um "embora" (Naamã era grande, "mas leproso").
+   - Os negócios: retos diante dos homens, imundos diante de Deus.
+   - Os filhos: como Efraim, Abraão (Ismael) e Eli; a dor mais funda é a de dentro de casa.
+   - O espinho no ninho nos faz cantar; a oração pode mudar os filhos (John Newton).
+2. **Confiança na aliança** — "contudo estabeleceu comigo".
+   - Divina na origem e pessoal: "comigo", não só com o mundo.
+   - Eterna: sem começo nem fim; Deus não muda.
+   - Bem ordenada em tudo e para todas as pessoas que nela estão; e segura, guardada nas mãos de Cristo (o sonho do anel de Newton).
+3. **Satisfação no coração** — "toda a minha salvação e todo o meu prazer".
+   - Quem confia nas próprias obras nunca pode dizer "toda a minha salvação".
+   - Só a Trindade enche o coração do homem.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o crente "perde" a certeza, lembrar que perdeu só a cópia; o original está no céu, com Cristo.
+- **Para a família:** pais de filhos rebeldes, não parar de orar; semear a semente regada com lágrimas; filhos, pensar nas lágrimas da mãe piedosa.
+- **Para a igreja:** pregar o evangelho eterno, que dá certeza; ler a Bíblia por si mesmo para examinar o que se prega.
+- **Apelo:** quem sente sua necessidade de Cristo venha a ele; quem vem uma vez está seguro para sempre.
+
+**Frase:** "O rouxinol nunca cantou tão docemente como quando se senta entre os espinhos."
+
+---
+
+### 2 Samuel 23:5 — Quando o lar não é o que devia ser
+
+*[Quando o meu Lar não é o que devia ser](https://www.youtube.com/watch?v=4MYh5hrB7K4) · 44:29 · trecho do Sermão nº 19 (mesmo sermão da ficha 022; o vídeo traz os dois primeiros pontos e para antes do terceiro)*
+
+**Ideia central:** a dor dentro de casa é a mais funda, mas o crente pode pôr ao lado do seu "embora" o "contudo" da aliança eterna de Deus.
+
+**Esboço homilético**
+- **Título:** O "embora" da casa e o "contudo" da aliança
+- **Proposição:** os problemas do lar levam o crente a descansar na aliança que Deus fez com ele, eterna, bem ordenada e segura.
+
+1. **A tristeza na casa** — toda biografia tem um "mas": Naamã era grande, mas leproso.
+   - Diante dos homens a casa pode estar varrida; diante de Deus clamamos "imundo".
+   - Os filhos que fazem sofrer: Efraim chorou os seus, Abraão teve Ismael, Eli não governou os filhos.
+2. **O que dizer ao pai provado** — o espinho no ninho tem propósito.
+   - Sem provação, faríamos ninho fofo na terra; o rouxinol canta entre espinhos.
+   - A oração pode mudar a situação: semear com lágrimas; a lembrança das orações dos pais segue o filho (a mãe de John Newton).
+3. **A confiança na aliança** — "contudo estabeleceu comigo".
+   - Divina e pessoal: o nome do crente está nela.
+   - Eterna, sem começo nem fim; bem ordenada em tudo e para todos os que estão nela.
+   - Segura: guardada no céu, nas mãos de Cristo, não nas nossas (o sonho do anel).
+
+**Aplicações**
+- **Para a vida pessoal:** perder a sensação de certeza não é perder a aliança; só se perdeu a cópia.
+- **Para a família:** pais e mães, não parar de orar pelos filhos rebeldes; filhos, não pisar nas lágrimas de uma mãe piedosa.
+- **Para a igreja:** não pregar uma fé "da multidão", mas perguntar a cada um: você é justificado? você é santificado?
+- **Apelo:** "pare, minha alma": o próprio Deus estende a mão e faz aliança com o pecador que crê.
+
+**Frase:** "Ainda que minha casa não seja assim com Deus agora, ainda pode ser; portanto ainda esperarei."
+
+---
+
+### 1 Reis 9:2-3 — Os pontos essenciais da oração
+
+*[Pontos essenciais da Oração | 1 Reis 9:2-3 | C. H. Spurgeon | Sermão 2064](https://www.youtube.com/watch?v=QHtqnTORMeI) · 45:24 · Sermão nº 2064 (número dado pelo canal; confira)*
+
+**Ideia central:** A oração aceita é feita diante de Deus, busca ser ouvida e respondida, pode ter certeza da resposta e se volta para que Deus habite no meio do seu povo.
+
+**Esboço homilético**
+- **Título:** Ouvi a tua oração
+- **Proposição:** Deus ouve, aceita e responde a oração feita realmente na sua presença, e muitas vezes dá mais do que pedimos.
+
+1. **O lugar certo da oração: diante de Deus** (v. 3) — não basta o templo ou o banco da igreja; é preciso estar na presença do Deus vivo.
+   - Na oração pública, sem orar para agradar pessoas nem dar indiretas aos irmãos.
+   - Na oração secreta, sem falar apenas consigo mesmo; derramar o coração perante ele.
+   - Mirar o alvo como o arqueiro: saber o que se pede e a quem se pede.
+2. **O grande desejo na oração: ser ouvido** (v. 3) — a oração não é só um bom exercício; queremos audiência com Deus.
+   - Que ele ouça, que aceite com bondade, que responda.
+   - Bênçãos prometidas podem ser pedidas com santa persistência.
+3. **A certeza da resposta** — Deus diz ao seu povo: "ouvi a tua oração".
+   - Pela fé de cada dia e por uma fé mais forte nas horas de crise, como Jacó.
+   - Pela paz interior do Espírito, pela preparação do coração e pela memória das respostas passadas.
+   - Fé não é fantasia: é crer no que Deus prometeu.
+4. **A aplicação especial: que Deus santifique a sua casa** (v. 3) — Spurgeon ora pelo Tabernáculo após 33 anos de ministério.
+   - Que o nome de Deus e o velho evangelho fiquem ali para sempre.
+   - Deus melhora o pedido: não só seus olhos, mas também seu coração.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de orar, pare, lembre-se de quem ouve e diga a Deus com simplicidade o que você deseja.
+- **Para a igreja:** na reunião de oração, falar com Deus e não com os presentes; orar para que o evangelho fiel continue sendo pregado ali.
+- **Apelo:** quem nunca orou de verdade olhe agora para Deus, que está perto e ouve até a oração sem palavras.
+
+**Frase:** "Quanto mais perto da Igreja às vezes mais longe de Deus."
+
+---
+
+### 1 Reis 17:8-9 — A viúva de Sarepta: quando você usa sua última carta
+
+*[Quando Você Usa Sua Última Carta - 1 Reis 17:8-9 | Charles Spurgeon](https://www.youtube.com/watch?v=De_OXrKRwWI) · 40:31 · Sermão nº 817 (dito na narração, 21/6/1868; confira)*
+
+**Ideia central:** Na viúva de Sarepta vemos a eleição de Deus, sua obra secreta no coração, o uso de instrumentos humildes e o socorro inesperado na hora extrema.
+
+**Esboço homilético**
+- **Título:** Eu ordenei ali a uma viúva
+- **Proposição:** O Deus soberano escolhe, prepara e usa os mais improváveis, e socorre o seu povo quando tudo parece acabado.
+
+1. **Um exemplo de eleição divina** (v. 9; Lc 4:25-26) — entre muitas viúvas de Israel, Deus escolheu uma estrangeira pobre.
+   - A escolha é soberana e também justa: ninguém tem direito à misericórdia.
+   - A eleição é para a fé, a santidade e o serviço: ela devia alimentar o profeta primeiro.
+   - Não usar a doutrina como desculpa: vá a Jesus como está.
+2. **As operações secretas de Deus no coração** (v. 9) — Deus "ordenou" à viúva sem que haja registro de que lhe falasse.
+   - Ele prepara ouvintes pelo lar piedoso, pela pregação ouvida e pelas provações.
+   - Sinais de preparo: vazio do mundo, medo do juízo, culpa, coração sincero.
+   - Isso anima o pregador, como o pescador num lago cheio de peixes.
+3. **Um instrumento aceito** — Deus quis que uma viúva pobre sustentasse o profeta.
+   - Ofertar é adoração real, santifica o trabalho da semana e combate a cobiça.
+   - É honra dar a Cristo; e quem dá por amor não fica sem recompensa.
+4. **Uma intervenção inesperada** — onde ninguém imaginaria, Deus tinha uma casa para Elias.
+   - Ele deixa seu povo chegar ao limite e então age.
+   - Pode levantar obreiros onde menos se espera: Paulo, Wycliffe, Lutero.
+
+**Aplicações**
+- **Para a vida pessoal:** se você já usou sua última carta, descanse em Deus, que tem servos em toda parte.
+- **Para a igreja:** dar com alegria no primeiro dia da semana, ricos e pobres, sem depender de fundos para viver sem Deus.
+- **Apelo:** se Deus está amolecendo seu coração, vá a Jesus hoje; este é o dia da salvação.
+
+**Frase:** "Ele nunca deixará perecer uma iniciativa nascida para sua glória, sustentada pela fé em suas promessas."
+
+---
+
+### 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
+
+*[A Doutrina mais Odiada | 1 Reis 17:16 | C. H. Spurgeon | Sermão 290](https://www.youtube.com/watch?v=Lg-sle4j9mY) · 43:21 · Sermão nº 290 (número dado pelo canal; confira)*
+
+**Ideia central:** O amor de Deus escolhe soberanamente quem nada merece, trata seus filhos de modo provador e sábio, e nunca deixa faltar o necessário.
+
+**Esboço homilético**
+- **Título:** A farinha da panela não se acabou
+- **Proposição:** O amor divino é soberano na escolha, sábio nos métodos e fiel até o fim.
+
+1. **O objeto do amor divino** (Lc 4:25-26) — uma viúva pagã de Sarepta, e não as de Israel.
+   - Uma escolha soberana, que os homens odeiam porque humilha o orgulho.
+   - Uma pessoa sem mérito algum: a razão está em Deus, não nela.
+   - Uma condição de miséria extrema: Deus encontra o pecador quando acaba a farinha dos próprios méritos.
+2. **Os métodos singulares do amor divino** (v. 10-14) — a primeira palavra foi uma exigência: "traze-me água e pão".
+   - A graça vem como mandamento: "crê e serás salvo", e o poder acompanha a ordem, como no homem da mão ressequida.
+   - Um método provador: sempre só um punhado, nunca sobra.
+   - Um método sábio: estoque atrairia ladrões e vermes; graça guardada gera orgulho; a provisão diária é fresca e leva à oração.
+3. **A fidelidade imperecível do amor divino** (v. 16) — necessidade de cada dia, suprimento de cada dia.
+   - Três anos de seca e nunca faltou; a vara não quebra, o braço não se cansa.
+   - Lembrar os livramentos passados para consolar o futuro.
+
+**Aplicações**
+- **Para a vida pessoal:** se você sente pouca fé, peça o pão de cada dia; nunca sobrará, mas nunca faltará um punhado.
+- **Para a vida pessoal:** em horas de aflição, acenda a tocha da fé no altar das experiências passadas.
+- **Apelo:** o pecador que se sabe indigno confesse agora sua culpa e lance-se aos pés da cruz; Cristo salva o maior dos pecadores e dá a certeza do perdão.
+
+**Frase:** "Fico contente que a farinha da sua panela esteja se acabando, porque agora ocorrerá um milagre de misericórdia."
+
+---
+
+### 1 Reis 19:12-13 — A voz mansa e suave
+
+*[O Silêncio "Audível" Eficaz de Deus | 1 Reis 19:12-13 | C. H. Spurgeon | Sermão 1368](https://www.youtube.com/watch?v=ZODsEVL__Yc) · 49:54 · Sermão nº 1368 no título, 1668 na narração (9/7/1882); confira*
+
+**Ideia central:** Deus não conquista os corações pelo vento, pelo terremoto ou pelo fogo, mas pela voz mansa do seu Espírito, que revela o amor de Cristo.
+
+**Esboço homilético**
+- **Título:** Deus não estava no fogo
+- **Proposição:** O poder que salva e restaura é a voz suave do Espírito, e não as demonstrações de força.
+
+Introdução: Elias abatido; Deus o restaura primeiro com sono e comida, depois com quietude em Horebe.
+
+1. **O meio escolhido** (v. 11-12) — não o terrível, mas a voz "de silêncio suave".
+   - Juízos e terrores costumam endurecer, como em Faraó; o perdão comprado com sangue derrete o coração.
+   - Não confiar em barulho, sensacionalismo nem eloquência: "não por força, nem por poder".
+   - O Espírito age como a primavera que derrete o gelo: sem ruído, com poder.
+2. **Os efeitos escolhidos** (v. 13) — o que a tempestade não fez, a voz fez.
+   - Elias é subjugado e cobre o rosto: vergonha e humildade.
+   - Sai da caverna: obediência pronta.
+   - "Que fazes aqui, Elias?": trato pessoal com Deus, como se a palavra fosse só para ele.
+3. **A lição que Elias aprendeu** — uma parábola em ação.
+   - Deus nem sempre usa os meios que esperamos; sem ele, todo meio é inútil.
+   - Nossa fraqueza pode ser força: havia 7.000 fiéis que Elias não via.
+   - Deus também usa a fraqueza dos outros: o jovem na esquina, a irmã com sua classe de meninas.
+4. **Ouçamos agora** — fazer silêncio para ouvir a consciência, Jesus, o Pai e o Espírito.
+
+**Aplicações**
+- **Para a vida pessoal:** cuidar do corpo (sono, alimento, ar) antes de culpar-se por toda tristeza; e reservar uma hora quieta para ouvir Deus.
+- **Para a igreja:** não buscar o pregador "de primeira classe" nem métodos de barulho; confiar no Espírito e não desprezar os obreiros simples.
+- **Apelo:** "Que fazes aqui?" Arrependa-se, confie em Jesus e saiba que seus pecados foram apagados.
+
+**Frase:** "Deus pode devorar seus inimigos com leões, mas seus amigos ele conquista com amor."
+
+---
+
+### 2 Reis 4:3 — Vasos vazios, e não poucos
+
+*[Vasos Vazios | 2 Reis 4:3 | C. H. Spurgeon | Sermão 2063](https://www.youtube.com/watch?v=lmcT7CYWwe8) · 49:39 · Sermão nº 2063 (número dado pelo canal; confira)*
+
+**Ideia central:** O azeite da graça corre enquanto houver vasos vazios; Cristo enche quem se esvazia de si mesmo, e nossas orações pequenas tornam pequenas as bênçãos.
+
+**Esboço homilético**
+- **Título:** Traze-me ainda uma vasilha
+- **Proposição:** Deus enche de graça todo vaso vazio que lhe é trazido, e não devemos trazer poucos.
+
+Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jesus; Deus livra, mas de modo que exercita a fé.
+
+1. **A graça que está em Cristo Jesus** — só vasos vazios foram exigidos.
+   - O vaso cheio de méritos próprios não recebe nada; o "eu justo" é obstáculo maior que o "eu pecador".
+   - Um resto de confiança em si mesmo, como boas resoluções, impede o azeite.
+   - Cada vaso, pequeno ou grande, foi cheio até a borda; Cristo não é Salvador pela metade.
+   - O azeite corre enquanto houver um pecador vazio.
+2. **A resposta à oração** — "não poucas": pedimos pouco a Deus.
+   - Por nós: levar como vasos o temperamento, o pecado dominante, a falta de crescimento e os cuidados do dia.
+   - Pelos outros: o pastor, os filhos não convertidos pelo nome, os vizinhos; a oração deu poder ao sermão de Edwards.
+   - Deus deu um cheque em branco; não o preencher com centavos.
+3. **A obra do Espírito Santo** — não temer muitos convertidos.
+   - Há quem chame de "excitação" toda obra grande; isso é não crer que o Espírito é Deus.
+   - Esperar grandes coisas: casas cheias, nações inteiras alcançadas.
+   - Trabalhar com ousadia: "sua pequena centelha pode incendiar um condado".
+
+**Aplicações**
+- **Para a vida pessoal:** não esconda de Deus o pecado "de temperamento" nem os cuidados pequenos; traga cada um como vaso vazio.
+- **Para a família:** ore pelo nome por cada filho e parente não convertido até não restar nenhum vaso.
+- **Para a igreja:** orar pelo pregador antes do culto e esperar muitas conversões.
+- **Apelo:** seja um vaso vazio diante de um Cristo cheio; confesse o pecado e receba-o como seu tudo.
+
+**Frase:** "Há um Cristo cheio para pecadores vazios, mas nenhum para aqueles que estão cheios de si mesmos."
+
+---
+
+### 2 Reis 5:12 — O senhor Questionamento Maligno
+
+*[O Sr. Questionamento Maligno | 2 Reis 5:12 | C. H. Spurgeon | Sermão 297](https://www.youtube.com/watch?v=xWcmKnySinw) · 1:02:34 · Sermão nº 297 (número dado pelo canal; confira)*
+
+**Ideia central:** Naamã quase perdeu a cura por fazer perguntas em vez de obedecer; o questionamento maligno, usando a alegoria de *A Guerra Santa* de Bunyan, é um traidor que leva almas ao inferno.
+
+**Esboço homilético**
+- **Título:** Abana e Farfar não são melhores?
+- **Proposição:** Cabe ao pecador obedecer à ordem de Deus, não questionar sua filosofia; o questionamento que serve de desculpa para o pecado deve ser expulso.
+
+1. **Descobrir o traidor** — ele se apresenta como "Inquirição Honesta", mas se reconhece pela fala.
+   - Usa o calvinismo ("se devo ser salvo, serei") e o arminianismo ("Deus é tão bom que posso esperar") como desculpa.
+   - Aponta divisões e hipócritas na igreja; ataca a expiação e as doutrinas.
+   - Entra até na casa do crente, pondo em dúvida as promessas.
+2. **Descrever o traidor** — sua origem, sua escola, seu caráter.
+   - Filho da razão caída casada com o pecado; educado no "senso comum mundano".
+   - Usa nos negócios uma lógica que abandona nas coisas da alma; mede o Deus infinito pela régua humana.
+   - Tira regras das exceções e conclui o que deseja.
+3. **Executar o traidor** — as acusações.
+   - É traidor do Rei, é mentiroso, já trouxe muitos problemas e é assassino de almas.
+   - A única pergunta permitida: "Que devo fazer para ser salvo?"
+4. **Matar os seus filhos** (para o povo de Deus) — a família toda.
+   - Dúvida, promessa roubada, pensamentos errados sobre Cristo.
+   - Vida legalista e viver pelo sentimento, senso carnal, amor próprio (vencido pela abnegação) e incredulidade.
+
+**Aplicações**
+- **Para a vida pessoal:** quando uma conclusão agrada demais à carne, desconfie dela e refaça a conta; leia a providência pela promessa, não a promessa pela providência.
+- **Para a vida pessoal:** receba a promessa inteira, "como vem da Casa da Moeda celestial".
+- **Apelo:** acabe com suas perguntas na cruz de Cristo; um olhar para ele salva agora e para sempre.
+
+**Frase:** "Cabia a ele obedecer, não questionar."
+
+---
+
+### 2 Reis 6:17 — Senhor, abre-lhe os olhos
+
+*[Uma Oração por Você - 2 Reis 6:17 | Charles Spurgeon | Sermão nº 2215](https://www.youtube.com/watch?v=QAjbGK4vIFk) · 48:21 · Sermão nº 2215 (número dado pelo canal; confira)*
+
+**Ideia central:** O servo de Eliseu via o perigo, mas não o livramento; só Deus abre os olhos para ver as realidades espirituais, e por isso oramos pelos que ainda não veem.
+
+**Esboço homilético**
+- **Título:** O monte estava cheio de carros de fogo
+- **Proposição:** A visão espiritual é dom de Deus, e o crente deve pedi-la pelos outros, sobretudo pelos jovens.
+
+1. **A nossa oração** (v. 17) — "Senhor, abre-lhe os olhos".
+   - Para ver o inimigo sob seus disfarces: a serpente faz mais estrago que o leão.
+   - Para ver Deus em toda parte: "Tu és Deus que me vê".
+   - Para ver o caminho da salvação: crer é simples, mas só se vê pela luz de Cristo; é preciso nascer de novo.
+2. **As razões da oração** — por que pedimos isso pelos outros.
+   - Nós mesmos fomos feitos ver, e só o poder de Deus dá essa visão.
+   - O jovem não sabe que é cego e confia na própria esperteza, como Hazael.
+   - Está cercado de tentadores e longe dos cuidados da mãe e do pai.
+   - Com os olhos abertos fará grande bem, como Saulo; cego, pode pecar terrivelmente.
+3. **A nossa esperança** — o que verão se Deus responder.
+   - Que as forças espirituais existem e são as mais reais.
+   - Que o povo de Deus está seguro: "mais são os que estão conosco".
+   - Que os santos são honrados pelo seu Senhor, que lhes dá guarda e paz.
+
+**Aplicações**
+- **Para a vida pessoal:** na luta em que tudo parece contra você, lembre-se de que está do lado vencedor; não largue as armas.
+- **Para a família:** ore pelos filhos que saem de casa para a cidade; a oração dá mais do que todo conselho.
+- **Para a igreja:** depois de explicar o evangelho, volte ao Deus do evangelho e peça que ele abra os olhos.
+- **Apelo:** que hoje seja o dia em que seus olhos se abram; Spurgeon para em silêncio e ora: "Senhor, abre os olhos de todos os cegos entre nós".
+
+**Frase:** "Deus pode ser visto em todo lugar, mas a maioria dos homens não o vê em lugar nenhum."
+
+---
+
+### 2 Reis 7:2 — Cuidado com a incredulidade
+
+*[Cuidado com a Incredulidade - 2 Reis 7:2 | Charles Spurgeon | Sermão nº 1238](https://www.youtube.com/watch?v=0hjnStZoScM) · 42:41 · Sermão nº 1238 (número dado pelo canal; confira)*
+
+**Ideia central:** O capitão de Samaria zombou da promessa de Deus e viu a fartura sem comer dela; a incredulidade desonra a Deus e se priva da bênção.
+
+**Esboço homilético**
+- **Título:** Verás com os teus olhos, mas não comerás
+- **Proposição:** Deus cumpre sua palavra apesar da incredulidade, mas o incrédulo fica de fora da bênção.
+
+Introdução: em Samaria sitiada, Deus promete fartura para "amanhã"; um homem piedoso, Eliseu, preserva a cidade.
+
+1. **O comportamento da incredulidade** (v. 2) — ela questiona a própria promessa.
+   - Por ser grande demais, nova demais, rápida demais, sem meios visíveis, ou por ser "aqui", no nosso caso.
+   - Prende Deus a um só modo de agir ("se abrisse janelas no céu"), quando ele tem mil caminhos.
+   - E, no fundo, nem assim crê: o texto termina com um ponto de interrogação.
+2. **A resposta divina** — Eliseu não discute com o zombador.
+   - Não espalhar o veneno dos incrédulos tentando refutá-lo; "fica pior por ser mexido".
+   - Deus não muda seus meios para agradar a sabedoria dos homens.
+   - A promessa se cumpriu na hora marcada; os fatos respondem: pregue o evangelho e veja os salvos.
+3. **O castigo da incredulidade** — ver e não desfrutar.
+   - Ter tudo nesta vida, menos contentamento.
+   - Ter a mente convencida e o coração não convertido; ver a esposa e o filho salvos e ficar de fora.
+   - No fim, como o rico, ver o céu de longe.
+
+**Aplicações**
+- **Para a vida pessoal:** não meça o poder de Deus pela sua capacidade de crer; ele pode salvar em um minuto.
+- **Para a família:** quem vê o cônjuge e os filhos alcançados pela graça não deve permanecer seco no meio da chuva.
+- **Para a igreja:** esperar conversões imediatas e não condenar novos meios que Deus abençoa.
+- **Apelo:** que a partir de hoje sacudamos a incredulidade e sigamos alegres no Senhor.
+
+**Frase:** "Eles dão ao mundo trens expressos e condenam a graça a viajar no vagão de bagagem."
+
+---
+
+### 2 Reis 7:19 — A incredulidade que estrangula as orações
+
+*[Como tuas orações são estranguladas | C. H. Spurgeon ( 1834 -1892 ) 2 Reis 7.19](https://www.youtube.com/watch?v=PffWRFSObfg) · 13:08 · trecho curto de um sermão, sem número nem data na narração*
+
+**Ideia central:** Sem fé é impossível agradar a Deus; a incredulidade anula as virtudes, enfraquece os crentes, mata as orações e é castigada por Deus.
+
+**Esboço homilético**
+- **Título:** Verás, porém não comerás
+- **Proposição:** A incredulidade é o pecado que Deus mais odeia, porque nega a sua verdade e tira do homem toda força para o bem.
+
+1. **A incredulidade incapacita para toda boa obra** (Hb 11:6) — "tudo o que não provém de fé é pecado".
+   - Honestidade e sobriedade valem entre os homens, como conchas que servem de moeda num país e não em outro.
+   - Virtudes sem fé são "pecados caiados".
+2. **A incredulidade enfraquece até os cristãos** — dois exemplos.
+   - Os discípulos não expulsaram o demônio do menino por falta de fé.
+   - Pedro andou sobre as ondas enquanto creu e afundou quando duvidou; a vida cristã é andar sobre as águas.
+   - Ela "estrangula" orações, louvores e projetos ainda no começo; "uma vez que um gigante perde a fé, ele se torna um anão".
+3. **A incredulidade é punida com rigor** — o testemunho das Escrituras.
+   - O dilúvio sobre os que zombaram de Noé.
+   - Moisés e Arão fora de Canaã; os ossos do povo no deserto.
+   - Zacarias emudecido; Jerusalém destruída por ter rejeitado a Cristo.
+4. **A incredulidade desonra a Deus** — contesta sua verdade, nega sua bondade e mancha seu caráter.
+
+**Aplicações**
+- **Para a vida pessoal:** não confie em sua própria bondade para entrar no céu; sem fé em Cristo ela não vale lá em cima.
+- **Para a vida pessoal:** quando vier a onda da tribulação, olhe para Cristo e não para o mar; a fé é o "cabelo de Sansão" do cristão.
+- **Apelo:** o trecho termina sem apelo final; fica o alerta de que Deus um dia acabará de vez com a incredulidade.
+
+**Frase:** "Milhares de orações são estranguladas ainda no embrião pela incredulidade."
+
+---
+
+### 2 Reis 7:19 — A incredulidade, obra-prima de Satanás
+
+*[Conheça a Obra-Prima de Satanás | C. H. Spurgeon ( 1834 -1892 ) 2 Reis 7.19](https://www.youtube.com/watch?v=fBlxjeKtofg) · 17:21 · trecho de um sermão, sem número nem data na narração (o mesmo texto de 2 Rs 7:2)*
+
+**Ideia central:** A incredulidade do capitão de Samaria mostra que duvidar de Deus é o pecado dos pecados, raiz de todos os outros, até no coração do crente.
+
+**Esboço homilético**
+- **Título:** O pecado dos pecados
+- **Proposição:** A incredulidade, em qualquer forma, é pecado grave contra Deus e mãe de toda transgressão.
+
+1. **Um justo preserva uma cidade** — por amor de Eliseu, Deus promete fartura a Samaria idólatra.
+   - Os santos são o sal da terra.
+2. **O pecado do capitão** (v. 2, 19) — um nobre, não um homem do povo, duvidou.
+   - Tinha visto os sinais de Eliseu: Moabe, a sunamita, o azeite da viúva, Naamã.
+   - Viu a fartura e morreu pisoteado à porta sem prová-la.
+3. **As muitas formas da incredulidade** — tem "as fases da lua e as cores do camaleão".
+   - Disfarçada de humildade: "não ouso crer que Deus me perdoe".
+   - Dúvida sobre a fidelidade e o poder de Deus; dúvida que impede o pecador de vir a Cristo.
+   - Na forma mais madura: o ateísmo que diz "não há Deus".
+4. **A incredulidade é pecado, e o maior** (Jo 3:18-19; 16:9) — é insulto a Deus duvidar de sua palavra.
+   - É a raiz de todos os outros: entrou no Éden com "É assim que Deus disse?"; endureceu Faraó e crucificou Jesus.
+   - No crente é perdoada, mas é da mesma natureza e ainda mais grave; sem fé "as rédeas ficam soltas".
+
+**Aplicações**
+- **Para a vida pessoal:** não chame de humildade a dúvida sobre o perdão; ela é incredulidade disfarçada de anjo de luz.
+- **Para a vida pessoal:** na aflição, diga "o Senhor proverá" e não busque saídas desonestas.
+- **Para a igreja:** um único crente fiel pode ser bênção para toda a cidade.
+- **Apelo:** o trecho termina sem apelo final; fica a advertência de que a incredulidade é "o mal mortífero".
+
+**Frase:** "A incredulidade é a rainha de todos os pecados."
+
+---
+
+### 2 Reis 13:19 — O perigo de parar na terceira flecha
+
+*[O Perigo de Estar Satisfeito - 2 Reis 13:19 | Charles Spurgeon](https://www.youtube.com/watch?v=GA-wenObuzk) · 49:07 · Sermão nº 569 (dito na narração; 22/3/1864, inauguração da capela de Upton, Lambeth; confira)*
+
+**Ideia central:** Joás feriu o chão só três vezes e teve só três vitórias; o cristão que se contenta com pouca fé, pouco conhecimento e pouca santidade perde bênçãos e prejudica a igreja.
+
+**Esboço homilético**
+- **Título:** Devias ter ferido cinco ou seis vezes
+- **Proposição:** Deus dá a vitória por meio de mãos humanas fortalecidas por ele, e não devemos nos satisfazer com pouco.
+
+Introdução: o rei ímpio chora no leito de Eliseu: "carros de Israel e seus cavaleiros"; vivamos de modo que até os ímpios sintam nossa falta.
+
+1. **O sinal significativo** (v. 15-17) — a mão do profeta sobre a mão do rei.
+   - O livramento vem do Senhor, mas por instrumentos humanos: a arca de Noé, a vara de Moisés, os reformadores, Whitefield.
+   - Dois erros: "Deus fará sua obra" (inércia) e trabalhar sem depender dele.
+2. **A censura ao rei negligente** (v. 18-19) — ele parou na terceira flecha.
+   - Cristãos satisfeitos com pouca fé, pouco conhecimento da Palavra, uma vida apenas honesta e pouca comunhão com Deus.
+   - Possíveis motivos: pena dos próprios pecados, achar indigno insistir, dúvida do poder de Deus, desprezo pelos métodos de Deus.
+3. **A justa ira do profeta** — a indiferença custa caro.
+   - O crente perde consolo; a igreja perde orações (é uma "tesouraria" de saques e depósitos).
+   - O inimigo triunfa e o nome de Deus é desonrado; o mundo é zeloso por tudo, menos o cristão.
+
+**Aplicações**
+- **Para a vida pessoal:** não poupe nenhum pecado de estimação; ponha o machado na raiz.
+- **Para a vida pessoal:** não deixe Abraão, Brainerd ou Whitefield num nicho; com Cristo, tudo posso.
+- **Para a igreja:** não se contentar com bancos cheios nem com 20 na reunião de oração; querer ver todos convertidos e ir além das paredes.
+- **Apelo:** consagremo-nos de novo a Deus: crer mais, pregar com mais ousadia, dar e orar mais, até sermos consumidos pelo zelo.
+
+**Frase:** "Que vergonha permanecermos como anões quando poderíamos crescer como gigantes."
+
+---
+
+### 2 Reis 17:25, 33-34 — A falsa conversão
+
+*[Falsa Conversão | 2 Reis 17:25, 33-34 | C. H. Spurgeon | Sermão 2928](https://www.youtube.com/watch?v=FUHKQBcVHhw) · 37:35 · Sermão nº 2928 (número dado pelo canal; confira)*
+
+**Ideia central:** Temer a Deus só por medo dos "leões" e continuar servindo aos próprios ídolos não é conversão: é uma imitação que Deus chama de "não temem ao Senhor".
+
+**Esboço homilético**
+- **Título:** Temiam ao Senhor e serviam aos seus deuses
+- **Proposição:** A conversão verdadeira volta o coração para o próprio Deus, com arrependimento, sangue expiatório e quebra dos ídolos.
+
+1. **O estado inicial: não temiam ao Senhor** (v. 25) — indiferença total a Deus.
+   - Ocupados com a terra e as casas, sem perguntar quem era o Senhor.
+   - Foram postos perto de um povo que temia a Deus; a piedade dos vizinhos incomoda a indiferença.
+2. **A conversão falsa: temiam o Senhor e serviam aos seus deuses** (v. 33) — mudança só por fora.
+   - Nasceu só do medo dos leões (doença, falência, filhos perdidos), sem senso de pecado.
+   - Marcada pela ignorância: queriam "os costumes do deus da terra", não o próprio Deus; ensinados por um sacerdote brando de Betel.
+   - Sem arrependimento, sem sacrifício expiatório, sem abandono dos ídolos.
+3. **O estado real: não temem ao Senhor** (v. 34) — o veredicto de Deus.
+   - Pôr Deus ao lado dos ídolos é insultá-lo, não honrá-lo.
+   - Não obedeciam, não conheciam a aliança da graça e depois se tornaram inimigos da obra de Deus (com Esdras e Neemias).
+
+**Aplicações**
+- **Para a vida pessoal:** Examine o que o levou a Deus: foi o próprio Deus ou só o medo? Volte à "primeira página", o arrependimento, e quebre o ídolo que ainda guarda.
+- **Para a família:** Viva de tal modo em casa que filhos e empregados não consigam ficar em paz sem Cristo.
+- **Para a igreja:** Pregar de modo que ninguém fique descuidado; não querer só ministros de "palavras suaves" que nunca sondam a consciência.
+- **Apelo:** Que Deus nos dê verdadeira mudança de coração, para que se diga de nós: "eis um verdadeiro israelita, em quem não há dolo".
+
+**Frase:** "Você não adora a Deus de modo algum se não o adora somente a Ele."
+
+---
+
+### 2 Reis 18:4-5 — Neustã: quebrando a serpente de bronze
+
+*[Quando a Bênção Ocupa o Trono - 2 Reis 18:4-5 | Charles Spurgeon](https://www.youtube.com/watch?v=Y-tGgLqjsQU) · 50:05 · Sermão nº 960 (número dito na narração; confira)*
+
+**Ideia central:** Até uma bênção verdadeira de Deus, como a serpente de bronze, deve ser despedaçada quando ocupa o lugar que só Ele merece.
+
+**Esboço homilético**
+- **Título:** Neustã: só um pedaço de bronze
+- **Proposição:** Tudo o que tomar o lugar de Deus ou esconder a cruz, por mais santo que pareça, deve ser quebrado.
+
+1. **Quebrar ídolos na igreja** — o que deve ser só instrumento não pode virar objeto de confiança.
+   - Os pregadores: amá-los, mas receber a verdade porque Deus a disse; exaltar a fonte, não os canos.
+   - O estudo e a eloquência: úteis, mas nunca no lugar do Espírito.
+   - Os métodos e a ordem do culto: o costume não é lei; o Espírito é livre.
+2. **Quebrar ídolos no próprio coração** — o crente também ergue serpentes de bronze.
+   - As próprias conquistas espirituais: quem pensa estar em pé, cuide para não cair; as quedas bíblicas foram de homens maduros.
+   - Os próprios gozos e a comunhão: Jesus salva, não o gozo.
+   - Amigos, família e ambições: amar sem adorar; Deus sempre em primeiro lugar.
+3. **Quebrar ídolos de quem busca a Cristo** — tudo que se põe no lugar de vir a Jesus.
+   - Querer melhorar primeiro, o senso de pecado ou o medo de se enganar.
+   - Ouvir sermões, ler a Bíblia e orar sem crer: a trombeta só anuncia o jubileu.
+   - Os raciocínios e dúvidas sem fim: receber a palavra como criança.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte que bênção de Deus você tem admirado mais que o próprio Deus e entregue-a de volta a Ele.
+- **Para a família:** Ame marido, esposa e filhos sem colocá-los no lugar de Jesus; consagre esse amor à glória de Deus.
+- **Para a igreja:** Não idolatrar o pregador, o talento nem o "sempre foi assim"; buscar unção e liberdade do Espírito para salvar alguns.
+- **Apelo:** Pecador, despedace teus ídolos de bronze e tome agora o Salvador: "Crê no Senhor Jesus Cristo e serás salvo".
+
+**Frase:** "Aquele que não quiser ser salvo pela cruz, nunca será salvo por seu quarto."
+
+---
+
+### 2 Reis 20:12-13 — O pecado de Ezequias diante dos babilônios
+
+*[Quando minha confiança é uma armadilha | 2 Reis 20:12-13 | C. H. Spurgeon | Sermão 704](https://www.youtube.com/watch?v=8QzyVWhR2OI) · 51:12 · Sermão nº 704 (número dado pelo canal; confira)*
+
+**Ideia central:** Um gesto que parece inocente aos homens pode ser grave aos olhos de Deus, sobretudo no filho muito favorecido, quando a prosperidade enche o coração de orgulho.
+
+**Esboço homilético**
+- **Título:** O tesouro mostrado e o Deus calado
+- **Proposição:** Quanto mais Deus nos favorece, mais devemos vigiar o orgulho e dar a Ele toda a glória.
+
+1. **As circunstâncias de Ezequias** — o perigo de estar no alto.
+   - Favores singulares: livramento de Senaqueribe, cura, o sol que voltou, quinze anos garantidos.
+   - Prosperidade e fama: lugares altos são perigosos.
+   - Deus o deixou por um tempo para prová-lo e mostrar o que havia no seu coração.
+2. **O pecado de Ezequias** (v. 13) — em cinco pontos.
+   - Alegrou-se na companhia de idólatras e inclinou-se a uma aliança com eles (braço de carne).
+   - Calou-se sobre o seu Deus e falou muito de si mesmo.
+   - Pôs-se no mesmo nível dos mundanos, gloriando-se nos mesmos tesouros que eles.
+3. **O castigo e o perdão** — a vara e as consequências.
+   - Os mesmos babilônios levariam os tesouros; o pecado vem escrito no castigo.
+   - Ezequias se humilhou e foi poupado, mas as consequências caíram sobre outra geração.
+4. **As lições** — o que há no coração e como vigiar.
+   - Temer a prosperidade e a companhia mundana; pôr guarda dupla no coração.
+   - Orar contra o orgulho, humilhar-se e pedir que Deus nunca nos deixe.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando Deus encher sua vida de bênçãos, redobre a vigilância.
+- **Para a família:** Pecados perdoados ainda deixam consequências para filhos e netos; ande com cuidado pensando neles.
+- **Para a igreja:** Fale de Cristo com cortesia e ousadia aos de fora; diga como a dama romana: "Estas são minhas joias".
+- **Apelo:** Peça "guarda-me em todo lugar" e, se ainda não confiou em Cristo, entre pela única porta aberta: confie em Jesus e viva.
+
+**Frase:** "Melhor estar na masmorra de Deus do que se banquetear no palácio do diabo."
+
+---
+
+### 1 Crônicas 13:8 — O fracasso, o temor e a alegria de Davi
+
+*[Sinceridade não basta | 1 Crônicas 13:8 | C. H. Spurgeon | Sermão 2855](https://www.youtube.com/watch?v=JhapdsCCNCE) · 37:19 · Sermão nº 2855 (número dado pelo canal; confira) · textos pregados: 1 Cr 13:8; 13:12 (a narração diz "13:1"); 15:25*
+
+**Ideia central:** Boa intenção não basta: as coisas certas devem ser feitas do modo certo, segundo a palavra de Deus, com Cristo à frente e o sangue no centro.
+
+**Esboço homilético**
+- **Título:** Sinceridade não basta
+- **Proposição:** Deus aceita o culto que segue a sua ordem, e esse culto termina em alegria santa.
+
+1. **O grande fracasso de Davi** (13:8) — muita gente, pompa e música, mas sem bênção.
+   - Multidão, carroça nova e louvor "com todo o seu poder" não garantem a presença de Deus.
+   - Consultaram o povo, não o Senhor; os sacerdotes fora do lugar; bois no lugar dos levitas.
+   - Nenhum sacrifício: culto inventado pela própria vontade.
+2. **O grande temor de Davi** (13:12) — "Como trarei a mim a arca de Deus?"
+   - A morte de Uzá mostrou que Deus é fogo consumidor e não pode ser tratado como coisa banal.
+   - Davi se desgostou com Deus e depois temeu por si mesmo, sentindo-se indigno.
+   - Quem vive perto de Deus sente mais o seu zelo e a sua vara.
+3. **A santa alegria de Davi** (15:25) — a segunda tentativa, do jeito de Deus.
+   - Preparou lugar para a arca e buscou "a devida ordem"; os levitas à frente.
+   - Sete novilhos e sete carneiros: o sacrifício antes de tudo.
+   - Davi dançou com todo o seu poder; a subida da arca aponta para a ascensão de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** Antes de orar, louvar ou ir à Ceia, examine-se e prepare o coração; peça que o fogo de Deus queime o seu pecado.
+- **Para a igreja:** Revisar o culto pela palavra; o número, a ordem e o volume não substituem o Espírito, o Sumo Sacerdote e o sangue.
+- **Apelo:** Com Cristo à frente e confiando no seu sacrifício, alegrem-se com toda a força no Senhor que subiu ao trono.
+
+**Frase:** "As coisas certas devem ser feitas do modo certo."
+
+---
+
+### 1 Crônicas 15:13 — A rotura por não buscar a Deus segundo a sua ordem
+
+*[Deus Não Aceita Boas Intenções - 1 Cro 15:13 | Charles Spurgeon | Sermão nº 307](https://www.youtube.com/watch?v=OWck3YzCVUg) · 45:39 · Sermão nº 307 (número dado pelo canal; confira)*
+
+**Ideia central:** A morte de Uzá ensina que Deus exige obediência à sua palavra como Ele a deu; boa intenção não desculpa a mudança do seu mandamento, nem na igreja nem na salvação.
+
+**Esboço homilético**
+- **Título:** Deus não aceita boas intenções
+- **Proposição:** Toda alteração na palavra de Deus traz tropeço, e o pecador só é salvo confiando em Cristo, sem acrescentar nada.
+
+1. **O juízo de Deus sobre o pecado é diferente do nosso** — Uzá parece tratado com dureza.
+   - Deus nunca exagera o pecado; nós é que não sabemos quão terrível ele é.
+   - Se tocar a arca trouxe a morte, quanto mais os nossos pecados repetidos.
+2. **Toda alteração na revelação escrita é errada** — a carroça no lugar dos ombros dos levitas.
+   - Não há "coisas sem importância" no que Deus ordena: tudo segundo o modelo do monte.
+   - Quando a prática difere da Escritura vêm os transtornos: a arca balança.
+   - Um pequeno erro leva a outro maior, ladeira abaixo.
+3. **A boa intenção não torna certo o que é errado** — "pensei que estava fazendo o certo" não serve diante de Deus.
+   - Só há um caminho e uma porta para o céu: Cristo.
+4. **O quadro inteiro: a igreja e o pecador** — por que a arca não chega a Sião.
+   - A igreja perdeu força porque se afastou da pureza da Escritura; a união vem pela verdade.
+   - Pecador, não toque a arca com mãos legalistas: Cristo não é complemento.
+
+**Aplicações**
+- **Para a vida pessoal:** Leia você mesmo a Bíblia; não tenha religião "de segunda mão". Siga o pregador só enquanto ele seguir a Escritura.
+- **Para a igreja:** Examinar doutrina, culto e ordenanças pela palavra e abandonar o que é só invenção humana.
+- **Apelo:** Como o pobre que levou um saco de lixo para "comprar" o presente, deixe suas obras; como Brown, você foi chamado: venha e confie só em Cristo agora.
+
+**Frase:** "Cristo tem de ser tudo e você nada."
+
+---
+
+### 2 Crônicas 6:28-30 — A oração e a nossa dor secreta
+
+*[A Oração e nossa Dor Secreta | 2 Crônicas 6:28-30 | C. H. Spurgeon | Sermão 2637](https://www.youtube.com/watch?v=HJhhKwC8CE4) · 45:04 · Sermão nº 2637 (número dado pelo canal; confira)*
+
+**Ideia central:** Seja qual for a praga ou a dor, quem a conhece e a leva a Deus, com o rosto voltado para Cristo, o verdadeiro templo, é ouvido e perdoado.
+
+**Esboço homilético**
+- **Título:** Cada um conhecendo a sua praga e a sua dor
+- **Proposição:** Toda dor, conhecida e confessada, deve ser levada em oração a Jesus, em quem está tudo o que precisamos.
+
+1. **Todo homem tem ou terá alguma dor** (v. 28) — até os mais alegres conhecerão a tristeza.
+   - Dores secretas, que não se contam a ninguém, como a de Ana.
+   - Dores mal compreendidas ou solitárias, e dores ligadas a algum pecado.
+   - Para todas há caminho: olhar para Jesus, que é "maior que o templo".
+2. **É bom conhecer a própria praga e a própria dor** (v. 29) — cada um tem a sua.
+   - Dar nome ao problema tira o terror do desconhecido; como Cristão no Castelo da Dúvida, achar a chave da promessa.
+   - Descobrir o pecado escondido (ganância, orgulho) e confessá-lo com palavras claras, sem folhas de figueira.
+3. **É melhor ainda orar sobre ela** — "estendendo as mãos para esta casa".
+   - Nada se perde orando; basta um "quem sabe?", como em Nínive.
+   - Jesus já conhece e sente a nossa dor; nenhum pecado é negro demais para Ele; não diga que não pode confiar nEle.
+4. **Os que oram assim acham descanso** (v. 30) — "ouve… e perdoa".
+   - Como o bebê achado na rua precisa da mãe, a alma precisa de Jesus, e nEle tem tudo.
+
+**Aplicações**
+- **Para a vida pessoal:** Escreva, se puder, qual é exatamente a sua dor ou o seu pecado; chame o pecado pelo nome e leve isso ao Senhor em oração.
+- **Para a igreja:** Não desprezar nem julgar a dor do irmão abatido, e pregar "mirando baixo", para os que estão caídos diante de Deus.
+- **Apelo:** Venha a Cristo, mesmo tremendo: "aquele que vem a mim de modo nenhum o lançarei fora".
+
+**Frase:** "Você nunca poderia acreditar de Cristo algo tão bom que não fosse verdade."
+
+---
+
+### 2 Crônicas 28:23 — Ruínas: os deuses que arruinaram Acaz
+
+*[Ruínas - 2 Crônicas 28:23 | Charles Spurgeon | Sermão nº 2565](https://www.youtube.com/watch?v=vBvVqjaOSXQ) · 38:26 · Sermão nº 2565 (número dado pelo canal; confira)*
+
+**Ideia central:** O pecado que não é abandonado arruína o homem e arrasta outros com ele, mas Cristo sabe reconstruir as ruínas.
+
+**Esboço homilético**
+- **Título:** Eles foram a sua ruína
+- **Proposição:** Quem escolhe o próprio caminho contra Deus se arruína e arruína os que estão ao seu redor; só a volta a Cristo restaura.
+
+Introdução: Judá passou do culto a Deus por imagens à idolatria aberta; a Inglaterra corre o mesmo risco ao voltar aos crucifixos e ao culto enfeitado.
+
+1. **O homem arruinando a si mesmo** — o retrato de Acaz.
+   - Quis ser seu próprio senhor, foi insolente e gastou suas riquezas no pecado.
+   - Desafiou o castigo e confiou na própria esperteza (aliança com a Assíria).
+   - Deixou o gosto passar por cima da consciência (o altar de Damasco), teve um sacerdote que não o confrontou e imitou o pecador próspero.
+2. **O homem em ruínas** — o que o pecado deixa.
+   - O crente de fachada com vida impura, o bebedor, o jovem levado pela má companhia.
+   - Paz, caráter, futuro e alma arruinados; ninguém jamais fez bom negócio com o pecado.
+3. **Outros arruinados com ele** — "e de todo Israel".
+   - O pregador infiel responde pelas almas; o pai e a mãe ensinam o caminho aos filhos.
+   - Todos temos mais influência do que pensamos, para o mal ou para o bem.
+
+**Aplicações**
+- **Para a vida pessoal:** Se começou a se afastar de Deus, pare antes de ir mais longe; não inveje quem prospera fazendo o que não é certo.
+- **Para a família:** Pais, vigiem o exemplo: o filho aprende a beber e a praguejar em casa.
+- **Para a igreja:** O pastor deve falar claro, sem "veludo nos lábios", para poder dizer no fim: "Estou limpo".
+- **Apelo:** Voltem-se para Cristo: Ele tira vasos quebrados do monturo e faz deles templos para o seu louvor.
+
+**Frase:** "Jamais houve homem que fizesse um bom negócio com o pecado."
+
+---
+
+### 2 Crônicas 31:21 — De todo o coração
+
+*[Tua Vida é Consagrada? | 2 Crônicas 31:21 | C. H. Spurgeon | Sermão 433](https://www.youtube.com/watch?v=qnIvlnA5wA4) · 50:13 · Sermão nº 433 (número dado pelo canal; confira)*
+
+**Ideia central:** Ezequias "fez isso com todo o seu coração e prosperou": na obra de Deus, só a dedicação total, com fogo do Espírito, traz fruto.
+
+**Esboço homilético**
+- **Título:** Com todo o coração e prosperou
+- **Proposição:** O crente deve servir a Cristo de todo o coração, porque as coisas com que lidamos são eternas.
+
+Introdução: nos negócios, na ciência e até nas falsas religiões, prospera quem se entrega de todo o coração; a igreja primitiva venceu pelo fogo, não pela erudição.
+
+1. **O lugar da dedicação na vida cristã** — o que ela produz no crente verdadeiro.
+   - Faz pensar sempre na causa de Cristo (como Jonathan Edwards).
+   - Transforma sonhos em propósito definido e firme, e dá perseverança que cai e torna a subir.
+   - Leva a depender de Deus e a orar com fervor, como Jacó lutando com o anjo.
+2. **Argumentos para despertar o zelo** — por que não se pode ser meio cristão.
+   - Lidamos com almas imortais, céu, inferno e o sangue de Cristo.
+   - O campo é enorme (Londres, o mundo), os obreiros são poucos e Satanás nunca dorme.
+   - A igreja foi muito favorecida, e acima de tudo há o amor de Cristo crucificado.
+3. **Apelo aos descuidados** — as coisas de Deus não são brincadeira.
+   - A morte, o juízo e a ira eterna serão sérios; Cristo foi sério ao salvar.
+   - "Crê no Senhor Jesus Cristo e serás salvo."
+
+**Aplicações**
+- **Para a vida pessoal:** Meça o "termômetro" do seu coração; escolha um serviço para Cristo e fique com ele até gastar o último cartucho.
+- **Para a família:** Pense no vizinho, no inquilino e no beco por onde passa: que ninguém possa dizer "ninguém se importou com minha alma".
+- **Para a igreja:** Orar e trabalhar como os espartanos, que iam à batalha cantando, sem precisar de chicote.
+- **Apelo:** Pecador, não brinque com a sua alma: confie em Jesus de todo o coração agora; e, salvo, sirva-o de todo o coração.
+
+**Frase:** "À luz da eternidade todas as coisas, exceto servir a Deus, são meras brincadeiras de crianças."
+
+---
+
+### 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
+
+*[Quando Servir a Deus Parece Inútil - 2 Crônicas 35:2 | Charles Spurgeon](https://www.youtube.com/watch?v=rUjHQ1Bcp6w) · 48:43 · Sermão nº 1513 (número dito na narração; confira)*
+
+**Ideia central:** Como Josias pôs cada sacerdote no seu lugar e o encorajou, Deus quer cada servo no seu posto, servindo sem desanimar, seja qual for a sua limitação.
+
+**Esboço homilético**
+- **Título:** Quando servir a Deus parece inútil
+- **Proposição:** Nenhum servo fiel é inútil: Deus aceita e recompensa o serviço de coração, mesmo quando é pequeno, difícil, esquecido ou sem fruto visível.
+
+1. **Aos que pensam que não podem fazer nada** — doentes, idosos, presos em casa.
+   - Pela lei de Davi, quem guarda a bagagem reparte o despojo com quem luta.
+   - A paciência na dor, o trabalho de casa feito para Deus e o consolo aos abatidos são serviço.
+2. **Aos que foram postos de lado e aos de poucos talentos** — esperar e girar o pouco que têm.
+   - Moisés esperou 40 anos: prepare-se, ore e "aqueça as balas" dos que estão na muralha.
+   - Um talento usado depressa e com fogo rende muito; dependa do Espírito.
+3. **Aos que enfrentam dificuldades e aos que não são reconhecidos** — oposição e desprezo.
+   - Toda obra boa tem Sambalates; a oposição é bom sinal; diamante corta diamante.
+   - José e Davi foram desprezados pelos irmãos: traga a cabeça do gigante e deixe a honra com Deus.
+4. **Aos desanimados por pouco sucesso** — continuar semeando.
+   - Noé e Jeremias viram pouco fruto; quem ara e semeia é aceito, haja colheita ou não.
+   - Como o aríete na velha catedral: todos os golpes contam.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte qual é o seu lugar hoje e sirva ali para o Senhor; não espere ser aplaudido.
+- **Para a família:** A mãe que amamenta e a dona de casa que prepara a refeição servem a Deus.
+- **Para a igreja:** Quem não pode estar na frente ora pelos que pregam e ensinam; ninguém deve desprezar o trabalho dos outros.
+- **Apelo:** Vá à cruz "aprender o caminho": veja como Cristo se deu por você e entregue-se a Ele até o fim.
+
+**Frase:** "Se você arou e semeou, embora não haja colheita, você está limpo e aceito."
+
+---
+
+### Neemias 1:11 — Os servos que desejam temer o nome de Deus
+
+*[O Fraco Que Ousa Orar - Neemias 1:11 | Charles Spurgeon](https://www.youtube.com/watch?v=_7wJdTv2qFA) · 40:37 · Sermão nº 2714 (número dito na narração; confira)*
+
+**Ideia central:** Neemias não se achou o único que orava e valorizou até a oração dos fracos; o desejo sincero de temer a Deus é marca de toda religião verdadeira e abrange todos os graus da graça.
+
+**Esboço homilético**
+- **Título:** O fraco que ousa orar
+- **Proposição:** Deus ouve e aceita os que desejam temer o seu nome, e a igreja precisa da oração de cada um deles.
+
+Introdução: diferente de Elias ("só eu fiquei"), Neemias sabia que havia outros orando; a oração do mais fraco pode virar a balança, como a de Ló junto à de Abraão.
+
+1. **Esta descrição inclui todos os que têm religião verdadeira** — a fé verdadeira é questão de desejo.
+   - Religião por costume ou por medo não é a de Cristo.
+   - Arrependimento, fé, louvor, oração, Ceia e oferta só valem se nascem do desejo.
+   - Deus aceita a vontade pela obra (Davi e o templo); quem nem deseja temer a Deus está condenado.
+2. **Esta descrição inclui muitos graus de graça** — mas não o desejo preguiçoso ("a alma do preguiçoso deseja e nada tem").
+   - O que deseja sinceramente ser salvo: não fique olhando o prato, coma; confie em Cristo.
+   - O que teme a Deus, mas tem medo de não temer; e o que teme, mas se vê muito imperfeito e quer mais.
+   - O que deseja servir com mais liberdade e está impedido pelas circunstâncias.
+   - O grau mais alto: os que se deleitam em temer o seu nome.
+
+**Aplicações**
+- **Para a vida pessoal:** Examine se a sua religião é desejo ou só costume e medo; se deseja Cristo, tome-o agora pela fé.
+- **Para a família:** O jovem impedido pelos pais ou quem vive numa casa hostil deve fazer o que puder e pedir que Deus amplie seus passos.
+- **Para a igreja:** Ninguém é pequeno demais para a reunião de oração; não se achar "o único fiel", nem desprezar a oração do fraco.
+- **Apelo:** Que todos cheguemos a nos deleitar em temer a Deus, e unamos nossas orações às de todo o seu povo.
+
+**Frase:** "Se algum dia quiserem me fazer um grande favor, orem por mim."
+
+---
+
+### Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
+
+*[Como ter uma Mente Saturada de Oração | Sermão 1390 | C. H. Spurgeon | Neemias 2:4](https://www.youtube.com/watch?v=cAwW2Zd9kEQ) · 46:53 · Sermão nº 1390 (número dado pelo canal; confira)*
+
+**Ideia central:** Entre a pergunta do rei e a sua resposta, Neemias orou: a oração breve e silenciosa, feita em qualquer lugar, é fruto de uma vida cheia do espírito de oração.
+
+**Esboço homilético**
+- **Título:** Uma oração entre a pergunta e a resposta
+- **Proposição:** Quem vive em comunhão com Deus ora no meio de tudo, e essas orações curtas alcançam o céu.
+
+Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou "o que eu posso fazer?" e a oportunidade veio pela própria tristeza estampada no rosto.
+
+1. **O fato: Neemias orou naquele momento** — quando era mais difícil.
+   - Estava com muito medo, mas o medo foi motivo para orar, não para esquecer.
+   - Estava ansioso pelo que queria e já tinha orado meses: quem ora muito ora mais.
+   - Estava no palácio de um rei pagão, com o cálice na mão.
+2. **O modo da oração** — como uma flecha lançada.
+   - Curtíssima, silenciosa e secreta: o rei nem percebeu.
+   - Feita ali mesmo, direta "ao Deus do céu", e tão marcante que ele a registrou.
+3. **A recomendação desse tipo de oração** — além das horas fixas de oração.
+   - Não atrapalha o trabalho, serve em qualquer lugar e não tem plateia.
+   - Segura o mau humor, guia nos negócios, guarda do mundo e traz bênçãos.
+   - Hora de usá-la: na alegria, na dificuldade, na tentação, com os filhos, antes de falar de Cristo, na dor e na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** Mantenha os horários de oração e, durante o dia, transforme cada situação em uma frase a Deus: "Senhor, ajuda-me", "guarda a porta dos meus lábios".
+- **Para a família:** Mãe cansada dos filhos: antes de perder a paciência, uma breve oração; antes de uma palavra dura ao cônjuge, ore.
+- **Para a igreja:** Ore por cada linha da carta ou conversa sobre a alma de alguém.
+- **Apelo:** A quem nunca orou: antes de sair, respire "Senhor, tem misericórdia de mim, salva-me agora".
+
+**Frase:** "O homem que orou muito é o homem que ora mais."
