@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spurgeon TV · transcrições</title>
+<meta name="claude:search" content="Leitor particular das transcrições dos sermões de C. H. Spurgeon narrados em português pelo canal Spurgeon TV. Lista com busca por título, livro e referência; cada sermão abre em texto corrido com os minutos que levam ao ponto do vídeo. Visual sóbrio de biblioteca, claro e escuro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f8f6f2,#151312);--sup:light-dark(#fff,#1d1a18);--afundo:light-dark(#f1eee8,#121010);--ink:light-dark(#1d1a17,#ece7e1);--ink2:light-dark(#4f4943,#bdb5ac);--ink3:light-dark(#6f6962,#8a8279);--fio:light-dark(#e4dfd7,#2e2a27);--fio2:light-dark(#cfc8be,#3d3834);--acento:light-dark(#8a1c2c,#e0828c);--tint:light-dark(#f6ecec,#2a1c1e);--ui:"IBM Plex Sans",system-ui,sans-serif;--ler:"Source Serif 4",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--ui);overflow-x:clip}
+a{color:var(--acento);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--acento);outline-offset:2px;border-radius:4px}
+header{position:sticky;top:0;z-index:5;background:var(--sup);border-bottom:1px solid var(--fio)}
+.in{max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.marca{font-weight:600;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.marca b{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--acento);color:light-dark(#fff,#1d1a18);font:600 13px/1 var(--ui)}
+.sub{color:var(--ink3);font-size:13px}
+.sp{flex:1}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+h1{font:600 clamp(22px,3vw,30px)/1.2 var(--ui);margin:0 0 4px}
+.aviso{margin:0 0 20px;color:var(--ink2);font-size:14px;max-width:72ch}
+.filtros{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:8px;margin-bottom:8px}
+input,select{height:40px;padding:0 10px;border:1px solid var(--fio2);border-radius:6px;background:var(--sup);color:var(--ink);font:16px var(--ui);width:100%}
+.conta{color:var(--ink3);font-size:13px;margin:6px 0 10px}
+.lista{border:1px solid var(--fio);border-radius:8px;background:var(--sup);overflow:hidden}
+.lista a{display:grid;grid-template-columns:52px minmax(0,1fr) 180px 70px;gap:4px 14px;align-items:baseline;padding:11px 14px;border-bottom:1px solid var(--fio);color:var(--ink);text-decoration:none}
+.lista a:last-child{border-bottom:0}
+.lista a:hover{background:var(--afundo)}
+.lista .n{color:var(--ink3);font:500 12px/1 var(--ui);font-variant-numeric:tabular-nums}
+.lista .r{color:var(--acento);font-size:13px}
+.lista .d{color:var(--ink3);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+.mais{display:block;margin:14px auto;height:40px;padding:0 16px;border:1px solid var(--fio2);border-radius:6px;background:var(--sup);color:var(--ink);font:500 14px var(--ui);cursor:pointer}
+.voltar{display:inline-flex;gap:6px;color:var(--ink2);text-decoration:none;font-size:14px;margin-bottom:12px}
+.leitor{max-width:72ch}
+.meta{color:var(--ink3);font-size:14px;margin:4px 0 18px}
+.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.bt{height:38px;padding:0 14px;border:1px solid var(--fio2);border-radius:6px;background:var(--sup);color:var(--ink);font:500 14px var(--ui);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.bt.pri{background:var(--acento);border-color:var(--acento);color:light-dark(#fff,#1d1a18)}
+.texto p{font:400 18px/1.7 var(--ler);margin:0 0 14px}
+.texto .min{font:500 12px/1 var(--ui);margin-right:8px;text-decoration:none;color:var(--ink3);vertical-align:2px}
+.texto .min:hover{color:var(--acento)}
+.carregando{color:var(--ink3)}
+@media(max-width:640px){.filtros{grid-template-columns:1fr}.lista a{grid-template-columns:40px minmax(0,1fr) auto}.lista .r{grid-column:2;grid-row:2}.lista .d{grid-row:1;grid-column:3}}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="marca" href="#"><b>ST</b>Spurgeon TV</a><span class="sub">transcrições completas · painel privado</span><span class="sp"></span><a class="sub" href="https://brenonardone.github.io/Bemidbar/app/dist/livros.html#pregadores">Bemidbar ↗</a></div></header>
+<main id="app"><p class="carregando">Carregando a lista de sermões…</p></main>
+<script>
+{
+const app = document.getElementById("app");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+let IND = null, mostrar = 80;
+const filtro = { q: "", l: "" };
+const partes = {};
+const seg = (m) => m.split(":").reduce((a, b) => a * 60 + Number(b), 0);
+
+async function carregarParte(k) {
+  if (partes[k]) return partes[k];
+  const j = await (await fetch(`dados/parte-${String(k).padStart(2, "0")}.json`)).json();
+  const bin = Uint8Array.from(atob(j.gz), (c) => c.charCodeAt(0));
+  const txt = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return (partes[k] = JSON.parse(txt));
+}
+
+function lista() {
+  const q = norm(filtro.q).trim();
+  const ordemLivro = (l) => (l ? IND.livros.indexOf(l) : 999);
+  let ss = IND.sermoes.filter((s) => (!filtro.l || (filtro.l === "-" ? !s.l : s.l === filtro.l)) && (!q || q.split(/\s+/).every((p) => norm(s.t + " " + s.r + " " + s.l + " " + s.s).includes(p))));
+  if (filtro.l) ss = ss.slice().sort((a, b) => a.c - b.c || a.v - b.v || a.n - b.n);
+  const livros = [...new Set(IND.sermoes.map((s) => s.l).filter(Boolean))].sort((a, b) => ordemLivro(a) - ordemLivro(b));
+  app.innerHTML = `<h1>Sermões de Spurgeon</h1>
+    <p class="aviso">${IND.total} sermões narrados em português pelo canal Spurgeon TV, com a transcrição completa das legendas automáticas (pode ter erros em nomes e versículos). Só para leitura pessoal: este painel é privado e o texto não vai para o repositório.</p>
+    <div class="filtros"><label><span hidden>Buscar</span><input id="q" type="search" placeholder="Buscar por título, livro ou texto (ex.: Salmo 23, graça, Romanos 8)" value="${esc(filtro.q)}"></label>
+    <label><span hidden>Livro</span><select id="l"><option value="">Todos os livros</option>${livros.map((l) => `<option${l === filtro.l ? " selected" : ""}>${esc(l)}</option>`).join("")}<option value="-"${filtro.l === "-" ? " selected" : ""}>Sem texto no título</option></select></label></div>
+    <p class="conta">${ss.length} sermão(ões)</p>
+    <nav class="lista">${ss.slice(0, mostrar).map((s) => `<a href="#s${s.n}"><span class="n">${s.n}</span><span>${esc(s.t.replace(/\s*\|\s*C\.\s*H\.\s*Spurgeon.*$/i, ""))}</span><span class="r">${esc(s.l ? `${s.l}${s.c ? " " + s.c : ""}${s.v ? ":" + s.v : ""}` : s.r)}</span><span class="d">${esc(s.d)}</span></a>`).join("")}</nav>
+    ${ss.length > mostrar ? `<button class="mais" id="mais">Mostrar mais (${ss.length - mostrar})</button>` : ""}`;
+  const q1 = document.getElementById("q");
+  q1.addEventListener("input", () => { filtro.q = q1.value; mostrar = 80; const pos = q1.selectionStart; lista(); const n = document.getElementById("q"); n.focus(); n.setSelectionRange(pos, pos); });
+  document.getElementById("l").addEventListener("change", (e) => { filtro.l = e.target.value; mostrar = 80; lista(); });
+  document.getElementById("mais")?.addEventListener("click", () => { mostrar += 200; lista(); });
+}
+
+async function leitor(n) {
+  const s = IND.sermoes.find((x) => x.n === n);
+  if (!s) return lista();
+  app.innerHTML = `<a class="voltar" href="#">← Todos os sermões</a><article class="leitor"><h1>${esc(s.t)}</h1>
+    <p class="meta">${esc([s.l ? `${s.l}${s.c ? " " + s.c : ""}${s.v ? ":" + s.v : ""}` : s.r, s.s ? `Sermão nº ${s.s}` : "", s.d, s.p ? `${s.p.toLocaleString("pt-BR")} palavras` : ""].filter(Boolean).join(" · "))}</p>
+    <div class="acoes"><a class="bt pri" href="${esc(s.u)}" target="_blank" rel="noopener">Assistir no YouTube ↗</a><button class="bt" id="copiar">Copiar o texto</button></div>
+    <div class="texto" id="texto"><p class="carregando">Carregando a transcrição…</p></div></article>`;
+  scrollTo(0, 0);
+  try {
+    const t = (await carregarParte(s.k))[String(n)] || [];
+    document.getElementById("texto").innerHTML = t.length ? t.map(([m, x]) => `<p><a class="min" href="${esc(s.u)}&t=${seg(m || "0")}s" target="_blank" rel="noopener" title="Abrir o vídeo neste ponto">${esc(m)}</a>${esc(x)}</p>`).join("") : `<p class="carregando">Este vídeo veio sem legenda.</p>`;
+    document.getElementById("copiar").addEventListener("click", async (e) => {
+      try { await navigator.clipboard.writeText(t.map((x) => x[1]).join("\n\n")); e.target.textContent = "Copiado"; } catch { e.target.textContent = "Não foi possível copiar"; }
+    });
+  } catch {
+    document.getElementById("texto").innerHTML = `<p class="carregando">Não foi possível carregar a transcrição.</p>`;
+  }
+}
+
+function rota() {
+  const m = /^#s(\d+)$/.exec(location.hash);
+  m ? leitor(Number(m[1])) : lista();
+}
+addEventListener("hashchange", rota);
+addEventListener("keydown", (e) => { if (e.key === "/" && !/INPUT|SELECT/.test(document.activeElement.tagName)) { const q = document.getElementById("q"); if (q) { e.preventDefault(); q.focus(); } } });
+fetch("dados/indice.json").then((r) => r.json()).then((j) => { IND = j; rota(); }).catch(() => { app.innerHTML = `<p class="carregando">Não foi possível carregar a lista.</p>`; });
+}
+</script>
+</body>
+</html>

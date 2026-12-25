@@ -15,3 +15,6 @@ devarim/node_modules/
 # Salmos: os JSON com transcricoes de terceiros ficam so no computador, nunca no repositorio
 salmos/fontes/
 salmos/node_modules/
+
+# Painel privado Spurgeon TV (transcrições completas): só local e no artifact privado, nunca no repositório
+app/dist-privado/
