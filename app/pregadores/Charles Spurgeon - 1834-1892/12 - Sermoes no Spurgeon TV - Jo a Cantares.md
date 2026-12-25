@@ -1,0 +1,1321 @@
+# Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
+
+*40 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+
+*Em ordem de livro, capítulo e versículo.*
+
+**Índice**
+
+- Jó 3:23 — A pergunta da mente abatida
+- Jó 7:1 — O tempo determinado
+- Jó 7:12 — Sou eu o mar ou um monstro marinho?
+- Jó 11:16 — Esquecerás a tua miséria
+- Jó 15:4 — Refreias a oração diante de Deus
+- Jó 15:11 — São pequenas para ti as consolações de Deus?
+- Jó 17:9 — O justo seguirá o seu caminho
+- Jó 18:12 — Sua força será consumida pela fome
+- Jó 21:29-31 — O perverso é reservado para o dia da ira
+- Jó 23:8-10 — Ele sabe o caminho por onde ando
+- Jó 23:13 — Deus começou, Deus vai terminar
+- Jó 27:2 — A alma aflita consolada
+- Jó 29:2 — Consolo para os desanimados
+- Jó 34:29 — Quando Deus dá tranquilidade
+- Jó 34:33 — Nunca é sábio discutir com Deus
+- Jó 36:5 — Deus é grande e não despreza ninguém
+- Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
+- Jó 42:10 — Deus mudou o cativeiro de Jó
+- Jó 42:10 — Quando Jó orou pelos amigos
+- Provérbios 6:22 — A Bíblia fala com você
+- Provérbios 15:11 — A morte e o inferno diante de Deus
+- Provérbios 15:11 — O inferno e os olhos de Deus
+- Provérbios 16:2 — Limpos aos próprios olhos
+- Provérbios 18:10 — O nome do Senhor, torre forte
+- Provérbios 18:12 — O orgulho, primogênito do inferno
+- Provérbios 25:2 — A glória de Deus é encobrir o pecado
+- Provérbios 27:1 — Não te glories do amanhã
+- Provérbios 27:7 — A alma farta e a alma faminta
+- Eclesiastes 3:8 — Tempo de amar
+- Eclesiastes 8:12 — Cinco medos
+- Cantares 1:4 — A lembrança do amor de Cristo guarda a mente
+- Cantares 1:4 — A mente que Satanás não penetra
+- Cantares 1:6 — A vinha esquecida do obreiro
+- Cantares 1:12 — O nardo exala perfume quando o Rei está à mesa
+- Cantares 5:6 — Quando o Amado se retira
+- Cantares 5:8 — Doente de amor por Cristo
+- Cantares 5:16 — Ele é totalmente desejável
+- Cantares 6:13 — Dois exércitos dentro do crente
+- Cantares 8:5 — Subindo do deserto, apoiada no Amado
+- Cantares 8:6 — O amor é forte como a morte
+
+---
+
+### Jó 3:23 — A pergunta da mente abatida
+
+*[A Pergunta da Mente Abatida - Jó 3:23 | Charles Spurgeon | Sermão nº 2666](https://www.youtube.com/watch?v=c0yVaR7TTX8) · 49:31 · Sermão nº 2666 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando a vida pesa e o caminho está escondido, o crente não exige explicações de Deus: descansa na sua vontade, que sempre tem propósitos de amor.
+
+**Esboço homilético**
+- **Título:** Por que continuo vivendo no escuro?
+- **Proposição:** Deus prolonga a vida do aflito por misericórdia e com propósitos sábios, mesmo quando não os explica.
+
+1. **O caso que levanta a pergunta** (v. 23) — o homem sem alegria, sem saber a causa da dor e sem saída.
+   - Jó era reto; a aflição não era castigo, e por isso doía mais.
+   - Cercado por Deus "não com uma cerca de rosas, mas com espinhos".
+2. **A própria pergunta** — por que dar luz a quem está nas trevas?
+   - É perigoso "catequizar Deus": Ele é o oleiro, nós o barro.
+   - Pode haver resposta boa, ainda que não a entendamos.
+   - Não é a pergunta mais útil: primeiro "tirar as vacas do milharal".
+3. **As respostas à pergunta**
+   - Ao filho de Deus: é a vontade do Senhor, e isso bastou a Cristo.
+   - Ao não convertido: Deus o poupa por misericórdia, para salvá-lo.
+   - A aflição mostra o que há em nós, aproxima-nos do Pai, prepara-nos para servir, para suportar a prosperidade e para sermos parecidos com Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** não fazer das coisas da terra ídolos; na dor, trocar o "por quê?" pela submissão: "não a minha vontade, mas a tua".
+- **Para a igreja:** separar os feridos do rebanho e consolá-los; quem está alegre deve deixar seu cálice transbordar para os abatidos.
+- **Apelo:** ao aflito sem Cristo, olhar agora para o Crucificado e viver; ao crente, levantar-se do pó e vestir as roupas de louvor.
+
+**Frase:** "Seria melhor ser açoitado por todo o caminho até o céu do que ser carregado para o inferno em leitos floridos."
+
+---
+
+### Jó 7:1 — O tempo determinado
+
+*[O Basta de Deus - Jó 7:1 | Charles Spurgeon](https://www.youtube.com/watch?v=aHmE4FXw_mI) · 48:16 · Sermão nº 1258 (número dito na narração; confira). Pregado após a morte súbita de um membro da igreja*
+
+**Ideia central:** A vida humana é governada pela determinação de Deus: o seu tempo, a sua guerra e o seu serviço.
+
+**Esboço homilético**
+- **Título:** Os dias do homem estão nas mãos de Deus
+- **Proposição:** Deus fixou o começo e o fim da nossa vida, fez dela uma guerra e um serviço, e isso nos dá coragem, paciência e prontidão.
+
+1. **Deus determina o tempo da vida** (v. 1a) — começo, duração e fim.
+   - Nascer num tempo de evangelho e num lar cristão é dádiva de Deus.
+   - Se Ele ordena dez, nunca chega a onze: a dor também tem medida.
+   - "Somos imortais até que o nosso trabalho esteja concluído."
+2. **Deus determina a guerra da vida** — o crente é soldado sob ordens.
+   - Cada um tem seu lugar: pai, filho, patrão, empregado.
+   - Esperar dureza e luta, não almofadas de seda.
+   - A guerra é do Senhor: Ele dá a armadura e marcha conosco.
+3. **Deus determina o serviço da vida** (v. 1b) — dias de jornaleiro.
+   - Nenhum momento é nosso; Ele escolhe o trabalho e o lugar.
+   - O prazo termina e o salário vem, não por dívida, mas por graça.
+4. **As conclusões certas e as erradas**
+   - De Jó: desejar o fim, mas sem preguiça de servir.
+   - Do diabo: "se está decretado, não preciso agir"; mentira.
+   - Do doente, do enlutado, do sadio e do pecador.
+
+**Aplicações**
+- **Para a vida pessoal:** colocar tudo em ordem hoje, como quem pode partir de repente; enfrentar o dever sem medo da morte.
+- **Para a família:** o enlutado pode dizer: "não foi cedo demais"; chorar sem murmurar.
+- **Para a igreja:** cada membro guarde o seu posto na fileira e ore pelos que sofrem.
+- **Apelo:** quem serve na folha de pagamento do diabo deve sair dela hoje e alistar-se ao lado de Cristo.
+
+**Frase:** "É noite, mas o vigia nunca dorme. E Israel pode descansar em paz."
+
+---
+
+### Jó 7:12 — Sou eu o mar ou um monstro marinho?
+
+*[Quando Deus Não Te Deixa em Paz - Jó 7:12 | Charles Spurgeon](https://www.youtube.com/watch?v=w_LQ22cmolg) · 49:00 · Sermão nº 2206 (número dito na narração; confira). Pregado num culto pela missão aos marinheiros*
+
+**Ideia central:** Quando Deus não nos deixa em paz no pecado, não é dureza: é amor que vigia para salvar.
+
+**Esboço homilético**
+- **Título:** Vigiado por amor
+- **Proposição:** A vigilância de Deus sobre o pecador, pela consciência, pela providência e pelas advertências, é graça que o impede de se destruir.
+
+1. **Alguns homens são especialmente vigiados por Deus** (v. 12)
+   - Pela consciência que não se cala e pela convicção de pecado.
+   - Pela providência: doença, perda e naufrágio no meio do caminho do mal.
+   - Pelas advertências: mãe, pai, cristãos em cada porto.
+2. **Eles não gostam dessa vigilância**
+   - Querem "liberdade" para pecar, que é escravidão.
+   - Invejam o coração duro, que é o pior castigo de Deus.
+   - Querem esquecer Deus e arrastar outros para o mal.
+3. **O argumento deles é fraco**
+   - As coisas pequenas são as que mais precisam de vigilância.
+   - O coração é mais inquieto, furioso, insaciável e destruidor que o mar.
+   - O mar obedece ao seu limite; o pecador não.
+4. **Tudo o que reclamam foi enviado por amor**
+   - O freio de Deus nos livrou da prisão, do túmulo e do inferno.
+   - A febre, a perna quebrada e o naufrágio foram sinais de amor, como a fome do filho pródigo.
+
+**Aplicações**
+- **Para a vida pessoal:** agradecer pela consciência sensível e não sufocá-la; não confiar no coração quando está "calmo".
+- **Para a família:** a oração da mãe pelo filho distante não é em vão; ela persegue o filho por onde ele for.
+- **Para a igreja:** "dificultar a vida" do pecador com amor, estendendo a mão em todo lugar onde ele estiver; apoiar as missões.
+- **Apelo:** render-se à brisa suave antes da tempestade; Jesus, que acalmou o mar da Galileia, diz: "Olhai para mim e sede salvos".
+
+**Frase:** "Se você não vier a ele com a brisa suave, ele o trará pela tempestade."
+
+---
+
+### Jó 11:16 — Esquecerás a tua miséria
+
+*[Você Não Vai Sofrer Assim Para Sempre - Jó 11:16 | Charles Spurgeon | Sermão nº 2676](https://www.youtube.com/watch?v=E1s-QpU4TZk) · 36:38 · Sermão nº 2676 (a narração diz 2076; confira)*
+
+**Ideia central:** A miséria do crente não ficará para sempre: um dia será lembrada só como águas que passaram.
+
+**Esboço homilético**
+- **Título:** Como águas que passaram
+- **Proposição:** Deus faz o seu povo esquecer a dor, nesta vida pela sua misericórdia e na glória para sempre.
+
+1. **Nos problemas comuns da vida** — há uma cruz para cada ombro.
+   - Consolo no passado: a aflição já nos fez bem ("antes de ser afligido, eu me desviava").
+   - Consolo no futuro: "no entanto, depois" produz fruto de justiça.
+   - O tempo, os anos de calma e as misericórdias guardadas fazem esquecer, como José ao chamar o filho de Manassés.
+2. **Para a alma aflita por causa do pecado** (v. 13-15)
+   - Preparar o coração e buscar Cristo de todo o coração.
+   - Estender as mãos: render-se e pedir.
+   - Lançar fora a iniquidade: sem arrependimento não há paz; Cristo salva *do* pecado, não *no* pecado.
+3. **Como Deus faz o pecador esquecer a miséria**
+   - Pelo perdão completo, visto na cruz.
+   - Pelas bênçãos da graça: justiça de Cristo, pão do céu, liberdade, paz.
+   - Vale também para o crente desviado: a dor é parte da cura.
+4. **Para o crente doente que logo partirá**
+   - As águas que passaram não voltam.
+   - No céu, "a tristeza e o gemido fugirão", sem cicatriz.
+
+**Aplicações**
+- **Para a vida pessoal:** na hora escura, olhar seis meses à frente e confiar no "depois" de Deus; abandonar o pecado querido.
+- **Para a família:** não deixar a maldade morar na casa: ter culto doméstico, cuidar do domingo e repreender o pecado dos filhos.
+- **Apelo:** vir a Cristo de coração inteiro, deixar o pecado e descansar no sacrifício que Ele fez.
+
+**Frase:** "Deus envia seus melhores presentes de amor em envelopes com bordas pretas."
+
+---
+
+### Jó 15:4 — Refreias a oração diante de Deus
+
+*[O Perigo de Orar Sem Orar - Jó 15:4 | Charles Spurgeon](https://www.youtube.com/watch?v=Sed95I5C0W8) · 43:52 · Sermão nº 2943 (número dito na narração; confira)*
+
+**Ideia central:** Até o crente que sabe que Deus ouve precisa confessar que tem restringido a oração, e deve soltá-la de novo.
+
+**Esboço homilético**
+- **Título:** Não segure a oração
+- **Proposição:** Restringimos a oração antes, durante e depois de orar; a cura é orar mais, preparados, inteiros e com fé.
+- *Antes:* um aviso a quem nunca ora ("almas sem oração são almas sem Cristo") e a quem só repete fórmulas.
+
+1. **Na pouca frequência** — manhã e noite apressadas, culto doméstico interrompido.
+   - Orar ao chegar ao culto, pelo pregador e ao voltar para casa.
+   - Ter o coração em oração o dia todo: "Senhor, ajuda-me, guia-me".
+2. **Na falta de preparo do coração**
+   - Pensar em quem é Deus: poderoso, terno, fiel.
+   - Pensar no caminho: o sangue no propiciatório, o Getsêmani e o Calvário.
+   - Pensar nos pecados, nas necessidades e nas misericórdias passadas.
+3. **Na própria oração**
+   - Invocação sem reverência; confissão genérica, sem dar nome ao pecado.
+   - Petição pequena, fria e sem fé; pouca ação de graças.
+4. **Depois da oração**
+   - Ir ao mundo e esfriar como ferro tirado do fogo.
+   - Não esperar resposta; pecar e perder a ousadia diante do Pai.
+
+**Aplicações**
+- **Para a vida pessoal:** confessar o pecado pelo seu "nome feio"; de manhã, entregar a chave do coração a Cristo, não ao diabo; voltar a "olhar se a semente brotou".
+- **Para a família:** manter o culto doméstico em hora certa; ensinar as crianças a orar com as próprias palavras e a confessar os pecados delas.
+- **Para a igreja:** voltar às reuniões de oração fervorosas que trouxeram bênção; orar pelo pregador antes do sermão.
+- **Apelo:** quem nunca orou diga de coração, olhando para a cruz: "Deus, tem misericórdia de mim, pecador".
+
+**Frase:** "Orar fará você deixar de pecar ou então o pecado fará você deixar de orar." (citando Thomas Brooks)
+
+---
+
+### Jó 15:11 — São pequenas para ti as consolações de Deus?
+
+*[As Consolações de Deus - Jó 15:11 | Charles Spurgeon | Sermão nº 2099](https://www.youtube.com/watch?v=9PcX5iELuGk) · 47:47 · Sermão nº 2099 (número dado pelo canal; confira)*
+
+**Ideia central:** As consolações de Deus são imensas; se nos parecem pequenas, o problema está em nós, não nelas.
+
+**Esboço homilético**
+- **Título:** O consolo que não é pequeno
+- **Proposição:** O consolo de Deus é grande em si mesmo; quando perde a força em nós, devemos achar a causa e voltar a Ele.
+
+1. **Você acha pequenas as consolações de Deus?**
+   - O evangelho não deixa ninguém triste: veja os santos alegres na pobreza, na dor e na morte.
+   - São de Deus, aplicadas pelo Espírito Consolador, e Cristo é a sua substância.
+   - Tratam do pecado (culpa e poder), dão sentido à dor, dão um Companheiro no sofrimento e nos levam para casa.
+2. **Foram pequenas no efeito sobre você?**
+   - Por ignorância ou apatia: andar sobre pepitas de ouro sem saber; morar ao lado do Niágara sem ir ver.
+   - Por mundanismo, inconstância, impaciência, medo do amanhã.
+   - Por buscar consolo em meios errados: "não sonhe com ajuda que não possa apresentar a Deus".
+3. **Você tem algo melhor no lugar delas?** ("coisa secreta")
+   - Nem a teologia nova, nem o mundo, nem a "mente forte" consolam.
+4. **Qual é a causa do seu fracasso?**
+   - Um pecado guardado (um Acã), um dever omitido (a pedrinha no sapato), um ídolo.
+   - Pouco tempo com Deus, orgulho com os fracos e, sobretudo, a incredulidade.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se: limpar as janelas, pois o sol é o mesmo; tirar o ídolo do trono antes que Deus derrube o Dagom; viver um dia de cada vez.
+- **Para a família:** amar o cônjuge e os filhos sem fazer deles ídolos.
+- **Para a igreja:** não intimidar o irmão fraco que olha pela janela do Castelo da Dúvida; quem despreza os pequeninos perde o consolo.
+- **Apelo:** santo ou pecador, deitar-se aos pés do Senhor, olhar para Cristo crucificado e confiar só nele.
+
+**Frase:** "Você fecha a porta por dentro. Ele não a tranca por fora."
+
+---
+
+### Jó 17:9 — O justo seguirá o seu caminho
+
+*[Posso ser Salvo e me Perder? | Sermão 1361 | C. H. Spurgeon | Jó 17:9](https://www.youtube.com/watch?v=Wj831QQCqWQ) · 53:54 · Sermão nº 1361 (número dado pelo canal; confira)*
+
+**Ideia central:** Quem foi de fato justificado por Deus persevera no caminho da fé e da santidade até chegar em casa.
+
+**Esboço homilético**
+- **Título:** O justo não volta atrás
+- **Proposição:** A perseverança final dos santos é garantida por Deus e se mostra num crente que continua andando em fé, arrependimento e oração.
+
+1. **O que a doutrina é, e o que não é** (v. 9)
+   - Não é "um ato de fé e depois posso viver no pecado"; o verdadeiro crente nem quer isso.
+   - É seguir em frente: às vezes correndo, às vezes andando, às vezes se arrastando.
+   - As advertências da Bíblia (Hebreus 6 e 10) são meios de Deus para guardar o seu povo; os que caíram "não eram de nós".
+2. **A doutrina demonstrada pelas Escrituras**
+   - Pela natureza da nova vida: semente incorruptível, fonte que salta para a vida *eterna* (João 3, 4, 10).
+   - Pela intercessão de Cristo ("eu roguei por ti", Pedro) e pelo seu amor "até o fim".
+   - Pela aliança da graça (Jeremias 32:40), pela fidelidade de Deus e pelo que Ele já fez: a corrente de Romanos 8, a união com Cristo e o selo do Espírito.
+3. **A doutrina aplicada**
+   - Ânimo ao peregrino: a certeza de chegar dá força para continuar a viagem.
+   - Atração ao pecador: Cristo oferece uma salvação que não se perde.
+
+**Aplicações**
+- **Para a vida pessoal:** lutar como quem sabe que vencerá, como tropas que não sabem tocar a retirada; não usar a doutrina como desculpa para pecar.
+- **Para a família:** Spurgeon conta que o medo de cair como colegas de escola que se perderam em Londres o levou a se entregar a Cristo, que o guardaria.
+- **Apelo:** a vida eterna é um diamante, não um pedaço de gelo: confie a alma a Cristo e diga: "Eu sei em quem tenho crido".
+
+**Frase:** "O ramo que carrega fruto é podado, mas nunca é lançado fora."
+
+---
+
+### Jó 18:12 — Sua força será consumida pela fome
+
+*[Sua força será consumida pela fome - Jó 18:12 | Charles Spurgeon | Sermão 1510](https://www.youtube.com/watch?v=sf-G5-FUqaw) · 34:10 · Sermão nº 1510 (número dado pelo canal; confira)*
+
+**Ideia central:** Toda força posta fora de Deus acaba devorada pela fome da alma; só Deus satisfaz.
+
+**Esboço homilético**
+- **Título:** A fome que devora a força
+- **Proposição:** A fome da alma é maldição para o ímpio, disciplina para quem confia em si e castigo para o crente que não se alimenta de Deus.
+- *Antes:* Bildade aplicou mal a Jó uma verdade que, em si, é verdadeira.
+
+1. **Uma maldição que se cumprirá sobre o ímpio**
+   - A riqueza voa, ou fica e não consola: Hamã infeliz por causa de Mardoqueu.
+   - Inveja, vingança e avareza: "pobres ricos" que querem água suficiente para se afogar.
+   - Salomão provou tudo e disse: "vaidade de vaidades"; na morte, a fome vem de vez.
+2. **Uma disciplina sobre quem confia na própria justiça, quando Deus quer salvá-lo**
+   - A fome do coração engole cinquenta anos de bondade própria.
+   - O Espírito seca as flores da virtude natural e das cerimônias.
+   - Spurgeon viu que as suas orações precisavam ser oradas de novo e o seu arrependimento, arrependido.
+3. **Um castigo sobre crentes que não vivem perto de Deus**
+   - A pressa dos negócios toma o lugar da Palavra, da oração e da comunhão.
+   - Regra das mães: "pouco e com frequência".
+
+**Aplicações**
+- **Para a vida pessoal:** buscar primeiro o Reino; não gastar trabalho "com aquilo que não satisfaz"; levar um versículo pela manhã e "mastigá-lo" o dia inteiro.
+- **Para a família:** a casa e os confortos do lar também não podem ser o bem supremo da alma.
+- **Para a igreja:** quem confia em batismo, ceia ou ser membro deve correr das cerimônias para a cruz.
+- **Apelo:** "Você está no seu ponto mais forte quando é total fraqueza à parte dele": descanse só em Cristo, e já.
+
+**Frase:** "Pobres tolos já têm água suficiente para flutuar, mas querem água suficiente para se afogar."
+
+---
+
+### Jó 21:29-31 — O perverso é reservado para o dia da ira
+
+*[O Silêncio de Deus Não É Perdão - Jó 21:29-31 | Charles Spurgeon](https://www.youtube.com/watch?v=v9nG-i8Gck8) · 44:06 · Sermão nº 410 (número dito na narração; confira)*
+
+**Ideia central:** A demora de Deus em punir não é perdão: o pecado não punido aqui será julgado no mundo que vem.
+
+**Esboço homilético**
+- **Título:** A nuvem que se ajunta
+- **Proposição:** O pecado tem de ser punido, e o castigo futuro é justo, terrível e eterno; por isso o pecador deve fugir hoje para Cristo.
+- *Antes:* as aflições desta vida não provam a ira de Deus (o livro de Jó ensina isso); mas a demora do juízo também não é paz. A nuvem que não chove está se ajuntando.
+
+1. **Afirmação: deve haver castigo para o pecado** (v. 29-30)
+   - Pela natureza de Deus: um Deus injusto é contradição.
+   - Pelos juízos da Bíblia: Éden, dilúvio, Sodoma, Faraó.
+   - Pela necessidade do mundo, pela cruz de Cristo ("aquele que não poupou o seu próprio Filho") e pela consciência dos próprios incrédulos.
+2. **Explicação: a natureza do castigo**
+   - Primeiro a alma: memória, consciência e medo do juízo.
+   - Depois o corpo ressuscitado, com dor ligada aos seus pecados.
+   - Justo, sem nada além do merecido; terrível, nas palavras do próprio Jesus; e eterno.
+3. **Exortação: quem lhe dirá o seu caminho na cara?** (v. 31)
+   - Hoje ninguém repreende o pecador, mas Deus o fará, sem cerimônia.
+   - O braço de Deus alcança onde a lei humana não chega.
+   - A saída: ajoelhar-se como o cortesão diante do rei Eduardo e pedir misericórdia.
+
+**Aplicações**
+- **Para a vida pessoal:** não tirar consolo da demora de Deus; julgar a vida pelo fim, como Davi; na aflição, não escrever coisas amargas contra si.
+- **Para a família:** ouvir as "vozes mansas" de Deus: o rosto da esposa ferida, os cabelos brancos da mãe, o olhar dos filhos.
+- **Para a igreja:** o pregador fiel anuncia também o juízo, com lágrimas e por amor às almas.
+- **Apelo:** soltar-se das próprias obras e cair nos braços de Cristo, como a criança que pula da janela da casa em chamas.
+
+**Frase:** "Ele nunca deixou uma alma cair no abismo se essa alma pulou nas suas mãos."
+
+---
+
+### Jó 23:8-10 — Ele sabe o caminho por onde ando
+
+*[Muitas são as aflições do justo - Jó 23:8-10 | Charles Spurgeon | Sermão nº 2732](https://www.youtube.com/watch?v=9QG0GqBO6zc) · 41:09 · Sermão nº 2732 (número dado pelo canal; confira)*
+
+**Ideia central:** Mesmo quando o crente não consegue achar a Deus, Deus conhece o seu caminho e o fará sair da prova como ouro.
+
+**Esboço homilético**
+- **Título:** Quando não vejo, Ele sabe
+- **Proposição:** O filho de Deus anseia pelo Pai mesmo na dor, sofre quando não o encontra e se consola porque Deus o conhece e o prova para o bem.
+
+1. **O desejo de Jó: chegar até o seu Deus** (v. 3, 8)
+   - Marca do verdadeiro filho: buscar a Deus mesmo quando Ele fere.
+   - Perto de Deus há justiça, quem nos ouça, força e alegria, como nos mártires que cantavam nas masmorras.
+2. **A aflição de Jó: não conseguir encontrá-lo** (v. 8-9)
+   - Até um servo eminente pode perder a luz do rosto de Deus; Cristo clamou "por que me desamparaste?".
+   - A "aflição muda" não explica nada: perdemos o guia e ficamos presos na rede.
+   - Essa ausência desperta a alma: ela ora, lê a Bíblia e busca a Palavra que sonda o coração.
+3. **A consolação de Jó** (v. 10)
+   - "Ele sabe": Deus conhece o meu caminho e o que há em mim, aprova o caminho reto e supre o que falta.
+   - "Quando me provar": a prova tem tempo e medida, e o ouro verdadeiro não teme o fogo.
+   - "Sairei como ouro": com mais brilho, mais valor e honra, sem perder nada, nem mesmo na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** na escuridão, segurar a mão do Pai sem ver o caminho; dizer "sonda-me, ó Deus" com sinceridade.
+- **Para a igreja:** não julgar o irmão pela pobreza ou pela dor, como os amigos de Jó; não ser crente "polido" e duro com quem passa por caminhos escuros.
+- **Apelo:** Deus está aqui; não é preciso procurá-lo adiante nem atrás: "Quando passares pelo fogo, não te queimarás". Busquem-no.
+
+**Frase:** "Uma aflição que consegue falar é sempre uma aflição leve."
+
+---
+
+### Jó 23:13 — Deus começou, Deus vai terminar
+
+*[Deus Começou, Deus vai Terminar | Jó 23:13 | C. H. Spurgeon | Sermão 406](https://www.youtube.com/watch?v=LqgU_m3_01E) · 49:03 · Sermão nº 406 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus tem um único propósito, que não muda e que se cumpre, e na salvação do seu povo ele vai terminar o que começou.
+
+**Esboço homilético**
+- **Título:** Ele está em um só pensamento
+- **Proposição:** O Deus que tem um plano fixo para toda a história também levará até o fim a salvação de cada um dos seus.
+
+1. **Deus tem um propósito em tudo** ("ele está em um só pensamento") — nada nos acontece por acaso.
+   - Dores, perdas e trabalho sem fruto entram no seu plano.
+   - Muitas cenas, mas um só drama; muitas páginas, mas um só livro.
+2. **Esse propósito não muda** ("quem pode desviá-lo?") — a queda, o dilúvio e a rebeldia de Israel não o obrigaram a emendar o livro.
+3. **Esse propósito se cumpre** ("o que a sua alma deseja, isso fará") — Deus governa criaturas livres sem perder o trono.
+4. **Na salvação, Deus não muda de ideia** — amou-nos apesar dos nossos pecados e das portas fechadas a Cristo.
+   - Ninguém o desvia: nem Satanás, como Balaão não pôde amaldiçoar Israel.
+   - Ele vai completar nossa santidade e nos levar à glória.
+
+**Aplicações**
+- **Para a vida pessoal:** nas perdas e no trabalho sem resultado, firme os pés na imutabilidade de Deus, como quem pisa terra firme depois do mar.
+- **Para a igreja:** obreiros que morrem cedo e nações que caem não derrotam o plano de Deus; quem trabalha para ele não trabalha em vão.
+- **Apelo:** ao não convertido: o propósito de Deus se cumprirá em você; renda-se, confesse e agarre-se a Cristo como aos chifres do altar.
+
+**Frase:** "Há muitas cenas, mas é um drama; há muitas páginas, mas é um livro."
+
+---
+
+### Jó 27:2 — A alma aflita consolada
+
+*[A Alma Aflita Consolada - Jó 27:2 | Charles Spurgeon | Sermão nº 2557](https://www.youtube.com/watch?v=VLzLs2xCa7c) · 35:41 · Sermão nº 2557 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando o Todo-Poderoso amargura a alma, ele o faz com um propósito de amor, e o mesmo poder que fere pode consolar e salvar.
+
+**Esboço homilético**
+- **Título:** O Todo-Poderoso amargurou minha alma
+- **Proposição:** A aflição que vem de Deus é um chamado para voltar a ele e encontrar paz no sangue de Cristo.
+
+1. **Um homem bom pode ter a alma amargurada** (Jó 27:2) — Jó atribuiu a dor a Deus, mas não se rebelou contra ele.
+   - A amargura de Jó serviu para torná-lo mais humilde e terno.
+2. **Um fato pessoal: muitos podem dizer isso hoje** — lutos seguidos, negócios fracassados, calúnia, uma pequena dor constante.
+   - Ou o peso do pecado, o medo da ira e uma inquietação sem nome.
+3. **Um argumento de dois lados: "Todo-Poderoso"** — se ele pode afligir tanto, pode afligir mais; se pode amargurar, também pode adoçar.
+4. **Uma investigação saudável** — não é justo, já que eu o entristeci por anos?
+   - Qual o propósito? Fazer-me pensar nele, mostrar que pensa em mim, desmamar-me do mundo e fazer-me odiar o pecado.
+
+**Aplicações**
+- **Para a vida pessoal:** receba a provação como vinda do Pai; dentro da nuvem pode estar a glória do Senhor.
+- **Para a família:** quem tornou a vida dura para a esposa e os filhos piedosos não estranhe se Deus o tratar com dureza para salvá-lo.
+- **Para a igreja:** o Senhor puxa a rédea de quem ama; ore pelos que estão sendo assim detidos.
+- **Apelo:** vá para casa, tranque a porta e passe uma hora a sós com Deus: conte a tristeza, confesse o pecado e confie em Cristo agora.
+
+**Frase:** "É muito melhor chegar ao céu por um caminho áspero do que ir cantando para o inferno."
+
+---
+
+### Jó 29:2 — Consolo para os desanimados
+
+*[Consolo para os Desanimados | Jó 29:2 | C. H. Spurgeon | Sermão 51](https://www.youtube.com/watch?v=sOwtrV2A8Ec) · 46:09 · Sermão nº 51 (número dado pelo canal; confira)*
+
+**Ideia central:** O cristão que suspira pelos "meses passados" precisa achar a causa do esfriamento e voltar a Cristo, que restaura.
+
+**Esboço homilético**
+- **Título:** Ó quem me dera ser como nos meses passados!
+- **Proposição:** A saudade da antiga comunhão é um diagnóstico e um chamado: há causa, há cura e há um caminho de volta.
+
+1. **A queixa** — muitos olham o passado com prazer, o futuro com medo e o presente com tristeza.
+   - Perderam a certeza da salvação, a paz nas provações e o prazer na casa de Deus.
+   - A consciência ficou dura e o zelo pelas almas esfriou.
+2. **As causas e a cura** — a falta de oração (a cura é mais oração), um ministério sem alimento, a ausência nos cultos da semana.
+   - Os ídolos do coração: o bezerro de ouro acaba moído na nossa água.
+   - A justiça própria, a serpente que entra por qualquer fresta.
+3. **A exortação** — consolo para quem está na "jaula de ferro": clame, e o Mestre o libertará.
+   - Não se contente em ser "moderadamente" cristão; busque dar fruto.
+   - Ao pecador: não deseje voltar ao passado; deseje ser nova criatura em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** volte ao quarto de oração; o quarto esquecido é o berço de todo mal.
+- **Para a família:** lembre a oração da mãe e a advertência do pai; quanto mais longe, mais essa bondade pesa.
+- **Para a igreja:** não abandone o navio quando o pastor se vai; e frequente os cultos da semana, onde muitas vezes está "a nata".
+- **Apelo:** Cristo veio salvar pecadores; "aquele que vem a mim de modo algum o lançarei fora": venha agora.
+
+**Frase:** "Ser moderadamente filho de Deus é ser ímpio."
+
+---
+
+### Jó 34:29 — Quando Deus dá tranquilidade
+
+*[Teu Deus é Incapaz de te dar Paz? | C. H. Spurgeon | Jó 34:29](https://www.youtube.com/watch?v=boPzAIqKsuU) · 20:46 · vídeo sem número de sermão; a narração para no meio (trata só da primeira parte do texto e da aplicação ao povo de Deus) e termina com música.*
+
+**Ideia central:** Quando Deus dá paz, nenhum poder da terra ou do inferno consegue tirá-la.
+
+**Esboço homilético**
+- **Título:** Quando ele dá tranquilidade, quem causará problemas?
+- **Proposição:** Deus é totalmente suficiente para o seu povo, e nós dependemos totalmente dele.
+
+1. **A obra eficaz de Deus na natureza** — o Espírito trouxe ordem ao caos; depois do dilúvio, o arco-íris garante que o mar não passa do limite.
+2. **A obra eficaz de Deus na história** — ninguém quebra a paz que Deus dá.
+   - No mar Vermelho, Faraó não alcançou o rebanho escolhido.
+   - Senaqueribe não atirou uma flecha em Jerusalém: Deus pôs um gancho no seu nariz.
+3. **A verdade aplicada ao povo de Deus** — com a luz do rosto de Deus, a alma fica em paz.
+   - Nas perdas: um vislumbre do rosto do Pai adoça a aflição, como em Habacuque.
+   - Na calúnia e nas tentações: são como granizo batendo no telhado; Lutero ficou firme contra todos.
+   - No pecado que mora em nós: depois de "miserável homem que sou", vem "graças a Deus por Jesus Cristo".
+
+**Aplicações**
+- **Para a vida pessoal:** quando os confortos da terra faltarem, peça que o Senhor ocupe o lugar vazio; ele é o que basta.
+- **Para a igreja:** quando Deus põe uma cerca ao redor do seu povo, nenhum poder a rompe; a igreja descansa no Senhor, seu juiz e rei.
+- **Apelo:** a narração para antes do fecho do sermão; o ponto final é o descanso na obra consumada de Jesus e no poder do Espírito.
+
+**Frase:** "Um vislumbre do rosto do nosso Pai celestial adoça até a aflição."
+
+---
+
+### Jó 34:33 — Nunca é sábio discutir com Deus
+
+*[Nunca é Sábio Discutir com Deus - Jó 34:33 | Charles Spurgeon | Sermão nº 2670](https://www.youtube.com/watch?v=d5MGvRBe8a4) · 37:57 · Sermão nº 2670 no título; a narração diz nº 2070 (confira)*
+
+**Ideia central:** Quem discute com Deus sobre o caminho da salvação perde; o evangelho não muda para agradar a ninguém.
+
+**Esboço homilético**
+- **Título:** Deveria ser segundo a tua mente?
+- **Proposição:** A salvação é dom de Deus e vem do jeito dele: pela cruz, pela fé e pelo novo nascimento.
+
+1. **Uma pergunta** ("deveria ser segundo a tua mente?") — as objeções ao plano de Deus não se sustentam.
+   - Contra a substituição: alguém faria plano melhor que Cristo no lugar do pecador?
+   - Contra a fé somente e contra o novo nascimento e o abandono do pecado: Cristo salva do pecado, não no pecado.
+   - Rainhas e limpadores de chaminés entram pela mesma porta.
+2. **Um aviso** ("quer recuses, quer escolhas") — Deus cumpre seu propósito, castiga o pecado e salva os seus, com ou sem você.
+3. **Um protesto** ("e não eu") — não siga a multidão contra Deus; diga como Josué: "eu e minha casa serviremos ao Senhor".
+4. **Um desafio e um convite** ("fala o que sabes") — diga a objeção em voz alta e fale de Deus como ele se revelou, não como você o queria.
+
+**Aplicações**
+- **Para a vida pessoal:** receba a salvação como presente, sem pôr defeito no dom; ore: "Senhor, salva-me do teu modo".
+- **Para a família:** decida pela casa inteira, como Josué, mesmo que os outros recusem.
+- **Para a igreja:** pregue a justificação pela fé sem medo; onde ela ocupa o centro, a vida do povo fica mais pura.
+- **Apelo:** curve-se diante da majestade de Deus, olhe para o seu Filho e aceite a graça antes que seja tarde.
+
+**Frase:** "Rainhas e limpadores de chaminés devem entrar no céu pela mesma porta ou não entrar de modo algum."
+
+---
+
+### Jó 36:5 — Deus é grande e não despreza ninguém
+
+*[Os Esquecidos Que Deus Escolheu - Jó 36:5 | Charles Spurgeon | Sermão nº 1379](https://www.youtube.com/watch?v=gv1FlEkx4s4) · 48:03 · Sermão nº 1379 (número dado pelo canal; confira)*
+
+**Ideia central:** Justamente porque Deus é grande, ele não despreza ninguém; só os pequenos de alma desprezam os outros.
+
+**Esboço homilético**
+- **Título:** Grande demais para desprezar
+- **Proposição:** A grandeza de Deus, no poder e no coração, é a garantia de que ele cuida do menor dos seus.
+
+1. **A doutrina: Deus é poderoso** (v. 5) — todo poder do universo vem dele, e ele nunca se cansa.
+   - Poderoso na mente e no coração: paciente com os rebeldes, perdoa e esquece; julga sem paixão.
+2. **Por isso não despreza ninguém** — diante dele tudo é pequeno, e ele cuida do pequeno.
+   - Na criação (o ser na gota d'água) e na providência (o pardal, os cabelos contados).
+   - Na escolha: pescadores, os pobres e humildes deste mundo.
+3. **Uso prático: consolo para o aflito** — a dor não vem do desprezo, mas do amor do Pai.
+4. **Uso prático: ânimo para o pecador que busca** — ele não apaga o pavio que fumega nem quebra a cana rachada.
+5. **Uso prático: exemplo para o povo de Deus** — "honrai a todos"; não desprezar o pobre, o fraco, o novo na fé nem o caído.
+
+**Aplicações**
+- **Para a vida pessoal:** na doença e na solidão, lembre que ele fica ao seu lado quando o enfermeiro se cansa.
+- **Para a família:** trate com honra os mais fracos da casa: o idoso, o doente, a criança.
+- **Para a igreja:** sirva os santos mais pobres; é aos pés de Cristo que você os lava. Não rejeite o irmão por erros de doutrina se o amor de Deus está nele.
+- **Apelo:** pecador, lance-se aos pés da cruz e diga: "Tu és grande demais para me recusar; mostra tua grandeza salvando-me".
+
+**Frase:** "Deus é demasiado grandioso para ser desdenhoso, poderoso demais para ser altivo."
+
+---
+
+### Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
+
+*[Uma Natureza Divina e outra Maligna | Jó 40:3-4 | C. H. Spurgeon | Sermão 83](https://www.youtube.com/watch?v=_jMPV1hr5VU) · 47:49 · Sermão nº 83 (número dado pelo canal; confira)*
+
+**Ideia central:** Até o crente mais santo carrega uma velha natureza má, e por isso precisa vigiar, lutar e depender de Deus até o fim.
+
+**Esboço homilético**
+- **Título:** Eis que sou vil
+- **Proposição:** O pecado que ainda mora no justo é um fato, age contra nós e nos põe em perigo, mas a graça prevalece.
+
+1. **O fato** (v. 4) — o pecado continua no regenerado; Jó, Davi, Isaías e Paulo confessaram isso.
+   - Isso nunca é desculpa para pecar: o filho de Deus odeia o pecado que encontra em si.
+2. **As ações desse pecado** — freia todo bem (oração, louvor) e às vezes nos ataca como Amaleque.
+   - Mesmo quieto, continua mau: um vulcão adormecido ainda é vulcão.
+3. **O perigo** — é um traidor dentro dos muros, com aliados no inferno, no mundo, no falso ensino e no corpo.
+   - Não enfraquece com a idade: "os filisteus estão sobre ti, Sansão".
+4. **A descoberta** ("eis") — vemos nossa vileza quando chegamos mais perto de Deus e de sua luz.
+5. **Os deveres** — não pensar que a obra acabou no batismo; vigiar sempre; viver em fé e dependência.
+
+**Aplicações**
+- **Para a vida pessoal:** guarde o coração com toda diligência; vigie a primeira faísca antes que a casa pegue fogo.
+- **Para a igreja:** quem esfriou depois do batismo precisa voltar ao primeiro amor; a luta só começou.
+- **Apelo:** pecador, se Jó, Isaías e Paulo disseram "sou vil", diga também, e venha a Jesus: ele lava o mais vil agora.
+
+**Frase:** "Seus piores inimigos são os inimigos de sua própria casa."
+
+---
+
+### Jó 42:10 — Deus mudou o cativeiro de Jó
+
+*[Jó sob Severa Prova Mental | Sermão 1262 | C. H. Spurgeon | Jó 42:10](https://www.youtube.com/watch?v=JbdTXAR52YI) · 51:44 · Sermão nº 1262 (número dado pelo canal; confira)*
+
+**Ideia central:** O Deus de Jó pode virar de repente o cativeiro do seu povo, faz isso no momento certo e nunca deixa ninguém sair perdendo.
+
+**Esboço homilético**
+- **Título:** O Senhor virou o cativeiro de Jó
+- **Proposição:** Quem é provado pode esperar a virada de Deus, que vem quando a prova cumpre seu propósito.
+
+1. **O Senhor pode mudar rapidamente o cativeiro** (v. 10) — o pior cativeiro é o da mente: perder o sorriso de Deus.
+   - Ele restaura pela mesma graça livre com que nos recebeu, e num instante.
+   - Também nas coisas da terra: quem espalhou a fortuna de Jó pode juntá-la de novo.
+2. **Há um momento em que ele intervém** — quando a prova terminou e Satanás foi provado mentiroso.
+   - Quando o pecado escondido é achado, quando o espírito se quebranta, quando aprendemos a lição e ganhamos compaixão.
+   - No caso de Jó: quando orou pelos amigos que o feriram.
+3. **Com Deus, o crente nunca perde** — Jó recebeu o dobro, até de filhos, pois os primeiros "só partiram primeiro".
+
+**Aplicações**
+- **Para a vida pessoal:** ore por quem o feriu; não guarde mágoa nem por uma hora; a única arma de vingança é o amor.
+- **Para a família:** esposas que oram pelos maridos e pais que oram pelos filhos: Deus pode mudar esse cativeiro.
+- **Para a igreja:** professores e pastores que semeiam sem fruto: o Senhor pode virar a situação; nada dado a Deus se perde.
+- **Apelo:** a quem está sem Cristo, um cativeiro sem fim se aproxima; reconcilie-se com Deus olhando só para Jesus.
+
+**Frase:** "Muitas verdades do evangelho são como cartas escritas com a tinta invisível."
+
+---
+
+### Jó 42:10 — Quando Jó orou pelos amigos
+
+*[O Segredo da Oração que Restaura a Alma | C. H. Spurgeon | Jó 42:10](https://www.youtube.com/watch?v=A4bqEI-iFvg) · 24:21 · vídeo sem número de sermão; parece um trecho de sermão maior, centrado na intercessão, e termina com música.*
+
+**Ideia central:** A restauração de Jó veio quando ele orou pelos amigos que o feriram; a intercessão é o sinal de que o cativeiro está acabando.
+
+**Esboço homilético**
+- **Título:** O arco-íris da intercessão
+- **Proposição:** Orar pelos outros é dever, privilégio e remédio para a alma do próprio intercessor.
+
+1. **Nossas tristezas têm fim quando Deus alcança seu propósito** — Satanás derrotado, a fé provada, Deus glorificado, Jó santificado.
+   - Deus nunca deixa ninguém na fornalha um momento a mais que o necessário.
+2. **A intercessão foi o sinal da virada** — era "o arco na nuvem", a pomba com o ramo de oliveira.
+3. **Os exemplos da Escritura** — Abraão por Sodoma, Moisés no monte, Samuel, Elias, Jeremias, Estêvão, Paulo.
+   - Acima de todos, Cristo: em João 17, na cruz e hoje diante do trono.
+4. **Por que interceder** — o "Pai nosso" está no plural; o espírito do evangelho não é egoísta.
+   - A intercessão abre a alma, une os irmãos e desfaz as mágoas.
+   - Quem tem acesso ao Rei deve levar os pedidos dos irmãos que ficaram do lado de fora.
+
+**Aplicações**
+- **Para a vida pessoal:** não dá para orar de verdade pelo irmão e depois sair amaldiçoando; leve ao trono quem o ofendeu.
+- **Para a família:** todo filho de Deus deve orar pelos filhos, pela casa e pela igreja; quem não faz isso tem a fé encolhida.
+- **Para a igreja:** antes de tratar uma queixa entre irmãos, ajoelhem-se e orem juntos; o homem que vinha queixar-se do pastor descobriu que tinha deixado de orar por ele.
+- **Apelo:** imite Jó: ore pelos que o feriram, e o Senhor desfará o seu cativeiro.
+
+**Frase:** "O céu de Cristo é o céu dos altruístas."
+
+---
+
+### Provérbios 6:22 — A Bíblia fala com você
+
+*[A Bíblia Fala com Você? - Provérbios 6:22 | Charles Spurgeon](https://www.youtube.com/watch?v=FJ2_fvv4goc) · 50:36 · Sermão nº 1017 (dito na narração; o título não traz número; confira)*
+
+**Ideia central:** A Palavra de Deus é uma companheira viva que fala pessoalmente conosco, responde ao nosso coração e nos transforma.
+
+**Esboço homilético**
+- **Título:** Quando acordares, ela falará contigo
+- **Proposição:** Quem amarra a Palavra ao coração e a usa no pescoço encontra nela um guia, um guarda e um amigo que conversa.
+
+1. **A Palavra é viva** — é verdade pura, vem de um Deus que não muda, guarda o coração vivo de Cristo, e o Espírito a acende.
+   - A maioria das conversões vem de um texto da Escritura, não do comentário do pregador.
+2. **A Palavra é pessoal** ("contigo") — fala do homem de hoje e de cada condição: ao perseguidor, por Saulo; ao assassino, por Manassés.
+   - Como Natã, diz: "tu és o homem".
+3. **A Palavra é familiar** — usa a língua dos homens e é clara onde trata do que importa para a eternidade.
+4. **A Palavra responde** — chora com quem chora, canta com quem se alegra; ninguém a supera.
+   - Abra o coração para ela, e ela abrirá o dela para você.
+5. **A Palavra influencia** — anima, eleva, adverte e nos molda à imagem de Cristo; firma contra o erro.
+
+**Aplicações**
+- **Para a vida pessoal:** não seja só leitor, seja pesquisador: medite de dia e de noite; quando o credo não combinar com a Bíblia, mude o credo.
+- **Para a família:** quando a lei do pai e da mãe é também a lei de Deus, há dupla força puxando para o bem; leia a Palavra em casa.
+- **Para a igreja:** volte ao espírito dos bereanos; muitos membros só tiram a fé da revista e do pastor. Procure um ministério cheio da Palavra.
+- **Apelo:** sente-se à beira do caminho da Escritura, como os cegos, e quando ouvir os passos de Jesus clame: "Filho de Davi, tem misericórdia de mim".
+
+**Frase:** "Uma tonelada de literatura humana não vale uma onça de Escritura."
+
+---
+
+### Provérbios 15:11 — A morte e o inferno diante de Deus
+
+*[A Morte e o Inferno estão diante de Deus | Provérbios 15:11 | C. H. Spurgeon | Sermão 177](https://www.youtube.com/watch?v=SpiWswQ04cw) · 37:56 · Sermão nº 177 (número dado pelo canal; confira) · mesmo sermão do vídeo "O Inferno e os Olhos de Deus"; a narração termina antes da aplicação final*
+
+**Ideia central:** se Deus vê com clareza a morte e o inferno, muito mais vê o nosso coração; por isso não podemos viver como ateus práticos.
+
+**Esboço homilético**
+- **Título:** O Deus que tudo vê
+- **Proposição:** Quem conhece os segredos da morte e do inferno conhece até o fundo o coração de cada pessoa.
+
+1. **Um grande fato declarado: a morte está diante do Senhor** (v. 11a) — o além é mistério para nós, não para Deus.
+   - Ele sabe onde estão todos os seus mortos, até o náufrago e o viajante sem túmulo (Moisés, Adão, Abel).
+   - Ele acompanha cada partícula do corpo e o estado de cada alma até a ressurreição.
+2. **O inferno também está nu diante dele** (v. 11a) — o lugar dos condenados é visto por Deus.
+   - É o olhar de Deus irado que faz o inferno ser o que é.
+3. **Um grande fato deduzido: quanto mais o coração** (v. 11b) — o coração é menor e mais novo que a morte e o inferno.
+   - Deus esquadrinha o coração como um oficial com mandado de busca, com a candeia na mão.
+   - Ele prova o coração no fogo, como o ourives, e o pesa na balança da sua Palavra.
+4. **O que e quando Deus vê** — vê imaginações, planos e promessas quebradas, em todo lugar e a toda hora.
+   - O mundo é como uma colmeia de vidro; não há esconderijo.
+
+**Aplicações**
+- **Para a vida pessoal:** lembrar que cada pensamento, plano e voto feito na doença está registrado diante de Deus; abandonar o "ateísmo prático".
+- **Para a família:** maridos e esposas vivem dentro de casa como se ninguém os visse; o olhar de Deus está também no lar.
+- **Apelo:** "convertei-vos, voltem-se para Cristo e vivam"; o mesmo olhar que hoje assusta será consolo para quem se arrepende, como o pai que viu o filho de longe.
+
+**Frase:** "somos ateus práticos a maioria de nós"
+
+---
+
+### Provérbios 15:11 — O inferno e os olhos de Deus
+
+*[O Inferno e os Olhos de Deus| Sermão S/N | C. H. Spurgeon | Provérbios 15:11 @JosemarBessa](https://www.youtube.com/watch?v=lrBOI-wuajA) · 44:27 · é o mesmo sermão nº 177 (14/02/1858), em outra tradução e completo, com a aplicação final*
+
+**Ideia central:** o Deus que vê a morte e o inferno vê o coração humano por inteiro; isso desmascara o hipócrita, faz tremer o pecador e consola quem se volta para Cristo.
+
+**Esboço homilético**
+- **Título:** Nada fica escondido dos olhos de Deus
+- **Proposição:** A onisciência de Deus não é só doutrina: deve mudar a maneira como vivemos.
+
+1. **A morte e a perdição estão perante o Senhor** (v. 11a) — o que é mistério para nós é claro para Deus.
+   - Ele conhece cada sepultura e cada átomo do corpo, e o estado de cada alma.
+   - O inferno é inferno porque ali se vê o rosto do Deus irado.
+2. **Quanto mais o coração dos homens: por quê** (v. 11b) — o coração é pequeno e passageiro perto desses reinos antigos.
+3. **Como Deus conhece o coração** — ele o esquadrinha (busca de casa inteira), o prova no fogo e o pesa na balança.
+4. **O que e quando ele vê** — imaginações, planos, decisões e votos quebrados, em todo lugar, até no escuro.
+5. **Aplicação pessoal** — três consequências.
+   - Ao hipócrita: a máscara cairá; diáconos e pastores também serão expostos.
+   - Ao pecador: um olho fixo, como o do guarda na fenda da cela, está sempre sobre você.
+   - Ao arrependido: o mesmo olhar se torna alegria.
+
+**Aplicações**
+- **Para a vida pessoal:** fugir da hipocrisia; não vestir o manto da religião por fora sendo outra coisa por dentro.
+- **Para a família:** a onisciência alcança o marido, a esposa e o lar, não só o templo.
+- **Para a igreja:** líderes (diáconos e pastores) devem lembrar que Deus vê por baixo das vestes e dos títulos.
+- **Apelo:** "convertei-vos, convertei-vos": voltem-se para Cristo, e o Pai que vê de longe correrá para abraçar.
+
+**Frase:** "este mundo é um baile de máscaras"
+
+---
+
+### Provérbios 16:2 — Limpos aos próprios olhos
+
+*[Cuidado com o Advogado Interior - Provérbios 16:2 | Charles Spurgeon](https://www.youtube.com/watch?v=q8hlQYD9ZzY) · 52:40 · Sermão nº 849 (10/01/1869; número dado na narração; confira)*
+
+**Ideia central:** o coração humano sempre se acha certo, mas o Senhor pesa os espíritos, e só quem se condena e corre à cruz escapa da falência da alma.
+
+**Esboço homilético**
+- **Título:** O advogado interior e a balança de Deus
+- **Proposição:** A nossa consciência é uma bússola desviada; o veredicto final é de Deus, que pesa os motivos.
+
+1. **O ímpio declarado se acha limpo** (v. 2a) — dá nomes bonitos ao pecado e paga com promessas de mudar amanhã.
+   - A consciência dormente acordará como Sansão e derrubará o templo da falsa paz.
+2. **O homem moral sem Deus se acha limpo** — é correto com o próximo, mas nega o primeiro dever, que é para com o Criador.
+   - "Eu me levantarei e irei ao meu pai."
+3. **O professante religioso se acha limpo** — a religião exterior não compensa o pecado.
+   - O formalista e o "ortodoxo" de vida profana; pregador, diácono e ancião serão pesados pelo motivo.
+   - O avarento: nenhum santo da Bíblia caiu na avareza persistente.
+   - O mundano: igual ao mundo nos negócios, no lar e nas diversões.
+4. **O crente acomodado se acha limpo** — esfria aos poucos, como o barco que desliza para as cataratas.
+   - Menos oração, Bíblia esquecida, gosto em criticar a igreja, pregar como máquina.
+5. **Conclusão: à confissão e à cruz** (v. 2b) — reconhecer a sujeira dos nossos caminhos e olhar para as feridas do Substituto.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar-se com honestidade sobre a oração secreta, a Bíblia e o amor pelos perdidos; não confiar no próprio parecer.
+- **Para a família:** há oração em casa? Os filhos são criados como cristãos?
+- **Para a igreja:** líderes servem por motivo puro; criticar a igreja só com dor e incluindo-se na crítica; dar para a obra em vez de reter.
+- **Apelo:** "nos condenarmos para que não sejamos condenados pelo Senhor": venham, santo e pecador, prostrados diante da cruz.
+
+**Frase:** "Quando você se sente completamente indigno, você acertou a verdade."
+
+---
+
+### Provérbios 18:10 — O nome do Senhor, torre forte
+
+*[Uma Fortaleza para tua Mente e Coração | Provérbios 18:10 | C. H. Spurgeon | Sermão 491](https://www.youtube.com/watch?v=2j3sob9UkNs) · 51:30 · Sermão nº 491 (26/10/1862; número dado pelo canal; confira)*
+
+**Ideia central:** a segurança do crente não está no que ele é, mas no que Deus é; por isso ele corre para o caráter de Deus e ali está seguro e elevado.
+
+**Esboço homilético**
+- **Título:** Corra para a torre forte
+- **Proposição:** O caráter de Deus é o castelo do justo; quem corre para ele, sem nada nas mãos, está seguro.
+
+1. **O nome do Senhor é uma torre forte** (v. 10a) — o nome é o caráter de Deus.
+   - Contra os falsos refúgios: a riqueza (v. 11), o bom nome, as cerimônias e as obras.
+   - Na base de tudo: aliança, sangue, promessa e juramento valem porque Deus não pode mentir.
+   - Na experiência: na pobreza, na doença, nas perdas, na culpa, no poder do pecado e nas tentações (o testemunho de James Smith: "cimentado na rocha").
+2. **Os justos correm para ela** (v. 10b) — como os aldeões fugindo dos saqueadores.
+   - Sem preparação e sem carga: deixam os pecados à misericórdia e a própria justiça para trás.
+   - Com medo santo, pressa e sem hesitação, como a pomba ao pombal e o cervo perseguido.
+   - O que salva é o castelo, não o jeito de entrar.
+3. **E estão seguros, ou "são exaltados"** (v. 10c) — um fato e uma experiência.
+   - Seguros: diabo, morte, lei e pecado já não podem ferir; estamos nas mãos de Cristo.
+   - Exaltados: como a águia no penhasco, acima das balas do caçador.
+
+**Aplicações**
+- **Para a vida pessoal:** para cada mentira de Satanás, responder com um atributo de Deus (fiel, poderoso, amoroso, que tudo vê); sob a vara, apelar "de Deus para Deus".
+- **Para a igreja:** cristãos de rosto triste e queixosos desonram o Mestre; viver "nas ameias", com contentamento e louvor.
+- **Apelo:** "a porta está aberta": pecador, corra agora para a misericórdia de Deus em Cristo.
+
+**Frase:** "O cristão não é salvo pelo que ele é, mas pelo que seu Deus é."
+
+---
+
+### Provérbios 18:12 — O orgulho, primogênito do inferno
+
+*[O Primogênito do Inferno | Provérbios 18:12 | C. H. Spurgeon | Sermão 97](https://www.youtube.com/watch?v=gNZoiMk9VGQ) · 44:02 · Sermão nº 97 (17/08/1856; número dado pelo canal; confira)*
+
+**Ideia central:** o orgulho é a sombra que anda à frente da destruição, e a humildade é o arauto que anuncia a honra.
+
+**Esboço homilético**
+- **Título:** Antes da queda, o orgulho; antes da honra, a humildade
+- **Proposição:** Deus derruba o coração altivo e levanta o humilde; por isso devemos pedir que ele limpe o orgulho na fonte, o coração.
+
+1. **O que é o orgulho** (v. 12a) — uma deformidade sem beleza.
+   - Sem fundamento: nada temos que não seja dívida com Deus.
+   - Sem proveito e insano: vende a alma por um aplauso; muda de forma, até de "humildade" e de doutrina.
+2. **Onde ele mora: no coração** — a parábola do pastor que filtrava a água suja.
+   - Não adianta ajustar a roupa ou a fala; é preciso guardar a fonte.
+3. **Aonde ele leva: à destruição** — Lúcifer, Adão e Eva, Davi contando o povo, Ezequias, Nabucodonosor.
+   - Ao pecador: será abatido; ao crente: perderá alegrias e confortos, não a alma.
+   - Só o vento do Espírito expulsa essas "moscas do Egito".
+4. **Antes da honra, a humildade** (v. 12b) — pensar de si como Deus pensa.
+   - Não é negar os dons, mas usá-los para o Mestre; é nada trazer nas mãos e apegar-se à cruz.
+   - Tem de morar no coração, não no rosto; o humilde teme só a Deus (Knox, Daniel, os três jovens).
+   - Depois vem a honra: perdão, vestes de Cristo, adoção, coroa.
+
+**Aplicações**
+- **Para a vida pessoal:** desconfiar do orgulho disfarçado (até o de falar da própria corrupção); pedir que cada disciplina de Deus o arranque.
+- **Para a família:** humildade que ora bonito e maltrata os empregados não é humildade; ela se vê em casa.
+- **Para a igreja:** o ministro é como o faroleiro: mantém a luz acesa diante de Deus, não gira como catavento.
+- **Apelo:** "Abaixe-se, ó homem, abaixe-se": beijai o Filho; quanto mais no pó, mais perto da misericórdia.
+
+**Frase:** "Faça a fonte pura e o riacho será doce."
+
+---
+
+### Provérbios 25:2 — A glória de Deus é encobrir o pecado
+
+*[O que Deus encobriu... | Provérbios 25:2 | C. H. Spurgeon | Sermão 2838](https://www.youtube.com/watch?v=9p1rOyFUl2c) · 37:43 · Sermão nº 2838 (15/07/1877; número dado pelo canal; confira)*
+
+**Ideia central:** o rei honra o seu ofício investigando o crime; Deus se glorifica cobrindo o pecado confessado, com justiça, pelo sacrifício de Cristo.
+
+**Esboço homilético**
+- **Título:** O Deus que cobre o pecado
+- **Proposição:** "Encobrir" é a mesma palavra de "bem-aventurado aquele cujo pecado é coberto": a glória de Deus é perdoar.
+
+1. **A leitura comum, com limites** (v. 2a) — Deus oculta parte da verdade, mas sua glória está mais em revelar-se.
+   - Mistérios como a Trindade se escondem pelo excesso de luz; é bom não sabermos o amanhã.
+2. **O sentido do texto: Deus cobre, o rei investiga** (v. 2) — o juiz deve descobrir a culpa; Deus, que tudo vê, a cobre.
+   - Cobre o pecado confessado, nunca o escondido.
+   - Cobre com justiça, pela cruz; sem penitências; e o perdão derrete o coração.
+   - Cobre para sempre: no fundo do mar, longe como o oriente do ocidente.
+3. **Encorajamento ao pecador que busca** — não tente cobrir você mesmo.
+   - Mostre a ferida inteira, como o soldado ao cirurgião: "perdoa a minha iniquidade, pois ela é grande".
+   - Creia que ele pode e quer; ore: "purifica-me com hissopo".
+4. **Estímulo aos santos** — imitar o Deus que cobre.
+   - Louvar com modéstia, sem se gabar do passado.
+   - Orar "Senhor, cobre esse pecado" diante do mal que vemos e falar da cobertura do sangue.
+   - Perdoar e esquecer as ofensas recebidas.
+
+**Aplicações**
+- **Para a vida pessoal:** confessar sem desculpas nem atenuantes; descansar no "Está consumado".
+- **Para a família:** a palavra áspera do irmão ou a atitude mesquinha do filho cabem debaixo do sangue de Cristo; não guardar ressentimento.
+- **Para a igreja:** não remexer a sujeira dos irmãos; ser "bombeiro" que apaga a discórdia ("não havendo lenha, o fogo se apaga").
+- **Apelo:** olhar para Cristo na cruz e recebê-lo; nada a fazer senão crer naquele que justifica o ímpio.
+
+**Frase:** "O pecado jamais é tão odiado quanto quando é coberto pelo sangue de Cristo."
+
+---
+
+### Provérbios 27:1 — Não te glories do amanhã
+
+*[A Mentira do Amanhã - Provérbios 27:1 | Charles Spurgeon](https://www.youtube.com/watch?v=2ZyJ1LHKS0A) · 46:52 · Sermão nº 94 (25/08/1856; número dado na narração; confira)*
+
+**Ideia central:** o amanhã não é nosso; gloriar-se dele estraga o hoje e engana a alma, mas o crente pode olhar para ele com confiança e alegria.
+
+**Esboço homilético**
+- **Título:** O amanhã que não te pertence
+- **Proposição:** Não se gabe do amanhã; use o hoje e entregue o amanhã a Deus.
+
+1. **O abuso do amanhã na vida comum** (v. 1) — é tolice e faz mal.
+   - Os dias não são elos de corrente; o amanhã é frágil como bolha.
+   - Quem vive de planos não faz nada hoje, gasta o que não tem e se decepciona.
+   - Faz sofrer os outros: pôr a casa em ordem, como o irmão que fez o testamento na noite em que morreu.
+2. **O abuso do amanhã na salvação** — três mentiras.
+   - "Amanhã será mais fácil": o hábito prende mais a cada pecado (Félix).
+   - "Há tempo de sobra": a areia da ampulheta está correndo; o Espírito sempre diz "hoje".
+   - "Vou mudar": resoluções são uma folha seca para cruzar o Atlântico.
+   - Ao crente: não diga "nunca serei abalado"; vigie os passos.
+3. **O uso certo do amanhã** — o que o filho de Deus pode fazer com ele.
+   - Esperá-lo com paciência: todos os tempos estão nas mãos de Deus.
+   - Esperá-lo com alegria e até êxtase: é um passo mais perto do céu; o Senhor pode vir.
+   - Prover para ele com prudência, para não viver ansioso; mas não armazenar graça: com a prova de amanhã virá a ajuda de amanhã.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer hoje o que a mão achar para fazer; não adiar o arrependimento nem confiar em resoluções.
+- **Para a família:** pôr a casa em ordem e prover para a esposa e os filhos, para poder obedecer ao "não vos preocupeis com o amanhã".
+- **Para a igreja:** apoiar as obras cristãs que socorrem os necessitados.
+- **Apelo:** a jovens, fortes e cabeças grisalhas: "Não te glories do amanhã, pois não sabes o que um dia pode trazer."
+
+**Frase:** "O hoje não tem irmão, ele está sozinho."
+
+---
+
+### Provérbios 27:7 — A alma farta e a alma faminta
+
+*[Estou realmente faminto por Cristo? | Provérbios 27:7 | C. H. Spurgeon | Sermão 1227](https://www.youtube.com/watch?v=AUyElMzDpJU) · 45:32 · Sermão nº 1227 (04/04/1875; número dado pelo canal; confira)*
+
+**Ideia central:** Cristo é mais doce que o favo de mel, mas só o prova quem tem fome dele; a alma farta o despreza.
+
+**Esboço homilético**
+- **Título:** Fome de Cristo
+- **Proposição:** O que falta a muitos não é alimento, é apetite; quem tem fome acha doce até o amargo de Cristo.
+
+1. **Jesus é em si mais doce que o favo de mel** — pelo que é, dá e faz.
+   - É o amor de Deus encarnado e a misericórdia aos pecadores; supre toda necessidade e traz paz, alegria e esperança.
+   - É doce ao Pai ("em quem me comprazo"), aos anjos e ao seu povo; tira o amargor da doença, da perseguição e da morte.
+   - É a própria doçura, a soma de todas as virtudes, e faz bem: pode-se comer sem medida.
+2. **Há quem despreze essa doçura** (v. 7a) — e de vários modos.
+   - Pisando-a, reclamando do pregador (o defeito é posto no prato, mas é da comida que não gostam) ou com indiferença: anos ouvindo sem se converter.
+   - Sinais: Bíblia cansativa, oração enfadonha, domingo tedioso.
+   - Por que estão fartos: de justiça própria, do mundo, de ritos, de orgulho intelectual ou social.
+3. **Há quem a aprecie: a alma faminta** (v. 7b) — para ela todo amargo é doce.
+   - Fome de perdão e de santidade é satisfeita olhando para Cristo; mas é preciso comer, recebê-lo pela fé.
+   - O amargo fica doce: a cruz, o arrependimento, a renúncia, doutrinas duras, perseguição; e coisas simples (uma reunião pequena, um hino de criança) agradam.
+
+**Aplicações**
+- **Para a vida pessoal:** pedir apetite por Cristo e guardá-lo, sem estragá-lo com os "docinhos" do mundo e das filosofias céticas; não ter medo de ter Cristo demais.
+- **Para a igreja:** não ser crítico exigente do pregador; criar fome nos outros contando o que Cristo fez por nós, como o cheiro de comida na rua.
+- **Apelo:** se você tem boca para Cristo, venha a ele e coma até se fartar.
+
+**Frase:** "O melhor molho para comida é a fome."
+
+---
+
+### Eclesiastes 3:8 — Tempo de amar
+
+*[Tempo de Amar - Eclesiastes 3:8 | Charles Spurgeon | Sermão nº 3220](https://www.youtube.com/watch?v=IFh_IJ-xF-I) · 36:05 · Sermão nº 3220 (06/09/1863; número dado pelo canal; confira)*
+
+**Ideia central:** para Cristo, todo tempo foi e é tempo de nos amar; por isso toda ocasião da nossa vida deve ser tempo de amá-lo.
+
+**Esboço homilético**
+- **Título:** Tempo de amar
+- **Proposição:** O amor de Cristo por nós é a fonte de onde deve brotar, em toda estação, o nosso amor por ele.
+
+1. **O tempo de amar de Cristo por nós** (v. 8a) — do conselho eterno à glória.
+   - Na eternidade, fez-se nosso fiador; em Belém, deixou o trono; na vida, suportou calúnia e afronta.
+   - No Getsêmani e na cruz levou nossos pecados ("Deus meu, Deus meu...").
+   - Amou-nos quando o odiávamos, perdoou-nos quando clamamos, segue nos amando nas quedas e provas, no leito de morte, na ressurreição e no céu.
+2. **O nosso tempo de amar a Cristo** — as estações em que o amor deve arder.
+   - A conversão, quando o fardo caiu: o amor do noivado.
+   - Quando amá-lo custa algo; o testemunho de Spurgeon depois da tragédia do Music Hall: "enquanto Cristo fosse exaltado, não importava o que acontecesse comigo".
+   - Depois do pecado perdoado, na prosperidade e nas perdas (a carta de Rutherford à viúva), quando a igreja esfria e quando há comunhão.
+3. **Agora é o tempo de amar** — a terra oferece o que nem o céu oferece.
+   - Socorrer, consolar, buscar desviados e pregar a pecadores; o pastor quer "espremer" até a última gota de amor do seu povo.
+   - A ceia do Senhor é sempre tempo de amar.
+
+**Aplicações**
+- **Para a vida pessoal:** usar a perda, a prova e a perseguição para amar mais a Cristo; rejeitar a mornidão de Laodiceia.
+- **Para a família:** quando os de casa se opõem à fé, é tempo de apegar-se mais a Cristo.
+- **Para a igreja:** servir enquanto há tempo (ensinar crianças, visitar enfermos, buscar ovelhas perdidas); vir à ceia com o coração aceso.
+- **Apelo:** "podeis olhar para ele e não amá-lo?": olhem para o Crucificado e confiem nele; Espírito Santo, acende o nosso amor.
+
+**Frase:** "Que ele nos ame quando o odiávamos é o mais maravilhoso de tudo."
+
+---
+
+### Eclesiastes 8:12 — Cinco medos
+
+*[Cinco Medos | Eclesiastes 8:12 | C. H. Spurgeon | Sermão 148](https://www.youtube.com/watch?v=AL4V2IKzp84) · 45:32 · Sermão nº 148 (23/08/1857, aos 23 anos; número dado pelo canal; confira)*
+
+**Ideia central:** o medo pode arruinar a alma quando é medo do homem, mas o temor diante de Deus, em todas as suas formas, traz a promessa: "tudo correrá bem".
+
+**Esboço homilético**
+- **Título:** Tudo irá bem para os que temem a Deus
+- **Proposição:** O medo é um dom que pode servir a Deus; para cada alma temerosa diante dele há consolo no texto.
+
+1. **O medo da consciência despertada** (v. 12) — o começo de toda piedade.
+   - Outros já passaram por esse lamaçal; você não queria voltar a ser endurecido.
+   - Cristo morreu por quem se sente perdido; o salvo nunca será punido de novo.
+2. **O medo ansioso: "será que sou convertido?"** — muitos dos mais santos vivem nessa sombra.
+   - Quem mais teme agarra a prancha com mais força.
+   - Não somos bons juízes de nós mesmos; até os "gigantes" passam por isso; as dúvidas doem como dor de dente, mas não matam.
+3. **O medo que gera cautela** — medo de cair e desonrar a Cristo.
+   - É bom, mas não pode impedir o batismo e a entrada na igreja; o lugar seguro é o da obediência.
+   - Quem não tem medo nenhum de pecar tem uma certeza que vem de Satanás.
+4. **O medo do ciúme** — o amor teme que um rival (dinheiro, família, fama) roube o coração de Cristo.
+5. **O temor da presença de Deus** — como Jacó em Betel e Moisés na sarça; até os anjos cobrem o rosto.
+
+**Aplicações**
+- **Para a vida pessoal:** desconfiar de si sem desconfiar do Salvador; não julgar o próprio estado pelos sentimentos; pedir que Deus derrube todo ídolo.
+- **Para a família:** vigiar para que saúde, casamento e filhos não tomem o lugar de Cristo no coração.
+- **Para a igreja:** pastores não devem "matar os cordeiros", mas consolá-los; o crente temeroso deve unir-se à igreja.
+- **Apelo:** ao pecador abatido: confesse a culpa, peça misericórdia em Cristo, "saia por aquela porta e cante todo o caminho para casa".
+
+**Frase:** "o medo nunca matará ninguém"
+
+---
+
+### Cantares 1:4 — A lembrança do amor de Cristo guarda a mente
+
+*[O que torna nossa mente inexpugnável para Satanás | C. H. Spurgeon | Cantares 1:4](https://www.youtube.com/watch?v=YWGKB3b-F2k) · 23:31 · versão curta: o texto é a primeira metade do Sermão nº 2794 (vídeo completo na ficha seguinte; confira)*
+
+**Ideia central:** Quem guarda na memória o amor de Jesus tem a mente protegida como uma fortaleza contra o mundo, o pecado e Satanás.
+
+**Esboço homilético**
+- **Título:** Lembraremos do teu amor
+- **Proposição:** O crente não pode esquecer o amor de Cristo, porque esse amor é eterno, foi sentido na alma e o próprio Cristo o renova.
+
+1. **O amor que ouvimos** (v. 4: "teus amores", no plural) — o amor de Jesus em todas as suas formas.
+   - Amou-nos antes da fundação do mundo e se fez nosso fiador.
+   - Mostrou amor na vida, na cruz, na ressurreição e na intercessão.
+2. **O amor que sentimos** — a experiência pessoal de cada crente.
+   - O amor que nos guardou no pecado e nos chamou: "Vem a mim".
+   - As horas de comunhão, as "fendas na rocha" onde vimos sua glória.
+3. **Uma resolução firme** — a esposa diz "lembraremos" porque não consegue esquecer.
+   - Lembramos o que é grandioso, o que é raro e o que veio em hora marcante: assim é o amor de Cristo.
+   - A firmeza não vem da nossa constância, mas do afeto criado pelo Espírito.
+4. **Cristo não deixa os seus esquecerem** — ele mesmo renova a memória.
+   - Como a mãe que escreve ao filho que não manda notícias.
+   - Até a aflição pode servir para nos trazer de volta a ele.
+
+**Aplicações**
+- **Para a vida pessoal:** relembrar com frequência o dia em que Jesus nos lavou e as horas de comunhão com ele, sobretudo quando o coração está pesado.
+- **Para a igreja:** à mesa do Senhor, Cristo se mostra de novo ao povo esquecido; a Ceia é lugar de lembrar.
+- **Apelo:** pedir que Cristo crave o prego da cruz no coração, para que ali fique para sempre e a mente seja uma fortaleza.
+
+**Frase:** "A lembrança desse amor torna a tua mente uma fortaleza inexpugnável."
+
+---
+
+### Cantares 1:4 — A mente que Satanás não penetra
+
+*[A Mente que Satanás não Penetra | Sermão 2794 | C. H. Spurgeon | Cantares 1.4](https://www.youtube.com/watch?v=HjWACVFBFYM) · 50:15 · Sermão nº 2794 (número dado pelo canal; confira)*
+
+**Ideia central:** Lembrar o amor de Cristo acima de todos os prazeres da terra faz o crente amar, obedecer e descansar, e fecha a mente a Satanás.
+
+**Esboço homilético**
+- **Título:** Melhor do que o vinho
+- **Proposição:** O amor de Cristo deve ser lembrado acima de tudo, e essa lembrança muda a vida.
+
+1. **Uma resolução positiva** — "lembraremos": o amor eterno que ouvimos e o amor que sentimos.
+   - Do conselho da eternidade à cruz e à intercessão.
+   - Cristo mesmo refresca a memória dos que esquecem.
+2. **Uma resolução comparativa** — "mais do que do vinho", isto é, mais do que os melhores confortos da terra.
+   - As alegrias da terra deixam marca fraca, misturada com tristeza e passageira; o amor de Cristo é gravado como aço.
+   - No céu, esse amor será o tema de todas as canções.
+3. **Os efeitos práticos da lembrança**
+   - Amor a Cristo e amor aos irmãos, até aos "coxos", como Davi com Mefibosete.
+   - Ódio ao pecado e descanso do coração nas horas escuras.
+4. **Conselhos para guardar essa lembrança**
+   - Meditar a sós, ao menos um quarto de hora, "ruminando" a Palavra.
+   - Buscar comunhão diária, deixar o amor penetrar fundo, falar de Cristo nas conversas.
+
+**Aplicações**
+- **Para a vida pessoal:** separar um tempo diário para meditar no amor de Cristo; não viver de lembranças de cinco anos atrás.
+- **Para a família:** trocar a fofoca de domingo à tarde por conversas sobre Jesus em casa.
+- **Para a igreja:** amar os irmãos difíceis por causa de Cristo; não fazer dos pregadores e sermões o assunto das conversas.
+- **Apelo:** quem nunca veio a Cristo venha agora; ele está de braços abertos e não lança fora quem chega gemendo.
+
+**Frase:** "Satanás pode tentar lixá-lo, apagá-lo, mas ele nunca conseguirá fazê-lo."
+
+---
+
+### Cantares 1:6 — A vinha esquecida do obreiro
+
+*[Quando Tua Alma Seca - Cantares 1:6 | Charles Spurgeon | Sermão nº 990](https://www.youtube.com/watch?v=h1F9Xep_ACs) · 43:32 · Sermão nº 990 (número dado pelo canal; confira)*
+
+**Ideia central:** Quem trabalha para Deus corre o risco de cuidar da vinha dos outros e deixar a própria secar; a cura é voltar ao Amado.
+
+**Esboço homilético**
+- **Título:** Guardei a vinha dos outros, a minha não guardei
+- **Proposição:** O serviço a Cristo só faz bem à alma quando nasce e se renova na comunhão com ele.
+
+1. **Os cristãos mais belos são os que mais se envergonham de si** ("estou morena") — veem mais as próprias manchas.
+   - Examinam-se de perto e pelo padrão de Cristo, não pelo dos vizinhos.
+   - Têm mais luz: o lenço parece branco até ser posto ao lado da neve. Cuidado, porém, com a humildade fingida.
+2. **Os mais diligentes temem os males ligados ao trabalho** ("o sol resplandeceu sobre mim").
+   - Zelo que esfria sem resultados, temperamento azedado, espírito crítico, ansiedade de Marta.
+   - Alegria perdida pelo cansaço, orgulho com o sucesso, motivos misturados, confiança em si.
+3. **Os mais vigilantes percebem o perigo de se descuidar** ("a minha vinha não guardei").
+   - O guia suíço que repete descrições sem sentir nada.
+   - A florista que passou a odiar o cheiro das violetas.
+4. **Os mais conscienciosos buscam a cura** (v. 7) — "Dize-me, ó amado da minha alma, onde apascentas".
+   - Renovar o primeiro amor; unir Maria e Marta.
+   - Alimentar-se de Cristo e repousar na sua promessa e no seu juramento.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia primeiro para a própria alma, não só para preparar sermão ou aula; manter a oração a sós.
+- **Para a família:** cuidar dos próprios filhos em casa, não apenas das crianças da classe.
+- **Para a igreja:** confessar a "morenice" do serviço (orgulho, crítica, rotina) e servir a partir da comunhão.
+- **Apelo:** quem não trabalha por Cristo trabalha contra ele; largar as armas, pedir perdão pelo sangue e tornar-se soldado da cruz.
+
+**Frase:** "Servem melhor a Cristo aqueles que comungam mais com ele."
+
+---
+
+### Cantares 1:12 — O nardo exala perfume quando o Rei está à mesa
+
+*[Seja mais Cheio de Cristo - Cantares 1:12 | Charles Spurgeon | Sermão nº 3480](https://www.youtube.com/watch?v=uDycEn0KbAM) · 24:36 · Sermão nº 3480 (número dado pelo canal; confira)*
+
+**Ideia central:** As graças do crente só exalam perfume quando ele desfruta da presença de Cristo.
+
+**Esboço homilético**
+- **Título:** Enquanto o Rei está à mesa
+- **Proposição:** A presença do Rei põe em movimento as graças que ele mesmo plantou no coração.
+
+1. **O texto lido de várias maneiras**
+   - Na terra: as mulheres que ungiram a cabeça e os pés de Jesus à mesa.
+   - No céu e na volta: nossas orações sobem como perfume; na vinda do Rei, as graças exalarão aroma.
+2. **Todo crente tem graça, mesmo quando não a vê** — o nardo está ali, ainda que sem cheiro.
+   - Como o carvalho sem folhas no inverno: a vida continua dentro.
+   - Pecado, incredulidade, abatimento e ausência de comunhão abafam o perfume.
+3. **A graça não é dada para ficar escondida** — deve estar sempre em exercício.
+   - O perfume se denuncia sozinho, como o almíscar no bolso e a tocha que ilumina o rosto.
+   - Fé que crê, amor que abraça, paciência que suporta.
+4. **Só a presença do Rei põe as graças em ação** — "à sua mesa", não à nossa.
+   - Ele deve ser Rei absoluto do coração; a mesa da Ceia é dele, preparada e presidida por ele.
+   - Resoluções humanas esfriam; quando Cristo vem, o coração gelado vira brasa.
+
+**Aplicações**
+- **Para a vida pessoal:** entregar ao Rei o "vaso de alabastro" que mais prezamos; não desanimar com resoluções quebradas, mas pedir: "Atrai-me".
+- **Para a igreja:** chegar à Ceia esperando a comunhão mais doce, deixando ali preocupações, pecados e distrações aos pés de Cristo.
+- **Apelo:** quem nunca teve comunhão com Cristo, prove e veja que o Senhor é bom; confie nele e viva.
+
+**Frase:** "Se Jesus vier a vocês, imediatamente estarão tão cheios de vida quanto os serafins."
+
+---
+
+### Cantares 5:6 — Quando o Amado se retira
+
+*[Quando Tudo Dentro de Nós Desmorona - Cantares 5:6 | Charles Spurgeon | Sermão nº 3552](https://www.youtube.com/watch?v=3h9Jfh5RxW0) · 37:39 · Sermão nº 3552 (número dado pelo canal; confira)*
+
+**Ideia central:** Perder a sensação da presença de Cristo é a maior tristeza do crente; quase sempre a causa é o pecado, e o dever é buscá-lo até tê-lo de volta.
+
+**Esboço homilético**
+- **Título:** O meu amado retirou-se
+- **Proposição:** Cristo esconde o rosto para nos trazer de volta, e não devemos descansar até reencontrá-lo.
+
+1. **Por que o Amado se foi?** (v. 2-3)
+   - A esposa dormia: sono na oração, no estudo e no cuidado com os outros.
+   - Ela recusou abrir quando ele bateu e deu desculpas; é o comodismo e a segurança carnal.
+2. **O que vem depois da sua retirada?**
+   - Não há perda da salvação, mas a Palavra, a oração e o culto perdem o sabor e a certeza enfraquece.
+   - A casa vazia: perde a alegria, junta sujeira, apodrece, vira alvo de Satanás e fica "assombrada" por medos.
+3. **Que consolo existe nessa hora?**
+   - Ele ainda é o nosso amado; a dor mostra que há vida.
+   - Foi por amor, não por ira; ele ouve, vê e pode voltar num instante. Não nos esquece.
+4. **Qual é o nosso dever?**
+   - Arrepender-se do que o afastou e enforcar a "segurança carnal", como em Bunyan.
+   - Separar tempo para oração especial, voltar à cruz e não se contentar com nada até recuperá-lo; depois, segurá-lo firme.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se ao perceber a frieza; dar atenção ao primeiro aviso do Espírito, sem adiar.
+- **Para a família:** o sono espiritual aparece no pouco cuidado com a conversão dos próprios filhos.
+- **Para a igreja:** não se contentar com pregação, culto e ordenanças sem Cristo; buscar juntos o terreno perdido.
+- **Apelo:** se é triste perder sua presença por um tempo, pior é viver e morrer sem Cristo; buscá-lo cedo e encontrá-lo depressa.
+
+**Frase:** "É mais fácil perder Cristo do que encontrá-lo depois de perdê-lo."
+
+---
+
+### Cantares 5:8 — Doente de amor por Cristo
+
+*[Aflições Santas | Cantares 5:8 | C. H. Spurgeon | Sermão 539](https://www.youtube.com/watch?v=Ih_2HZfPYpg) · 55:52 · Sermão nº 539 (número dado pelo canal; confira)*
+
+**Ideia central:** A alma que conhece Cristo fica "doente de amor" quando não sente a sua presença, e só ele, aqui pela graça e lá na glória, pode curá-la.
+
+**Esboço homilético**
+- **Título:** Dizei-lhe que estou doente de amor
+- **Proposição:** A saudade de Cristo é sinal de saúde espiritual e será saciada por ele mesmo. (Spurgeon divide em duas grandes partes: a saudade de Cristo na graça e na glória.)
+
+1. **A doença do amor que só os santos conhecem**
+   - Há a doença do pecado e do eu; há quem desfaleça de alegria (2:5).
+   - E há quem adoeça por sentir a falta do Amado: é esta a do texto.
+2. **Saudade de Cristo na graça: o que é e por que vem**
+   - Não é falta de salvação, mas fome de comunhão; sem ela, perde-se a paz e o vigor.
+   - Nasce da ausência que a própria esposa causou com a preguiça (5:2-6), misturada com culpa, tristeza, medo e esperança.
+3. **O que a alma faz e que consolo tem**
+   - Envia suspiros como pombos-correio e orações como flechas; pede a intercessão dos irmãos e busca com eles (6:1).
+   - Ele enche os pratos vazios que preparou; quanto maior a dor, mais curta a ausência.
+4. **Saudade de Cristo na glória**
+   - Amor, desejo, desgosto por tudo o mais e definhamento, como a agulha que busca o polo.
+   - O alvo não são as ruas de ouro, mas ele mesmo.
+5. **A cura**
+   - Alívios: fé forte e contemplar Cristo na Palavra, que deixam ainda mais faminto.
+   - A cura final: a morte, com Cristo dentro dela, que leva para estar com ele.
+
+**Aplicações**
+- **Para a vida pessoal:** não se contentar com os dons sem o Doador; ao perceber frieza, levar a ele suspiros e orações mesmo fracas.
+- **Para a igreja:** pedir oração aos irmãos que andam perto de Cristo e buscá-lo juntos na reunião de oração e à mesa.
+- **Apelo:** quem quer Jesus é bem-vindo: confie nele e ele é seu.
+
+**Frase:** "Os pratos vazios são para conter a carne: ele faz você desejar e certamente satisfará seus desejos."
+
+---
+
+### Cantares 5:16 — Ele é totalmente desejável
+
+*[Como Incendiar o altar do teu coração | Cantares 5:16 | C. H. Spurgeon | Sermão 1001](https://www.youtube.com/watch?v=vyAr05rJKwE) · 49:36 · Sermão nº 1001 (número dado pelo canal; confira)*
+
+**Ideia central:** "Ele é totalmente desejável" é o resumo de toda a Bíblia e de todos os santos sobre Cristo, e essa verdade deve incendiar o coração.
+
+**Esboço homilético**
+- **Título:** O resumo da esposa
+- **Proposição:** Quem vê Cristo como totalmente amável é tomado de emoção, ama-o sem divisão e o serve com fervor. (Spurgeon mostra três marcas do texto e depois três usos.)
+
+1. **Uma emoção que transborda** — a esposa começa calma e termina em chamas.
+   - Muitos crentes conhecem pouco esse enlevo.
+   - Causas: ignorar a pessoa de Cristo, não meditar, vida espiritual fraca, desprezo das visitas dele, coração vão e orgulhoso.
+2. **Um afeto sem divisão** — só ele é amável, e toda beleza dos outros vem dele.
+   - Nele se juntam todas as virtudes, como os rios no mar.
+   - É amável de todos os ângulos, na manjedoura, na cruz e no trono, e até a cruz que ele nos dá a carregar é amável.
+3. **Uma devoção ardente** — brasa viva do altar.
+   - Não há exagero ao falar de Cristo nem serviço grande demais.
+   - Chamado a uma "nova cruzada": Cristo é desonrado e desconhecido por milhões.
+4. **Três usos do texto**
+   - Instrução: copiar o modelo, Cristo, e não as cópias das cópias.
+   - Repreensão suave: quem não vê beleza em Cristo é como o cego diante da paisagem.
+   - Atração: ele é totalmente amável, então o pecador não precisa ter medo de vir.
+
+**Aplicações**
+- **Para a vida pessoal:** meditar em cada ofício e título de Cristo, "ruminando"; tirar os ídolos do trono do coração.
+- **Para a família:** amar pai, mãe e filhos "nele e abaixo dele", nunca acima.
+- **Para a igreja:** deixar as disputas sobre miudezas, reunir-se em torno da cruz e dar tempo, dinheiro e vida para levar Cristo aos povos.
+- **Apelo:** o pecador convencido venha hoje; o nome, a obra, o sangue e a intercessão de Jesus o convidam.
+
+**Frase:** "Se você é grande, Cristo será pequeno."
+
+---
+
+### Cantares 6:13 — Dois exércitos dentro do crente
+
+*[Espirituais, mas ainda carnais | Cantares 6:13 | C. H. Spurgeon | Sermão 593](https://www.youtube.com/watch?v=BABHfxppJLs) · 39:11 · Sermão nº 593 (número dado pelo canal; confira)*
+
+**Ideia central:** Em todo crente há uma guerra real entre a velha natureza e a nova vida que Deus implantou; ela não é sinal de perdição, e a vitória é certa.
+
+**Esboço homilético**
+- **Título:** O que vereis na Sulamita?
+- **Proposição:** O conflito interior é a marca de quem foi regenerado, e Deus o usa para nos humilhar e nos dar a vitória em Cristo.
+
+1. **O fato: há dois exércitos em cada cristão**
+   - Em Cantares ("morena, mas formosa"; "eu dormia, mas o meu coração velava"), nos Salmos (42 e 73) e em Paulo (Rm 7; Gl 5:17).
+   - Todos os santos o confessaram, e a própria natureza vive de forças opostas.
+2. **A origem do conflito**
+   - Antes da conversão o "homem forte" guarda a casa em paz; na regeneração entra um mais forte.
+   - O poder reinante do pecado morre na conversão, o poder que resta só morre com a morte; Satanás e o Espírito não fazem trégua.
+3. **A realidade do conflito**
+   - É luta de joelhos, com suor frio; alguns santos caem (Davi, Noé, Ló).
+   - O pecado pode ganhar uma batalha, não a guerra.
+4. **As mudanças e os efeitos da guerra**
+   - Sempre há guerra, nem sempre batalha; os mais velhos também caem, então é preciso vigiar.
+   - O pecado que resta humilha, faz confiar em Deus e valorizar o sangue e o Espírito.
+5. **O fim do conflito** — a vitória é certa.
+   - Crescemos como a maré que sobe entre ondas que recuam.
+   - No céu, o cântico será mais alto por causa da luta.
+
+**Aplicações**
+- **Para a vida pessoal:** não se desesperar com a luta interior; ela mostra que há vida de Deus em nós. Vigiar cada passo, como quem guarda pólvora.
+- **Para a igreja:** ler biografias de santos para se animar; os mais velhos não se julguem fora do alcance da tentação.
+- **Apelo:** em vez de angústia, voltar-se a Jesus hoje, confiar nele e ser mais que vencedor por aquele que nos amou.
+
+**Frase:** "O pecado pode ganhar uma batalha, mas não pode ganhar a guerra."
+
+---
+
+### Cantares 8:5 — Subindo do deserto, apoiada no Amado
+
+*[Quando Tuas Forças Acabam - Cantares 8:5 | Charles Spurgeon | Sermão nº 877](https://www.youtube.com/watch?v=0qO6-bbcy0c) · 47:18 · Sermão nº 877 (número dado pelo canal; confira)*
+
+**Ideia central:** A comunhão com Cristo é a fonte do progresso espiritual: quem se apoia inteiramente nele sobe do deserto.
+
+**Esboço homilético**
+- **Título:** Apoiada no seu amado
+- **Proposição:** O crente cresce na graça na medida em que transfere todo o seu peso para Cristo.
+
+1. **A peregrina e o seu companheiro**
+   - Nenhum peregrino viaja sozinho: Cristo está perto com simpatia e ajuda real.
+   - Ele é o Amado do Pai, dos anjos e dos santos, e só nos apoiamos nele quando dizemos "meu amado".
+2. **A postura: apoiar-se**
+   - Crer que ele está presente e bem perto; apoiar-se é transferir o próprio peso para outro.
+   - O texto não diz "no braço": apoiamo-nos no Cristo inteiro, Deus e homem, sacerdote, profeta e rei, em todos os seus atributos.
+   - Pregar, orar, sofrer, trabalhar e cuidar da família apoiado nele; ninguém foi repreendido por confiar demais.
+3. **As razões para se apoiar**
+   - Ela era fraca, e "a sua força é a sua fraqueza"; o caminho era longo e perigoso, e a ovelha fica perto do pastor.
+   - O caminho sobe e afasta da multidão; ele é forte e é amado: quanto mais se ama, mais se confia.
+4. **Quem é esta?**
+   - Os de fora se admiram da paz do crente na aflição.
+   - Antes desamparada, agora Hefzibá; como Ana, Raabe e Rute, transformada pela graça.
+
+**Aplicações**
+- **Para a vida pessoal:** pôr guarda dobrada onde nos julgamos fortes; desconfiar de quem se gaba de estar crescendo; levar a Jesus cada fardo do dia.
+- **Para a família:** levar a ele os problemas da casa, as doenças e as perdas; a serenidade do crente leva parentes e vizinhos a perguntar: "Quem é esta?".
+- **Para a igreja:** servir sem se esgotar, deixando o cuidado com o Senhor, como Spurgeon conta da sua própria experiência.
+- **Apelo:** quem serviu a Satanás ainda pode, hoje, começar a apoiar-se no Amado e subir do deserto.
+
+**Frase:** "Quanto mais você ama, mais confia. E quanto mais confia, mais ama."
+
+---
+
+### Cantares 8:6 — O amor é forte como a morte
+
+*[Quando Cristo Exige Todo o Coração - Cantares 8:6 | Charles Spurgeon | Sermão nº 3516](https://www.youtube.com/watch?v=_whZx_FTUYQ) · 47:20 · Sermão nº 3516 (número dado pelo canal; confira)*
+
+**Ideia central:** O amor verdadeiro a Cristo resiste até à morte e tem zelo contra o erro; e o amor de Cristo por nós tem um zelo que derruba tudo o que disputa o nosso coração.
+
+**Esboço homilético**
+- **Título:** Forte como a morte, duro como a sepultura
+- **Proposição:** Cristo quer todo o coração, e o amor e o zelo, dos santos e dele, existem para isso.
+
+1. **O sentido natural do texto** — o amor humano já venceu a morte (a mãe que atravessa rios pelo filho), e o ciúme já foi cruel como a sepultura. Mas o Cântico deve ser lido espiritualmente.
+2. **O amor dos santos por Cristo é forte como a morte**
+   - A morte é rei universal, e o amor dos mártires a enfrentou na fogueira, na fome e na masmorra.
+   - Esse amor arde mais na tribulação; não pode desmaiar diante da zombaria nem ser mole e morno.
+3. **O zelo dos santos é duro como a sepultura**
+   - Moisés, Fineias e Elias zelaram pelo Senhor; no evangelho, compaixão pelas pessoas, mas firmeza contra o erro.
+   - Zelo pela coroa, pelo sangue e pelo Espírito de Cristo: "Se amares pouco a Cristo, odiareis pouco o erro".
+4. **O amor e o zelo de Cristo por nós**
+   - Seu amor foi provado na morte, até o desamparo da cruz.
+   - Seu zelo derrubou a nossa justiça própria e tira os ídolos, até filhos e bens: é o bisturi do cirurgião, a árvore cortada para a planta crescer.
+
+**Aplicações**
+- **Para a vida pessoal:** abandonar já todo hábito, pecado favorito ou prática que atrapalhe a comunhão com Cristo; manter a integridade quando a pressão financeira tentar.
+- **Para a família:** não fazer dos filhos e do cônjuge ídolos; nas perdas, ver o Senhor pedindo o coração inteiro, como disse Rutherford à viúva.
+- **Para a igreja:** amar as pessoas sem a falsa caridade que tolera o que Cristo odeia; servir com coragem, não com timidez.
+- **Apelo:** quem não ama Cristo, confie nele e será salvo; salvo, o amará e terá zelo contra tudo o que o separe dele.
+
+**Frase:** "Ele quer todo. Eu comprei e eu terei."
