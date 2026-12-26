@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*45 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*55 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -11,9 +11,11 @@
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
 - Juízes 7:13-14 — O pão de cevada que derrubou a tenda
 - Juízes 8:4 — Cansados, mas ainda perseguindo
+- Juízes 8:4 — Cansados, mas ainda perseguindo
 - Juízes 13:22-23 — O argumento da mulher de Manoá
 - Juízes 13:23 — Ânimo para os desanimados
 - Juízes 15:18 — A sede de Sansão depois da vitória
+- Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
 - 1 Samuel 1:15 — Ana, mulher atribulada de espírito
 - 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
@@ -21,6 +23,10 @@
 - 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
 - 1 Samuel 17:36-37 — Como pensa uma mente consagrada
 - 1 Samuel 17:36-37 — Vencendo a batalha mental
+- 1 Samuel 25:32 — Bendito seja o Senhor, que me impediu de pecar
+- 1 Samuel 27:1 — Um dia perecerei pela mão de Saul
+- 1 Samuel 27:1 — Por que Davi duvidou de Deus
+- 1 Samuel 27:1 — Uma dúvida falsa e sem prova
 - 2 Samuel 3:36 — A paz de deixar Deus escolher
 - 2 Samuel 3:39 — Ungido, mas fraco
 - 2 Samuel 6:20-22 — A alegria de quem foi escolhido
@@ -35,12 +41,15 @@
 - 1 Reis 19:12-13 — A voz mansa e suave
 - 2 Reis 4:3 — Vasos vazios, e não poucos
 - 2 Reis 5:12 — O senhor Questionamento Maligno
+- 2 Reis 5:13 — Lava-te e ficarás limpo
 - 2 Reis 6:17 — Senhor, abre-lhe os olhos
+- 2 Reis 6:17 — Senhor, abre os olhos do jovem
 - 2 Reis 7:2 — Cuidado com a incredulidade
 - 2 Reis 7:19 — A incredulidade que estrangula as orações
 - 2 Reis 7:19 — A incredulidade, obra-prima de Satanás
 - 2 Reis 13:19 — O perigo de parar na terceira flecha
 - 2 Reis 17:25, 33-34 — A falsa conversão
+- 2 Reis 17:41 — Temiam ao Senhor, mas serviam aos seus ídolos
 - 2 Reis 18:4-5 — Neustã: quebrando a serpente de bronze
 - 2 Reis 20:12-13 — O pecado de Ezequias diante dos babilônios
 - 1 Crônicas 13:8 — O fracasso, o temor e a alegria de Davi
@@ -51,6 +60,7 @@
 - 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
 - Neemias 1:11 — Os servos que desejam temer o nome de Deus
 - Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
+- Neemias 9:17 — Um Deus pronto para perdoar
 
 ---
 
@@ -220,6 +230,37 @@
 
 ---
 
+### Juízes 8:4 — Cansados, mas ainda perseguindo
+
+*[A Fraqueza da Carne | C. H. Spurgeon | Sinner & Saint](https://www.youtube.com/watch?v=GLK4nHr0lJQ) · 19:26 · trecho da primeira parte do sermão; termina nas causas do cansaço*
+
+**Ideia central:** Até os valentes de Deus se cansam, mas o cansaço só realça a perseverança de quem continua perseguindo o inimigo.
+
+**Esboço homilético**
+- **Título:** Cansados, mas ainda perseguindo
+- **Proposição:** O cansaço na obra não é vergonha; ele mostra de que somos feitos, e Deus quer que sigamos adiante.
+
+1. **Os trezentos eram valentes, não covardes**
+   - Ficaram quando 22 mil voltaram; beberam lambendo, sem perder tempo.
+   - Acabavam de vencer; o cansaço não era desânimo.
+2. **Por que se cansaram (e nós também)**
+   - Perderam o repouso: há uma "insônia espiritual" de quem se sobrecarrega como Marta.
+   - Suportaram esforço sobre-humano: a fé em alto grau e até o grande sucesso esgotam.
+   - Houve muito esforço físico: quem nunca se cansou na obra pouco fez.
+   - A marcha foi longa: não a intensidade, mas a duração prova o cristão.
+   - Ficaram sem alimento: quem só ensina e não ouve a Palavra desfalece.
+   - Faltou apoio dos que deveriam lutar ao lado.
+
+**Aplicações**
+- **Para a vida pessoal:** Aprenda a descansar como Cristo, que dormiu na tempestade; quem não descansa nele não trabalha como ele.
+- **Para a vida pessoal:** Não confie na experiência da idade: as grandes quedas da Bíblia foram de homens maduros.
+- **Para a igreja:** Obreiros ocupados precisam continuar ouvindo a Palavra, a "refeição semanal" que fortalece para o serviço.
+- **Apelo:** Se o cansaço chegar, que seja "cansado, mas ainda perseguindo".
+
+**Frase:** "Você nunca trabalhará como Cristo se não puder também descansar como Cristo."
+
+---
+
 ### Juízes 13:22-23 — O argumento da mulher de Manoá
 
 *[A Sabedoria que vence minha Depressão | Juízes 13:22-23 | C. H. Spurgeon | Sermão 1340](https://www.youtube.com/watch?v=lH3SC_ZJpTE) · 49:04 · Sermão nº 1340 (número dado pelo canal; confira)*
@@ -314,6 +355,41 @@
 - **Apelo:** a quem vive sem Deus: o que fará quando a sede da morte chegar? Olhe para Cristo na cruz, no lugar do pecador, e confie nele.
 
 **Frase:** "Deus não terá obras inacabadas."
+
+---
+
+### Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
+
+*[Quando Deus Chama Eficazmente | Charles Spurgeon](https://www.youtube.com/watch?v=Sx3Yf9Cv1J8) · 45:17 · o vídeo abre com uma meditação do canal sobre o mesmo texto antes do sermão*
+
+**Ideia central:** A decisão de Rute mostra o que é escolher o Deus vivo de verdade: uma escolha provada pela dor, que toma Deus como Senhor e o seu povo como família.
+
+**Esboço homilético**
+- **Título:** A decisão de Rute
+- **Proposição:** Deus usa o amor de pessoas piedosas para atrair pecadores, mas a verdadeira decisão por ele passa pela prova e se firma em Deus e no seu povo.
+
+1. **O que levou Rute à decisão** (v. 16) — as cordas humanas que Deus usa.
+   - A companhia e a admiração por uma vida santa: o enfermo paciente, o pobre alegre.
+   - A instrução: Noemi contava as obras do Senhor.
+   - O desejo de alegrar os pais piedosos e o medo da separação eterna.
+2. **Uma decisão provada** (v. 8-18) — fogo que não apagou a escolha.
+   - A pobreza e a amargura de Noemi; o custo que lhe foi mostrado.
+   - A frieza de Noemi, a volta de Orfa e o silêncio no caminho.
+3. **"O teu Deus é o meu Deus"** — o coração do texto.
+   - Deus como posse principal, soberano e juiz.
+   - Deus como mestre: o Deus da Bíblia, justo e misericordioso, não um deus novo.
+   - Deus como confiança completa em tudo, sem separar o "secular" do espiritual.
+4. **"O teu povo é o meu povo"** — unir-se à igreja.
+   - Sem esperar igreja perfeita nem vantagens; dar mais que receber.
+   - No meio do povo estava Boaz, o remidor: Cristo está no meio dos seus.
+
+**Aplicações**
+- **Para a vida pessoal:** Você aceita Cristo e a cruz, mesmo que a conversão não traga a felicidade que imagina?
+- **Para a família:** Pais que cedem ao mundo para agradar os filhos não os ganham; é a firmeza por Cristo que tem poder no lar. Jovens, a conversão de vocês encheria a casa de alegria.
+- **Para a igreja:** Crentes tristes devem engolir a própria dor para não desanimar os novos convertidos; recebê-los com palavras de ânimo.
+- **Apelo:** Diga hoje "o teu Deus é o meu Deus" e una-se publicamente ao povo de Deus, sem demora.
+
+**Frase:** "Vocês nunca ganharão alma alguma para o certo, cedendo ao errado."
 
 ---
 
@@ -532,6 +608,127 @@
 - **Apelo:** vencer primeiro a batalha mental, para então enfrentar o gigante em nome do Senhor.
 
 **Frase:** "Você precisa vencer esta batalha mental antes de enfrentar esse gigante."
+
+---
+
+### 1 Samuel 25:32 — Bendito seja o Senhor, que me impediu de pecar
+
+*[Como Deus impede meu Pecado? | Charles Spurgeon | Sermão 3037](https://www.youtube.com/watch?v=gNzFPAwdDbY) · 44:08 · Sermão nº 3037 (número dado pelo canal; confira) · texto lido: 1 Samuel 25:32-33*
+
+**Ideia central:** Ser guardado do pecado é uma bênção tão grande quanto ser perdoado, e Deus usa muitos meios, até pessoas como Abigail, para nos deter.
+
+**Esboço homilético**
+- **Título:** A bênção de ser impedido de pecar
+- **Proposição:** Deus nos guarda do pecado por sua graça e por seus instrumentos, e nos chama a ser Abigail para outros.
+
+1. **A bênção de ser impedido de pecar** — Davi agradece por não derramar sangue.
+   - O pecado endurece a consciência e vira degrau para pecados maiores.
+   - Deixa tristeza para a vida toda e estraga outros que aprenderam conosco.
+   - Mancha o testemunho; nunca é melhor pecar e ser perdoado do que não pecar.
+2. **Os meios que Deus usa** — antes de tudo a graça no coração.
+   - A educação piedosa, a companhia de cristãos fervorosos e a comunhão da igreja.
+   - A pobreza, as perdas e as doenças que nos prendem "como o peso no cavalo".
+   - Providências notáveis e uma palavra dita na hora certa.
+3. **A bênção de impedir o pecado nos outros** — ser como Abigail.
+   - Deixar de lado a dignidade ferida e não se vingar.
+   - Protestar com brandura contra a conversa má; falar com quem erra, não sobre ele.
+
+**Aplicações**
+- **Para a vida pessoal:** vigie e ore; você não sabe do que é capaz quando a tentação sopra de outro lado.
+- **Para a família:** pais, a canção ou a palavra má dita diante dos filhos fica neles; e os jovens que chegam à cidade grande devem buscar logo amigos cristãos.
+- **Para a igreja:** todos devem ser pastores uns dos outros; não troque uma igreja viva por mais dinheiro num lugar sem comunhão.
+- **Apelo:** que cada um use seus dons não para levar outros ao pecado, mas para detê-los, e se renda a Cristo ainda hoje.
+
+**Frase:** "O Senhor prefere prendê-lo a perdê-lo."
+
+---
+
+### 1 Samuel 27:1 — Um dia perecerei pela mão de Saul
+
+*[Nos juntaremos aos inimigos de Deus? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=97iEwwGsT2M) · 18:45 · o vídeo traz a parte do sermão sobre as consequências da incredulidade de Davi*
+
+**Ideia central:** Quando a fé falha, até o vencedor de Golias corre para o arraial dos filisteus e desce de pecado em pecado, até que a aflição o traga de volta a Deus.
+
+**Esboço homilético**
+- **Título:** Para onde a incredulidade leva
+- **Proposição:** A dúvida sobre Deus abre a porta para a queda; só a graça que nos sustenta cada dia pode guardar o crente, novo ou velho.
+
+1. **A incredulidade leva a repetir a tolice** — Davi volta a Aquis, onde já tinha se fingido de louco.
+   - A experiência não vale nada sem a graça contínua; os mais idosos caem mais quando confiam no passado.
+2. **Leva a juntar-se aos inimigos de Deus** — o campeão de Israel vira guarda pessoal do rei filisteu.
+   - "A incredulidade precede a destruição"; o justo vive pela fé.
+3. **Leva ao pecado aberto** — mentira a Aquis e matança de cidades inteiras para esconder a verdade.
+   - Os pecados andam em dupla, como os cães do diabo.
+   - Davi esteve disposto a lutar contra Israel; Deus usou os chefes filisteus para livrá-lo.
+4. **Leva à vara, e a vara leva de volta** — Ziclague queimada, família levada, os homens querendo apedrejá-lo.
+   - "Davi se reanimou no Senhor, seu Deus" (1 Samuel 30:6): bendita aflição que o devolveu ao lugar certo.
+
+**Aplicações**
+- **Para a vida pessoal:** nunca confie na própria experiência; ore cada dia: "Sustenta-me, e serei salvo".
+- **Para a família:** no domingo à tarde, leia estes capítulos em casa em vez de falar mal dos pregadores.
+- **Para a igreja:** orar pelos irmãos mais velhos, que andam em caminhos escorregadios; agradecer até pelos inimigos que Deus usa para nos ferir e curar.
+- **Apelo:** se a incredulidade passageira é tão terrível, quanto mais a incredulidade de toda a vida; quem não crê já está condenado: confie hoje em Cristo.
+
+**Frase:** "Se sua fé falhar, tudo mais desmorona com ela."
+
+---
+
+### 1 Samuel 27:1 — Por que Davi duvidou de Deus
+
+*[Teu coração é enganoso | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=HE--gWWaDbY) · 14:17 · o vídeo traz a parte do sermão sobre as causas da incredulidade de Davi (as consequências estão em "Nos juntaremos aos inimigos de Deus?")*
+
+**Ideia central:** O mesmo Davi que poupou Saul duas vezes disse "um dia perecerei"; a fraqueza humana, a longa provação, o cansaço depois da emoção e sobretudo a oração abandonada explicam a queda da fé.
+
+**Esboço homilético**
+- **Título:** De onde nasce a dúvida
+- **Proposição:** A incredulidade do crente tem causas que se podem conhecer, e perto de cada causa está o remédio.
+
+1. **Porque era homem** — o melhor dos homens é homem no melhor dos casos.
+   - A fé, fortalecida por Deus, faz o que a onipotência faz (Sansão); mas Deus mostra a fraqueza para que a glória seja dele.
+2. **Porque a provação foi longa** — caçado mês após mês como uma perdiz nos montes.
+   - Keila, Zife, Doegue: nenhum lugar de descanso; o martírio de uma vida é mais duro que o de uma hora.
+   - "Não julgue Davi com demasiada severidade"; julgue a si mesmo com a mesma medida.
+3. **Porque veio depois de uma grande emoção** — poupou Saul adormecido; depois veio a reação.
+   - Como Elias depois do Carmelo, fugindo de Jezabel.
+4. **Porque deixou de orar** — dessa vez não consultou o Senhor, só o próprio coração enganoso.
+   - Olhou para o inimigo e esqueceu de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** se quiser que a dúvida cresça e as misericórdias pareçam pequenas, abandone o quarto de oração; se quiser sorrir de novo, volte a ele; e depois de grandes vitórias espirituais, vigie, porque o desânimo costuma vir em seguida.
+- **Para a igreja:** tratar com compaixão o irmão provado há muito tempo, sabendo que, tentados como ele, cairíamos como ele.
+- **Apelo:** descubra a causa da sua incredulidade e busque o remédio, que está perto dela: a comunhão com Deus.
+
+**Frase:** "Os melhores homens são homens no melhor dos casos."
+
+---
+
+### 1 Samuel 27:1 — Uma dúvida falsa e sem prova
+
+*[Serei vítima do Leão do Inferno? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=pEbb_alZ7ls) · 21:01 · o vídeo traz a parte do sermão que mostra que o pensamento de Davi era falso*
+
+**Ideia central:** Duvidar da bondade de Deus não é pecado pequeno: o "um dia perecerei" de Davi era falso diante das provas, das promessas, das próprias palavras dele e dos fatos.
+
+**Esboço homilético**
+- **Título:** O veredito injusto contra Deus
+- **Proposição:** A incredulidade acusa Deus de mentir sem nenhuma prova; por isso o crente deve rejeitá-la por um simples senso de justiça.
+
+1. **A gravidade da incredulidade** — é parente do ateísmo: este nega que Deus existe, aquela nega que ele é bom.
+   - Faz de Deus mentiroso e é mãe de muitos pecados, como a nuvem negra é mãe da chuva.
+2. **Era falsa e sem prova** — Deus nunca havia abandonado Davi; nenhuma página do seu diário dizia o contrário.
+   - Desafie céu, terra e inferno a trazer uma prova contra a fidelidade de Deus.
+3. **Era contrária às provas e às promessas** — "o leão, o urso e o filisteu" eram argumento para confiar.
+   - Davi tinha sido ungido rei; se morresse, a promessa cairia. Nenhuma ovelha será arrancada da mão de Cristo.
+4. **Era contrária às próprias palavras dele e aos fatos** — Davi tinha dito que Saul morreria no tempo de Deus.
+   - Spurgeon conta que, abatido, ouviu ler um sermão dele mesmo sobre a fé.
+   - Enquanto Davi lamentava, Saul ia à feiticeira de En-Dor e os filisteus afiavam as flechas.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de chorar, olhe para trás: quem esteve com você em seis aflições não o deixará na sétima.
+- **Para a família:** como o pai que diz ao filho que chora à mesa "eu estava cortando o pão", Deus prepara misericórdias por trás da providência.
+- **Para a igreja:** pastores não devem acariciar a incredulidade do rebanho como se fosse sinal de piedade.
+- **Apelo:** "não julgue o Senhor por fraco senso, mas confie nele por sua graça"; espere quieto a libertação que já está sendo preparada.
+
+**Frase:** "Por trás de uma providência carrancuda, ele esconde um rosto sorridente."
 
 ---
 
@@ -991,6 +1188,39 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 
 ---
 
+### 2 Reis 5:13 — Lava-te e ficarás limpo
+
+*[O Orgulho do Coração Humano](https://www.youtube.com/watch?v=iuB0UkdtSFg) · 43:36 · Sermão nº 892 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Naamã, o homem orgulhoso quer fazer algo grande para ser salvo e despreza o remédio simples de Deus: "crê e vive".
+
+**Esboço homilético**
+- **Título:** Se te mandasse fazer algo grande...
+- **Proposição:** A salvação é tão simples quanto lavar-se no Jordão, e é o orgulho que faz o pecador recusá-la.
+
+1. **O orgulho do coração humano** — o desejo de fazer algo grande para se salvar.
+   - Naamã, grande e leproso, ofendido com um remédio humilde.
+   - O mesmo nos pagãos, nos judeus, no romanismo e no protestante que confia na sua boa conduta.
+   - O próprio Spurgeon teria feito qualquer penitência antes de saber que tudo já estava feito por outro.
+2. **A loucura desse orgulho** — por que é tolice recusar o caminho simples.
+   - Nada do que oferecemos enriquece a Deus; a salvação custou o sangue do Filho.
+   - Não podemos fazer no futuro o que não fizemos no passado, nem apagar os pecados passados.
+   - Quem confia nas obras não tem paz, morre sem esperança e não terá desculpa no juízo.
+3. **A verdadeira sabedoria** — creia e viva.
+   - Apoiar-se em Cristo com todo o peso, como os mordidos olharam para a serpente de bronze.
+   - Cristo foi punido no lugar dos que creem; o fruto é uma vida nova de amor e santidade, como a carne de criança de Naamã.
+
+**Aplicações**
+- **Para a vida pessoal:** desistir de comprar o favor de Deus com religiosidade e boas obras; aceitar ser salvo por pura graça.
+- **Para a igreja:** continuar martelando a justificação pela fé, sem medo de repeti-la demais.
+- **Apelo:** renda-se a uma fé simples em Jesus; duvidar de Cristo depois de vê-lo morrer pelos pecadores é o pecado mais negro.
+
+**Frase:** "Quando estou deitado sobre a promessa, não posso cair mais baixo."
+
+*No fim do vídeo há uma narração do canal sobre "Nunca te deixarei", que não faz parte do sermão.*
+
+---
+
 ### 2 Reis 6:17 — Senhor, abre-lhe os olhos
 
 *[Uma Oração por Você - 2 Reis 6:17 | Charles Spurgeon | Sermão nº 2215](https://www.youtube.com/watch?v=QAjbGK4vIFk) · 48:21 · Sermão nº 2215 (número dado pelo canal; confira)*
@@ -1022,6 +1252,40 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 - **Apelo:** que hoje seja o dia em que seus olhos se abram; Spurgeon para em silêncio e ora: "Senhor, abre os olhos de todos os cegos entre nós".
 
 **Frase:** "Deus pode ser visto em todo lugar, mas a maioria dos homens não o vê em lugar nenhum."
+
+---
+
+### 2 Reis 6:17 — Senhor, abre os olhos do jovem
+
+*[A Oração que Transforma | Charles Spurgeon | Sermão](https://www.youtube.com/watch?v=MxDxpm1-n6Q) · 46:06*
+
+**Ideia central:** Só Deus pode abrir os olhos espirituais, e por isso devemos orar como Eliseu por quem ainda não vê.
+
+**Esboço homilético**
+- **Título:** A oração que abre os olhos
+- **Proposição:** Quem tem os olhos abertos por Deus vê o perigo, vê o Salvador e vê que os que estão conosco são mais.
+
+1. **A nossa oração** — "Senhor, abre os seus olhos para que veja."
+   - Para ver o inimigo disfarçado: a serpente faz mais estrago que o leão.
+   - Para ver Deus em toda parte ("Tu és Deus que me vê") e o caminho da salvação: "Crê e vive" só é claro a quem Deus ilumina.
+   - Para ver as coisas espirituais, o que exige nascer de novo.
+2. **As nossas razões para orar** — por que interceder pelos outros.
+   - Nós mesmos éramos cegos e alguém orou por nós.
+   - Só o poder de Deus dá visão; não adianta erguer "velas de sebo" diante dos carros de fogo.
+   - O jovem não sabe que é cego, confia na própria esperteza (como Hazael) e sai de casa para o meio dos lobos.
+   - Com olhos abertos pode ser um Saulo transformado; cego, pode cair no abismo do pecado.
+3. **A nossa esperança** — o que ele verá.
+   - Que as realidades invisíveis existem: o Deus trino, os anjos e até os demônios.
+   - Que o povo de Deus está seguro: "mais são os que estão conosco".
+   - Que os santos são honrados pelo Senhor, e aí está o segredo da paz do profeta.
+
+**Aplicações**
+- **Para a vida pessoal:** diante da luta que pode vir "dentro de um mês", lembrar que se está do lado vitorioso e ficar firme.
+- **Para a família:** pais, mães e avós devem orar pelos filhos que saem de casa, pois o ensino só dá bênçãos secundárias.
+- **Para a igreja:** fazer da intercessão pela juventude "um grande farol" e trazer os que buscam ao "mestre oftalmologista".
+- **Apelo:** Spurgeon para em oração silenciosa: "Senhor, abre os olhos de todos os cegos entre nós."
+
+**Frase:** "O diabo como serpente causa mais estragos do que como leão rugidor."
 
 ---
 
@@ -1185,6 +1449,43 @@ Introdução: o rei ímpio chora no leito de Eliseu: "carros de Israel e seus ca
 - **Apelo:** Que Deus nos dê verdadeira mudança de coração, para que se diga de nós: "eis um verdadeiro israelita, em quem não há dolo".
 
 **Frase:** "Você não adora a Deus de modo algum se não o adora somente a Ele."
+
+---
+
+### 2 Reis 17:41 — Temiam ao Senhor, mas serviam aos seus ídolos
+
+*[A perseverança dos santos e a perseverança dos hipócritas | Charles Spurgeon | Sermão 1622](https://www.youtube.com/watch?v=f7bVHimEeQ8) · 50:13 · Sermão nº 1622 (número dado pelo canal; confira)*
+
+**Ideia central:** A religião misturada, que teme a Deus e serve a outros deuses, não vale nada diante dele e costuma passar de pai para filho; o remédio é decidir-se por inteiro.
+
+**Esboço homilético**
+- **Título:** A religião de duas caras
+- **Proposição:** Quem tenta temer a Deus e servir ao pecado, na verdade não teme a Deus.
+
+1. **A natureza dessa religião mista** — tinha pontos bons e ruins.
+   - Criam em Deus e queriam aprender; mas cada povo manteve seu ídolo.
+   - Hoje: ouvintes fiéis que servem à bebida, à impureza ou ao dinheiro, como Judas.
+2. **Como ela cresce** — de fora para dentro.
+   - Morar entre o povo de Deus e seguir a moda da família ou da vila.
+   - Os "leões": aflição e medo, sem amor.
+   - Um mestre conciliador, que não denuncia o pecado.
+3. **O seu valor** — menos que nada.
+   - Fraca dos dois lados; o v. 34 diz que eles não temiam ao Senhor.
+   - Os samaritanos viraram os piores inimigos de Neemias; o hipócrita é o mais difícil de alcançar e desonra a Cristo.
+4. **A sua continuidade** (v. 41) — "até o dia de hoje".
+   - Dá falsa paz à consciência e passa aos filhos e netos.
+   - Na história, batizar o paganismo com nomes cristãos gerou nova idolatria.
+5. **A cura** — decisão.
+   - Na política e no comércio ninguém aceita a duplicidade; Deus também não.
+   - "Se o Senhor é Deus, segui-o" (Elias no Carmelo).
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar qual "ídolo" sobrevive ao lado da frequência ao culto e abandoná-lo de fato.
+- **Para a família:** pais de religião dupla geram filhos de religião dupla, ou filhos que abandonam a fé.
+- **Para a igreja:** pregadores que falam com clareza contra o pecado, e não guias que dizem "paz, paz".
+- **Apelo:** até quando coxeareis entre dois pensamentos? Decida-se hoje por Deus.
+
+**Frase:** "Creio na perseverança final dos santos. Quase sou obrigado a crer na perseverança final dos hipócritas."
 
 ---
 
@@ -1515,3 +1816,35 @@ Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou 
 - **Apelo:** A quem nunca orou: antes de sair, respire "Senhor, tem misericórdia de mim, salva-me agora".
 
 **Frase:** "O homem que orou muito é o homem que ora mais."
+
+---
+
+### Neemias 9:17 — Um Deus pronto para perdoar
+
+*[Um Deus pronto a Perdoar](https://www.youtube.com/watch?v=qPwHj-uxjPU) · 49:58 · Sermão nº 1272 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando não achamos em nós nenhum argumento para a misericórdia, achamos no caráter de Deus: ele não só perdoa, ele está pronto para perdoar.
+
+**Esboço homilético**
+- **Título:** Pronto para perdoar
+- **Proposição:** A história de Israel e o evangelho mostram que Deus está disposto, preparado e esperando para perdoar o culpado que vem a ele.
+
+1. **A natureza não basta** — as leis naturais não se dobram ao erro; a certeza da misericórdia vem da Escritura.
+2. **A história de Israel, espelho do povo de Deus** (v. 16-21) — pecados graves e perdão constante.
+   - Favorecidos e ingratos, dependentes e orgulhosos, rebeldes de propósito e esquecidos.
+   - Incrédulos, quiseram voltar ao Egito e fizeram o bezerro de ouro.
+   - Mesmo assim, Deus manteve a nuvem e o fogo, o seu bom Espírito para ensinar, o maná e a água, e os levou à terra.
+3. **O Senhor é assim em todos os tempos** — a misericórdia é da sua natureza.
+   - Com Adão: veio na viração do dia e já prometeu a semente da mulher.
+   - Na cruz: ele mesmo removeu o impedimento, sendo justo e justificador.
+   - No evangelho: vem aos pecadores perdidos, sem condições duras, e opera neles a fé e o arrependimento.
+4. **Com os filhos** — disciplina para um perdão seguro, castigo leve e restauração rápida.
+5. **Duas perguntas respondidas** — por que o buscador não acha paz e por que o perdoado ainda sofre.
+
+**Aplicações**
+- **Para a vida pessoal:** no dia escuro, sair de si e lançar a âncora no caráter de Deus; procurar o ídolo escondido, como o de Raquel, ou o Acã no acampamento.
+- **Para a família:** como o pai que corrige o filho para que o perdão não seja tomado levianamente, assim Deus nos disciplina.
+- **Para a igreja:** agradecer porque Deus não nos tirou os mestres nem apagou a luz, apesar dos pecados.
+- **Apelo:** a promessa do perdão é para a fé, não para a oração incrédula; confie em Jesus agora e terá perdão agora.
+
+**Frase:** "Pecaram à sombra de uma misericórdia especial."

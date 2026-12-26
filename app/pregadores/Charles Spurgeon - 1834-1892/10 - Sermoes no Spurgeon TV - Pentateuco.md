@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*41 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*50 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -8,6 +8,8 @@
 
 - Gênesis 1:1-5 — Luz natural e espiritual
 - Gênesis 3:1 — A astúcia de Satanás
+- Gênesis 3:15 — O primeiro sermão do evangelho
+- Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 7:1 — Justo diante de Deus
 - Gênesis 8:9 — A pomba que voltou para a arca
 - Gênesis 8:21 — Depravação humana e misericórdia divina
@@ -23,10 +25,12 @@
 - Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
 - Gênesis 22:2 — A prova das provas: oferecer Isaque
 - Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
+- Gênesis 32:28 — Poder com Deus
 - Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
 - Gênesis 39:2 — "O Senhor era com José"
 - Gênesis 46:1-4 — "Não temas descer ao Egito"
 - Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
+- Êxodo 7:12 — A vara de Arão tragou as varas deles
 - Êxodo 8:1 — Deixa ir o meu povo
 - Êxodo 9:27 — "Eu pequei": confissão verdadeira ou falsa
 - Êxodo 10:26 — Nem uma unha ficará para trás
@@ -34,10 +38,13 @@
 - Êxodo 11:7 — Separando o precioso do vil
 - Êxodo 12:8 — Com ervas amargas o comerão
 - Êxodo 14:15 — Por que clamas a mim?
+- Êxodo 15:23-25 — As águas amargas de Mara
+- Êxodo 15:26 — Eu sou o Senhor que te cura
 - Êxodo 16:4 — O maná: pão do céu a cada dia
 - Êxodo 28:36-38 — A iniquidade das coisas santas
 - Êxodo 30:7-8 — O incenso e as lâmpadas
 - Êxodo 33:18 — Mostra-me a tua glória
+- Êxodo 34:14 — O Senhor, cujo nome é Zeloso
 - Números 6:22-27 — A bênção sacerdotal
 - Números 6:23-27 — O Senhor te abençoe e te guarde
 - Números 13:32; 14:6-7 — Os espias
@@ -45,8 +52,10 @@
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
 - Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
+- Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
 - Deuteronômio 33:25 — Como os teus dias, a tua força
+- Deuteronômio 33:27 — Por baixo estão os braços eternos
 
 ---
 
@@ -116,6 +125,72 @@
 - **Apelo:** Não temas: resiste-lhe firme na fé e prevalecerás.
 
 **Frase:** "As ovelhas nunca estão tão seguras contra o lobo como quando estão perto do pastor."
+
+---
+
+### Gênesis 3:15 — O primeiro sermão do evangelho
+
+*[A Verdade que ABALOU o INFERNO! | C. H. Spurgeon!](https://www.youtube.com/watch?v=hO-SAykmLYA) · 28:23 · o canal não informa o número do sermão*
+
+**Ideia central:** Logo depois da queda, antes mesmo da sentença sobre o homem, Deus pregou o primeiro evangelho: a descendência da mulher, ferida no calcanhar, esmagaria a cabeça da serpente.
+
+**Esboço homilético**
+- **Título:** A misericórdia que chegou antes do juízo
+- **Proposição:** Toda a obra de Cristo está nesta promessa como o carvalho está na semente, e por ela Satanás já foi vencido.
+
+1. **A inimizade foi posta** — Deus desfaz a amizade da mulher com a serpente.
+   - Ele mesmo assume a guerra e levanta um povo que odeia o mal.
+   - Duas descendências na história: Abel e Caim, Isaque e Ismael, Jacó e Esaú.
+2. **O campeão veio** — a descendência da mulher é Cristo, nascido da virgem em Belém.
+   - Herodes, o deserto, os demônios expulsos, o Getsêmani.
+   - Cada sermão de Cristo crucificado abala as portas do inferno.
+3. **O calcanhar do campeão foi ferido** — a sua natureza humana sofreu até a cruz e o túmulo.
+   - Foi só o calcanhar, não a cabeça: ele ressuscitou sem ver corrupção, como Jacó, que venceu mancando.
+4. **A cabeça da serpente foi esmagada** — com o mesmo calcanhar ferido.
+   - Os cativos são redimidos, e a terra vira o maior palco da graça.
+   - A ressurreição garante que a morte não fique com um só osso dos seus.
+
+**Aplicações**
+- **Para a vida pessoal:** alegre-se na misericórdia rápida de Deus; a esperança firmada na glória do nome dele é mais segura que qualquer mérito.
+- **Para a vida pessoal (luta):** quem está em Cristo tem inimizade com o pecado; arranque da alma o que Satanás plantou.
+- **Para a igreja:** pregue Cristo crucificado; cada convertido é uma pedra arrancada do castelo de Satanás.
+- **Apelo:** a batalha é do Senhor; descanse na vitória do Cordeiro que foi morto e vive para sempre.
+
+**Frase:** "Verdadeiramente a misericórdia triunfa sobre o juízo."
+
+---
+
+### Gênesis 3:15 — O primeiro sermão do evangelho
+
+*[O Conquistador de Satanás | C. H. Spurgeon | Sermão 1326](https://www.youtube.com/watch?v=qLW3eAZhLf4) · 49:59 · Sermão nº 1326 (número dado pelo canal; confira)*
+
+**Ideia central:** Logo após a queda, Deus prometeu o descendente da mulher, que, ferido no calcanhar, esmagaria a cabeça da serpente.
+
+**Esboço homilético**
+- **Título:** O descendente que esmaga a serpente
+- **Proposição:** O primeiro evangelho contém, como o carvalho na semente, toda a vitória de Cristo, que se repete na experiência de cada crente.
+
+1. **Os fatos do texto**
+   - Deus põe inimizade entre a mulher e a serpente: um reino rival contra o pecado.
+   - Vem o campeão, o descendente da mulher: Belém, o deserto, os demônios, o Getsêmani.
+   - Seu calcanhar é ferido: os sofrimentos e a morte na cruz, mas só o calcanhar.
+   - Ele esmaga a cabeça da serpente: redenção, ressurreição e vitória final.
+2. **A experiência que corresponde a esses fatos**
+   - A graça põe em nós ódio ao pecado; Cristo é formado em nós.
+   - Sentimos a mordida no calcanhar: tentações e zombarias do mundo.
+   - Esmagamos a cabeça: o pecado não reina, a culpa se foi, a tentação é vencida, e cada alma ganha é um novo golpe.
+3. **O encorajamento do texto**
+   - Adão creu e chamou a mulher de Eva, "mãe dos viventes"; tire da promessa o máximo.
+   - As túnicas de peles: a justiça dada ao crente, obtida pela morte de uma vítima.
+   - A perseguição é sinal de que você está do lado de Cristo; resista ao diabo, já ferido.
+
+**Aplicações**
+- **Para a vida pessoal:** Entenda a palavra de um homem no mínimo, mas a palavra de Deus no máximo.
+- **Para a vida pessoal:** Jovem, espere ser atacado; se o mundo o zombar por ser cristão, alegre-se.
+- **Para a igreja:** Quem recolhe crianças da rua e as leva a Cristo fere a cabeça do dragão; não o poupem.
+- **Apelo:** Resista firme ao maligno, sabendo que ele luta uma batalha perdida contra o sangue do Cordeiro.
+
+**Frase:** "Cada convertido é uma pedra arrancada do muro do poderoso castelo de Satanás."
 
 ---
 
@@ -629,6 +704,37 @@
 
 ---
 
+### Gênesis 32:28 — Poder com Deus
+
+*[A Oração que Deus responde | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=gXnoUe30sPg) · 24:42 · o vídeo traz só parte do sermão e termina sem conclusão*
+
+**Ideia central:** Jacó, chamado Israel, teve poder com Deus; esse poder não vem de nada no homem, mas do que Deus é e do que ele prometeu e fez.
+
+**Esboço homilético**
+- **Título:** Como um homem pode prevalecer com Deus
+- **Proposição:** O poder na oração não está na força, no intelecto, em fórmulas nem em méritos, mas no caráter, nas promessas, na paternidade e nas obras passadas de Deus.
+
+1. **O valor desse poder** — se é grande ter influência com um rei, quanto mais com o Rei dos reis.
+   - Quem tem poder com Deus está seguro, suprido e perdoado.
+2. **O que esse poder não é** — não é força contra Deus: o caco de barro não luta com o oleiro.
+   - Não é poder mental para discutir com a Palavra: "está escrito" basta.
+   - Não é mágica (palavras repetidas, um oficial que reza por nós) nem mérito.
+   - Há mais poder na humilde confissão do pecado do que na alegação de pureza.
+3. **De onde ele vem** — da natureza de Deus: a nossa miséria move a sua compaixão, como a família faminta move o nosso coração.
+   - Da promessa de Deus: pôr o dedo na promessa escrita e dizer "faz como disseste".
+   - Da relação de filhos: "Aba, Pai"; Spurgeon conta que, numa doença, orou assim e a dor cessou.
+   - Das ações passadas de Deus: quem nos escolheu e deu o Filho não nos negará o resto.
+
+**Aplicações**
+- **Para a vida pessoal:** na oração, não apresente o seu "lado bom"; apresente a sua necessidade e ponha o dedo numa promessa da Bíblia.
+- **Para a família:** como o pai não resiste ao filho que diz "não sou teu filho?", use com confiança o nome de Pai.
+- **Para a igreja:** lembrar juntos as misericórdias de 40, 50, 80 anos como garantia de que Deus continuará abençoando.
+- **Apelo:** pecadores que resistem a Deus, desistam dessa luta desigual e façam paz com ele.
+
+**Frase:** "Há muito mais poder com Deus na humilde confissão de pecaminosidade do que em uma reivindicação orgulhosa de pureza."
+
+---
+
 ### Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
 
 *[Eu tenho o suficiente - Gênesis 33:9,11 | Charles Spurgeon | Sermão nº 2739](https://www.youtube.com/watch?v=8hEOsupGX-M) · 37:39 · Sermão nº 2739 (número dado pelo canal; confira)*
@@ -759,6 +865,39 @@
 - **Apelo:** Cristo foi punido pelos pecados de quem crê, e Deus não pune duas vezes; creia nele hoje e fique mais branco que a neve.
 
 **Frase:** "São tudo de vez em quando e nada por muito tempo."
+
+---
+
+### Êxodo 7:12 — A vara de Arão tragou as varas deles
+
+*[Nada é difícil para Deus | Charles Spurgeon | Sermão 521](https://www.youtube.com/watch?v=RI7Qa0WHiG0) · 49:53 · Sermão nº 521 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando a obra de Deus entra num coração ou num lugar, ela engole tudo o que se opõe, como a vara de Arão engoliu as varas dos magos.
+
+**Esboço homilético**
+- **Título:** A vara que engole as outras
+- **Proposição:** O que é divino, quando de fato está em nós, vira uma paixão que consome todas as outras.
+
+1. **O fato: o divino vence** (v. 12) — a vara de Arão em ação.
+   - No pecador despertado: o mundano e o amante dos prazeres perdem o gosto pelo mundo; como o cervo caçado, só busca abrigo na Rocha.
+   - No que crê: a fé em Cristo engole a justiça própria e as cerimônias, e também os pecados, as dúvidas e as tentações.
+   - No que ama a Cristo: um amor que tudo consome, como o fogo no altar de Elias.
+   - No servo consagrado e, um dia, no mundo inteiro.
+2. **A inferência: muitos não têm a coisa verdadeira** — religião que não engole nada.
+   - O avarento que dá à causa de Cristo "quanto acha que o evangelho vale".
+   - O crente de domingo, que passa a semana sem esbarrar na sua fé.
+3. **As razões: por que Cristo deve ter tudo** — o que o evangelho revela.
+   - Um perigo terrível (o inferno) e uma glória sem fim (o céu).
+   - Um amor sem igual: "se Cristo merece algo, ele merece tudo".
+   - Uma natureza nova e a honra de sermos filhos de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Não apoie a fé em "armações de madeira" (emoções, argumentos): só a cruz deve ser alicerce, pedra angular e contraforte.
+- **Para a família:** Que as panelas de casa sejam como as bacias do altar: santidade ao Senhor em todos os dias, não só no domingo.
+- **Para a igreja:** Cada membro deve consagrar seu ofício, ganhar dinheiro para Deus e fazer algo por Cristo durante a semana.
+- **Apelo:** O fraco na fé deve consagrar-se mais a Cristo, e sua luz brilhará como a aurora.
+
+**Frase:** "Se Cristo merece algo, ele merece tudo."
 
 ---
 
@@ -990,6 +1129,73 @@
 
 ---
 
+### Êxodo 15:23-25 — As águas amargas de Mara
+
+*[Pare sua língua, meu irmão | C. H. Spurgeon | Sermão 987](https://www.youtube.com/watch?v=Prrs08Wpaws) · 51:38 · Sermão nº 987 (número dado pelo canal; confira). O título do vídeo vem de uma frase do sermão; o texto pregado é Êxodo 15:23-25. Era o domingo do sermão missionário.*
+
+**Ideia central:** No deserto as águas são amargas e a natureza murmura, mas a oração mostra a árvore, figura da cruz, que torna doce a provação.
+
+**Esboço homilético**
+- **Título:** A árvore que adoça Mara
+- **Proposição:** Para toda amargura do caminho, Deus já preparou o remédio, e ele é a cruz de Cristo.
+
+1. **Os males do deserto** — o que esperar no caminho.
+   - Vêm cedo: três dias depois do cântico do mar, ninguém tinha água.
+   - Mudam de forma: não pedir troca de provação.
+   - Tocam o essencial; e as bênçãos da terra têm "gosto de areia", porque aqui não é Canaã.
+2. **A tendência da natureza humana** — murmurar.
+   - Murmurar é fácil; o crente tem a natureza divina para vencê-lo.
+   - Murmura-se contra Moisés, mas no fundo é contra Deus: "o cão que morde o bastão".
+   - Incredulidade: quem abriu o mar não pode adoçar uma fonte?
+3. **O remédio da graça** — a árvore.
+   - Levar a queixa em oração, como Moisés: "a oração é um remédio universal".
+   - Deus já tem o remédio pronto; para cada aflição há uma promessa, mas é ele quem mostra a chave certa.
+   - A árvore cortada é a cruz: nada é castigo penal, tudo vem da mão do Pai, medido "à grama" e com Cristo ao nosso lado. Mara passa a chamar-se Jeová-Rafá.
+4. **A lição missionária** — o mundo é uma caravana junto a Mara.
+   - Os pagãos têm as mesmas dores e não têm a árvore; só a cruz cura as nações.
+
+**Aplicações**
+- **Para a vida pessoal:** "Pare sua língua": parar de culpar pessoas e circunstâncias e levar a amargura a Deus em oração.
+- **Para a família:** na perda de um filho ou de bens, não descarregar a queixa sobre médicos, enfermeiras ou sócios.
+- **Para a igreja:** ajudar hoje com ofertas, amanhã com orações, e entregar jovens para a obra missionária.
+- **Apelo:** tirar as harpas dos salgueiros, olhar para Cristo crucificado e cantar de novo junto às águas.
+
+**Frase:** "Na farmácia celestial, a oração é um remédio universal."
+
+---
+
+### Êxodo 15:26 — Eu sou o Senhor que te cura
+
+*[Eu Sou o SENHOR que te Cura | Charles Spurgeon | Sermão 1664](https://www.youtube.com/watch?v=V1faoZMQWJ8) · 49:51 · Sermão nº 1664 (número dado pelo canal; confira)*
+
+**Ideia central:** As águas amargas de Mara são a figura e o nome Jeová Rafá é a lição: o Deus que adoça as circunstâncias e cura o corpo é o mesmo que curará a alma do pecado.
+
+**Esboço homilético**
+- **Título:** Do amargo de Mara ao Senhor que cura
+- **Proposição:** Deus cura as nossas circunstâncias e os nossos corpos para nos garantir que também curará a nossa alma.
+
+1. **A cura das circunstâncias** (vv. 23-25) — Mara depois do Mar Vermelho.
+   - Depois do triunfo vêm três dias sem água: o deserto não é o nosso descanso.
+   - Às vezes Deus muda a situação; às vezes põe nela um ingrediente novo; às vezes muda a nossa mente para aceitar a vontade do Pai.
+   - Cada livramento da providência é penhor de livramentos da graça.
+2. **A cura do corpo** (v. 26) — o Senhor previne e restaura.
+   - A doença lembra o que o pecado fez e nos empurra para o céu.
+   - Dar graças pela saúde, não só pela recuperação; usar os meios (a árvore, o bolo de figos), mas louvar a Deus, o verdadeiro médico.
+   - Cada cura é um ensaio da ressurreição.
+3. **A cura da alma** — do mesmo modo que Mara foi curada.
+   - Primeiro, sentir a amargura do pecado; depois, clamar: "a cura não vem a uma fé sem oração".
+   - A árvore lançada na água aponta para a cruz de Cristo, que adoça a natureza.
+   - Impossível para o homem, fácil para Deus; ele completará a obra, e toda a glória será dele.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando a última esperança falhar, não murmure como Israel em Mara; clame como Moisés e creia para a santificação como creu para a justificação.
+- **Para a igreja:** Quem foi curado no hospital de Deus não esquece os outros enfermos: "Vocês receberam gratuitamente, deem gratuitamente".
+- **Apelo:** Leve hoje o seu pecado mais amargo ao Senhor e lance nele a árvore da cruz, pela fé.
+
+**Frase:** "Nossas vidas são a tela sobre a qual o Senhor pinta seu próprio caráter."
+
+---
+
 ### Êxodo 16:4 — O maná: pão do céu a cada dia
 
 *[Como Deus Capacita nossa Mente | Sermão nº 2332 | C. H. Spurgeon | Êxodo 16.4](https://www.youtube.com/watch?v=f4XEOXbBDy0) · 36:44 · Sermão nº 2332 (confira)*
@@ -1115,6 +1321,39 @@
 - **Apelo:** a morte vem no cavalo amarelo; deixe as suas obras e corra para a fenda da rocha, a cruz de Cristo.
 
 **Frase:** "A bondade de Deus é a glória de Deus."
+
+---
+
+### Êxodo 34:14 — O Senhor, cujo nome é Zeloso
+
+*[Um Deus Ciumento | Charles Spurgeon | Sermão 502](https://www.youtube.com/watch?v=hwtPHtc-ik8) · 48:51 · Sermão nº 502 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus é zeloso (ciumento, num sentido santo) da sua divindade, da sua soberania, da sua glória e do seu povo, e isso nos chama a temê-lo e nos consola.
+
+**Esboço homilético**
+- **Título:** Servimos a um Deus zeloso
+- **Proposição:** O zelo santo de Deus não tolera rivais e, por isso mesmo, guarda o seu povo.
+
+1. **Zeloso da sua divindade** — "não adorem outro deus".
+   - Os juízos sobre o Egito, Israel e os impérios foram guerra contra os ídolos.
+   - Os ídolos de hoje: dinheiro, moda, prazer, e até o filho, o marido ou a tristeza sem fim.
+2. **Zeloso da sua soberania** — ele é Rei e tem direito de mandar.
+   - Todo pecado diz "não quero que Deus reine sobre mim".
+   - A justiça própria e as doutrinas que tiram de Deus a salvação também o afrontam.
+3. **Zeloso da sua glória** — "não a nós, Senhor".
+   - Deus disciplina o crente que se gloria em si mesmo (Nabucodonosor, Herodes).
+   - O crente que murmura dá a Deus má fama diante do mundo.
+4. **Zeloso do seu povo** — Cristo é o marido da igreja.
+   - Zeloso do nosso amor, da nossa confiança e da nossa companhia.
+   - Consolo: ele não deixará ninguém tocar na sua esposa nem perderá uma ovelha.
+
+**Aplicações**
+- **Para a vida pessoal:** depois de servir bem, recuse o elogio interior e diga "não a nós, Senhor".
+- **Para a família:** mãe, marido, esposa: amem uns aos outros, mas nunca acima de Deus; chorem os mortos sem se revoltar contra ele.
+- **Para a igreja:** afastem toda cerimônia e doutrina sem base clara na Escritura; o Senhor não divide o trono.
+- **Apelo:** arrependam-se da idolatria do coração e busquem misericórdia no sangue de Jesus; e, se perguntarem por que tanto cuidado, respondam: "Eu sirvo a um Deus zeloso".
+
+**Frase:** "Vocês que murmuram, vocês que dizem que Deus os trata duramente, vocês dão a Deus uma má reputação."
 
 ---
 
@@ -1341,6 +1580,38 @@
 
 ---
 
+### Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
+
+*[Como pregar os Terrores de Deus | Charles Spurgeon | Sermão 1999](https://www.youtube.com/watch?v=Ug9frXh5dKE) · 52:13 · Sermão nº 1999 (número dado pelo canal; confira) · a narração diz "32:22", mas o texto lido é 32:2*
+
+**Ideia central:** O ensino que salva e edifica cai como chuva miúda: terno mesmo na doutrina, na repreensão e no anúncio da ira, penetrante e cheio de esperança de fruto.
+
+**Esboço homilético**
+- **Título:** A palavra que goteja como chuva
+- **Proposição:** Quem ensina a Palavra deve ser terno, buscar que ela penetre e esperar resultados.
+
+1. **Moisés queria ser terno** — mesmo numa doutrina, numa repreensão e no anúncio da ira de Deus.
+   - Pregar os terrores do Senhor para persuadir, com lágrimas, não com gritos.
+   - Jesus, muito mais: atraía publicanos, crianças e doentes; falava em parábolas e dava o que podiam suportar.
+   - Todo servo deve ser assim: claro, simples, aos poucos, como quem dá pão a criança.
+2. **Moisés esperava ser penetrante** — a chuva deve entrar na planta.
+   - A palavra não penetra quando está acima do entendimento ou parece boa demais para ser verdade.
+   - Nem quando o ouvinte acha que ela não é para ele ou não medita.
+   - Regra: ouvir uma vez, meditar duas e orar três; vir sem a armadura do preconceito, como o velo de Gideão.
+3. **Moisés esperava resultados** — por isso adaptou o meio ao fim.
+   - Novos convertidos firmam raízes; os que desfalecem levantam a cabeça.
+   - Os fracos crescem até se tornarem líderes e dão fruto para alegria de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** meditar no sermão ouvido; meditar é a "culinária santa" que prepara a verdade.
+- **Para a família:** ensinar os pequenos pouco e com frequência, como se reparte o pão.
+- **Para a igreja:** pregadores e professores irrigam, não inundam; cuidar dos bebês na graça e dos pobres das ruas e vielas.
+- **Apelo:** descer das alturas e ser chuva miúda para as ervas tenras, como o Cordeiro de Deus.
+
+**Frase:** "Há uma grande diferença entre irrigação e inundação. E alguns pregadores esquecem isso."
+
+---
+
 ### Deuteronômio 32:5 — A marca dos filhos de Deus
 
 *[Sou mesmo filho de Deus? - Deuteronômio 32:5 | Charles Spurgeon | Sermão nº 780](https://www.youtube.com/watch?v=1Pe12o7RdDM) · 42:43 · Sermão nº 780 (número dado pelo canal; confira)*
@@ -1403,3 +1674,37 @@
 - **Apelo:** "o que você fará nas enchentes do Jordão?"; prepare-se para encontrar Deus.
 
 **Frase:** "Não amamos as noites, mas amamos as estrelas."
+
+---
+
+### Deuteronômio 33:27 — Por baixo estão os braços eternos
+
+*[Quando Deus guarda o meu Coração | Charles Spurgeon | Sermão 1413](https://www.youtube.com/watch?v=ci5kYaVaH2s) · 50:36 · Sermão nº 1413 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus está acima, ao redor, adiante e também por baixo do seu povo; em qualquer descida, até a morte, o crente encontra os braços eternos que o sustentam.
+
+**Esboço homilético**
+- **Título:** Os braços que estão por baixo
+- **Proposição:** O crente pode descansar, subir e avançar sem medo, porque por baixo dele estão os braços eternos.
+
+1. **Onde? Por baixo** — na região que não vemos e que nos assusta.
+   - Deus é o fundamento da criação, da igreja e de cada vida espiritual.
+   - Por baixo da providência e das tribulações está o propósito de amor.
+   - Os braços preservam quem cai e são lugar de descanso e de elevação.
+2. **O quê? Os braços eternos** — eterno é eterno.
+   - Braços do propósito eterno, do amor eterno e do poder.
+   - Braços da imutabilidade e da bênção que nunca diminui.
+3. **Quando? Agora e para sempre** — a vida de fé é subir uma escada invisível.
+   - Na perda de bens e amigos, no abatimento do espírito.
+   - Na morte: como Fiel em *O Peregrino*, o crente sente o fundo do rio, e ele é firme.
+4. **E daí?** — o que fazer com essa verdade.
+   - Olhar para baixo: examinar a base da esperança.
+   - Apoiar-se com todo o peso, sem medo de cansar a Deus.
+   - Subir com ousadia e avançar com coragem onde Cristo mandar.
+
+**Aplicações**
+- **Para a vida pessoal:** na perda ou na depressão, lembrar que agora nada fica entre você e os braços do Criador.
+- **Para a igreja:** parar de contar pães e peixes e entregá-los nas mãos daquele que os multiplica.
+- **Apelo:** firmar a esperança não em si mesmo, mas no sacrifício de Cristo e na aliança eterna.
+
+**Frase:** "Pular é comigo; tornar-me capaz de atravessá-la é com o Mestre."

@@ -1,16 +1,21 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*41 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*53 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Jó 1:22 — Em tudo isso Jó não pecou
+- Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 3:23 — A pergunta da mente abatida
 - Jó 7:1 — O tempo determinado
 - Jó 7:12 — Sou eu o mar ou um monstro marinho?
+- Jó 9:20 — Se eu me justificar, a minha boca me condenará
+- Jó 9:20 — A justiça própria se condena
 - Jó 11:16 — Esquecerás a tua miséria
+- Jó 13:22 — A santa conversa entre Deus e a alma
+- Jó 13:22 — Chama tu, e eu responderei
 - Jó 15:4 — Refreias a oração diante de Deus
 - Jó 15:11 — São pequenas para ti as consolações de Deus?
 - Jó 17:9 — O justo seguirá o seu caminho
@@ -21,20 +26,26 @@
 - Jó 27:2 — A alma aflita consolada
 - Jó 29:2 — Consolo para os desanimados
 - Jó 34:29 — Quando Deus dá tranquilidade
+- Jó 34:29 — Quando ele dá tranquilidade, quem então pode causar problemas?
+- Jó 34:29 — Quando Deus esconde a face
+- Jó 34:29 — Quando Deus dá tranquilidade
 - Jó 34:33 — Nunca é sábio discutir com Deus
 - Jó 36:5 — Deus é grande e não despreza ninguém
 - Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
+- Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
 - Provérbios 6:22 — A Bíblia fala com você
 - Provérbios 15:11 — A morte e o inferno diante de Deus
 - Provérbios 15:11 — O inferno e os olhos de Deus
 - Provérbios 16:2 — Limpos aos próprios olhos
 - Provérbios 18:10 — O nome do Senhor, torre forte
 - Provérbios 18:12 — O orgulho, primogênito do inferno
+- Provérbios 18:24 — Há um amigo mais chegado que um irmão
 - Provérbios 25:2 — A glória de Deus é encobrir o pecado
 - Provérbios 27:1 — Não te glories do amanhã
 - Provérbios 27:7 — A alma farta e a alma faminta
+- Provérbios 28:14 — Feliz o homem que teme continuamente
 - Eclesiastes 3:8 — Tempo de amar
 - Eclesiastes 8:12 — Cinco medos
 - Cantares 1:4 — A lembrança do amor de Cristo guarda a mente
@@ -44,6 +55,7 @@
 - Cantares 5:6 — Quando o Amado se retira
 - Cantares 5:8 — Doente de amor por Cristo
 - Cantares 5:16 — Ele é totalmente desejável
+- Cantares 6:12 — Como os carros de Aminadabe
 - Cantares 6:13 — Dois exércitos dentro do crente
 - Cantares 8:5 — Subindo do deserto, apoiada no Amado
 - Cantares 8:6 — O amor é forte como a morte
@@ -81,6 +93,40 @@
 - **Apelo:** levar à fonte do sangue os pecados de impaciência e incredulidade; e ao incrédulo, que pecou em todas as suas misericórdias: "Lava-me, Salvador, ou eu morro".
 
 **Frase:** "O Senhor pode nos enviar uma tonelada de problemas, mas isso será melhor do que um quilo de pecado."
+
+---
+
+### Jó 1:22 — Em tudo isso Jó não pecou
+
+*[A Fé Santifica a Dor | Charles Spurgeon](https://www.youtube.com/watch?v=4OETq_mNo8M) · 42:38 · o vídeo abre com uma meditação do canal sobre o mesmo texto antes do sermão*
+
+**Ideia central:** O alvo do crente na aflição não é escapar da dor, mas atravessá-la sem pecar e sem acusar a Deus.
+
+**Esboço homilético**
+- **Título:** Atravessar a dor sem pecar
+- **Proposição:** Deus não nos promete vida sem calúnia, sofrimento ou tristeza, mas pode guardar-nos do pecado em tudo isso.
+
+1. **O que se deve desejar** (v. 22) — não fugir da prova, mas do pecado.
+   - Não esperar passar sem ser caluniado, sem sofrer nem sem sentir: o figo de sicômoro só amadurece golpeado.
+   - Se não pecamos, Satanás é derrotado, Deus é honrado e nós não perdemos nada de real.
+   - "Uma tonelada de problemas é melhor do que um quilo de pecado."
+2. **O perigo especial da hora escura** — os pecados que espreitam a dor.
+   - Impaciência e murmuração; rebelião contra Deus; desespero; palavras de incredulidade.
+   - Chorar não é pecado: Jó rasgou o manto e rapou a cabeça, mas com medida, e adorou.
+3. **"Nem atribuiu a Deus falta alguma"** — não levar Deus ao nosso tribunal.
+   - Não exigir que Deus se explique: a exigência de explicação é incredulidade.
+   - Não acusar sua justiça, seu amor ("a quem amo repreendo"), seu poder nem sua sabedoria.
+4. **A honra de passar pela prova sem pecar** — a graça glorificada.
+   - Sem provas não haveria a história de Jó; não há glória no "cavaleiro de carpete".
+   - Obediência em todos os detalhes: continuar falando, agindo e sofrendo.
+
+**Aplicações**
+- **Para a vida pessoal:** Ore sete vezes ao dia não só "livra-me da dor", mas "não permita que a iniquidade tenha domínio sobre mim".
+- **Para a família:** No luto por um filho, mãe ou cônjuge, as lágrimas podem ser santas; mas não choramos como os que não têm esperança.
+- **Para a igreja:** Quem foi provado tem histórias da misericórdia de Deus para contar aos irmãos.
+- **Apelo:** Os pecados de impaciência, rebeldia e incredulidade não se lavam com lágrimas: corra para a fonte do sangue do Cordeiro.
+
+**Frase:** "No escuro é o lugar para a confiança, não para o desespero."
 
 ---
 
@@ -187,6 +233,71 @@
 
 ---
 
+### Jó 9:20 — Se eu me justificar, a minha boca me condenará
+
+*[Um Golpe na Justiça própria | Charles Spurgeon | Sermão 350](https://www.youtube.com/watch?v=S0Zso_lr70g) · 45:09 · Sermão nº 350 (número dado pelo canal; confira) · a narração diz "João 9:20"; o texto é Jó 9:20*
+
+**Ideia central:** A defesa da justiça própria se contradiz, acusa quem a usa e, se mantida, o destrói; só a justiça de Cristo salva.
+
+**Esboço homilético**
+- **Título:** Um golpe na justiça própria
+- **Proposição:** Quem se justifica a si mesmo se condena, e só quem se vê perdido corre para Cristo.
+
+1. **A defesa se contradiz** — "a minha própria boca me condenará".
+   - Dizer "não tenho pecado" já é pecado: chama Deus de mentiroso e é orgulho.
+   - "Sou melhor que os outros" admite culpa; basta uma mancha para a lei condenar.
+   - A lei é como um vaso: uma rachadura estraga o todo.
+2. **O próprio defensor sabe que ela é falsa** — a consciência o acusa.
+   - Diante da morte e do juízo, a couraça dourada vira pó.
+   - Ela prova que o homem é ignorante, impenitente e incrédulo.
+   - Publicanos e meretrizes entram antes dos fariseus.
+3. **A defesa arruína o defensor** — é suicídio rejeitar o remédio.
+   - O doente que recusa o remédio de graça é tão suicida quanto o que se fere.
+   - Até "não sou digno de crer" ou "não sinto o bastante" é justiça própria disfarçada.
+   - O fundamento não é a fé nem o arrependimento, mas Cristo, que levou os pecados do seu povo.
+
+**Aplicações**
+- **Para a vida pessoal:** confesse o pecado sem comparar-se com os outros; não espere ficar "apto" para vir a Cristo.
+- **Para a vida pessoal:** não confie na sua confiança; descanse no que Cristo fez na cruz, não no que você sente.
+- **Para a igreja:** não perca tempo discutindo com quem zomba da verdade; pregue a lei para derrubar o orgulho e o evangelho para o pecador quebrantado.
+- **Apelo:** peça ao Espírito o dom da fé, abandone o "eu" e se una a Cristo hoje.
+
+**Frase:** "Se você confia em sua fé e em seu arrependimento, será tão perdido como se confiasse em suas boas obras."
+
+---
+
+### Jó 9:20 — A justiça própria se condena
+
+*[Orgulho ou Salvação? A Verdade Sobre o Pecado que Você IGNORA! | C. H. Spurgeon!](https://www.youtube.com/watch?v=RnEFH87S02s) · 27:22 · a narração diz "João 9:20"; o texto lido é Jó 9:20*
+
+**Ideia central:** Quem tenta se justificar diante de Deus se condena pela própria boca; só a justiça de Cristo salva.
+
+**Esboço homilético**
+- **Título:** A defesa que condena o próprio réu
+- **Proposição:** A justiça própria é o pecado mais teimoso do coração, e só o sangue e a justiça de Cristo podem nos vestir diante de Deus.
+
+1. **A justiça própria nasce conosco** — desde Adão, o homem esconde a culpa com folhas de figueira.
+   - É mais fácil vencer a raiva e a luxúria do que a vanglória do coração.
+   - Até os crentes lamentam esse mal que ainda se apega a eles.
+2. **A defesa contradiz a si mesma** — ao alegar inocência, o homem já peca.
+   - Chamar-se justo é chamar Deus de mentiroso e é puro orgulho.
+   - A justiça "comparativa" e a "parcial" são confissões de culpa: quem quebrou um ponto da lei é culpado de toda ela.
+   - A lei é como um vaso valioso: qualquer rachadura estraga o vaso inteiro.
+3. **O próprio homem sabe que a defesa é falsa** — a consciência o acusa.
+   - A vanglória barulhenta tenta abafar a voz da consciência.
+   - Diante da morte, a armadura dourada da justiça própria vira pó.
+4. **O dia do juízo desmascara tudo** — ninguém poderá reivindicar recompensa por suas obras.
+   - Os vestidos com o linho fino de Cristo vão para a direita; os que confiaram em si clamam às rochas.
+
+**Aplicações**
+- **Para a vida pessoal:** pare de fazer balanço com Deus (pecados de um lado, boas obras do outro); confesse a culpa e vista-se da justiça de Cristo.
+- **Para a igreja:** pregar sempre contra a confiança nas próprias obras, como fazia Lutero, porque ela volta a crescer mesmo em linguagem evangélica.
+- **Apelo:** abandone a própria justiça e corra para Cristo, que pode salvar totalmente os que por ele se chegam a Deus.
+
+**Frase:** "Se houver apenas um pecado não lavado pelo sangue de Jesus, sua porção deve ser com os atormentadores."
+
+---
+
 ### Jó 11:16 — Esquecerás a tua miséria
 
 *[Você Não Vai Sofrer Assim Para Sempre - Jó 11:16 | Charles Spurgeon | Sermão nº 2676](https://www.youtube.com/watch?v=E1s-QpU4TZk) · 36:38 · Sermão nº 2676 (a narração diz 2076; confira)*
@@ -219,6 +330,67 @@
 - **Apelo:** vir a Cristo de coração inteiro, deixar o pecado e descansar no sacrifício que Ele fez.
 
 **Frase:** "Deus envia seus melhores presentes de amor em envelopes com bordas pretas."
+
+---
+
+### Jó 13:22 — A santa conversa entre Deus e a alma
+
+*[Duas Marcas da Verdadeira Oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=9bjFDacFVfI) · 32:49*
+
+**Ideia central:** A comunhão com Deus é um diálogo: ora ele chama e respondemos, ora falamos e ele nos responde.
+
+**Esboço homilético**
+- **Título:** Chama tu, e eu responderei
+- **Proposição:** Não usamos as palavras de Jó para nos justificar diante do tribunal, mas para descrever a doce conversa da alma com seu Pai.
+
+1. **Deus chama e nós respondemos**
+   - Assim foi com Abraão, Moisés, Samuel e Elias: Deus fala primeiro.
+   - Ele fala pela Escritura e pela pregação, com voz de despertamento e de instrução.
+   - Com voz de mandamento e de repreensão: se não o ouvirmos, ele não nos ouvirá.
+   - Com voz de consolo e de convite à comunhão mais íntima, que exige pureza.
+2. **Nós falamos e Deus responde**
+   - Em adoração e gratidão contínuas, como os lírios que se erguem ao céu.
+   - Em confissão humilde e em petição por nós e pelos outros.
+   - Em resoluções santas e em palavras de amor íntimo ao Noivo, sem lhe ocultar nada.
+
+**Aplicações**
+- **Para a vida pessoal:** Leia a Bíblia como o chefe africano: olhe para o livro e Deus fala; olhe para cima e fale com ele.
+- **Para a vida pessoal:** Não escolha só as promessas e rejeite os mandamentos; um coração obediente é necessário para a oração.
+- **Para a igreja:** Ouvir a pregação com mansidão, sem crítica e frieza, para que a Palavra entre no coração.
+- **Apelo:** Quando ele bater à porta, levante-se do comodismo e responda: "Fala, Senhor, pois o teu servo ouve".
+
+**Frase:** "Deus será surdo a nós se formos surdos a ele."
+
+---
+
+### Jó 13:22 — Chama tu, e eu responderei
+
+*[Estou pronto para orar todo tempo? | C. H. Spurgeon | Sermão 1255](https://www.youtube.com/watch?v=zS6ZB9xglxM) · 46:30 · Sermão nº 1255 (número dado pelo canal; confira) · versão completa do sermão do vídeo "Duas Marcas da Verdadeira Oração"*
+
+**Ideia central:** A comunhão com Deus é uma conversa de dois lados, ouvir e falar, e em Cristo ela se cumpre por inteiro.
+
+**Esboço homilético**
+- **Título:** A santa conversa com Deus
+- **Proposição:** As palavras de Jó, usadas no sentido do evangelho, ensinam os dois modos de comunhão com Deus, sua união e seu cumprimento em Jesus.
+
+1. **Dois modos de santa conversa**
+   - Deus fala e respondemos: pela Escritura e pela pregação, com voz de despertamento, instrução, mandamento, repreensão, consolo e convite à intimidade.
+   - Nós falamos e Deus responde: adoração, gratidão, confissão, petição, resoluções e palavras de amor ao Noivo.
+2. **Como unir os dois**
+   - Oração sem ouvir a Palavra seca; ouvir sem orar é conversa manca.
+   - Variar a ordem: se não consegue orar, leia primeiro e a Palavra dará matéria; se pecou, corra logo a confessar.
+   - Que haja realidade em ambos: ler devagar, meditar, nunca recitar orações sem coração.
+3. **Os dois modos cumpridos em Cristo**
+   - Cristo é a resposta do homem a Deus: sua morte e sua obediência satisfazem a justiça.
+   - Cristo é a resposta de Deus a nós: crucificado, ressuscitado, glorificado e voltando.
+
+**Aplicações**
+- **Para a vida pessoal:** Faça como o chefe africano sob a palmeira: leia, olhe para cima e responda a Deus.
+- **Para a vida pessoal:** Não leia a Bíblia às pressas, "como quem atravessa um país de trem"; cave para achar os tesouros.
+- **Para a igreja:** Ouvir a pregação com mansidão, sem espírito crítico, para que Deus nos fale.
+- **Apelo:** O que quer que você pergunte a Deus, a resposta é Jesus: creia nele e viva.
+
+**Frase:** "Nenhuma conversa pode ser muito animada se apenas um lado fala."
 
 ---
 
@@ -534,6 +706,104 @@
 
 ---
 
+### Jó 34:29 — Quando ele dá tranquilidade, quem então pode causar problemas?
+
+*[Deus - Tudo em Todos! | Charles Spurgeon | Sermão 737](https://www.youtube.com/watch?v=HTrNsFP261E) · 46:27 · Sermão nº 737 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus é inteiramente suficiente e nós dependemos dele em tudo: se ele dá paz, nada a perturba; se esconde o rosto, nada a devolve, seja a um homem, a uma igreja ou a uma nação.
+
+**Esboço homilético**
+- **Título:** Deus, tudo em todos
+- **Proposição:** A paz que Deus dá ninguém tira, e a ausência dele nada compensa.
+
+1. **A paz que Deus dá na história** (v. 29a) — do caos da criação ao dilúvio, ao Mar Vermelho e a Senaqueribe.
+   - Quando Deus põe uma cerca ao redor do seu povo, nenhum poder humano ou do inferno a rompe.
+2. **A paz que Deus dá ao seu povo** — no meio das provas.
+   - Perdas, calúnias e tentações não roubam a alegria de quem vê o rosto do Pai.
+   - Até o pecado que habita em nós é vencido pela obra consumada de Cristo.
+3. **A paz que Deus dá ao pecador que busca** — por meio da cruz.
+   - A lei foi cumprida por Cristo; a consciência se cala diante do sangue.
+4. **A paz que Deus dá à igreja** — unidade de gente imperfeita.
+   - Treze anos de união, apesar das falhas de todos.
+5. **Quando ele esconde o rosto** (v. 29b) — sobre o crente, o pecador, a igreja e a nação.
+   - Doutrina e bênçãos externas não consolam sem a presença dele.
+   - O pecador pode ser deixado entregue a si mesmo; igrejas como Siló e as sete da Ásia se apagaram.
+
+**Aplicações**
+- **Para a vida pessoal:** Quem tem paz, louve; quem não a tem, não aceite outra paz que não venha de Deus: "Paz, onde não há paz, que o Senhor te livre dela".
+- **Para a família:** Diante de parentes que zombam da fé, a graça de Deus dá força para suportar e ocasião para falar de Cristo.
+- **Para a igreja:** Dependa da presença de Deus, não de atrações nem de dinheiro; ore até que ele mostre de novo o rosto.
+- **Apelo:** "Hoje, se ouvirdes a sua voz, não endureçais os vossos corações."
+
+**Frase:** "Se o sol se puser, todas as velas do mundo não poderão iluminar a paisagem."
+
+---
+
+### Jó 34:29 — Quando Deus esconde a face
+
+*[A total suficiência de Deus | C. H. Spurgeon](https://www.youtube.com/watch?v=LTgCaJYWkms) · 18:59 · a narração lê o versículo sem dizer a referência (Jó 34:29); o vídeo traz só a parte do sermão sobre as "retiradas" de Deus*
+
+**Ideia central:** A total suficiência de Deus se vê também quando ele se retira: sem a sua face, nada e ninguém pode consolar o homem, a igreja ou a nação.
+
+**Esboço homilético**
+- **Título:** Se ele esconde o rosto, quem o poderá contemplar?
+- **Proposição:** Somos totalmente dependentes da presença de Deus; por isso devemos clamar a ele até que mostre de novo a sua face.
+
+1. **No crente** — quando Deus esconde a face, nada alegra a alma.
+   - Doutrinas certas sem a presença do Senhor são nuvens sem chuva.
+   - Nem as bênçãos de cada dia mostram o amor do Pai.
+2. **No pecador** — Deus pode retirar-se dele e entregá-lo ao próprio coração.
+   - Pode tirar-lhe o evangelho ou deixá-lo surdo sob um ministério fiel.
+   - "Hoje, se ouvirdes a sua voz, não endureçais o coração."
+3. **Na igreja** — a igreja que deixa o primeiro amor pode perder o candelabro.
+   - As sete igrejas da Ásia e Siló são advertências.
+   - Dinheiro, talento e atrações não substituem o Senhor.
+4. **Na nação** — muitos templos, pouca bênção.
+   - Falta de homens que amem a Cristo, porque se ora pouco por eles.
+   - O limite não está em Deus, mas na nossa falta de fé.
+
+**Aplicações**
+- **Para a vida pessoal:** não se apoie na experiência passada; busque cada dia a face do Senhor e não adie o arrependimento.
+- **Para a igreja:** sentir a dependência absoluta da presença de Deus, orar pela conversão de almas e pelos pregadores que ele envia.
+- **Apelo:** não dar descanso ao Senhor, pelo sangue de Jesus, até que ele desnude o braço no meio da terra.
+
+**Frase:** "Se o sol se puser, todas as velas do mundo não poderão iluminar a paisagem."
+
+---
+
+### Jó 34:29 — Quando Deus dá tranquilidade
+
+*[O que está tirando tua Paz? | C. H. Spurgeon](https://www.youtube.com/watch?v=_N84pu-M6zs) · 31:05 · primeira parte do sermão sobre Jó 34:29 (a parte sobre Deus esconder a face está em "A total suficiência de Deus")*
+
+**Ideia central:** Quando Deus dá paz, nenhum poder do mundo, do inferno ou do próprio coração pode tirá-la.
+
+**Esboço homilético**
+- **Título:** A paz que ninguém pode perturbar
+- **Proposição:** A natureza e a história provam que a paz que Deus dá é inabalável; ela vale para o crente provado, para o pecador que busca e para a igreja.
+
+1. **A prova da criação e da história** — Deus dá sossego e ninguém o quebra.
+   - Ordem no caos da criação; o arco-íris depois do dilúvio.
+   - O Mar Vermelho contra Faraó; Senaqueribe voltando envergonhado.
+2. **Para o povo de Deus** — a luz da sua face vence tudo.
+   - Perdas, luto e doença: "ainda que a figueira não floresça" (Habacuque).
+   - Calúnia, tentações de Satanás (como em Lutero) e até o pecado que habita em nós.
+3. **Para o pecador que busca** — Deus pode curar o coração ferido de vez.
+   - A lei foi cumprida por Cristo; a consciência se cala diante do sangue.
+   - A Bíblia passa a brilhar com promessas; a oposição em casa vira ocasião de testemunho.
+4. **Para a igreja** — anos de união entre gente imperfeita são obra da paz de Deus.
+   - Todos nós já ofendemos e fomos ofendidos; é preciso suportar uns aos outros.
+5. **Três lições** — quem tem paz, louve; quem a busca, espere; abandone toda paz que não venha de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** quando os confortos forem tirados, agradeça a Deus por haver mais espaço para ele; leve a consciência acusadora ao pé da cruz.
+- **Para a família:** diante de parentes que zombam da fé, aceite ser sal e luz onde a lâmpada é mais necessária.
+- **Para a igreja:** guardar a paz suportando as faltas dos irmãos e agradecer a Deus pela união.
+- **Apelo:** não se desespere por nenhuma alma; e peça a Deus que destrua qualquer paz falsa que ele não criou.
+
+**Frase:** "Se Jesus pagou minhas dívidas, então estão pagas."
+
+---
+
 ### Jó 34:33 — Nunca é sábio discutir com Deus
 
 *[Nunca é Sábio Discutir com Deus - Jó 34:33 | Charles Spurgeon | Sermão nº 2670](https://www.youtube.com/watch?v=d5MGvRBe8a4) · 37:57 · Sermão nº 2670 no título; a narração diz nº 2070 (confira)*
@@ -673,6 +943,39 @@
 - **Apelo:** imite Jó: ore pelos que o feriram, e o Senhor desfará o seu cativeiro.
 
 **Frase:** "O céu de Cristo é o céu dos altruístas."
+
+---
+
+### Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
+
+*[Você quer ser Poderoso em Oração? | Charles Spurgeon | Sermão 404](https://www.youtube.com/watch?v=ipMIKhrc2EY) · 51:50 · Sermão nº 404 (número dado pelo canal; confira)*
+
+**Ideia central:** A oração pelos outros é marca do verdadeiro crente, e Deus costuma mudar a nossa sorte quando intercedemos pelos irmãos.
+
+**Esboço homilético**
+- **Título:** O poder da oração pelos outros
+- **Proposição:** Quem conhece o amor de Cristo intercede pelos outros, e Deus honra essa oração.
+
+1. **Uma recomendação da intercessão** — todos os grandes santos intercederam.
+   - Abraão por Sodoma, Moisés pelo povo, Samuel, Elias, Paulo; Cristo ora por nós diante do trono.
+   - A oração pelos outros alarga a alma, une os irmãos e desfaz as inimizades.
+2. **Um encorajamento a interceder** — é a oração mais doce e eficaz.
+   - Parece-se com a oração de Cristo, que já não ora por si mesmo.
+   - Deteve pragas, curou doenças; sua força está na promessa, não em quem ora.
+3. **Por quem orar** — como Jó, pelos amigos que o feriram.
+   - Pelos ofensores, pelos que discutem conosco, pelos orgulhosos.
+   - Pelos que não conseguem orar: crentes caídos, desanimados e pecadores mortos no pecado.
+4. **Uma exortação a perseverar** — uma dívida e uma prova de amor.
+   - Fomos salvos porque alguém orou por nós (Spurgeon cita a mãe dele).
+   - Quem não ora pelos irmãos não os ama; o cristão é sacerdote e luz.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de reclamar de alguém que o feriu, leve o nome dele ao trono da graça e peça a bênção de Deus sobre ele.
+- **Para a família:** mães e pais, levem cada filho e filha diante de Deus pelo nome; muitos foram salvos pelas orações da mãe.
+- **Para a igreja:** antes de tratar uma queixa entre irmãos, orem juntos primeiro; levem a cidade "escrita no peito", como o sumo sacerdote.
+- **Apelo:** que ninguém ao nosso redor diga "não há ninguém que ore por mim"; e quem nunca orou por si mesmo, creia no Senhor Jesus.
+
+**Frase:** "Não deem ninguém por espiritualmente morto enquanto ele não estiver morto naturalmente."
 
 ---
 
@@ -862,6 +1165,40 @@
 
 ---
 
+### Provérbios 18:24 — Há um amigo mais chegado que um irmão
+
+*[O Segredo de uma Mente em Paz | C. H. Spurgeon | Sermão 120](https://www.youtube.com/watch?v=qWXbwZ0oFUs) · 44:39 · Sermão nº 120 (número dado pelo canal; confira). Pregado em 8/3/1857, no Music Hall dos Surrey Gardens.*
+
+**Ideia central:** Jesus é o amigo fiel, mais chegado que um irmão; saber disso é o segredo de uma mente em paz.
+
+**Esboço homilético**
+- **Título:** O amigo que não falha
+- **Proposição:** Cristo é, de fato e por boas razões, um amigo mais chegado que um irmão.
+
+1. **O fato** — ele é mais chegado que um irmão.
+   - O amor de irmãos faz grandes coisas (o soldado que carregou o irmão na neve e morreu), mas o de Cristo é maior.
+   - Os crentes na terra e os santos no céu testemunham: ele amou antes da criação e nunca abandonou ninguém.
+2. **As razões, nele mesmo** — por que confiar.
+   - É santo e verdadeiro, "Deus que não pode mentir".
+   - Fala das nossas faltas e não nos bajula, e isso é sinal de amigo fiel.
+3. **As razões, na sua amizade** — por que ela dura.
+   - É antiga (vem da eternidade), nasceu "no inverno", na dor e na doença, e não na estufa do prazer.
+   - Não é tola nem ignorante: ele já sabia tudo de nós e nos amou; é de ações (a cruz) e não de palavras; não foi comprada.
+   - Nada pode mudá-la: ele não pode ficar mais rico, nem nós mais pobres ou mais pecadores do que ele sabia.
+4. **As lições** — o que tirar disso.
+   - Amigo firme, inimigo firme: o diabo também fica perto até o fim, mas "dê-me um diabo rugindo", que me faz correr para o Mestre (Rutherford).
+   - A pergunta pessoal: Jesus Cristo é seu amigo?
+
+**Aplicações**
+- **Para a vida pessoal:** não pôr a confiança em amigos de verão nem em quem só bajula; descansar na fidelidade de Cristo.
+- **Para a família:** o amor de Cristo não tira o amor da mãe, do marido ou da esposa, mas o santifica e o torna mais doce.
+- **Para a igreja:** fugir do fingimento, inclusive da "voz fingida" no púlpito; amar com ações.
+- **Apelo:** talvez nem todos estejam vivos no próximo domingo; vir agora a Jesus "tal como sou".
+
+**Frase:** "Ele não diz simplesmente 'amados', mas se pendura na cruz, e lá lemos 'amados' em letras vermelhas."
+
+---
+
 ### Provérbios 25:2 — A glória de Deus é encobrir o pecado
 
 *[O que Deus encobriu... | Provérbios 25:2 | C. H. Spurgeon | Sermão 2838](https://www.youtube.com/watch?v=9p1rOyFUl2c) · 37:43 · Sermão nº 2838 (15/07/1877; número dado pelo canal; confira)*
@@ -958,6 +1295,40 @@
 - **Apelo:** se você tem boca para Cristo, venha a ele e coma até se fartar.
 
 **Frase:** "O melhor molho para comida é a fome."
+
+---
+
+### Provérbios 28:14 — Feliz o homem que teme continuamente
+
+*[Perto de CAIR? Este MISTÉRIO Bíblico Pode TE Proteger! | C. H. Spurgeon](https://www.youtube.com/watch?v=kJyNaGW4x8o) · 46:12 · o canal não informa o número do sermão*
+
+**Ideia central:** Há um medo que o amor lança fora, o medo servil, e há um santo temor de si mesmo e de pecar que mantém o crente seguro e verdadeiramente feliz.
+
+**Esboço homilético**
+- **Título:** O santo temor que guarda da queda
+- **Proposição:** Feliz é quem desconfia de si e teme pecar, porque esse temor o leva de joelhos a Deus e para longe da armadilha.
+
+1. **Que medo não devemos ter** — João e Salomão não se contradizem.
+   - O medo servil do criminoso diante do juiz e o medo ansioso do que virá.
+   - O medo que duvida da promessa, da fidelidade de Deus e da perseverança dos santos.
+2. **Que medo devemos cultivar** — o temor reverente dos anjos, o temor amoroso do filho e o temor de nós mesmos.
+3. **Há motivo para temer** — a velha carne, como o leão escondido na toca.
+   - Um mundo em que o caminho largo corre colado ao estreito; armadilhas por toda parte.
+   - O autoengano: pregadores e membros que estavam podres por dentro.
+   - Os que são salvos "como que pelo fogo".
+4. **Quem teme é o verdadeiro feliz** — os contrastes.
+   - O que ora por formalidade e o que clama "sustenta-me"; o capitão ousado e o prudente.
+   - O peixe que teme a isca e o pardal que fica longe da armadilha.
+   - Depois da queda: um se desculpa, o outro se quebra e se arrepende.
+5. **Onde aplicar esse temor** — nas coisas santas, no lar, nos negócios, pela igreja e pelos filhos.
+
+**Aplicações**
+- **Para a vida pessoal:** não dê o primeiro passo no gelo; quem não dá o primeiro passo errado não dá o segundo.
+- **Para a família:** tema pelos filhos como Jó, que oferecia sacrifícios por eles; pergunte se tem sido o pai, o marido ou a esposa que deveria ser.
+- **Para a igreja:** tema que ela perca o fervor na oração, se torne mundana e esfrie no amor ao Senhor.
+- **Apelo:** quem está sem Cristo está pendurado sobre o abismo por uma corda podre; fuja agora para Jesus.
+
+**Frase:** "Se você não der o primeiro passo errado, querido amigo, não dará o segundo."
 
 ---
 
@@ -1254,6 +1625,40 @@
 - **Apelo:** o pecador convencido venha hoje; o nome, a obra, o sangue e a intercessão de Jesus o convidam.
 
 **Frase:** "Se você é grande, Cristo será pequeno."
+
+---
+
+### Cantares 6:12 — Como os carros de Aminadabe
+
+*[A oração é uma arte divina | Charles Spurgeon | Sermão 1155](https://www.youtube.com/watch?v=rjcHxV_70HY) · 47:16 · Sermão nº 1155 (número dado pelo canal; confira). A legenda automática deturpa a referência; o texto lido é Cantares 6:12.*
+
+**Ideia central:** A adoração vale pela alma que há nela, e Deus às vezes, de surpresa, aquece a alma até ficar veloz e principesca como os carros de Aminadabe.
+
+**Esboço homilético**
+- **Título:** Quando a alma pega fogo
+- **Proposição:** Sem a alma não há culto, e o Senhor sabe reacender o coração frio quando menos esperamos.
+
+1. **O mais necessário no culto é a alma** — tirar a alma é matar a adoração.
+   - Cumprir a parte mecânica (lugar, hinos, orações) não satisfaz o filho de Deus.
+   - O mesmo vale para a oração em secreto e em família: "Somente a oração que vem do nosso coração pode alcançar o coração de Deus."
+   - A oração é uma arte divina.
+2. **Às vezes o coração não está pronto** — a alma é instrumento delicado.
+   - O corpo, as distrações, a ira, o mundo e os pesos de casa atrapalham.
+   - Só a estátua "sempre se sente igual": onde há vida, há mudança.
+3. **Há momentos em que a alma é docemente movida** — os carros do príncipe.
+   - Tudo desperta: memória, esperança, fé e amor; pensamentos principescos e coragem de mártir.
+   - Na conversão, na oração, na Palavra, na Ceia e no serviço aos pobres e doentes.
+4. **Esses momentos vêm sem esperarmos** — "antes que eu o percebesse".
+   - Como com Ana: quando se pensa que vai embora vazio, Deus surpreende.
+   - Meditar no "tu és toda formosa" que Cristo diz da igreja reacende o amor.
+
+**Aplicações**
+- **Para a vida pessoal:** não se contentar com devoções em dia; chorar pela frieza e pedir o Espírito que faz orar.
+- **Para a família:** a oração em família é necessária no lar cristão, mas deve ser de coração, não sonolenta.
+- **Para a igreja:** chegar na hora e não distrair os outros; e servir, pois "se alguém não quiser trabalhar, também não comerá".
+- **Apelo:** voltar ao primeiro amor e olhar para Jesus; o vazio dolorido é sinal de que ele virá em socorro.
+
+**Frase:** "Uma oração pode consistir apenas meia dúzia de palavras, mas você pode ver a mão de Deus nela."
 
 ---
 

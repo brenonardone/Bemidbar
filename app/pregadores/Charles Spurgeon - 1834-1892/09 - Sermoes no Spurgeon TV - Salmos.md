@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Salmos
 
-*99 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*131 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -13,12 +13,14 @@
 - Salmo 3:1-8 — O hino da manhã do rei fugitivo
 - Salmo 4:1-8 — O hino da noite de quem confia em Deus
 - Salmo 4:6 — Quem nos mostrará o bem?
+- Salmo 9:10 — Tu, Senhor, não desamparas os que te buscam
 - Salmo 9:14 — Eu me alegrarei na tua salvação
 - Salmo 11:3 — Se os fundamentos forem destruídos
 - Salmo 16:8 — O segredo de uma mente feliz
 - Salmo 19:4-6 — Nada se esconde do seu calor
 - Salmo 19:12 — Quem pode entender os próprios erros?
 - Salmo 19:12 — A loucura dos pecados secretos
+- Salmo 22:2 — Quando a oração parece não ser ouvida
 - Salmo 23:1 — O Senhor é o meu pastor
 - Salmo 23:4 — Não temerei mal algum
 - Salmo 23:4 — No vale da sombra da morte
@@ -26,6 +28,7 @@
 - Salmo 23:5 — O meu cálice transborda
 - Salmo 24:3 — Quem subirá ao monte do Senhor?
 - Salmo 25:11 — Perdoa, porque o meu pecado é grande
+- Salmo 25:18 — Olha para a minha aflição e perdoa os meus pecados
 - Salmo 26:9 — "Não juntes a minha alma com os pecadores"
 - Salmo 28:1 — Para não me tornar como os ímpios
 - Salmo 28:7 — O Senhor é a minha força e o meu escudo
@@ -34,17 +37,26 @@
 - Salmo 31:15 — Os meus tempos estão nas tuas mãos
 - Salmo 31:22 — Consolo para os abatidos
 - Salmo 32:2 — O perdão que tira o engano do coração
+- Salmo 32:3-5 — O silêncio que adoece e a confissão que cura
+- Salmo 32:3 — O silêncio que envelhece os ossos
+- Salmo 32:3 — Enquanto me calei
 - Salmo 32:5 — A confissão falsa e a confissão verdadeira
 - Salmo 33:1 — O louvor convém aos retos
 - Salmo 35:3 — Dize à minha alma: eu sou a tua salvação
 - Salmo 35:3 — A oração pela certeza da salvação
 - Salmo 36:6 — Os teus juízos são um grande abismo
 - Salmo 37:4 — Deleita-te no Senhor
+- Salmo 37:7 — Descansa no Senhor
+- Salmo 37:7 — Os degraus até o descanso
+- Salmo 37:7 — Descansa no Senhor
 - Salmo 37:39 — A salvação dos justos vem do Senhor
 - Salmo 39:3 — O fogo que a meditação acende
 - Salmo 39:6-8 — Vaidades e não verdades
 - Salmo 39:6-8 — A vida é uma sombra que passa
+- Salmo 42:1 — Como a corça anseia pelas águas
 - Salmo 42:7 — Um abismo chama outro abismo
+- Salmo 45:7 — Ungido com o óleo da alegria
+- Salmo 46:1-3 — Pelo que não temeremos
 - Salmo 50:15 — Invoca-me no dia da angústia
 - Salmo 51:8 — Que exultem os ossos que esmagaste
 - Salmo 51:8 — Os ossos quebrados de quem se desviou
@@ -52,13 +64,20 @@
 - Salmo 51:11 — Não me lances fora da tua presença
 - Salmo 56:3 — Em tempo de medo, confiarei em ti
 - Salmo 57:2 — O Deus que realiza tudo por mim
+- Salmo 62:2 — Só ele é a minha rocha e a minha salvação
+- Salmo 62:5 — Ó minha alma, espera somente em Deus
 - Salmo 65:10 — Tu abençoas o brotar
+- Salmo 68:20-21 — A Deus pertencem as saídas da morte
 - Salmo 69:5 — Deus conhece a minha loucura
 - Salmo 69:14 — Livra-me do lamaçal
 - Salmo 70:5 — A santa arte de orar
 - Salmo 71:3 — Deus, a minha morada
+- Salmo 72:15 — Orar pelo Rei Jesus
+- Salmo 72:19 — Encha-se toda a terra da sua glória
 - Salmo 73:22-25 — Como um animal diante de ti, e contudo contigo
 - Salmo 73:28 — Bom é aproximar-me de Deus
+- Salmo 73:28 — É bom para mim aproximar-me de Deus
+- Salmo 77:2 — Minha alma recusou ser consolada
 - Salmo 77:9 — Porventura Deus se esqueceu de ser misericordioso?
 - Salmo 78:41 — De que maneiras você está limitando Deus?
 - Salmo 80:19 — Restaura-nos, Senhor
@@ -68,11 +87,16 @@
 - Salmo 85:6 — Não nos reviverás outra vez?
 - Salmo 86:6-7 — Orando do fundo da tristeza
 - Salmo 87:7 — Todas as minhas fontes estão em ti
+- Salmo 88:13 — Continue orando, mesmo no pior caso
 - Salmo 89:13 — O braço poderoso de Deus
+- Salmo 89:13 — O braço poderoso de Deus na graça
 - Salmo 89:17 — Tu és a glória da sua força
 - Salmo 90:1 — Deus, a nossa habitação
 - Salmo 90:14 — Sacia-nos cedo com a tua misericórdia
+- Salmo 91:2 — "Meu Deus"
+- Salmo 94:19 — Na multidão dos meus pensamentos
 - Salmo 97:10 — Vós que amais o Senhor, odiai o mal
+- Salmo 100:2 — Servi ao Senhor com alegria
 - Salmo 104:16 — As árvores do Senhor estão cheias de seiva
 - Salmo 104:34 — Doce é meditar nele
 - Salmo 106:4 — Lembra-te de mim, Senhor
@@ -80,10 +104,14 @@
 - Salmo 107:14-16 — Ele quebrou as portas de bronze
 - Salmo 111:5 — Ele dá mantimento e se lembra da aliança
 - Salmo 116:1 — Amo o Senhor porque ele ouviu a minha oração
+- Salmo 116:7 — Volta, minha alma, ao teu descanso
 - Salmo 116:12 — Que darei ao Senhor?
 - Salmo 118:16 — A destra do Senhor faz proezas
+- Salmo 119:6 — Respeito a todos os teus mandamentos
 - Salmo 119:20 — A alma que se consome de desejo pela Palavra
+- Salmo 119:20 — A alma que desfalece de desejo pela Palavra
 - Salmo 119:25 — Só os vivos pedem vida
+- Salmo 119:37 — Desvia os meus olhos da vaidade
 - Salmo 119:57 — Tu és a minha porção, ó Senhor
 - Salmo 119:82 — Quando me consolarás?
 - Salmo 119:89-92 — Para sempre, ó Senhor
@@ -97,11 +125,15 @@
 - Salmo 130:5-6 — A alma que espera no Senhor
 - Salmo 130:5-6 — Mais do que os guardas pela manhã
 - Salmo 130:7 — No Senhor há copiosa redenção
+- Salmo 131:2 — A alma como criança desmamada
+- Salmo 139:17-18 — Quão preciosos são os teus pensamentos
 - Salmo 140:6-7, 12-13 — Tu és o meu Deus
+- Salmo 141:5 — O alto dever da intercessão
 - Salmo 142 — A oração de Davi na caverna
 - Salmo 143:10 — Ensina-me a fazer a tua vontade
 - Salmo 145:6-7 — A escada do louvor
 - Salmo 146:7-9 — Os cinco títulos do Senhor
+- Salmo 147:3 — Ele sara os quebrantados de coração
 - Salmo 147:9 — Deus ouve o grito dos filhotes de corvo
 - Salmo 147:11 — O Senhor se agrada dos que o temem
 - Salmo 147:16-18 — A geada e o degelo: a lei e o evangelho
@@ -307,6 +339,39 @@
 
 ---
 
+### Salmo 9:10 — Tu, Senhor, não desamparas os que te buscam
+
+*[O pior dardo de Satanás contra tua Mente | Charles Spurgeon | Sermão 287](https://www.youtube.com/watch?v=q-T8jR7yRcw) · 47:47 · Sermão nº 287 (número dado pelo canal; confira)*
+
+**Ideia central:** A flecha mais venenosa de Satanás é o pensamento "Deus te abandonou"; o escudo contra ela é a verdade de que Deus nunca desamparou nem desamparará quem o busca.
+
+**Esboço homilético**
+- **Título:** O dardo e o escudo
+- **Proposição:** Quem conhece a Deus e o busca em oração apaga o pior dardo do inimigo.
+
+1. **O dardo inflamado** — "teu Deus te abandonou".
+   - Disparado depois de uma queda, no meio do rio fundo da prova, antes de um grande trabalho e quando a oração demora.
+   - Dolorosa: entra pelas juntas da armadura e agita a alma até o fundo.
+   - Perigosa: quem se acha abandonado procura saídas pecaminosas, como o comerciante tentado à desonestidade.
+   - Traz a marca do diabo: faz o filho duvidar do Pai.
+2. **O escudo divino** (v. 10) — Deus nunca abandonou os que o buscam.
+   - As testemunhas: Jacó ("tudo era a meu favor"), Moisés, Davi caluniado, os três jovens, Daniel e os mártires.
+   - A sua própria história: a esposa doente, as perdas nos negócios, o perdão recebido.
+   - As provas: as estações que ele mantém, as tribulações que ele prometeu, sua promessa, seu juramento, seu amor eterno e as feridas de Cristo.
+3. **O privilégio de buscar a Deus** — usar o escudo.
+   - Orar em vez de correr aos vizinhos; ninguém perece de joelhos.
+   - O pecador culpado que busca a Cristo pode tomar a promessa para si.
+
+**Aplicações**
+- **Para a vida pessoal:** Conheça os atributos, as obras e as promessas de Deus: quanto mais o conhece, menos espaço há para o desespero.
+- **Para a família:** Leve à oração, com o cônjuge, as doenças em casa e as dívidas; lembre-se dos livramentos passados.
+- **Para a igreja:** O pregador e o obreiro também ouvem "você vai falhar"; respondam com a promessa: "certamente estarei contigo".
+- **Apelo:** Se você está buscando a Cristo, esta promessa é sua: busque e achará, bata e a porta se abrirá.
+
+**Frase:** "Ninguém pode perecer orando de joelhos."
+
+---
+
 ### Salmo 9:14 — Eu me alegrarei na tua salvação
 
 *[Uma Salvação Completa - Salmo 9:14 | Charles Spurgeon | Sermão nº 3503](https://www.youtube.com/watch?v=IVsclSyKeDY) · 33:44 · Sermão nº 3503 (número dado pelo canal; confira)*
@@ -490,6 +555,40 @@
 - **Apelo:** abandone hoje o pecado secreto, porque "o seu pecado há de encontrá-lo", e ore: "livra-me dos que me são ocultos".
 
 **Frase:** "Este mundo é como uma colmeia de vidro dentro da qual as abelhas trabalham."
+
+---
+
+### Salmo 22:2 — Quando a oração parece não ser ouvida
+
+*[Orações não atendidas | C. H. Spurgeon | Sermão 3344](https://www.youtube.com/watch?v=ni99YKdiqFs) · 39:23 · Sermão nº 3344 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo passou pela oração sem resposta para que fôssemos ouvidos; por isso, na demora, o crente continua confiando, orando e esperando, e examina o próprio coração.
+
+**Esboço homilético**
+- **Título:** Clamo de dia, e não me calo
+- **Proposição:** A oração não atendida é uma escola de Deus, não um sinal de que ele é infiel.
+
+1. **Cristo foi o primeiro a não ser ouvido** (v. 2) — ele levou nosso pecado para que o céu nunca se fechasse para nós.
+   - Ele se tornou um sumo sacerdote que sente a nossa dor.
+   - Sua fé nunca vacilou: "Meu Deus, meu Deus" mesmo no abandono.
+2. **Como agir na demora** — nunca deixe de confiar, nunca deixe de orar, ore com mais fervor e continue esperando.
+   - "Mas tu és santo": nenhuma suspeita contra Deus.
+   - Elias: "Vai novamente", até a sétima vez.
+3. **Por que a resposta demora** — causas que podemos examinar.
+   - Pecado: repreensão do Pai, pecado escondido, motivo errado na própria oração.
+   - Ignorância: pedir fora das promessas, confundir intimidade com atrevimento.
+   - Nossa fraqueza e nosso futuro: ainda não estamos prontos; Deus está nos treinando, como Paulo com o espinho.
+   - A soberania de Deus: pôr o dedo nos lábios e esperar.
+4. **O caso do pecador que busca e não acha paz** — o primeiro dever não é orar, é crer em Cristo.
+   - Oração sem fé é "pássaro sem asas".
+   - "Olhai para mim e sereis salvos."
+
+**Aplicações**
+- **Para a vida pessoal:** tome a oração sem resposta como um "mandado de busca": peça a Deus que sonde seu coração e mostre se há pecado guardado.
+- **Para a igreja:** quem passou pela provação aprende a consolar os aflitos; os que servem precisam pedir até as coisas boas pela glória de Deus, não pela própria fama.
+- **Apelo:** pare de confiar nas suas orações e olhe para Cristo na cruz; ele é tudo o que o pecador precisa.
+
+**Frase:** "Ele não foi ouvido para que nós pudéssemos ser ouvidos."
 
 ---
 
@@ -706,6 +805,38 @@
 - **Apelo:** que o Espírito quebre o coração duro e o pecador diga, com Paulo, que Cristo veio salvar pecadores, "dos quais eu sou o pior".
 
 **Frase:** "Quanto mais sentimos nossa culpa, mais aptos estamos para a misericórdia."
+
+---
+
+### Salmo 25:18 — Olha para a minha aflição e perdoa os meus pecados
+
+*[Orando minha aflição, orando meu pecado | C. H. Spurgeon | Sermão 741](https://www.youtube.com/watch?v=jvZU_mNUDXY) · 46:10 · Sermão nº 741 (número dado pelo canal; confira)*
+
+**Ideia central:** Na dor, o crente deve levar a Deus, no mesmo pacote, a sua aflição e os seus pecados, e ser mais sério quanto ao perdão do que quanto ao alívio.
+
+**Esboço homilético**
+- **Título:** A aflição e o pecado no mesmo pacote
+- **Proposição:** As tristezas fazem bem quando nos lembram do pecado e nos levam a Deus pedindo, acima de tudo, o perdão.
+
+1. **É bom que as tristezas tragam os pecados à memória** — como Davi, na revolta de Absalão, lembrou de Bate-Seba.
+   - A doença dá tempo para pensar; algumas dores são fruto direto do pecado ou têm a sua "cara" (Jacó enganador foi enganado).
+   - Nos filhos, nos negócios e na saúde: "mostra-me por que contendes comigo".
+   - A tristeza também lembra a ingratidão, a falta de compaixão e o descaso com os avisos de Deus.
+2. **É bom ser tão sério com o pecado quanto com a dor** — marca do verdadeiro arrependido.
+   - O preso falso só pergunta pela pena; o filho verdadeiro diz: "bate, Senhor, se me perdoaste".
+3. **É bom levar as duas coisas ao mesmo lugar** — a Deus, não primeiro ao vizinho.
+   - Os pecados se vencem na cruz, pelo sangue do Cordeiro.
+   - Os mais tristes e os mais pecadores são bem-vindos; o véu foi rasgado de alto a baixo.
+4. **É bom ir no espírito certo** — sobre a dor, "olha"; sobre o pecado, "perdoa".
+   - A aflição é hóspede áspera com uma joia na mão; o pecado fala macio e esconde um punhal.
+
+**Aplicações**
+- **Para a vida pessoal:** ao orar pela cura ou pela saída da pobreza, peça com o mesmo fervor o perdão; deixe a dor nas mãos de Deus.
+- **Para a família:** diante de filhos rebeldes, perguntar com humildade como foram o exemplo e a disciplina do lar.
+- **Para a igreja:** conte primeiro ao Pai; seja mais compassivo com os irmãos deprimidos e aflitos.
+- **Apelo:** venha a Jesus o mais triste e o mais pecador, dizendo: "Olha para a minha aflição e perdoa todos os meus pecados"; e quem está perdoado, alegre-se.
+
+**Frase:** "A extremidade do homem é a oportunidade de Deus."
 
 ---
 
@@ -955,6 +1086,104 @@
 
 ---
 
+### Salmo 32:3-5 — O silêncio que adoece e a confissão que cura
+
+*[Quando Deus quebra meu Coração | C. H. Spurgeon](https://www.youtube.com/watch?v=kep581ak1Gs) · 44:42 · o canal não informa o número do sermão*
+
+**Ideia central:** O pecado escondido envelhece os ossos e endurece o coração; a confissão sincera a Deus, por meio de Cristo, traz perdão imediato.
+
+**Esboço homilético**
+- **Título:** Enquanto me calei
+- **Proposição:** Não há alívio para o coração ferido pelo pecado senão confessá-lo ao Senhor.
+
+1. **O filho de Deus que peca** (v. 3) — o certo é ir logo ao Pai, como a criança que puxa a manga e diz "errei".
+   - Quem confessa depressa escapa dos castigos de ira paterna (as podas, que preparam para dar fruto, continuam).
+   - Por que Davi se calou: o pecado o entorpeceu (quem mergulha não sente o peso da água), o orgulho o fez inventar desculpas, e o medo o fez duvidar do amor de Deus.
+   - O resultado: oração presa na garganta, "gemidos", saúde abalada; mas, ao dizer "pequei", ouviu "o Senhor perdoou" (2 Samuel 12:13).
+2. **O pecador despertado que ainda não confessou** — esconde a dor por achar que ninguém sentiu o mesmo.
+   - Contar a um cristão mais maduro ajuda, mas o essencial é abrir-se diante de Deus.
+   - Os perigos do silêncio: tristeza crescente, a "gaiola de ferro" do desespero, a dureza de coração e o ateísmo prático.
+3. **O único caminho de conforto** (v. 5) — confessar com detalhes, aceitar a sentença e apelar só à misericórdia.
+   - Ler os Dez Mandamentos à luz do Sermão do Monte e confessar cada um.
+   - "O que vem a mim, de modo nenhum o lançarei fora."
+
+**Aplicações**
+- **Para a vida pessoal:** não dê ao seu pecado um nome mais bonito; diga a Deus exatamente o que fez.
+- **Para a família:** como o pai que perdoa o filho franco antes de ele terminar a confissão, assim o Pai celeste está pronto a perdoar.
+- **Para a igreja:** os crentes devem receber com alegria, não com desprezo, quem conta a sua luta com o pecado (Whitefield: "Graças a Deus!").
+- **Apelo:** fuja hoje para a cidade de refúgio; diga que merece o castigo e lance-se sobre a misericórdia de Deus em Cristo.
+
+**Frase:** "Porque ele está tão pronto para perdoar, devemos estar prontos para confessar."
+
+---
+
+### Salmo 32:3 — O silêncio que envelhece os ossos
+
+*[Uma Mente encontrando Paz | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=TZHjt2qIrA0) · 30:06 · texto lido: Salmos 32:3,5; trecho do sermão*
+
+**Ideia central:** O pecado escondido esmaga a alma; a confissão imediata e franca ao Pai traz perdão e paz.
+
+**Esboço homilético**
+- **Título:** Enquanto me calei
+- **Proposição:** Porque Deus está pronto para perdoar, o filho de Deus deve estar pronto para confessar.
+
+1. **A dor guardada no peito piora** — lágrimas e palavras aliviam; assim também na tristeza espiritual.
+   - Os Salmos mostram o Davi interior, espelho de todo crente; sua queda nos ajuda.
+2. **O filho de Deus que peca deve confessar logo**
+   - Como a criança que puxa a manga do pai e diz "errei", e já é perdoada.
+   - Quem confessa depressa evita os castigos da ira paterna (não as podas para dar fruto).
+3. **Por que Davi se calou**
+   - O pecado entorpeceu a consciência: quem mergulha na água não sente o peso dela.
+   - O orgulho, que desculpa e diminui a falta, como o crente que negava ter se embriagado.
+   - O medo e a incredulidade: duvidar do amor do Pai; o fariseu escondido em nós.
+4. **O resultado do silêncio e a cura**
+   - Não podia orar, só "rugir"; até os ossos adoeceram.
+   - "Pequei", disse Davi; "o Senhor perdoou o teu pecado", disse Natã.
+
+**Aplicações**
+- **Para a vida pessoal:** Não brinque com o olhar do pecado: o olhar leva ao desejo, e cada pensamento deixa marca.
+- **Para a família:** Como os pais se alegram com o filho que confessa, assim o Pai celeste, que é ainda mais terno.
+- **Apelo:** Se você caiu e está quase desistindo da fé, não discuta com o diabo: vá a Cristo de novo como pecador e confesse.
+
+**Frase:** "Porque ele está tão pronto para perdoar, devemos estar prontos para confessar."
+
+---
+
+### Salmo 32:3 — Enquanto me calei
+
+*[Enquanto eu calei o meu Pecado | C. H. Spurgeon | Sermão 1366](https://www.youtube.com/watch?v=LrLJUEkJHU8) · 46:06 · Sermão nº 1366 (número dado pelo canal; confira) · texto lido: Salmos 32:3,5; versão completa do sermão do vídeo "Uma Mente encontrando Paz"*
+
+**Ideia central:** O pecado não confessado esmaga o filho de Deus e põe em perigo o pecador despertado; a confissão sincera a Deus, olhando para Cristo, traz perdão.
+
+**Esboço homilético**
+- **Título:** O silêncio que adoece e a confissão que cura
+- **Proposição:** Seja crente desviado ou pecador sob convicção, o único caminho de paz é confessar o pecado ao Senhor.
+
+1. **O filho de Deus que pecou**
+   - Deve ir logo ao Pai, como a criança que confessa e já é perdoada.
+   - Davi calou-se: entorpecido pelo pecado, orgulhoso, com medo e incredulidade.
+   - O silêncio trouxe gemidos e ossos envelhecidos; o "pequei" trouxe o perdão imediato.
+2. **O pecador despertado**
+   - Esconde a dor, pensando ser o pior de todos; os crentes se alegram com sua contrição.
+   - Deus não perdoa pecado não confessado; o silêncio aumenta a tortura da consciência.
+3. **O perigo de não confessar**
+   - Leva ao desespero, a "gaiola de ferro" de Bunyan.
+   - Depois à dureza de coração, a pecados piores e ao ateísmo prático.
+   - O diabo redobra a perseguição justamente agora: fuja já para a cidade de refúgio.
+4. **O único consolo: confessar**
+   - Em detalhes, lendo os dez mandamentos na sua espiritualidade.
+   - Aceitar a sentença e apelar só à misericórdia em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** Leia os dez mandamentos e confesse cada falta, inclusive o olhar impuro e a ira sem causa.
+- **Para a família:** Como os pais perdoam o filho franco, assim o Pai celeste, que é ainda mais terno.
+- **Para a igreja:** Quem está sob convicção pode abrir o coração a crentes mais maduros.
+- **Apelo:** Diga que merece o inferno e lance-se na misericórdia de Deus em Cristo; quem vem a ele não será lançado fora.
+
+**Frase:** "Não há inquisidor como a própria consciência de um homem."
+
+---
+
 ### Salmo 32:5 — A confissão falsa e a confissão verdadeira
 
 *[Conhecemos a nós mesmos? | Salmo 32:5 | C. H. Spurgeon | Sermão 641](https://www.youtube.com/watch?v=eP3VMAn9-MQ) · 41:57 · Sermão nº 641 (número dado pelo canal; confira)*
@@ -1144,6 +1373,105 @@
 
 ---
 
+### Salmo 37:7 — Descansa no Senhor
+
+*[Como Silenciar a Mente e Confiar em Deus em TEMPOS DIFÍCEIS! | | C. H. Spurgeon](https://www.youtube.com/watch?v=nKJSo0rfdaY) · 30:10*
+
+**Ideia central:** O verdadeiro descanso da alma não está em coisa alguma sobre Deus, mas no próprio Senhor.
+
+**Esboço homilético**
+- **Título:** A câmara real do descanso
+- **Proposição:** Quem descansa no Senhor encontra certeza, contentamento, confiança e silêncio diante dele, porque se apoia na sua aliança, nos seus atributos e na sua vontade.
+
+1. **Um descanso de certeza** — firmeza no evangelho e na aceitação em Cristo.
+   - Quem muda de credo toda semana nunca descansa; João repete "sabemos".
+   - Seja mais zeloso em crer do que em interpretar.
+2. **Um descanso de contentamento e confiança** — a ambição e a cobiça roubam a paz.
+   - Tudo o que vem de Deus vem na hora e na medida certas.
+   - Mesmo chegando à praia numa tábua do navio, "está bem".
+3. **Um descanso de silêncio e espera** — "silencia-te diante de Deus" (v. 7).
+   - Como Arão, que se calou; como a criança desmamada de Davi.
+   - Desejos submetidos: "não me ouças se eu pedir mal".
+4. **Um descanso de paz e expectativa** — inclusive quanto à causa de Deus.
+   - Diante do erro e da incredulidade nos tempos, Cristo cuida da sua igreja.
+5. **Descansa no Senhor mesmo** — em Jesus, na aliança, nos atributos e na vontade de Deus.
+   - Ele é Pai, Esposo, Pastor; sua misericórdia, poder, sabedoria, imutabilidade e fidelidade sustentam o crente.
+
+**Aplicações**
+- **Para a vida pessoal:** na provação, cale a reclamação e diga a Deus: "não seja como eu quero, mas como tu queres"; tome uma promessa por dia e descanse nela.
+- **Para a família:** confie no Pai como a criança confia no pai e descansa no colo da mãe.
+- **Para a igreja:** não se desespere com o erro e a confusão do tempo; a vitória é de Cristo e as portas do inferno não prevalecerão.
+- **Apelo:** venha a Cristo, conte-lhe todo o seu caso, tome o seu jugo e ache descanso para a alma.
+
+**Frase:** "Um pequeno 'se' é como uma pedra em seu sapato."
+
+---
+
+### Salmo 37:7 — Os degraus até o descanso
+
+*[Teu Coração Descansa em Deus? | C. H. Spurgeon](https://www.youtube.com/watch?v=UPHo4ZiTNsQ) · 22:35*
+
+**Ideia central:** Deus conduz o crente, degrau por degrau, da inquietação até a câmara real do descanso nele.
+
+**Esboço homilético**
+- **Título:** Subindo ao palácio do descanso
+- **Proposição:** O Salmo 37 mostra os passos que levam o coração inquieto ao descanso no Senhor: não se indignar, confiar e fazer o bem, deleitar-se, entregar o caminho.
+
+1. **Deus quer que o seu povo descanse** — sábado, ano sabático, jubileu e Canaã apontavam para isso.
+   - Deus descansou na obra perfeita da criação e no sacrifício perfeito de Cristo.
+   - Os cristãos perdem muito do descanso que poderiam ter, por incredulidade.
+2. **Primeiro passo: não te indignes** (v. 1) — saia do campo dos que cobiçam e invejam.
+   - O tesouro dos ímpios não é o seu; eles murcham como a erva.
+3. **Confia e faze o bem** (v. 3) — uma fé ativa, que entra na sala de jantar do Rei.
+   - "Verdadeiramente serás alimentado": Deus supre corpo, mente e espírito.
+4. **Deleita-te e deseja** (v. 4) — pense em quão bom Deus é, depois abra bem a boca.
+   - Peça mais graça, mais santidade, mais conhecimento de Cristo.
+5. **Entrega e confia** (vv. 5-6) — tire as vestes empoeiradas das preocupações.
+   - O que você não entende, deixe com Deus; ele fará brilhar sua justiça como a luz.
+
+**Aplicações**
+- **Para a vida pessoal:** ao invejar a prosperidade dos ímpios, lembre o Salmo 73 e volte ao santuário; entregue a Deus, uma por uma, as ansiedades que você carrega.
+- **Para a igreja:** deixar o espírito do irmão mais velho que reclama do serviço e servir por amor.
+- **Apelo:** reclina a cabeça no peito do Senhor, como João na ceia, e descansa nele.
+
+**Frase:** "Deixe seu caminho onde você deixou sua alma."
+
+---
+
+### Salmo 37:7 — Descansa no Senhor
+
+*[Aprenda o Segredo de como descansar em Deus | C. H. Spurgeon | Sermão 1333](https://www.youtube.com/watch?v=XUl-GmxaLV4) · 50:25 · Sermão nº 1333 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus conduz o crente, degrau por degrau, da inquietação ao descanso pleno nele mesmo.
+
+**Esboço homilético**
+- **Título:** A câmara real do descanso
+- **Proposição:** O descanso é herança do povo de Deus, alcançado pelos passos do Salmo 37 e encontrado só no próprio Senhor.
+
+1. **Os degraus até a câmara do descanso** (v. 1-7)
+   - "Não te indignes": sair do campo dos invejosos e inquietos.
+   - "Confia e faze o bem": a fé ativa leva à mesa do Rei, "serás alimentado".
+   - "Deleita-te e deseja": a comunhão em que ele concede os desejos do coração.
+   - "Entrega o teu caminho e confia": tirar as vestes das preocupações.
+2. **O descanso desfrutado nessa câmara**
+   - Segurança: certeza na verdade e na aceitação em Cristo.
+   - Contentamento, confiança inabalável e submissão silenciosa, como Arão.
+   - Espera paciente, paz e expectativa de que Cristo cuidará da sua igreja.
+3. **A própria câmara: o Senhor**
+   - Descansar em Cristo e na sua obra consumada.
+   - No Deus da aliança, em suas relações (Pai, Marido, Pastor) e em seus atributos.
+   - Na sua vontade: "não como eu quero, mas como tu queres".
+
+**Aplicações**
+- **Para a vida pessoal:** Não fique mudando de credo; creia no que o texto diz mesmo sem entender tudo, pois a dúvida é pedra no sapato.
+- **Para a vida pessoal:** Peça a Deus que negue os seus desejos se estiverem errados.
+- **Para a igreja:** Diante do ceticismo e das heresias, a força está em ficar quieto: as portas do inferno não prevalecerão.
+- **Apelo:** Pecador cansado da culpa, descanse na misericórdia de Deus em Jesus; não tente fazer o que Cristo já fez.
+
+**Frase:** "É infinitamente melhor acreditar na palavra de Deus do que interpretá-la."
+
+---
+
 ### Salmo 37:39 — A salvação dos justos vem do Senhor
 
 *[Se Dependesse de Você, Você Estaria Perdido - Salmos 37:39 | Charles Spurgeon](https://www.youtube.com/watch?v=W6Bfc8awdD8) · 50:50 · Sermão nº 1953 (número dado pelo canal; confira)*
@@ -1265,6 +1593,39 @@
 
 ---
 
+### Salmo 42:1 — Como a corça anseia pelas águas
+
+*[Pecado e Graça estão misturados em você](https://www.youtube.com/watch?v=I1VbVch2oUI) · 43:33 · Sermão nº 822 (número dado pelo canal; confira)*
+
+**Ideia central:** O anseio de Davi por Deus mistura graça e pecado: é sinal de vida nova, mas também de comunhão perdida; por isso deve ser cultivado até que Deus volte a se mostrar.
+
+**Esboço homilético**
+- **Título:** A sede da alma pelo Deus vivo
+- **Proposição:** O crente que perdeu a comunhão deve ter sede de Deus somente, com intensidade, até ser refrescado de novo.
+
+1. **O objeto do desejo** — Deus, e só Deus.
+   - Davi exilado não chora pelo trono, pela casa nem pela pátria, mas pelo seu Deus.
+   - Não pelo culto exterior em si, mas por adorar de coração, ter certeza do amor divino e senti-lo derramado.
+2. **As marcas do desejo** — a corça perseguida.
+   - Direção: sabe o que quer; unidade: um só desejo, como a criança que chora pela mãe.
+   - Intensidade e vitalidade: a sede não admite adiamento; ou bebe ou morre.
+3. **O que desperta esse desejo** — causas internas e externas.
+   - Por dentro, a vida nova, que não tem reserva própria e depende da fonte.
+   - Por fora, os inimigos e as aflições; e ainda a lembrança do passado, a angústia presente e a esperança do futuro.
+4. **Consolos para quem anseia** — o desejo vem de Deus.
+   - Se ele deu a sede, dará a água; ele está pronto a perdoar e restaura num instante.
+
+**Aplicações**
+- **Para a vida pessoal:** reconhecer a frieza atual comparada ao primeiro amor; não se assentar sobre as borras, mas voltar antes que venha a vara.
+- **Para a igreja:** não se contentar com o simples reunir-se; buscar o próprio Deus no culto e na Palavra.
+- **Apelo:** "Voltai, filhos rebeldes"; voltem hoje, pois um olhar do amor dele transforma o inverno da alma em primavera.
+
+**Frase:** "O vinho é misturado com água, mas ainda é vinho."
+
+*No fim do vídeo há uma narração do canal sobre Cristo, Leão e Cordeiro, que não faz parte do sermão.*
+
+---
+
 ### Salmo 42:7 — Um abismo chama outro abismo
 
 *[Um abismo chama outro abismo | Salmo 42:7 | C. H. Spurgeon | Sermão 865](https://www.youtube.com/watch?v=PDCO-ixR5jE) · 47:36 · Sermão nº 865 (número dado pelo canal; confira)*
@@ -1295,6 +1656,69 @@
 - **Apelo:** Ao impenitente, não provocar a justiça de Deus; ao santo enlutado, trocar o pano de saco pela esperança da coroa.
 
 **Frase:** "Grandes abismos de provação trazem consigo grandes abismos de promessa."
+
+---
+
+### Salmo 45:7 — Ungido com o óleo da alegria
+
+*[Ungido com o Óleo da Alegria](https://www.youtube.com/watch?v=Z-FSYgM0GNM) · 46:16 · Sermão nº 1273 (número dado pelo canal; confira)*
+
+**Ideia central:** Cristo, ungido pelo Espírito, teve uma alegria maior que a de todos, porque amou a justiça, e por ele essa unção desce também sobre o seu povo.
+
+**Esboço homilético**
+- **Título:** O óleo da alegria sobre o Rei
+- **Proposição:** O Espírito Santo é o óleo da alegria derramado sem medida sobre Cristo e, em medida, sobre os seus companheiros.
+
+1. **A unção do Salvador com alegria** — o homem de dores era também o homem da alegria mais profunda.
+   - Alegria na obra: "Deleito-me em fazer a tua vontade"; tinha um alimento que os discípulos não conheciam.
+   - Alegria da obra: o pastor que leva a ovelha nos ombros; alegria agora com os remidos.
+   - Alegria que ele espalha: seu nome, seu toque, sua mesa e a esperança de vê-lo face a face.
+2. **A razão da unção** — "Tu amas a justiça e aborreces a iniquidade".
+   - Santidade perfeita antes de alegria perfeita; o pecado é inimigo da alegria.
+   - Ungido acima dos companheiros para ungir os companheiros e torná-los "árvores de justiça" (Is 61:3).
+3. **Como a unção opera em nós** — oito efeitos do óleo.
+   - Ungidos para um ofício (reis e sacerdotes) e consagrados ao Senhor.
+   - Capacitados pelo conhecimento (1 Jo 2:20), curados, amaciados e fortalecidos.
+   - Embelezados pela santidade e perfumados com a presença de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** buscar a santidade como caminho da alegria; deixar que o Espírito amoleça o coração duro.
+- **Para a igreja:** servir com alegria e não como tarefa; "um professor relutante logo fará alunos relutantes".
+- **Apelo:** alegrar-se na alegria de Cristo vitorioso, como o soldado ferido que pergunta se o Rei venceu e pode morrer contente.
+
+**Frase:** "Estamos cansados na obra, mas não cansados dela."
+
+---
+
+### Salmo 46:1-3 — Pelo que não temeremos
+
+*[Quando a Paz de Deus guarda minha Mente | Charles Spurgeon | Sermão 1950](https://www.youtube.com/watch?v=KQvgqgxC0wQ) · 47:53 · Sermão nº 1950 (número dado pelo canal; confira)*
+
+**Ideia central:** Quem tem Deus como refúgio, fortaleza e socorro presente tem razão para não temer, ainda que a terra se mude.
+
+**Esboço homilético**
+- **Título:** Coragem santa num mundo que treme
+- **Proposição:** A coragem do crente nasce de Deus, conhecido e experimentado, e é provada pelos maiores abalos.
+
+1. **A confiança dos santos** (v. 1) — "Deus é o nosso refúgio e fortaleza".
+   - Está fora de nós: o salmo começa e termina com Deus, não com a nossa virtude.
+   - Exige fé que se apropria ("nosso") e cresce com o conhecimento de Deus: "metade dos nossos medos é resultado da ignorância".
+   - É confirmada pela experiência (os pintinhos sob as asas) e pela presença atual, que dá paz até no leito de morte.
+2. **A coragem que nasce dela** (v. 2) — "pelo que não temeremos".
+   - Completa e razoável: não é dureza estoica; o crente sente, mas raciocina.
+   - Nada muda o amor de Deus, tudo está no seu decreto e poder, e o pior seria o melhor: estar com Cristo.
+   - É proveitosa (evita a tolice e o pecado do medo) e glorifica a Deus, como o jovem que buscou a criança na tempestade.
+3. **Os conflitos que a provarão** (v. 2-3) — terremotos, montes no mar, águas que rugem.
+   - Provações novas, misteriosas, ingovernáveis e o pânico dos outros.
+   - Guerra, anarquia, crise no comércio, heresias, doença, morte e juízo final.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de decidir sob pressão, afastar-se um minuto, orar e voltar com calma: "Perca a cabeça e você perde a batalha."
+- **Para a família:** a viúva que criou os filhos e a moça que se manteve pura mostram a força de Deus no dia a dia.
+- **Para a igreja:** cantar o Salmo 46 como Lutero e Melanchthon e não perder a esperança diante da apostasia.
+- **Apelo:** os pecadores, que um dia pedirão aos montes que caiam sobre eles, devem fugir hoje para a cruz de Jesus.
+
+**Frase:** "A melhor maneira de assegurar a presença de espírito é crer na presença de Deus."
 
 ---
 
@@ -1508,6 +1932,70 @@
 
 ---
 
+### Salmo 62:2 — Só ele é a minha rocha e a minha salvação
+
+*[Você colocaria Cristo e o Eu juntos? | Charles Spurgeon | Sermão 80](https://www.youtube.com/watch?v=Rj5DLcw1c3E) · 46:56 · Sermão nº 80 (número dado pelo canal; confira)*
+
+**Ideia central:** A salvação, do começo ao fim, vem só de Deus; por isso toda a nossa confiança, amor e vida devem ser só dele.
+
+**Esboço homilético**
+- **Título:** Só ele é a minha rocha
+- **Proposição:** Deus é toda a nossa salvação, e quem aprende isso entrega tudo a ele.
+
+1. **A grande doutrina** — "a salvação vem do Senhor".
+   - Deus é rocha: antigo, firme, imutável, refúgio e lugar alto de onde vemos o invisível.
+   - Livramento: o homem morto não ajuda a própria ressurreição.
+   - Preservação, sustento do corpo e da alma, e a perfeição final no céu: tudo é de Deus.
+2. **A grande experiência** — aprender na vida que só ele salva.
+   - Olhando para trás: foi Deus quem nos buscou primeiro.
+   - Olhando o presente e o futuro: sem a graça cairíamos hoje mesmo.
+   - Não temos mérito nenhum; a fé do pecador que crê como pecador agrada a Deus.
+3. **O grande dever** — tudo para aquele que é tudo.
+   - Não junte nada a Cristo: "Cristo e companhia" não existe.
+   - Ele é zeloso: o que amamos mais do que ele vira vara.
+   - Cuidado até com as próprias virtudes e com o conforto; mantenha os olhos só nele.
+
+**Aplicações**
+- **Para a vida pessoal:** examine o que você ama mais do que Cristo (casa, filho, dinheiro, até a sua experiência espiritual) e entregue a ele todas as chaves da casa.
+- **Para a família:** não deixe que um filho ou o conforto do lar tome o lugar de Cristo no coração.
+- **Para a igreja:** pregue o mesmo evangelho a santos e a pecadores; a salvação é do Senhor, de manhã e de noite.
+- **Apelo:** o pecador nada tem e de nada precisa, porque Cristo pagou o resgate; tome a fé como o recibo e tire a alma do penhor.
+
+**Frase:** "Não posso chamar de ponte aquilo que só vai até a metade do rio."
+
+---
+
+### Salmo 62:5 — Ó minha alma, espera somente em Deus
+
+*[Quando Deus te ensina a esperar nEle | C. H. Spurgeon | Sermão 144](https://www.youtube.com/watch?v=OYgGJT6x2OM) · 41:10 · Sermão nº 144 (número dado pelo canal; confira)*
+
+**Ideia central:** Davi prega a si mesmo: a alma deve esperar somente em Deus, como alvo, cuidado, apoio, guia e proteção, porque é dele, e de mais ninguém, que vem toda a sua expectativa.
+
+**Esboço homilético**
+- **Título:** O sermão que Davi pregou à sua própria alma
+- **Proposição:** Quem faz de Deus a sua única espera vive em paz agora e tem uma esperança segura para a eternidade.
+
+1. **A exortação: "espera somente em Deus"** — o pregador começa pela própria alma, não pelo rosto.
+   - Deus como único alvo da vida (Walter Scott morreu frustrado por viver para fundar uma família).
+   - Deus como único cuidado: lançar sobre ele as ansiedades (o "cavalheiro independente" que vive do auxílio e confia no Pai).
+   - Deus como único apoio: como o céu sem colunas; não se apoiar no marido, no empregado, no amigo, nos diáconos.
+   - Deus como único guia: não decidir antes e depois "pedir direção".
+   - Deus como única proteção: as casas poupadas em Copenhague; diante da calúnia, o silêncio.
+2. **A expectativa: "dele vem a minha esperança"** — como o sobrinho que cuida da tia rica, espere à porta de quem tem o que você espera.
+   - O sustento de cada dia, sacado do "banco da fé".
+   - O contentamento torna rico o pobre (o chinês que agradecia as joias do mandarim).
+   - A morte e a glória: anjos, a porta de pérola, "vinde, benditos".
+
+**Aplicações**
+- **Para a vida pessoal:** pregue a si mesmo antes de pregar aos outros; quando vier a aflição, vá primeiro a Deus e só depois ao vizinho.
+- **Para a família:** diante do filho ou do cônjuge doente, derrame o coração e diga: "Ainda que me mates, nele confiarei."
+- **Para a igreja:** o púlpito precisa de homens que não dependam da aprovação de ninguém, só de Deus.
+- **Apelo:** valeria a pena ser cristão só pela paz desta vida; creia em Cristo e seja batizado, porque quem não crer será condenado.
+
+**Frase:** "O pregador que negligencia pregar para si mesmo esqueceu uma parte muito importante de sua audiência."
+
+---
+
 ### Salmo 65:10 — Tu abençoas o brotar
 
 *[O Que Floresce no Escuro - Salmo 65:10 | Charles Spurgeon](https://www.youtube.com/watch?v=VIUto_xMMkw) · 46:28 · Sermão nº 675 (número dado pelo canal; confira)*
@@ -1537,6 +2025,37 @@
 - **Apelo:** agradeça pela luz das estrelas, e Deus dará a da lua, depois a do sol e, por fim, a luz do céu.
 
 **Frase:** "A quem Deus abençoa, ninguém amaldiçoa."
+
+---
+
+### Salmo 68:20-21 — A Deus pertencem as saídas da morte
+
+*[Ele abre, e ninguém fecha — Ele fecha, e ninguém abre. | C. H. Spurgeon | Sermão 1523](https://www.youtube.com/watch?v=03CZHrwOWkk) · 50:18 · Sermão nº 1523 (número dado pelo canal; confira)*
+
+**Ideia central:** A vida e a morte estão nas mãos soberanas de Deus; e esse poder está guardado nas mãos do Deus da salvação, que, no entanto, ferirá quem persiste no pecado.
+
+**Esboço homilético**
+- **Título:** O Deus que tem as chaves da morte
+- **Proposição:** O soberano que decide quem escapa da morte é o Deus que ama salvar, e ele chama todos a se voltarem enquanto há misericórdia.
+
+1. **A prerrogativa soberana** (v. 20b) — "a Deus, o Senhor, pertencem as saídas da morte".
+   - Sobre a vida natural (somos imortais até terminar a obra), a condenação, a morte interior do crente e o túmulo (a ressurreição).
+   - O direito: ele é Criador, nós perdemos todo direito pelo pecado, e Cristo pagou a redenção.
+   - O poder e o exercício: curas, livramentos e almas salvas ("Ele é poderoso para salvar totalmente").
+2. **O caráter do soberano** (v. 20a) — "o Deus da salvação", da salvação em todas as suas formas.
+   - A salvação é o seu plano mais querido: na criação ele disse "é bom", sobre os redimidos ele canta (Sofonias 3:17).
+   - Hoje é tempo de misericórdia: a espada está na bainha.
+   - Salvos só pela graça; e quem salvou alguém tão indigno não lançará fora quem vier.
+3. **O aviso solene** (v. 21) — contra o "deus de açúcar" do pensamento moderno.
+   - Deus conhece os seus inimigos e tem poder de feri-los na cabeça.
+   - Espera com paciência, mas no fim agarra pelos cabelos quem foge persistindo no pecado.
+
+**Aplicações**
+- **Para a vida pessoal:** se você saiu de uma doença, de uma depressão ou da condenação, bendiga o Senhor que o livrou do poço.
+- **Para a igreja:** pregar um Deus sem justiça é bajular os ouvintes; o amor fala do inferno para chamar ao arrependimento.
+- **Apelo:** venha como está, sem méritos, e implore misericórdia; nenhum penitente foi rejeitado aos pés do Rei.
+
+**Frase:** "A justiça reina na condenação, mas a graça reina na salvação."
 
 ---
 
@@ -1665,6 +2184,70 @@
 
 ---
 
+### Salmo 72:15 — Orar pelo Rei Jesus
+
+*[Como tornar tua Oração mais profunda e espiritual | C. H. Spurgeon | Sermão 717](https://www.youtube.com/watch?v=i3leI-k9ZrA) · 48:52 · Sermão nº 717 (número dado pelo canal; confira)*
+
+**Ideia central:** Podemos e devemos orar por Cristo, isto é, pela sua causa, seu reino, seu evangelho e seu povo; e isso transforma as nossas orações.
+
+**Esboço homilético**
+- **Título:** Far-se-á oração por ele continuamente
+- **Proposição:** Orar por Cristo eleva, enriquece, aquece e encoraja a oração, e pede uma vida coerente.
+
+1. **Eleva o tom da oração** — oramos pela obra dele ainda não completa; isso nos tira do "cavalo cego no moinho" que só pede por si.
+   - Livra do egoísmo escondido (querer conversões para fama própria) e do partidarismo.
+   - Permite orar contra o erro sem amargura.
+   - Consola quem não pode pregar nem dar: a oração é a oferta da viúva.
+2. **Dá muitos temas de oração** — como o general que reforça a linha mais fraca.
+   - Trabalhadores para a seara; os que já estão no campo ("Irmãos, orai por nós"); ouvidos abertos.
+   - Conversões, perseverança dos que professam, unidade da igreja, os reinos do mundo para Cristo.
+3. **Inspira fervor** — coerência (servo, amigo, irmão, esposa), gratidão, amor e união com ele.
+4. **Dá encorajamento** — pedimos por quem o Pai ama, pelo que seu mérito conquistou e pelo que Deus prometeu (Isaías 53).
+5. **Exige ação coerente** — não se pode dizer "venha o teu reino" e sujar o evangelho nos negócios; conheça as necessidades da igreja e some às orações o serviço.
+
+**Aplicações**
+- **Para a vida pessoal:** comece suas orações com "santificado seja o teu nome, venha o teu reino" antes do "pão nosso".
+- **Para a família:** não deixe a oração em família girar só em torno das necessidades da casa.
+- **Para a igreja:** ore pelo pastor e pelos obreiros cansados; acompanhe a situação da igreja para orar com entendimento.
+- **Apelo:** por aquele que morreu e intercede por você, viva agora para Jesus, com toda a energia.
+
+**Frase:** "Orar por ti, Jesus? Isso é apenas uma pobre retribuição por todos os teus gemidos."
+
+---
+
+### Salmo 72:19 — Encha-se toda a terra da sua glória
+
+*[O que você mais deseja? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=LJzQWzgF7Zs) · 46:11*
+
+**Ideia central:** A última oração de Davi deve ser o maior desejo de todo crente: que Deus seja conhecido e adorado em toda a terra, em cada família e em cada coração.
+
+**Esboço homilético**
+- **Título:** A última oração de Davi
+- **Proposição:** Quem viu a majestade de Deus e a cruz de Cristo não pode deixar de orar e trabalhar para que toda a terra se encha da glória dele.
+
+1. **O sentido da oração** — a criação ainda louva a Deus; falta a glória dele como Rei e Juiz.
+   - Oração de um rei moribundo, no último olhar sobre a profecia: "Findam as orações de Davi".
+   - Uma oração imensa: todas as nações, contra a idolatria, o erro e o ateísmo.
+   - Mais ainda: cada família com culto em casa e cada pessoa convertida.
+2. **Os motivos para desejá-la** — contemplar a majestade de Deus na criação.
+   - Contemplar Cristo na cruz, perdoando; e Cristo ressuscitado e entronizado.
+   - A compaixão humana: a aldeia transformada pelo evangelho, onde o pai ora com os filhos.
+3. **Conselhos para orá-la de verdade** — remover da própria vida o que impede o reino.
+   - O hipócrita que professa e vive no pecado não pode orá-la.
+   - Quem ora e não dá nem trabalha só canta; o menino que passa o balde no incêndio ora melhor.
+4. **A certeza da vitória** — o reino virá; haverá parte na glória para os soldados anônimos.
+   - Um chamado aos jovens: "Eis-me aqui, envia-me".
+
+**Aplicações**
+- **Para a vida pessoal:** examine se a sua boca que murmura pode dizer "Amém e amém"; ofereça tempo, dinheiro e esforço pela obra.
+- **Para a família:** que cada casa tenha oração de manhã e à noite e o pai seja sacerdote do seu lar.
+- **Para a igreja:** orar pelas nações e consagrar jovens à obra missionária, aqui e fora.
+- **Apelo:** inimigos de Deus, cuidado; será terrível estar do lado errado na grande batalha da verdade.
+
+**Frase:** "Não dou um centavo pela sua piedade, a menos que ela os leve a desejar que a mesma misericórdia alcance os outros."
+
+---
+
 ### Salmo 73:22-25 — Como um animal diante de ti, e contudo contigo
 
 *[Quando Eu Duvido de Deus - Salmo 73:22-25 | Charles Spurgeon](https://www.youtube.com/watch?v=jhei0lIokpQ) · 48:38 · Sermão nº 467 (número dado pelo canal; confira)*
@@ -1723,6 +2306,75 @@
 - **Apelo:** quem nunca orou, vá para casa e diga pela primeira vez: "Senhor, tem misericórdia de mim"; Cristo não rejeitará ninguém.
 
 **Frase:** "A pregação pode se perder, mas a oração, nunca."
+
+---
+
+### Salmo 73:28 — É bom para mim aproximar-me de Deus
+
+*[Ensina-me a desejar o que Tu certamente darás | Charles Spurgeon | Sermão 879](https://www.youtube.com/watch?v=lLXN1QlVvSM) · 46:56 · Sermão nº 879 (número dado pelo canal; confira)*
+
+**Ideia central:** Em qualquer prova, alegria ou pecado, nada é melhor para o filho de Deus do que chegar perto dele.
+
+**Esboço homilético**
+- **Título:** O melhor remédio da alma
+- **Proposição:** Entre mil conselhos, a experiência do salmista ensina que o bem maior é aproximar-se de Deus.
+
+1. **O que o texto condena** (v. 27-28) — caminhos que não são bons.
+   - Espiar os segredos da providência, como o menino na janela do escritório do pai.
+   - Afastar-se de Deus quando ele nos aflige: o cão fiel corre para o dono mesmo depois da pancada.
+2. **O que o texto recomenda** — o que é aproximar-se de Deus.
+   - Estar reconciliado pela morte de Cristo e saber que Deus está perto.
+   - Abrir o coração em oração, suspiros e lágrimas: "ensina-me a desejar o que tu certamente darás".
+   - Louvar até faltar palavras e ver as coisas à luz de Deus, até querer só o que agrada a ele.
+3. **Por que é bom** — as razões da recomendação.
+   - É bom em si mesmo e eleva quem se aproxima.
+   - Somos filhos, ovelhas e discípulos: o lugar deles é perto do Pai, do Pastor e do Mestre.
+   - Nossa fraqueza, tolice e desânimo pedem isso; tira males e traz todos os bens.
+   - Está aberto a todos, em qualquer lugar, até na hora da morte.
+4. **Conselho prático** — façamos isso agora.
+   - Separar, até o próximo domingo, um tempo especial a sós com Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Guarde a oração da manhã e da noite e "exija do tempo um pouco de espaço para a eternidade", mesmo no meio dos negócios.
+- **Para a família:** Assim como renunciamos aos nossos desejos por uma esposa, marido ou filho querido, aprendamos a renunciar por amor do Senhor.
+- **Para a igreja:** Se todos os membros buscassem a Deus a sós, o ministério reviveria e haveria mais convertidos.
+- **Apelo:** Quem nunca se aproximou de Deus ouvirá "nunca vos conheci"; peça hoje a Cristo que o leve ao Pai pelo seu sacrifício.
+
+**Frase:** "Uma oração pode ser cristalizada numa lágrima."
+
+---
+
+### Salmo 77:2 — Minha alma recusou ser consolada
+
+*[Minha alma recusa ser consolada | C. H. Spurgeon | Sermão 853](https://www.youtube.com/watch?v=AoqlIYjV-90) · 52:31 · Sermão nº 853 (número dado pelo canal; confira)*
+
+**Ideia central:** Recusar o consolo do evangelho, que é abundante, seguro e feito para pecadores, é loucura e pecado; a alma aflita deve lançar-se aos pés de Jesus.
+
+**Esboço homilético**
+- **Título:** Quando a alma recusa o consolo
+- **Proposição:** A recusa em ser consolado é estranha, tem causas, toma várias formas, faz mal e não deve continuar.
+
+1. **É algo surpreendente** — o consolo está ao alcance.
+   - O perdão é rico, seguro e adequado ao pior pecador: "Cristo morreu pelos ímpios".
+   - O navio morrendo de sede na foz do Amazonas, cercado de água doce.
+2. **Tem explicações** — a loucura tem método.
+   - O orgulho que quer contribuir para a salvação; um pecado de estimação guardado, como corpo estranho na ferida.
+   - Exigir uma experiência igual à de Bunyan ou Newton; a descrença no amor de Deus; o hábito do desespero.
+3. **Toma várias formas** — os disfarces da dúvida.
+   - Um "evangelho de sentir" no lugar do evangelho de confiar; subestimar o sangue de Jesus.
+   - Tropeçar na predestinação: o doente não fica à porta do hospital perguntando se foi predestinado a entrar.
+   - O medo do pecado imperdoável: quem deseja ser salvo não o cometeu.
+4. **Faz muito mal** — a quem atinge.
+   - Ao ministro, ao evangelho, à Bíblia, aos amigos, a Cristo e ao Espírito Consolador, à igreja e ao mundo, que dirá que o evangelho entristece.
+5. **Não deve continuar** — é irracional, enfraquece e é perigoso.
+
+**Aplicações**
+- **Para a vida pessoal:** na tristeza e na depressão, descansar, lançar os cuidados sobre Deus e perguntar como Davi: "Por que estás abatida, ó minha alma?"
+- **Para a família:** o luto é legítimo ("Jesus chorou"), mas prolongado sem fim pode esconder um ídolo no coração e entristecer a casa.
+- **Para a igreja:** o cristão alegre honra o evangelho; o abatido sem motivo faz o mundo culpar a cruz.
+- **Apelo:** pelas feridas de Jesus, não dizer mais "minha alma recusa ser consolada", mas confiar nele agora.
+
+**Frase:** "É a natureza de Deus ser gracioso. Ele nunca é tão divino quanto quando está concedendo misericórdia."
 
 ---
 
@@ -2002,6 +2654,36 @@
 
 ---
 
+### Salmo 88:13 — Continue orando, mesmo no pior caso
+
+*[A oração é o sopro vital do cristão](https://www.youtube.com/watch?v=S4o_qE7MowI) · 38:26 · Sermão nº 2433 (número dado pelo canal; confira)*
+
+**Ideia central:** Hemã desceu ao ponto mais baixo, mas não deixou de orar; quem continua clamando a Deus e confiando em Jesus não pode ser destruído.
+
+**Esboço homilético**
+- **Título:** Pela manhã a minha oração te alcançará
+- **Proposição:** A alma atribulada deve aprender a orar como Hemã e não desistir de orar, mesmo no desespero.
+
+1. **Aprenda como orar** — oração não é fórmula nem feitiço, é o desejo sincero da alma.
+   - Conte ao Senhor o seu caso, sem esconder nada, como Ezequias estendendo a carta.
+   - Ore com naturalidade, como a criança que chora; ore "perante" Deus, crendo que ele existe.
+   - Ore esperando a salvação só dele (v. 1), muitas vezes, de manhã e de noite (v. 13), com lágrimas e com argumentos (v. 10).
+2. **Resolva orar no caso mais terrível** — o salmo descreve o pior estado.
+   - Cheio de angústias (v. 3): mais trabalho pede mais oração, como dizia Lutero.
+   - Perto da morte, entregue, sem forças, esquecido, sentindo a ira (v. 4-7): ainda assim, mais uma oração.
+3. **Razões para continuar orando e crendo** — por que não desistir.
+   - Não se perde nada orando; esperar à porta é pouco, depois de fazermos Deus esperar tanto.
+   - Deus é gracioso, ouviu outros, ganha glória ao salvar e prometeu: "todo aquele que invocar o nome do Senhor será salvo".
+
+**Aplicações**
+- **Para a vida pessoal:** separar a manhã para buscar a Deus; não deixar a angústia, a falta de roupa ou o desânimo afastar da oração e da casa de Deus.
+- **Para a família:** aos jovens e às crianças, entreguem-se a Jesus enquanto são jovens; aos idosos ainda sem Cristo, preparem-se para encontrar Deus.
+- **Apelo:** um olhar confiante para Jesus na cruz e você está salvo; não durma esta noite sem crer nele.
+
+**Frase:** "Enquanto estiverdes fora do inferno, continuai orando e assim nunca ireis para lá."
+
+---
+
 ### Salmo 89:13 — O braço poderoso de Deus
 
 *[Quando Deus Decide Agir - Salmo 89:13 | Charles Spurgeon](https://www.youtube.com/watch?v=WenITsNH_Q4) · 48:06 · Sermão nº 674 (número dado pelo canal; confira)*
@@ -2029,6 +2711,37 @@
 - **Apelo:** pecador, renda-se ao Deus cuja ira não pode suportar e corra para o cetro da sua graça.
 
 **Frase:** "Existe um pequeno tendão que move o grande braço: o tendão da oração do crente."
+
+---
+
+### Salmo 89:13 — O braço poderoso de Deus na graça
+
+*[Pare de Lutar uma Guerra sem Esperança](https://www.youtube.com/watch?v=OV2yMfWLLGg) · 46:19 · Sermão nº 1314 (número dado pelo canal; confira)*
+
+**Ideia central:** O poder de Deus, visto na criação, na providência e no juízo, brilha sobretudo aliado à sua graça, na nossa salvação e na pessoa de Cristo.
+
+**Esboço homilético**
+- **Título:** Tu tens um braço poderoso
+- **Proposição:** O mesmo poder que fez os céus conquista, transforma e guarda pecadores em Cristo, e por isso devemos render-nos e confiar.
+
+1. **O braço poderoso na nossa experiência** — o poder unido à misericórdia.
+   - Na longanimidade: o poder de Deus sobre a própria ira enquanto éramos rebeldes.
+   - Na conquista do pecador: vence preconceito, obstinação, hábitos, orgulho e desespero.
+   - Na nova criação, nas libertações e na perseverança até a morte triunfante.
+2. **O braço poderoso em Cristo Jesus** (v. 19-36) — "Pus o socorro sobre um que é poderoso".
+   - Na fraqueza do homem de Nazaré, Deus venceu pecado, Satanás e morte.
+   - Na unção do Espírito, na preservação da igreja e na intercessão de Cristo.
+3. **Como reconhecer esse poder na prática** — rendição e confiança.
+   - Render-se: deixar de travar uma guerra sem esperança contra Deus.
+   - Confiar para ser salvo e confiar em tudo; perder o medo dos homens.
+   - Servir sem olhar a própria fraqueza e entregar o futuro nas mãos dele.
+
+**Aplicações**
+- **Para a vida pessoal:** derramar fardos, angústias e necessidades aos pés do Todo-Poderoso; ver a própria fraqueza como plataforma para a força dele.
+- **Para a igreja:** confiar que o evangelho pregado com fé ainda vence, sem depender de apoio do Estado; "uma Bíblia aberta e uma língua fervorosa".
+- **Apelo:** inimigo de Deus, conte o custo e capitule já; beije o Filho e olhe para Jesus, em quem está todo o poder para salvar.
+
+**Frase:** "Lança por terra essas armas e cessa de travar uma guerra sem esperança."
 
 ---
 
@@ -2127,6 +2840,70 @@
 
 ---
 
+### Salmo 91:2 — "Meu Deus"
+
+*[Meu Deus: Confissão, Conforto e Vitória](https://www.youtube.com/watch?v=ILI6J7ONNqU) · 49:28 · Sermão nº 1297 (número dado pelo canal; confira)*
+
+**Ideia central:** As duas palavras "meu Deus" guardam a confissão, o conforto e a vitória do crente, porque por elas a fé se apropria do próprio Deus.
+
+**Esboço homilético**
+- **Título:** Duas palavras que valem uma eternidade
+- **Proposição:** Quem pode dizer "meu Deus" possui tudo o que Deus é, na alegria e na angústia.
+
+1. **As duas palavras juntas na história sagrada** — quando os santos disseram "meu Deus".
+   - Confissão do novo convertido (Rute) e credo do cristão (Tomé: "Senhor meu e Deus meu").
+   - Firmeza diante dos inimigos (Micaías) e voto de consagração (Jacó).
+   - Conforto na angústia (Cristo na cruz) e louvor na libertação (Miriã, Daniel).
+2. **O que significa "meu"** — apropriação pessoal de Deus pela fé.
+   - Reconhecê-lo como o único Deus e conhecê-lo pessoalmente pelo Espírito.
+   - Entrar em relação com ele: filho perdoado e adotado; garantido pela aliança, pelo dom do Filho e pelo testemunho do Espírito.
+3. **O que significa "Deus"** — o incompreensível que é todo nosso.
+   - O Pai, o Filho e o Espírito Santo são meus; todos os atributos são meus.
+   - Criador, Redentor, Santificador, Senhor da providência e Juiz: tudo é meu.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar se Deus é de fato Deus no coração, no trono, e não um nome; renovar muitas vezes a entrega de tudo a ele.
+- **Para a família:** dizer com Josué: "eu e a minha casa serviremos ao Senhor".
+- **Para a igreja:** amar todo o povo do Senhor, mesmo imperfeito, porque quem ama o Pai ama a família; firmeza inegociável na divindade de Cristo.
+- **Apelo:** não construir o ninho em árvores marcadas para o corte; pecador, clame a Deus para que ele se dê a você por meio de Jesus.
+
+**Frase:** "O amor possui o que a razão nem mesmo pode olhar."
+
+---
+
+### Salmo 94:19 — Na multidão dos meus pensamentos
+
+*[Pensamentos controlados pelo Espírito | Charles H. Spurgeon | Sermão 1116](https://www.youtube.com/watch?v=j54lSILpunw) · 49:02 · Sermão nº 1116 (número dado pelo canal; confira)*
+
+**Ideia central:** O pensamento faz o caráter e a felicidade, e em qualquer tumulto da mente o remédio é correr para os consolos de Deus.
+
+**Esboço homilético**
+- **Título:** Os consolos de Deus para a mente agitada
+- **Proposição:** Entre todos os temas, cuidados, tentações e dúvidas, só os consolos de Deus alegram a alma.
+
+1. **Os pensamentos importam** — crer não mata o pensamento, santifica-o.
+   - "Como um homem pensa em seu coração, assim ele é."
+   - O pensamento faz o céu ou o inferno interior; por isso, guardar o coração.
+2. **A declaração de Davi em cinco sentidos** — onde a alma acha alegria.
+   - Entre todos os prazeres (pastor, naturalista, poeta, guerreiro, rei), Deus é a maior delícia.
+   - Na multidão dos cuidados, como em Ziclague: fortalecer-se no Senhor.
+   - Nos pensamentos maus e blasfemos lançados por Satanás: fugir para o sangue e para o Espírito.
+   - No tumulto da mente e na insônia, e nas dúvidas sobre a salvação: chegar perto, como no emblema de Quarles, do homem que só escapa do mangual ao se aproximar de quem bate.
+3. **Quais são os consolos de Deus** — tão numerosos quanto os pensamentos.
+   - O Pai que se compadece, Jesus que levou o pecado e a ira, o Espírito que acende o altar frio.
+   - As doutrinas da graça (Romanos 8:29-30): salvação do Senhor do começo ao fim.
+   - Os atributos (onisciência, poder, imutabilidade, amor, justiça) e as promessas, um "favo de mel".
+
+**Aplicações**
+- **Para a vida pessoal:** "banhar o rosto no orvalho do céu" de manhã e "mergulhar o pé no oceano do amor divino" à noite.
+- **Para a família:** como Davi com os filhos rebeldes, levar a Deus os pesos de casa em vez de carregá-los sozinho.
+- **Para a igreja:** guardar o domingo contra a pressa da época; ele é a proteção da saúde dos que trabalham.
+- **Apelo:** "Fora dos seus próprios pensamentos para os pensamentos de Deus": venha aos pés da cruz.
+
+**Frase:** "Crer não é a morte do pensamento, é a santificação dele."
+
+---
+
 ### Salmo 97:10 — Vós que amais o Senhor, odiai o mal
 
 *[O pecado matará tuas orações | Salmo 97:10 | C. H. Spurgeon | Sermão 208](https://www.youtube.com/watch?v=6pBEiO3GPgk) · 47:00 · Sermão nº 208 (número dado pelo canal; confira)*
@@ -2156,6 +2933,40 @@
 - **Apelo:** Que o Espírito desça sobre cada um e cada soldado de Cristo vá à luta contra o mal, daqui em diante e para sempre.
 
 **Frase:** "O pecado fará parar de orar, ou então, a oração o fará parar de pecar."
+
+---
+
+### Salmo 100:2 — Servi ao Senhor com alegria
+
+*[Achando Fontes Secretas em Deus | Charles Spurgeon | Sermão](https://www.youtube.com/watch?v=f9ieTdCYgNE) · 53:11 · o canal não dá o número do sermão*
+
+**Ideia central:** O verdadeiro crente serve a Deus não por medo nem para ganhar a salvação, mas por gratidão e amor, e por isso o seu serviço é alegre em todo lugar.
+
+**Esboço homilético**
+- **Título:** O cântico dourado do trabalho
+- **Proposição:** Servir ao Senhor com alegria é o teste que separa a fé viva da religião de fachada.
+
+1. **As fontes secretas da alegria** — por que o crente serve alegre.
+   - Está livre da lei: não trabalha para ter vida, mas a partir da vida.
+   - Lembra a dura escravidão do pecado e segue os instintos da nova natureza.
+   - Sente a honra de servir a Deus, sabe que é amigo, filho e noiva, e a graça promete recompensa.
+2. **Os rios visíveis dessa alegria** — onde ela aparece.
+   - No culto público e no domingo, como quem volta para a casa do Pai.
+   - No culto familiar, na devoção pessoal e no trabalho diário, sem ser "cachoeira ligada três horas por dia".
+   - Na escola dominical, nas visitas e no púlpito.
+3. **As dificuldades** — o pecado que mora em nós, as provas externas e o convívio com os ímpios.
+   - O que o bom senso diz impossível, a fé realiza.
+4. **A excelência do serviço alegre** — por que vale a pena.
+   - Pode poupar correções do Pai (Dt 28:47) e traz bênçãos e comunhão.
+   - O Senhor merece; e a alegria atrai os jovens para o evangelho, como Daniel e seus amigos.
+
+**Aplicações**
+- **Para a vida pessoal:** em vez de especular sobre profecias ou se queixar de tristeza, ir servir: visitar um doente ou assumir uma classe.
+- **Para a família:** pais, não tornem o culto doméstico monótono; misturem alegria com ele.
+- **Para a igreja:** não reclamar como Marta nem como o irmão mais velho; a festa vem quando o pródigo volta.
+- **Apelo:** não dormir nas poucas horas desta vida; servir com alegria até servir com alegria perfeita no céu.
+
+**Frase:** "O filho de Deus não trabalha para vida, mas a partir da vida."
 
 ---
 
@@ -2373,6 +3184,39 @@
 
 ---
 
+### Salmo 116:7 — Volta, minha alma, ao teu descanso
+
+*[Jamais se entristeça como o Mundo | C. H. Spurgeon](https://www.youtube.com/watch?v=RN3RMLYULKI) · 27:10 · trecho do sermão*
+
+**Ideia central:** O crente às vezes perde o descanso em Deus, mas deve voltar logo, pois o Senhor o tratou com generosidade.
+
+**Esboço homilético**
+- **Título:** Volta ao teu descanso
+- **Proposição:** Só em Cristo há descanso para a alma, e as três libertações de Deus são o melhor motivo para voltar a ele.
+
+1. **Como o crente perde o descanso**
+   - Pelas aflições e calúnias dos homens.
+   - Pela falta de submissão à vontade de Deus e pela falta de contentamento.
+   - Pelas alegrias do mundo sem Cristo e por um pecado consciente tolerado.
+2. **Por que voltar imediatamente**
+   - Não há descanso em outro lugar: a águia não faz casa na terra como a toupeira.
+   - Sem descanso, a oração e o serviço enfraquecem e ficamos expostos à tentação.
+   - A inquietação não faz bem algum: reclamar não salva o trigo nem traz clientes.
+3. **O estímulo para voltar: "o Senhor te fez bem"** (v. 8)
+   - Livrou a alma da morte: nunca a segunda morte.
+   - Livrou os olhos das lágrimas: os que morreram no Senhor estão com ele.
+   - Livrou os pés de tropeçar: ninguém arrebata as ovelhas da mão de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** Não seja como a galinha que continua sentada depois de perder os ovos; perder cinco minutos de comunhão com Cristo é perder muito.
+- **Para a família:** Diante da morte de quem amava o Senhor, não se entristeça como os que não têm esperança.
+- **Para a vida pessoal:** Não troque um lugar onde há meios da graça por um pouco mais de conforto material.
+- **Apelo:** Desviado, volte já, como a pomba à arca de Noé; quanto mais demorar, mais amargo será o choro.
+
+**Frase:** "Pecar te fará parar de comungar, ou comungar te fará parar de pecar." (citação de um puritano)
+
+---
+
 ### Salmo 116:12 — Que darei ao Senhor?
 
 *[Viva Intensamente Para Cristo - Salmos 116:12 | Charles Spurgeon | Sermão nº 910](https://www.youtube.com/watch?v=6XaGh8PI7WM) · 45:55 · Sermão nº 910 (número dado pelo canal; confira)*
@@ -2437,6 +3281,39 @@
 
 ---
 
+### Salmo 119:6 — Respeito a todos os teus mandamentos
+
+*[Santidade - Uma Consciência Limpa | Charles Spurgeon | Sermão 1443](https://www.youtube.com/watch?v=rd_hto7m1Bs) · 47:35 · Sermão nº 1443 (número dado pelo canal; confira)*
+
+**Ideia central:** Salvo pela graça, o crente busca obedecer a todos os mandamentos de Deus, e essa obediência completa tira dele a vergonha.
+
+**Esboço homilético**
+- **Título:** Uma consciência limpa
+- **Proposição:** Obediência parcial mancha a vida; respeito a todos os mandamentos dá coragem diante dos homens e de Deus.
+
+1. **A universalidade da obediência do crente** — "todos os teus mandamentos".
+   - Não para ser salvo, mas por gratidão: livres do tribunal, mas debaixo da disciplina da casa do Pai.
+   - A bem-aventurança é dos irrepreensíveis que andam e buscam de todo o coração (v. 1-5).
+   - Ninguém ora: "livra-me de alguns pecados, mas não de todos".
+2. **O alcance dessa obediência** — nada de escolher mandamentos.
+   - As duas tábuas: devoção a Deus e honestidade com os homens ("um ladrão devoto seria uma anomalia").
+   - Igreja e família: o homem de todas as reuniões, ausente de casa, perdeu os filhos.
+   - Público e secreto, grandes e pequenos, conhecidos e ainda desconhecidos; tudo em proporção, como numa catedral.
+3. **O resultado: "não me envergonharei"** — onde sai o pecado, sai a vergonha.
+   - Diante dos homens: não temer o apelido de puritano nem a calúnia.
+   - No dever e na provação: coragem para testemunhar, como Natã, Samuel e Jó; uma memória como a de Ezequias.
+   - Diante de Deus: liberdade na oração, como o filho que não ofendeu o pai.
+
+**Aplicações**
+- **Para a vida pessoal:** cumprir a palavra dada, trabalhar com honestidade e ler a Bíblia pedindo luz sobre os deveres que ainda não vê.
+- **Para a família:** não oferecer a Deus "um dever manchado com o sangue de outro dever": o serviço na igreja não substitui o cuidado dos filhos.
+- **Para a igreja:** líderes e pregadores precisam de vida reta para repreender e anunciar a verdade com firmeza.
+- **Apelo:** a cada falha, voltar ao sangue de Cristo e pleitear só a justiça dele, andando na luz.
+
+**Frase:** "O pecado o fará deixar de comungar, ou então comungar o fará deixar de pecar."
+
+---
+
 ### Salmo 119:20 — A alma que se consome de desejo pela Palavra
 
 *[Desejos Santos - Salmo 119:20 | Charles Spurgeon | Sermão nº 1586](https://www.youtube.com/watch?v=VO202TerYMk) · 53:48 · Sermão nº 1586 (número dado pelo canal; confira)*
@@ -2470,6 +3347,39 @@
 
 ---
 
+### Salmo 119:20 — A alma que desfalece de desejo pela Palavra
+
+*[O Teste Profundo do teu Caráter | Charles Spurgeon | Sermão 1516](https://www.youtube.com/watch?v=ZQZ447ZV3SE) · 48:34 · Sermão nº 1516 (número dado pelo canal; a narração diz 1586; confira)*
+
+**Ideia central:** Os desejos mais fundos do coração mostram quem somos e anunciam o que seremos; o crente anseia pelos juízos de Deus, isto é, pela sua Palavra.
+
+**Esboço homilético**
+- **Título:** O teste dos desejos
+- **Proposição:** Quem tem fome da Palavra de Deus está vivo e será saciado em Cristo.
+
+1. **O objeto que absorve o santo: "os teus juízos"** — a Palavra é o veredicto do juiz de toda a terra.
+   - Reverenciá-la: não é um livro para julgarmos, é o nosso juiz.
+   - Conhecê-la, alimentar-se dela, obedecê-la e deixá-la julgar o pecado na consciência.
+   - Desejar que todos os outros também sejam conformados a ela.
+2. **O desejo ardente do santo: "minha alma desfalece"** — o que esse anseio revela.
+   - Prova de vida: cadáver não deseja nada.
+   - Senso humilde de imperfeição e sinal de experiência avançada.
+   - Um "doce amargo" que desgasta a alma; e deve durar "em todo tempo", não só na aflição.
+3. **As reflexões que animam o santo** — consolo para quem só tem desejos.
+   - Deus está trabalhando: essa planta não nasce sozinha.
+   - O desejo leva ao cumprimento: Deus não desperta fome sem preparar o pão.
+   - Em Cristo está tudo o que a alma anseia.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se perguntando "pelo que eu mais anseio?" e alimentar-se da Palavra, não só conhecê-la.
+- **Para a família:** não transformar a Escritura em castigo para as crianças; ela é pão, não prisão.
+- **Para a igreja:** buscar a Deus também nos dias bons, não como porto só para tempestades.
+- **Apelo:** quem está cheio de anseios, venha agora a Jesus e descanse nele: os famintos serão fartos.
+
+**Frase:** "Na vida divina, quanto mais o homem deseja, mais ele já obteve."
+
+---
+
 ### Salmo 119:25 — Só os vivos pedem vida
 
 *[Somente os Vivos Pedem Vida - Salmo 119:25 | C. H. Spurgeon](https://www.youtube.com/watch?v=kozhs4lt_fU) · 51:46 · Sermão nº 1350 (número dado pelo canal; confira)*
@@ -2499,6 +3409,39 @@
 - **Apelo:** quem sente brotar a oração "vivifica-me" já tem um sinal de vida: creia em Jesus e viverá.
 
 **Frase:** "Os mortos nunca oram vivifica-me."
+
+---
+
+### Salmo 119:37 — Desvia os meus olhos da vaidade
+
+*[A oração que Santifica | Charles Spurgeon | Sermão 3026](https://www.youtube.com/watch?v=YYUM89MDvEs) · 44:07 · Sermão nº 3026 (número dado pelo canal; confira)*
+
+**Ideia central:** O crente precisa pedir a Deus que o afaste da vaidade e o reavive, porque sozinho ele corre atrás do que é vão e esfria no caminho.
+
+**Esboço homilético**
+- **Título:** A oração que guarda os olhos e reaviva a alma
+- **Proposição:** Quem conhece a própria fraqueza pede a Deus olhos desviados da vaidade e vida nova no seu caminho.
+
+1. **Uma confissão silenciosa** — o coração corre atrás da vaidade.
+   - Vaidade não é só a festa do frívolo: também os cuidados do mundo e a religião vazia.
+   - Não conseguimos governar os próprios olhos; a proibição desperta o apetite.
+   - Somos lentos: pedimos a Deus não pão, mas a própria vida ("vivifica-me").
+2. **Uma profissão silenciosa** — "Senhor, eu sei que isto é vaidade".
+   - O crente não ama o pecado, embora seja atraído por ele.
+   - Já está no caminho de Deus e não o trocaria por todo o ouro do mundo.
+3. **Um desejo intenso** — razoável e prático.
+   - Olhar para a vaidade tira a alegria, expõe ao diabo e estraga o testemunho.
+   - Quem faz esta oração não vai depois procurar o mal que lamentou.
+4. **Uma esperança confiante** — Deus pode restaurar e reavivar.
+   - O meio é a visão de Cristo: quem viu o Rei na sua beleza perde o gosto pelo mundo.
+
+**Aplicações**
+- **Para a vida pessoal:** não vá "ver de perto" o pecado só para conhecê-lo; peça a Deus que desvie os seus olhos e busque comunhão com Cristo.
+- **Para a vida pessoal:** no trabalho que prospera, peça mais graça, porque muito negócio precisa de muita graça para equilibrar.
+- **Para a igreja:** o crente que ama o mundo dá ao mundo motivo para dizer "ele é um dos nossos".
+- **Apelo:** pense no leito de morte; fuja da ira vindoura e corra para as feridas de Jesus, as portas de pérola do céu.
+
+**Frase:** "Eu posso me cansar no teu caminho, mas jamais me cansarei do teu caminho."
 
 ---
 
@@ -2894,6 +3837,71 @@
 
 ---
 
+### Salmo 131:2 — A alma como criança desmamada
+
+*[Você está sobrecarregado com medos e ansiedades? | C. H. Spurgeon | Sermão 1210](https://www.youtube.com/watch?v=p-Od_-iDm98) · 47:10 · Sermão nº 1210 (número dado pelo canal; confira)*
+
+**Ideia central:** A paz do crente nasce quando Deus o desmama do orgulho, da ambição e da ansiedade, e ele descansa no colo do Pai como uma criança que parou de chorar.
+
+**Esboço homilético**
+- **Título:** Minha alma está como uma criança desmamada
+- **Proposição:** A graça nos tira daquilo de que a natureza se alimenta para nos fazer descansar só em Deus.
+
+1. **O que o salmista quis dizer: pelo contexto** (v. 1) — um coração sem orgulho, sem ambição e sem curiosidade presunçosa.
+   - Orgulho: "o que temos que não recebemos?"; Davi não se exaltou nem como rei.
+   - Ambição: "Buscas grandes coisas para ti? Não as busques"; faça a coisa pequena que Deus pôs diante de você.
+   - Coisas altas demais: não querer explicar todo "por quê" da providência.
+2. **O que quis dizer: pela imagem** — a criança desmamada abriu mão do que amava, sossegou seus desejos e depende totalmente da mãe.
+   - Estar contente tanto em ter quanto em não ter.
+3. **A excelência desse estado** — desejos controlados acabam com metade das tristezas.
+   - Livre de si, o coração se volta para a obra do Senhor (Salmo 132).
+4. **É possível alcançá-lo?** — sim: Davi chegou lá, e nós temos mais luz do que ele.
+   - Em qualquer situação: na pobreza, na riqueza, no corre-corre dos negócios.
+   - O caminho: "Espera, ó Israel, no Senhor" (v. 3); uma afeição expulsa a outra.
+
+**Aplicações**
+- **Para a vida pessoal:** leve a Deus a "pedrinha no sapato": as preocupações pequenas do dia também são assunto dele.
+- **Para a família:** pão, sapatos e meias das crianças cabem na fé; o Senhor é o Deus das famílias de Israel.
+- **Para a igreja:** sirva no lugar que o Senhor deu, por menor que seja.
+- **Apelo:** quem não é convertido precisa primeiro ser feito criança, crendo em Jesus para o perdão; depois virá o desmame.
+
+**Frase:** "Prefiro ter um credo torto e uma Bíblia reta do que torcer a Bíblia para se adequar ao que acredito."
+
+---
+
+### Salmo 139:17-18 — Quão preciosos são os teus pensamentos
+
+*[Nossos pensamentos sobre os pensamentos de Deus | Charles Spurgeon | Sermão 2609](https://www.youtube.com/watch?v=bZb_65wZ6Sc) · 36:59 · Sermão nº 2609 (número dado pelo canal; confira)*
+
+**Ideia central:** Para o filho de Deus, saber que o Senhor o vê e pensa nele sem cessar não é motivo de medo, mas de alegria e de comunhão.
+
+**Esboço homilético**
+- **Título:** Os pensamentos de Deus sobre mim
+- **Proposição:** Os pensamentos de Deus a nosso respeito são preciosos, e pensar neles nos mantém perto dele.
+
+1. **Os pensamentos de Deus sobre nós** (v. 17) — como eles são.
+   - Certos: o mundo não é relógio abandonado; a nossa vida, até a espiritual, depende do seu cuidado.
+   - Numerosos ("mais que a areia") e ternos: ele nunca pensa com dureza nos seus filhos.
+   - Sábios, porque olham para a eternidade, e práticos: a eleição, a aliança e o Filho dado.
+2. **Nossos pensamentos sobre os pensamentos dele** — "quão preciosos".
+   - São raros: nem a guarda de um anjo se compara à presença de Deus.
+   - São encantadores ("sonda-me, ó Deus") e consoladores no abandono e na perseguição.
+   - Dão coragem, como o chefe que dizia aos seus: "Vou observá-los".
+3. **Nossos pensamentos sobre o próprio Deus** (v. 18) — "quando acordo, ainda estou contigo".
+   - Pensar nele nos aproxima e nos mantém perto.
+   - Devolve a comunhão depois do sono e da sonolência espiritual.
+   - Na morte: dormir em Jesus e acordar com a sua semelhança.
+
+**Aplicações**
+- **Para a vida pessoal:** usar o olhar de Deus como teste: ele me alegra ou me assusta? Entregar-lhe a chave do coração à noite e retomar a comunhão ao acordar.
+- **Para a família:** como a viúva consolada pelo filho pequeno, lembrar que, mesmo se pai e mãe faltarem, o Senhor nos acolhe.
+- **Para a igreja:** buscar momentos em que todos saiam dizendo "Deus estava neste lugar".
+- **Apelo:** quem tem medo de Deus vá a Jesus, Deus feito homem, e se torne filho que não teme o Pai.
+
+**Frase:** "Se pudéssemos ir a algum lugar onde Deus não pudesse ser encontrado, isso seria o inferno dos infernos para seu povo."
+
+---
+
 ### Salmo 140:6-7, 12-13 — Tu és o meu Deus
 
 *[Como Orar na Aflição - Salmo 140:6-7, 12-13- | Charles Spurgeon | Sermão nº 2527](https://www.youtube.com/watch?v=VAO8-Om3N4U) · 36:39 · Sermão nº 2527 (número dado pelo canal; confira)*
@@ -2922,6 +3930,41 @@
 - **Apelo:** aos que ainda não são de Cristo: venham a ele, confiem no que ele fez pelos pecadores, e todas essas promessas serão suas.
 
 **Frase:** "Quando você tiver tribulação dobrada, cuide para ter oração dobrada."
+
+---
+
+### Salmo 141:5 — O alto dever da intercessão
+
+*[A Oração é nosso batimento cardíaco | C. H. Spurgeon | Sermão 1049](https://www.youtube.com/watch?v=sNyaRfnef74) · 52:14 · Sermão nº 1049 (número dado pelo canal; confira)*
+
+**Ideia central:** Orar pelos outros, santos e pecadores, deve pulsar na igreja como um batimento cardíaco, mesmo por quem nos repreende ou nos despreza.
+
+**Esboço homilético**
+- **Título:** Minha oração estará nas calamidades deles
+- **Proposição:** A intercessão é obrigação, honra e exercício excelente do crente, e o caminho essencial para ganhar almas.
+
+1. **A intercessão pelos santos: uma obrigação**
+   - É instinto da nova vida ("Pai nosso") e lei da família de Deus.
+   - Somos membros de um só corpo; e nós mesmos devemos muito às orações de outros.
+2. **Uma honra**
+   - Nos une a Cristo, que intercede agora diante do trono.
+   - Temos o ouvido do Rei; por que não usá-lo pelos irmãos?
+3. **Uma excelência**
+   - Faz conhecer os irmãos, gera amor e julgamentos mais gentis.
+   - Promove a vigilância sobre o próprio coração.
+   - Orar até por quem nos feriu e ficar ao lado do irmão caluniado ou em calamidade.
+4. **A intercessão pelos pecadores**
+   - É o mais essencial, pois só Deus regenera; prepara o obreiro e dá esperança.
+   - Todos podem fazê-la, até o doente insone.
+   - Perseguir os endurecidos com oração até a porta do túmulo.
+
+**Aplicações**
+- **Para a vida pessoal:** Se não gosta de um irmão, ore por ele em dobro; troque a crítica pela oração.
+- **Para a família:** Faça dos filhos, do cônjuge e dos parentes não convertidos objetos especiais de oração nesta tarde.
+- **Para a igreja:** Professores, diáconos e membros devem orar um por um pelos seus; quatro maridos oraram e as quatro esposas se converteram.
+- **Apelo:** Como Abraão e Moisés, fique na brecha pela cidade e supliquem a Deus pelos ímpios.
+
+**Frase:** "Se metade do fôlego que é gasto em vão em queixas fosse transformado em intercessão, haveria muito mais santidade na igreja."
 
 ---
 
@@ -3054,6 +4097,42 @@
 - **Apelo:** Venham a Deus esta noite por Jesus: ele quebrará as correntes, abrirá os olhos, consolará e guardará até o fim.
 
 **Frase:** "Dar não empobrece a Deus, reter não o enriquece."
+
+---
+
+### Salmo 147:3 — Ele sara os quebrantados de coração
+
+*[Sara-me e Sararei | Charles Spurgeon](https://www.youtube.com/watch?v=cWR25viFsIQ) · 37:57 · o vídeo abre com uma meditação do canal sobre o mesmo texto antes do sermão*
+
+**Ideia central:** Cristo é o médico que cura todo coração partido, sobretudo o partido pelo pecado, e cura com o remédio do seu próprio sangue.
+
+**Esboço homilético**
+- **Título:** O médico dos corações partidos
+- **Proposição:** O Deus que conta as estrelas se inclina para sarar os quebrantados, e Cristo nunca perdeu um caso.
+
+1. **Os pacientes** (v. 3) — os quebrantados de coração.
+   - Todo tipo de coração partido: aflição, decepção, luta.
+   - De modo especial, o coração quebrado pelo pecado e já desligado dele.
+   - Os homens desprezam, evitam ou desistem deles; Deus não.
+2. **O médico** — Jesus, qualificado para a obra.
+   - Ungido e enviado para curar os quebrantados (Lucas 4).
+   - Educado pela própria dor: "o escárnio quebrantou meu coração".
+   - Experiente: cura há milhares de anos e nunca disse "você é ruim demais".
+3. **O remédio e a cura** — sua carne e seu sangue.
+   - A expiação por substituição, aplicada pelo Espírito: "pelas suas pisaduras fomos sarados".
+   - Ele cura de verdade, cura agora e cura sempre, sem exceção; e se gloria nisso.
+4. **O que fazer** — ir a ele, contar e cantar.
+   - Ir em oração, com palavras, lágrimas ou gemidos, e com fé.
+   - Contar a outros, como o cão curado que trouxe outros cães ao médico.
+   - Louvar todos os dias, em casa também.
+
+**Aplicações**
+- **Para a vida pessoal:** Não diga que perdeu o dia da graça nem que está velho demais: enquanto não estiver no inferno, Cristo pode salvar.
+- **Para a família:** Leiam, orem e cantem juntos em casa; quem usa a voz para resmungar com a esposa pode usá-la para louvar.
+- **Para a igreja:** Não ter "filhos sem língua": cada curado deve levar a esposa, o filho e o vizinho ao médico.
+- **Apelo:** Caia aos pés de Cristo e diga: "Se pereço, vou perecer aqui"; ele sarará prontamente.
+
+**Frase:** "Ele nunca perdeu um caso."
 
 ---
 
