@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*77 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*78 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -65,6 +65,7 @@
 - Daniel 6:20 — O Deus a quem tu serves continuamente
 - Daniel 9:19 — Ó Senhor, ouve; ó Senhor, perdoa
 - Daniel 11:32-33 — O povo que conhece o seu Deus
+- Oseias 2:14 — Eu a atrairei e lhe falarei ao coração
 - Oseias 3:5 — Temer o Senhor e a sua bondade
 - Oseias 6:1-2 — Ele despedaçou e nos sarará
 - Oseias 8:12 — Escrevi para ele as grandes coisas da minha lei
@@ -1939,6 +1940,38 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** quem ainda não conhece a Cristo comece por aqui: "sou um pecador, tu vieste salvar pecadores, eu me entrego a ti".
 
 **Frase:** "No caso de Cristo, conhecer é amar, e quanto mais conheço, mais o amarei."
+
+---
+
+### Oseias 2:14 — Eu a atrairei e lhe falarei ao coração
+
+*[A Graça Que Atrai Quem Merecia Ser Abandonado - Salmo 94:19 | Charles Spurgeon | Sermão nº 2564](https://www.youtube.com/watch?v=jjC2mbxTLmI) · 41:00 · Sermão nº 2564 (número dado pelo canal; confira) · o título cita Salmo 94:19, mas o texto pregado é Oseias 2:14*
+
+**Ideia central:** Deus trata a esposa infiel não pela lei, mas pela graça: encontra razão para salvá-la onde não há nenhuma e a conquista pelo amor.
+
+**Esboço homilético**
+- **Título:** A graça que atrai
+- **Proposição:** Onde castigo, instrução e vergonha falharam, o amor de Cristo atrai o pecador, leva-o a estar a sós com Deus e lhe fala ao coração.
+
+1. **Uma razão além de toda razão: "Portanto"** — a lógica da graça.
+   - Deus acha razão para a graça onde não há nenhuma; uma razão maior que todas as razões contra nós.
+   - Trata o pecado como necessidade e doença: quanto pior o caso, maior o apelo à misericórdia (a mulher diante de Napoleão).
+2. **Um poder além de todo poder: "Eu a atrairei"** — o atrativo do amor.
+   - A aflição, a instrução, a exposição e a tristeza não trouxeram Israel de volta.
+   - O amor abnegado de Cristo na cruz e sua fidelidade no céu vencem a vontade de resistir.
+3. **Uma companhia além de toda companhia: "a levarei para o deserto"** — a sós com Deus.
+   - Como os recém-casados: a alma passa a pensar só nele e a ter alegria só nele.
+   - Como Israel no deserto: maná, guarda, guia, cura e defesa vêm só de Deus.
+4. **Um consolo além de todo consolo: "lhe falarei ao coração"** — a palavra que cura.
+   - Perdão pleno, filiação e segurança eterna.
+   - Só quando Deus fala ao coração o "emplastro" gruda na ferida.
+
+**Aplicações**
+- **Para a vida pessoal:** ir a Deus pela porta da misericórdia, não da justiça própria; quem teme ser hipócrita é justamente quem deve se apegar às promessas.
+- **Para a igreja:** pregar o amor de Cristo; é ele, e não as ordens, que produz boas obras; orar pelos que ouvem, como se fez antes do culto.
+- **Apelo:** se você sente um toque suave, a mão ferida o atraindo, ceda a ele; olhe para Jesus esta noite.
+
+**Frase:** "Deus não quer sua plenitude, ele quer seu vazio para que possa enchê-lo com sua plenitude."
 
 ---
 

@@ -1,11 +1,12 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*40 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*41 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
+- Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 3:23 — A pergunta da mente abatida
 - Jó 7:1 — O tempo determinado
 - Jó 7:12 — Sou eu o mar ou um monstro marinho?
@@ -46,6 +47,40 @@
 - Cantares 6:13 — Dois exércitos dentro do crente
 - Cantares 8:5 — Subindo do deserto, apoiada no Amado
 - Cantares 8:6 — O amor é forte como a morte
+
+---
+
+### Jó 1:22 — Em tudo isso Jó não pecou
+
+*[Tenha uma Mente que Vence Satanás | Sermão 2172 | C. H. Spurgeon | Romanos 8:37](https://www.youtube.com/watch?v=7m28d9jP2A8) · 40:57 · Sermão nº 2172 (confira) · o texto pregado é Jó 1:22, não Romanos 8:37*
+
+**Ideia central:** Na aflição, o principal não é escapar da dor, da calúnia ou da tristeza, mas não pecar; assim Satanás é derrotado e Deus, glorificado.
+
+**Esboço homilético**
+- **Título:** Em tudo isso não pecou
+- **Proposição:** A graça que sustentou Jó pode guardar o crente de pecar no meio das maiores perdas.
+
+1. **Em tudo, o principal é não pecar** — não pedir uma vida sem calúnia, sem sofrimento ou sem tristeza.
+   - A videira só dá fruto se for amiga da faca.
+   - Se não pecamos, Satanás perdeu todo o seu esforço.
+   - Deus é mais glorificado sustentando na prova do que livrando dela.
+2. **Na prova há perigo especial de pecar** — a hora escura é hora de perigo.
+   - Impaciência e murmuração contra a demora de Deus.
+   - Rebeldia ("nunca vou perdoá-lo"), desespero e incredulidade.
+3. **Os atos de luto não são pecado** — Jó rasgou o manto, rapou a cabeça e adorou.
+   - Jesus chorou; as lágrimas podem ser santas.
+   - Mas com medida e com esperança: chorar e adorar ao mesmo tempo.
+4. **Acusar Deus de loucura é pecado grave** — chamá-lo ao nosso tribunal.
+   - Exigir explicações é incredulidade.
+   - Não duvidar da sua justiça, do seu amor, do seu poder nem da sua sabedoria.
+5. **Passar pela prova sem pecar é a honra dos santos** — ninguém conheceria Jó sem a prova.
+
+**Aplicações**
+- **Para a vida pessoal:** orar "sete vezes ao dia": "Senhor, guarda-me do pecado", mais do que pedir livramento da dor.
+- **Para a família:** no luto por pai, mãe, filho ou cônjuge, chorar é permitido; a rebeldia contra Deus, não. Nos funerais, mostrar que não choramos como quem não tem esperança.
+- **Apelo:** levar à fonte do sangue os pecados de impaciência e incredulidade; e ao incrédulo, que pecou em todas as suas misericórdias: "Lava-me, Salvador, ou eu morro".
+
+**Frase:** "O Senhor pode nos enviar uma tonelada de problemas, mas isso será melhor do que um quilo de pecado."
 
 ---
 
