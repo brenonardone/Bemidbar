@@ -748,6 +748,104 @@ function vPregadores(): void {
   }`;
 }
 
+/* ---------- filtro de sermões por livro (pregadores com partes de sermões "### Livro c:v — título") ---------- */
+
+type Sermao = { livro: string; ordem: number; cap: number; vers: number; ref: string; titulo: string; html: string; parte: number };
+const cacheSermoes = new Map<string, Sermao[]>();
+const NOMES_ORDEM: [string, number][] = Object.entries(NOME_LIVRO).map(([a, nome]) => [nome, ORDEM_LIVRO[a]]);
+
+/** Todas as fichas de sermão do pregador, de todas as partes, em ordem bíblica. */
+function sermoesDe(l: Leitura): Sermao[] {
+  const pronto = cacheSermoes.get(l.id);
+  if (pronto) return pronto;
+  const lista: Sermao[] = [];
+  const nomes = [...NOMES_ORDEM].sort((a, b) => b[0].length - a[0].length);
+  l.partes.forEach((pt, parte) => {
+    if (!pt.html.includes("<h3")) return;
+    const doc = new DOMParser().parseFromString(`<div>${pt.html}</div>`, "text/html");
+    for (const h of Array.from(doc.querySelectorAll("h3"))) {
+      const t = (h.textContent || "").trim();
+      const tt = t.replace(/^Salmo\s/, "Salmos ");
+      const achado = nomes.find(([nome]) => tt.startsWith(nome + " "));
+      if (!achado) continue;
+      const resto = tt.slice(achado[0].length + 1);
+      const m = /^(\d+)(?::(\d+))?/.exec(resto);
+      if (!m) continue;
+      const sep = t.indexOf(" — ");
+      let html = h.outerHTML;
+      for (let el = h.nextElementSibling; el && !/^H[1-3]$/.test(el.tagName); el = el.nextElementSibling) html += el.outerHTML;
+      lista.push({
+        livro: achado[0], ordem: achado[1], cap: Number(m[1]), vers: Number(m[2] || 0),
+        ref: sep > 0 ? t.slice(0, sep) : t, titulo: sep > 0 ? t.slice(sep + 3) : "", html, parte,
+      });
+    }
+  });
+  lista.sort((a, b) => a.ordem - b.ordem || a.cap - b.cap || a.vers - b.vers);
+  cacheSermoes.set(l.id, lista);
+  return lista;
+}
+
+function filtroSermoes(l: Leitura): string {
+  const lista = sermoesDe(l);
+  const livros = new Map<string, number>();
+  for (const x of lista) livros.set(x.livro, (livros.get(x.livro) || 0) + 1);
+  return `<div class="filtros filtro-sermoes">
+      <label><span>Sermões por livro da Bíblia</span><select id="fs-livro"><option value="">Todos os livros (${lista.length})</option>${[...livros]
+        .map(([nome, q]) => `<option value="${escapeHtml(nome)}">${escapeHtml(nome)} (${q})</option>`)
+        .join("")}</select></label>
+      <label><span>Buscar sermão</span><input type="search" id="fs-busca" placeholder="Título ou versículo, ex.: 8:28, oração" autocomplete="off"></label>
+    </div>
+    <div id="fs-res" hidden></div>`;
+}
+
+function ligarFiltroSermoes(l: Leitura): void {
+  const sel = $("#fs-livro") as HTMLSelectElement | null;
+  const busca = $("#fs-busca") as HTMLInputElement | null;
+  const res = $("#fs-res") as HTMLElement | null;
+  const parte = $("#texto-parte") as HTMLElement | null;
+  if (!sel || !busca || !res || !parte) return;
+  const chave = `fs-${l.id}`;
+  const salvo = JSON.parse(sessionStorage.getItem(chave) || "{}") as { livro?: string; q?: string };
+  if (salvo.livro && [...sel.options].some((o) => o.value === salvo.livro)) sel.value = salvo.livro;
+  if (salvo.q) busca.value = salvo.q;
+  const aplicar = () => {
+    const livro = sel.value;
+    const q = norm(busca.value.trim());
+    sessionStorage.setItem(chave, JSON.stringify({ livro, q: busca.value }));
+    if (!livro && !q) {
+      res.hidden = true;
+      res.innerHTML = "";
+      parte.hidden = false;
+      return;
+    }
+    const achados = sermoesDe(l).filter((x) => (!livro || x.livro === livro) && (!q || norm(`${x.ref} ${x.titulo}`).includes(q)));
+    const onde = [livro, busca.value.trim() && `“${busca.value.trim()}”`].filter(Boolean).join(" · ");
+    res.innerHTML = `<p class="fs-conta"><b>${achados.length} ${achados.length === 1 ? "sermão" : "sermões"}</b> · ${escapeHtml(onde)} <button type="button" class="fs-limpar">Limpar filtro</button></p>
+      ${achados.length ? `<ul class="fs-indice">${achados.map((x, i) => `<li><a href="#fs-${i}" data-fs="${i}">${escapeHtml(x.ref)}</a>${x.titulo ? ` — ${escapeHtml(x.titulo)}` : ""}</li>`).join("")}</ul>` : "<p>Nenhum sermão encontrado.</p>"}
+      ${achados.map((x, i) => `<section class="fs-sermao" id="fs-${i}">${x.html}</section>`).join("")}`;
+    res.hidden = false;
+    parte.hidden = true;
+    res.querySelector(".fs-limpar")!.addEventListener("click", () => {
+      sel.value = "";
+      busca.value = "";
+      aplicar();
+      sel.focus();
+    });
+    for (const a of Array.from(res.querySelectorAll<HTMLAnchorElement>("a[data-fs]")))
+      a.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        document.getElementById(`fs-${a.dataset.fs}`)?.scrollIntoView({ block: "start", behavior: "smooth" });
+      });
+  };
+  sel.addEventListener("change", aplicar);
+  let t = 0;
+  busca.addEventListener("input", () => {
+    clearTimeout(t);
+    t = window.setTimeout(aplicar, 200);
+  });
+  if (sel.value || busca.value) aplicar();
+}
+
 function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras", voltarTxt = "Estudos de Livros", rotuloPadrao = "Livro"): void {
   const p = l.partes[n] ?? l.partes[0];
   n = l.partes.indexOf(p);
@@ -770,13 +868,15 @@ function vLeitura(l: Leitura, n: number, base = "leitura", voltar = "#leituras",
           .join("")}</ol>
       </nav>
       <article class="card prose livro-texto" id="texto">
-        ${p.html}
+        ${base === "pregador" && sermoesDe(l).length >= 20 && sermoesDe(l).some((x) => x.parte === n) ? filtroSermoes(l) : ""}
+        <div id="texto-parte">${p.html}</div>
         <nav class="paginacao">
           ${n > 0 ? `<a href="#${base}-${l.id}-p${n - 1}">← ${escapeHtml(l.partes[n - 1].titulo)}</a>` : "<span></span>"}
           ${n < l.partes.length - 1 ? `<a href="#${base}-${l.id}-p${n + 1}">${escapeHtml(l.partes[n + 1].titulo)} →</a>` : ""}
         </nav>
       </article>
     </div>`;
+  ligarFiltroSermoes(l);
   ligarRefs();
   const btPdf = $("#exportar-pdf") as HTMLButtonElement;
   btPdf.addEventListener("click", () =>
