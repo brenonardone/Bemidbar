@@ -1,13 +1,16 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*50 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*59 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Gênesis 1:1-5 — Luz natural e espiritual
+- Gênesis 1:3-4 — "Haja luz": a nova criação na alma
+- Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 - Gênesis 3:1 — A astúcia de Satanás
+- Gênesis 3:8-9 — Deus vem ao homem na viração do dia
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 7:1 — Justo diante de Deus
@@ -26,8 +29,11 @@
 - Gênesis 22:2 — A prova das provas: oferecer Isaque
 - Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
 - Gênesis 32:28 — Poder com Deus
+- Gênesis 32:28 — Poder com Deus
 - Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
 - Gênesis 39:2 — "O Senhor era com José"
+- Gênesis 39:2 — O Senhor era com José
+- Gênesis 39:2 — O Senhor era com José
 - Gênesis 46:1-4 — "Não temas descer ao Egito"
 - Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
 - Êxodo 7:12 — A vara de Arão tragou as varas deles
@@ -48,6 +54,7 @@
 - Números 6:22-27 — A bênção sacerdotal
 - Números 6:23-27 — O Senhor te abençoe e te guarde
 - Números 13:32; 14:6-7 — Os espias
+- Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
@@ -55,6 +62,8 @@
 - Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
 - Deuteronômio 33:25 — Como os teus dias, a tua força
+- Deuteronômio 33:25 — Como os teus dias, assim a tua força
+- Deuteronômio 33:25 — Força na medida de cada dia
 - Deuteronômio 33:27 — Por baixo estão os braços eternos
 
 ---
@@ -94,6 +103,68 @@
 
 ---
 
+### Gênesis 1:3-4 — "Haja luz": a nova criação na alma
+
+*[Quem pode resistir o Espírito Santo? | Sermão nº 2900 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=sSTGGnIvUT4) · 32:43 · Sermão nº 2900 (número dado pelo canal; confira) · texto lido: Gênesis 1:1-5; o título do vídeo não traz o texto*
+
+**Ideia central:** A primeira criação é figura da segunda: só a palavra soberana de Deus faz a luz brilhar no coração escuro do pecador.
+
+**Esboço homilético**
+- **Título:** Haja luz no coração
+- **Proposição:** A salvação é uma nova criação, obra de Deus do começo ao fim, e Ele guarda a luz que acendeu.
+
+1. **O estado da alma sem Deus** (v. 2) — Sem forma, vazia e em trevas.
+   - Vale para o ignorante e para o moralista criado ao som do evangelho.
+2. **O Espírito que se movia** (v. 2) — Obra secreta, como a ave que choca o ninho.
+   - Inquietação e desejo de luz já são sinais da sua operação.
+3. **O decreto divino: "Haja luz"** (v. 3)
+   - Necessária e precoce: mostra o pecado, o estado perdido e Cristo, o substituto.
+   - Divina e pela Palavra: pregar Cristo, não a nossa palavra; a escuridão não ajuda nem pede a luz.
+   - Instantânea e irresistível, como em Saulo no caminho de Damasco.
+4. **O olhar de Deus sobre a luz** (v. 4) — "Deus viu que a luz era boa".
+   - Ele vê a graça que pôs em nós, mesmo quando não a vemos, e a guarda.
+   - Como com Abraão e Raabe, Ele destaca a luz que criou, não as trevas.
+
+**Aplicações**
+- **Para a vida pessoal:** Se você tem desejo de Cristo, isso já veio de Deus; descanse nEle, não em você.
+- **Para a igreja:** Pregar a cruz e nada mais; orar "ó Deus, faze a tua obra", sem confiar no homem.
+- **Apelo:** Que o Senhor diga hoje "haja luz" ao pecador mais escuro, e que ele se volte para Cristo.
+
+**Frase:** "É melhor que Deus veja a graça em mim do que eu ver a graça em mim mesmo."
+
+---
+
+### Gênesis 1:4-5 — A luz é boa: separação e nomes certos
+
+*[A nova natureza nunca peca | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=xECvwSd5XTQ) · 29:33 · texto lido: Gênesis 1:1-5 (continuação do sermão sobre "haja luz")*
+
+**Ideia central:** A luz que Deus cria na alma é boa, entra em guerra com as trevas, separa o crente do mundo e o ensina a chamar as coisas pelo nome certo.
+
+**Esboço homilético**
+- **Título:** Deus viu que a luz era boa
+- **Proposição:** A nova natureza é obra boa de Deus, que divide, nomeia e durará para sempre.
+
+1. **A luz é boa** (v. 4) — Na origem, na semelhança e nos efeitos.
+   - Vem de Deus, é a natureza de Deus em nós; mostra perigo, pecado e Salvador.
+   - A nova natureza não peca (o pecado vem da velha) e nunca morre.
+2. **A separação divina** (v. 4) — "Deus separou a luz das trevas".
+   - Dentro: o conflito de Romanos 7; o crente é um "homem duplo".
+   - Fora: deixa a religião vazia e a companhia fútil; busca onde Cristo é pregado e ama os irmãos.
+3. **A nomeação divina** (v. 5) — Luz é dia, trevas é noite.
+   - Não suavizar o pecado, nem nos pais; o irmão caído só achou paz ao dizer "fiquei bêbado".
+   - Nunca fazer o mal para que venha o bem.
+4. **O dia sem noite** — O que é último dura para sempre; o crente não volta às trevas.
+
+**Aplicações**
+- **Para a vida pessoal:** Confesse o pecado pelo nome, sem rodeios; ande como filho da luz, com o rosto voltado para Cristo.
+- **Para a família:** Amar os pais sem desculpar o que neles é pecado.
+- **Para a igreja:** Não se contentar com prédio bonito e ação social sem evangelho; separar-se do mundo como Cristo, "fora do acampamento".
+- **Apelo:** Se isso é estranho para você, é necessário nascer de novo; só a nova criação sobrevive ao fogo final.
+
+**Frase:** "O certo nunca está errado e o errado nunca está certo."
+
+---
+
 ### Gênesis 3:1 — A astúcia de Satanás
 
 *[A Astúcia de Satanás contra tua Mente - Gênesis 3:1 | Charles Spurgeon | Sermão nº 2707](https://www.youtube.com/watch?v=7zWImjeLotw) · 40:14 · Sermão nº 2707 (número dado pelo canal; confira)*
@@ -125,6 +196,39 @@
 - **Apelo:** Não temas: resiste-lhe firme na fé e prevalecerás.
 
 **Frase:** "As ovelhas nunca estão tão seguras contra o lobo como quando estão perto do pastor."
+
+---
+
+### Gênesis 3:8-9 — Deus vem ao homem na viração do dia
+
+*[Uma noite assombrada por mil medos | Sermão nº 2900 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=SeWuHUZTl4Q) · 38:50 · Sermão nº 2900 (número dado pelo canal; confira)*
+
+**Ideia central:** Cedo ou tarde Deus vem a cada pecador, como veio a Adão: com paciência, com cuidado, com perguntas pessoais, e um dia como juiz.
+
+**Esboço homilético**
+- **Título:** "Onde estás?"
+- **Proposição:** Ninguém escapa do encontro com Deus; feliz quem o encontra agora, escondido em Cristo.
+
+1. **A paciência de Deus** (v. 8) — Ele esperou até a viração do dia.
+   - Deus não age no calor da emoção; tem prazer na misericórdia.
+   - Esperou 20, 40, 70 anos por muitos; sejamos pacientes uns com os outros.
+2. **O cuidado de Deus com os pecadores** — Não os deixou uma noite inteira em suspense.
+   - Veio antes da noite e trouxe a promessa da semente da mulher (Gn 3:15).
+3. **Como o Espírito desperta a consciência** (v. 9)
+   - Vem no momento de silêncio e fala pessoalmente: "Onde estás?"
+   - Mostra que o homem está perdido para Deus e o leva a confessar, sem pôr a culpa em outro.
+4. **Uma profecia do juízo** — Na viração do dia da vida, cada um terá uma entrevista particular com Deus.
+   - Ninguém poderá dar do seu azeite; o ímpio será condenado pela própria boca.
+5. **Para quem crê, um encontro de amor** — Ele virá ao entardecer, quando o trabalho terminar.
+   - Coberto pela justiça de Cristo, o crente responde: "Eis-me aqui".
+
+**Aplicações**
+- **Para a vida pessoal:** Não ouça o sermão para o vizinho; responda a Deus a pergunta "onde estás?" sobre a sua própria alma.
+- **Para a família:** Pais, tenham com os filhos a paciência que Deus tem com vocês.
+- **Para a igreja:** Não pegar o irmão pelo pescoço cobrando dívidas (Mt 18:28); suportar como Deus suporta.
+- **Apelo:** Prepare-se para a entrevista com Deus; ela pode estar marcada para esta noite. Entregue-se a Ele e não lute contra Ele.
+
+**Frase:** "Estou escondido no seu Filho; eu sou aceito no Amado."
 
 ---
 
@@ -735,6 +839,40 @@
 
 ---
 
+### Gênesis 32:28 — Poder com Deus
+
+*[Poder com Deus | C. H. Spurgeon | Sermão 2978](https://www.youtube.com/watch?v=6So5dHrGQp8) · 44:43 · Sermão nº 2978 (número dado pelo canal; confira)*
+
+**Ideia central:** O crente pode ter poder com Deus na oração, não por força ou mérito, mas por causa do que Deus é, do que prometeu e do que já fez.
+
+**Esboço homilético**
+- **Título:** Como um príncipe, lutaste com Deus
+- **Proposição:** Quem se aproxima de Deus fraco, crendo, obediente e importuno prevalece com ele e se torna bênção para outros.
+
+1. **O que esse poder não é** — não é força contra Deus, nem intelecto, nem palavras mágicas, nem mérito.
+   - Lutar contra o Criador é como a estopa contra a chama.
+   - Há mais poder na confissão do pecado do que na alegação de pureza.
+2. **De onde vem esse poder** — de algo que está em Deus.
+   - Da sua natureza compassiva: a nossa miséria move a sua piedade.
+   - Da sua promessa escrita, da relação de Pai ("Aba, Pai") e do que ele já fez: escolheu, redimiu e deu o Filho.
+3. **Como esse poder é exercido** — na oração, por certos homens.
+   - Pelos que se sabem fracos: Jacó venceu depois de ter a coxa tocada.
+   - Pelos que creem de forma simples, obedecem à Palavra e oram com seriedade, como Knox: "Dá-me a Escócia, ou eu morro".
+   - Pela importunação e pelas lágrimas: "chorou e lhe pediu mercê" (Os 12:4).
+4. **Para que serve esse poder** — para abençoar a nós e aos outros.
+   - Abraão por Ló, Moisés pelo povo do bezerro, Arão entre os vivos e os mortos.
+   - A igreja que orou tirou Pedro da prisão.
+
+**Aplicações**
+- **Para a vida pessoal:** Vá a Deus sem enfeites: como pobre pecador que confia só em Jesus, e não largue até ser abençoado.
+- **Para a família:** Chore em oração pelos filhos não convertidos até a bênção chegar.
+- **Para a igreja:** Os que oram com lágrimas são "a guarda de honra" da igreja; orem pelos irmãos que vivem como Ló.
+- **Apelo:** Busquem esse poder, segurem-no firme e andem humildes para que Deus não o tire.
+
+**Frase:** "Você é forte quando é fraco e está mais perto do céu quando pensa que está mais distante."
+
+---
+
 ### Gênesis 33:9,11 — "Tenho o suficiente": o contentamento de Esaú e o de Jacó
 
 *[Eu tenho o suficiente - Gênesis 33:9,11 | Charles Spurgeon | Sermão nº 2739](https://www.youtube.com/watch?v=8hEOsupGX-M) · 37:39 · Sermão nº 2739 (número dado pelo canal; confira)*
@@ -797,6 +935,72 @@
 - **Apelo:** leve a cruz de Cristo e você usará a coroa; peça ao Emanuel que esteja com você de agora em diante.
 
 **Frase:** "Seria infinitamente melhor estar na prisão com Deus do que no trono de Faraó sem Deus."
+
+---
+
+### Gênesis 39:2 — O Senhor era com José
+
+*[As Evidências de que Deus está Comigo | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=Nh_JhYW9XoE) · 35:28*
+
+**Ideia central:** A vida de José mostra as marcas de quem tem Deus consigo e o verdadeiro resultado dessa presença, que não é ausência de dor, mas prosperidade no melhor sentido.
+
+**Esboço homilético**
+- **Título:** As marcas de quem anda com Deus
+- **Proposição:** Quem tem o Senhor consigo vive diante dele, puro, diligente, manso, sábio e fiel, e recebe dele uma vida enobrecida.
+
+1. **As evidências da presença de Deus** — vistas em José.
+   - Viveu consciente de Deus: "pecaria contra Deus?" (Gênesis 39:9); deu a Deus o crédito.
+   - Pureza de coração: só os puros veem a Deus.
+   - Diligência onde estava: na cisterna, na casa de Potifar, na prisão e no governo.
+   - Mansidão e compaixão com os presos e com os irmãos.
+   - Sabedoria e silêncio: não acusou a mulher nem reclamou.
+   - Fidelidade à aliança: não se tornou egípcio e mandou levar seus ossos.
+2. **O que a presença de Deus não evitou** — ódio, tentação, calúnia, prisão e esquecimento.
+3. **O resultado da presença de Deus** (v. 2) — "veio a ser homem próspero".
+   - Livrou-o do pecado grave.
+   - Capacitou-o a agir com grandeza em cada lugar e a sustentar o mundo na fome.
+   - Deu-lhe uma vida feliz e porção dobrada: Efraim e Manassés.
+
+**Aplicações**
+- **Para a vida pessoal:** lembrar "Tu és Deus que me vê" diante da tentação; fazer bem o trabalho que está nas mãos, sem reclamar da posição.
+- **Para a família:** quem permanece fiel verá a mão do Senhor sobre os filhos e os netos.
+- **Para a igreja:** ao prosperar, não trocar a igreja simples do povo de Deus pela "da moda", como Demas; ser cego para as falhas dos irmãos.
+- **Apelo:** levar a cruz de Cristo com o seu povo para receber a coroa: "Ó Senhor, Emanuel, sê conosco".
+
+**Frase:** "Muitas vezes nos arrependemos do que falamos, mas raramente do silêncio que escolhemos."
+
+---
+
+### Gênesis 39:2 — O Senhor era com José
+
+*[O Segredo do Poder em tua Vida | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=nlRfYrqsiZI) · 27:42 · Spurgeon anuncia três partes (o fato, a causa e o resultado), mas o vídeo só desenvolve a primeira*
+
+**Ideia central:** A biografia interior de José cabe numa frase, "o Senhor era com José", e essa presença o acompanhou em cada fase da vida, boa ou ruim.
+
+**Esboço homilético**
+- **Título:** O segredo de uma vida: Deus com ele
+- **Proposição:** A Escritura descreve o homem como Deus o vê, e o que fez José foi a companhia do Senhor em casa, na escravidão, na tentação, na prisão e no palácio.
+
+1. **A Bíblia resume a vida numa frase** — o retrato é do coração, não da aparência.
+   - Abraão creu; Moisés era manso; José teve Deus com ele.
+   - As mesmas palavras descrevem Jesus (At 10:38): a meta é parecer com o Primogênito.
+2. **Deus com José na infância e na escravidão** — graça cedo, fidelidade longe de casa.
+   - Quem começa cedo com Cristo é acompanhado até o fim.
+   - Vendido e levado ao Egito, sua diligência abençoou a casa de Potifar.
+3. **Deus com José na tentação e na prisão** — firmeza no lugar escorregadio e consolo na calúnia.
+   - "Como cometeria eu tamanha maldade e pecaria contra Deus?" A fuga foi a verdadeira coragem.
+   - Na cela, como rolha de cortiça, voltou a subir: administrava a prisão.
+4. **Deus com José diante de Faraó e até a morte** — ousadia, sabedoria e fidelidade à aliança.
+   - Dá a Deus o crédito: "Não está isso em mim".
+   - Morre pedindo que levem seus ossos: escolhe o povo de Deus, não o Egito.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar como seria a minha biografia interior escrita por Deus; fugir das paixões da mocidade.
+- **Para a família:** jovens e crianças podem ouvir a voz de Deus cedo, como Samuel; pais devem incentivá-los.
+- **Para a igreja:** saudar uns aos outros com "o Senhor seja contigo", desejo que nenhum cristão rejeita.
+- **Apelo:** trabalhar e viver de forma que todos vejam que o Senhor está conosco, até o fim da vida.
+
+**Frase:** "Começam bem aqueles que começam cedo com Cristo."
 
 ---
 
@@ -1453,6 +1657,40 @@
 
 ---
 
+### Números 32:23 — O pecado de não fazer nada
+
+*[Teu pecado te encontrará | Sermão n° 1916 | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=FAzRHipka1A) · 53:21 · Sermão nº 1916 (número dado pelo canal; confira)*
+
+**Ideia central:** O texto não fala de assassinato nem de roubo, mas do pecado de omissão: Rúben e Gade queriam a terra sem lutar ao lado dos irmãos.
+
+**Esboço homilético**
+- **Título:** O vosso pecado vos há de achar
+- **Proposição:** O crente que fica parado enquanto os irmãos lutam peca contra o Senhor, e esse pecado de omissão o alcançará.
+
+1. **Qual era esse pecado** — não fazer: o pecado do povo de Deus que esquece sua parte na guerra santa.
+   - Ociosidade e comodismo: querer só sermões gostosos e nenhum trabalho.
+   - Egoísmo: "sou eu o guardador do meu irmão?"; quem não guarda pode destruir por negligência.
+   - Ingratidão: recebemos a luz por missionários, mártires e mães que oraram.
+   - Falsidade: batismo e entrada na igreja foram promessas de servir.
+   - Prejuízo aos outros: o membro frio é um iceberg que congela o jardim e desanima os irmãos.
+2. **O pecado principal nesse pecado** — "pecastes contra o Senhor".
+   - Desobediência ao "Ide e pregai"; quem ouve deve dizer "vem".
+   - Divide o povo entre zangões e operários; peca contra o Pai, o Filho e o Espírito.
+3. **A consequência** — "sabei que o vosso pecado vos há de achar".
+   - Na consciência, na vergonha e na fraqueza de quem nunca foi à batalha.
+   - Sem alegria na colheita que não ajudou a plantar e sem apetite pela Palavra.
+   - Na família: filhos nunca chamados à conversão crescem na impiedade.
+
+**Aplicações**
+- **Para a vida pessoal:** dar algo de volta a Deus: tempo, dinheiro, talento, oração.
+- **Para a família:** pais devem orar com cada filho e buscar sua conversão desde cedo.
+- **Para a igreja:** não ser membro só de nome; cada um que ouviu o evangelho deve proclamá-lo.
+- **Apelo:** que o aviso nos ache antes que o pecado nos ache; e que o ímpio estremeça, pois se o juízo começa pela casa de Deus, que será dele?
+
+**Frase:** "Cada homem ou é o guardador do seu irmão ou é o destruidor do seu irmão."
+
+---
+
 ### Deuteronômio 7:19-20 — Os vespões que Deus envia
 
 *[Mate o Pecado ou ele te Matará | Sermão 673 | C. H. Spurgeon | Deuteronômio 7:19,20](https://www.youtube.com/watch?v=wrJwjb2P09o) · 55:54 · Sermão nº 673 (número dado pelo canal; confira)*
@@ -1674,6 +1912,71 @@
 - **Apelo:** "o que você fará nas enchentes do Jordão?"; prepare-se para encontrar Deus.
 
 **Frase:** "Não amamos as noites, mas amamos as estrelas."
+
+---
+
+### Deuteronômio 33:25 — Como os teus dias, assim a tua força
+
+*[“Oh, Senhor, dá-me mais força | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=3Y_FAuITwq0) · 26:01 · o vídeo traz a primeira parte do sermão: a fraqueza que o texto supõe*
+
+**Ideia central:** A promessa de força para cada dia só brilha para quem desce ao poço da própria fraqueza, como as estrelas só aparecem de noite.
+
+**Esboço homilético**
+- **Título:** As estrelas que só aparecem de noite
+- **Proposição:** Nossa fraqueza abre espaço para Deus mostrar a sua força; por isso o crente precisa conhecer a sua fraqueza.
+
+1. **A noite e o inverno revelam belezas** — introdução.
+   - Sem a noite não veríamos as estrelas; sem o inverno, a neve.
+   - Nossos pecados abrem espaço para um Salvador; nossas fraquezas, para o Espírito.
+2. **A fraqueza provada no dever**
+   - O peso da responsabilidade ao começar, as mãos pesadas no meio, o medo de ter estragado a obra.
+   - O pregador sem palavras, o coração frio; "sem mim nada podeis fazer".
+3. **A fraqueza provada no sofrimento e no progresso**
+   - Uma coisa é falar da fornalha, outra é estar nela; a paciência é difícil.
+   - Ao tentar crescer, descobrimos que Deus nos faz "crescer para baixo".
+4. **A fraqueza provada na tentação**
+   - A árvore firme derrubada numa noite de vento; o calcanhar de Aquiles.
+   - Satanás conhece as passagens secretas do coração, como Dalila conheceu o de Sansão.
+
+**Aplicações**
+- **Para a vida pessoal:** descubra qual é o seu "calcanhar" (bebida, luxúria, lucro desonesto, raiva, inveja) e vista toda a armadura de Deus sem deixar juntas abertas.
+- **Para a família:** até a família pequena e as preocupações leves bastam para mostrar que precisamos da força de Deus.
+- **Para a igreja:** não confie em professantes "fortes"; quem pensa estar de pé, cuide para não cair.
+- **Apelo:** reconheça que você não é nada e confie inteiramente na força do Altíssimo.
+
+**Frase:** "Não amamos as noites, mas amamos as estrelas."
+
+---
+
+### Deuteronômio 33:25 — Força na medida de cada dia
+
+*[Não Há Desculpa para tua Fraqueza | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=u-LDyFYmX-A) · 30:45 · segunda parte do sermão iniciado em "Oh, Senhor, dá-me mais força"*
+
+**Ideia central:** A promessa "como os teus dias, assim a tua força" é garantida pelo Deus onipotente, medida para cada dia e larga o bastante para qualquer dia, até a morte e a eternidade.
+
+**Esboço homilético**
+- **Título:** A graça de segunda-feira na segunda-feira
+- **Proposição:** Deus dá força exatamente para o dia que vivemos, e nunca falta para quem é dele.
+
+1. **Uma promessa bem garantida** — Deus não emite notas que não possa pagar.
+   - O Criador que sustenta as estrelas e alimenta os corvos não se cansará.
+   - O Deus do mar Vermelho não tem o braço encurtado.
+2. **Uma promessa limitada**
+   - Não segundo os nossos desejos: fé de sobra seria maná que apodrece e nos daria orgulho.
+   - Não segundo os nossos medos: os problemas "fabricados em casa" não recebem graça.
+   - Não por semanas: força dia a dia, nem mais nem menos.
+3. **Uma promessa extensa e variável**
+   - Para os grandes dias: Jó recebeu graça crescente a cada notícia; Lutero entrou em Worms.
+   - Ela se adapta a cada mudança: tempestade, ladrões, rios, fogo, peste; Spurgeon, doente, recebeu força para pregar.
+4. **Uma promessa longa** — vale na velhice, no Jordão, na ressurreição e diante da face de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** pare de pedir graça para problemas que ainda não chegaram; peça a força de hoje e entregue o amanhã a Deus.
+- **Para a vida pessoal:** jovem ou tímido na fé, não tema seguir em frente nem se declarar de Cristo; o dia não será maior que a força.
+- **Para a igreja:** qualquer filho de Deus pode fazer o que outro já fez, se Deus lhe der a força.
+- **Apelo:** quem não tem Deus verá a força diminuir e os dias pesarem; o que fará nas enchentes do Jordão? Prepare-se para encontrá-lo.
+
+**Frase:** "A cama da graça nunca é menor do que um homem pode se esticar nela."
 
 ---
 

@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*103 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*113 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -14,6 +14,7 @@
 - Isaías 26:9 — Com minha alma te desejei de noite
 - Isaías 33:20-23 — A tenda que não será removida
 - Isaías 35:3 — Fortalecei as mãos fracas
+- Isaías 35:3 — Fortalecei as mãos fracas
 - Isaías 36:5 — Agora, em quem confias?
 - Isaías 38:17 — Amargura que traz paz
 - Isaías 40:6-8 — O Espírito que faz murchar
@@ -26,6 +27,7 @@
 - Isaías 43:2 — O caminho de fogo do povo de Deus
 - Isaías 43:10 — Vós sois as minhas testemunhas
 - Isaías 45:19 — Dez razões por que Deus ouvirá a sua oração
+- Isaías 45:19 — "Não disse: buscai-me em vão"
 - Isaías 45:22 — Olhem para mim e sejam salvos
 - Isaías 48:10 — Escolhido na fornalha da aflição
 - Isaías 50:10 — Seguindo Jesus nas trevas
@@ -33,6 +35,7 @@
 - Isaías 51:12-13 — Medos desnecessários
 - Isaías 52:2 — Um chamado aos deprimidos
 - Isaías 53:10 — O prazer do Senhor prosperará em sua mão
+- Isaías 53:10 — A agonia do Salvador
 - Isaías 54:1 — Canta, ó estéril
 - Isaías 54:11-12 — A tempestade não será o fim
 - Isaías 55:8-9 — Deus não perdoa como nós
@@ -43,6 +46,7 @@
 - Isaías 61:3 — Beleza em vez de cinzas
 - Isaías 62:6-7 — Não deem descanso a Deus
 - Isaías 64:3 — Ore e espere maravilhas
+- Isaías 64:6-8 — Todos nós somos como o imundo
 - Isaías 65:5 — O pecado que se veste de santidade
 - Isaías 66:2 — Os que tremem da Palavra
 - Jeremias 4:20, 30 — Tendas destruídas de repente
@@ -52,6 +56,7 @@
 - Jeremias 6:29 — Os foles se queimaram
 - Jeremias 14:3-4, 22 — Portanto, esperamos em ti
 - Jeremias 14:7 — Faze-o por amor do teu nome
+- Jeremias 15:16 — Achadas as tuas palavras, logo as comi
 - Jeremias 15:16 — Achadas as tuas palavras, logo as comi
 - Jeremias 17:1 — O pecado gravado com ponta de diamante
 - Jeremias 17:12-14 — Um trono glorioso é o nosso refúgio
@@ -69,6 +74,8 @@
 - Jeremias 50:6 — Esqueceram o seu lugar de repouso
 - Lamentações 3:12-13 — As flechas de Satanás e as flechas de Deus
 - Lamentações 3:21 — A memória que dá esperança
+- Lamentações 3:28 — Assente-se solitário e fique em silêncio
+- Lamentações 3:29 — Ponha a boca no pó
 - Lamentações 3:58 — Tu defendeste a causa da minha alma
 - Ezequiel 15:1-2 — A videira sem fruto
 - Ezequiel 16:5-6 — "Vive!": a graça que encontra o bebê abandonado
@@ -86,6 +93,7 @@
 - Daniel 9:19 — Ó Senhor, ouve; ó Senhor, perdoa
 - Daniel 11:32-33 — O povo que conhece o seu Deus
 - Daniel 11:32 — O povo que conhece o seu Deus
+- Daniel 11:32-33 — O povo que conhece o seu Deus
 - Oseias 2:14 — Eu a atrairei e lhe falarei ao coração
 - Oseias 3:5 — Temer o Senhor e a sua bondade
 - Oseias 6:1-2 — Ele despedaçou e nos sarará
@@ -106,9 +114,11 @@
 - Naum 1:7 — O Senhor é bom, fortaleza no dia da angústia
 - Habacuque 1:3 — Por que me mostras a iniquidade?
 - Sofonias 3:2 — Quatro acusações e quatro consolos escondidos
+- Sofonias 3:17 — O Senhor teu Deus está no meio de ti
 - Zacarias 4:10 — Não despreze o dia dos pequenos começos
 - Zacarias 7:5-6 — Foi para mim que jejuastes?
 - Zacarias 12:10 — Olharão para aquele a quem traspassaram
+- Malaquias 3:6 — A imutabilidade de Deus
 
 ---
 
@@ -363,6 +373,38 @@
 - **Apelo:** clamar pelo Espírito Santo para fortalecer, "pois sem ele tudo é em vão".
 
 **Frase:** "A legião que ora é a legião que troveja."
+
+---
+
+### Isaías 35:3 — Fortalecei as mãos fracas
+
+*[Desânimo Espiritual | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=Vya8sgFWqzY) · 20:05 · das três partes anunciadas (a importância das mãos e dos joelhos, o dano de tê-los fracos e as suas causas), o vídeo traz só a primeira*
+
+**Ideia central:** Os fortes devem cuidar com ternura dos crentes desanimados, porque mãos e joelhos fracos tiram a força do serviço e da oração.
+
+**Esboço homilético**
+- **Título:** Mãos fracas e joelhos vacilantes
+- **Proposição:** Quem tem mais coragem deve sustentar os tímidos, pois a caminhada para o céu exige mãos e joelhos firmes.
+
+1. **O dever de cuidar dos filhos da tristeza** — há os melancólicos, os esmagados e os desiludidos.
+   - O forte não seja leão contra os cervos tímidos; leve os feridos para a retaguarda.
+   - A conversão muda o caráter, mas não tira de uma vez a fraqueza do corpo e o temperamento.
+2. **Mãos e joelhos mostram o medo do coração** — as mãos caem e os joelhos tremem.
+   - Às vezes o medo não se esconde mais, e o aflito se afasta como a corça ferida.
+3. **Mãos para servir e joelhos para orar** — a fé leva ao serviço ativo.
+   - Cristo não carrega os seus ao céu deitados: dá vida e manda usá-la (Fp 2:12-13).
+   - Com joelho fraco, o lugar de oração vira casa de pranto.
+   - A mão da fé segura o céu; o pé firme despreza as honras e ameaças da terra.
+4. **No Monte Dificuldade é preciso subir de mãos e joelhos** — como o Cristão de Bunyan.
+   - De joelhos na oração e com as mãos na promessa, subimos devagar, mas subimos.
+
+**Aplicações**
+- **Para a vida pessoal:** Se o medo enfraqueceu a sua oração, agarre-se a uma promessa, mesmo que suba devagar.
+- **Para a família:** Trate os tímidos da casa como você gostaria de ser tratado na sua hora de desânimo.
+- **Para a igreja:** O texto é ordem especial ao pastor: consolar com óleo e vinho os crentes que vivem duvidando.
+- **Apelo:** "Fortalecei as mãos fracas e firmai os joelhos vacilantes" (Is 35:3).
+
+**Frase:** "Nossos lugares de oração são Betéis ou Boquins: a casa de Deus ou a casa do pranto."
 
 ---
 
@@ -759,6 +801,37 @@
 
 ---
 
+### Isaías 45:19 — "Não disse: buscai-me em vão"
+
+*[Por que Deus nos Ordena Orar? | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=5LsV5Ko8iq4) · 37:16*
+
+**Ideia central:** É impossível que alguém busque a Deus com sinceridade, do jeito que Ele mandou, e não encontre misericórdia; Spurgeon dá "dez golpes" na incredulidade que diz o contrário.
+
+**Esboço homilético**
+- **Título:** Ninguém busca a Deus em vão
+- **Proposição:** O caráter de Deus, Suas promessas, a obra de Cristo e o próprio evangelho garantem que a oração sincera será ouvida.
+
+1. **Seria crueldade ordenar a oração inútil** — como mandar arar a rocha ou puxar o balde de um poço seco.
+   - Quem ora estaria pior que quem não ora, e Deus seria autor de miséria desnecessária.
+   - A oração é obra de Deus no homem; o Espírito não escreve pedidos que o Pai vai rejeitar.
+2. **Nem os homens agiriam assim** — o rico que chama mendigos para zombar deles; o hospital que recebe o caso desesperado.
+3. **O Deus que ouve a oração é o Seu memorial** — o que o distingue de Baal no Carmelo.
+   - A resposta pode demorar, mas "os navios do céu" trazem carga mais rica.
+4. **As promessas e as provisões de Deus** — de Jó a Tiago: "pedi e dar-se-vos-á".
+   - O sangue, o lado aberto, o Mediador, o Intercessor, a aliança e o Espírito: tudo seria em vão.
+5. **Sem oração ouvida, o evangelho cai** — a pregação seria vã e a esperança do crente acabaria.
+   - O inferno zombaria de uma alma que orou e se perdeu; mas não haveria lugar para quem ora no inferno.
+
+**Aplicações**
+- **Para a vida pessoal:** se você está sob convicção de pecado e acha que Deus não o ouvirá, continue clamando em nome de Jesus; duvidar disso desonra a Deus.
+- **Para a família:** a história de uma mulher crente que, ao morrer, disse que oraria até no inferno, ensina que quem ora pertence ao céu.
+- **Para a igreja:** pregue com ousadia que ainda que os pecados sejam como a escarlata, ficarão brancos; esse é o evangelho que vale pregar.
+- **Apelo:** como Jael com o prego, que Deus derrube aos seus pés o Sísera da incredulidade.
+
+**Frase:** "Os navios do céu podem fazer uma longa viagem, mas apenas para trazer uma carga mais rica."
+
+---
+
 ### Isaías 45:22 — Olhem para mim e sejam salvos
 
 *[Você Está Olhando Para o Lugar Errado - Isaías 45:22 | Charles Spurgeon](https://www.youtube.com/watch?v=YXpAhUpA444) · 49:09 · Sermão nº 60 (número dado pelo canal na narração; confira)*
@@ -983,6 +1056,38 @@
 - **Apelo:** crer em Jesus, alistar-se do lado dele e lutar até o fim.
 
 **Frase:** "Se não fazemos o progresso que gostaríamos de fazer, ao menos estamos do lado que progride."
+
+---
+
+### Isaías 53:10 — A agonia do Salvador
+
+*[Agonia Mental | Sermão 173 |C. H. Spurgeon (1834 -1892)](https://www.youtube.com/watch?v=5igleexoUEw) · 41:21 · Sermão nº 173 (número dado pelo canal; confira)*
+
+**Ideia central:** A morte de Cristo nasceu da vontade amorosa do Pai, foi um sacrifício substitutivo real pelos eleitos e terá com certeza todos os seus frutos.
+
+**Esboço homilético**
+- **Título:** "Ao Senhor agradou moê-lo"
+- **Proposição:** Cristo sofreu sob a mão do Pai como oferta pelo pecado, e por isso verá a sua descendência e a vontade do Senhor prosperará.
+
+1. **A origem da morte de Cristo** (v. 10) — "ao Senhor agradou moê-lo".
+   - Os homens foram culpados, mas por trás estava o decreto do Pai (At 2:23).
+   - Cristo não morreu para tornar Deus amoroso, mas porque Deus é amor (Jo 3:16): o Pai fez o que Abraão só fez em intenção.
+   - Daí a agonia maior que a dos mártires: o Pai escondeu o rosto ("Por que me desamparaste?").
+2. **A razão da morte de Cristo** — "quando der ele a sua alma como oferta pelo pecado".
+   - Substituto: na cruz estava, nele, toda a igreja.
+   - Sofreu de fato o equivalente ao inferno de todos os eleitos; não devemos mais nada à justiça de Deus.
+   - Uma expiação limitada e eficaz, não universal e ineficaz (cita John Owen); quem sente falta de Cristo e o deseja tem prova de que ele morreu por si.
+3. **Os efeitos da morte de Cristo** — certos, não possíveis.
+   - "Verá a sua posteridade": nenhuma gota de sangue desperdiçada.
+   - "Prolongará os seus dias": ressuscitou e reina.
+   - "A vontade do Senhor prosperará": o mundo será redimido e Cristo será honrado de polo a polo.
+
+**Aplicações**
+- **Para a vida pessoal:** Descanse na substituição: Deus não pune o mesmo pecado duas vezes, em Cristo e em quem crê.
+- **Para a igreja:** Fixar os olhos no Calvário, para onde olham os santos do passado, os anjos e os redimidos.
+- **Apelo:** Você se sente pecador e deseja Cristo? Diga "nada em minhas mãos eu trago; simplesmente à tua cruz me apego".
+
+**Frase:** "Jesus Cristo não morreu para tornar Deus amoroso; ele morreu porque Deus é amor."
 
 ---
 
@@ -1300,6 +1405,39 @@
 - **Apelo:** comece a orar agora e espere maravilhas, até pelas pessoas mais improváveis.
 
 **Frase:** "Aflições santificadas são promoções espirituais."
+
+---
+
+### Isaías 64:6-8 — Todos nós somos como o imundo
+
+*[Você Suportaria Conhecer a Si Mesmo? | Sermão nº 437 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=8X3dflrrg3w) · 52:54 · Sermão nº 437 (número dado pelo canal; confira)*
+
+**Ideia central:** Ninguém vem a Cristo sem antes se ver perdido; quem se vê imundo diante de Deus tem súplicas que o levam ao Salvador.
+
+**Esboço homilético**
+- **Título:** O retrato do pecador diante de Deus
+- **Proposição:** O Espírito mostra ao homem a sua total ruína para que ele deixe toda confiança própria e se lance em Jesus.
+
+1. **A visão que toda alma salva tem de si** (v. 6-7) — sem desculpas, sem pôr a culpa nos outros.
+   - "Como o imundo": a própria fonte está contaminada, como o leproso.
+   - "Nossas justiças, trapos de imundícia": há pecado até nas orações e lágrimas.
+   - "Murchamos como a folha": as resoluções não resistem, e o vento da tentação nos leva.
+   - "Ninguém invoca o teu nome": a incapacidade de orar, e o rosto de Deus escondido.
+2. **Os perigos de quem se conhece, mas ainda não achou Cristo** — não parar aí.
+   - Não basta saber: é preciso sentir, lamentar e ser liberto.
+   - Cuidado com o arrependimento sem lágrimas que peca e se "arrepende" sem mudar.
+   - O consolo não está na doença, mas no remédio.
+3. **As súplicas da alma culpada** (v. 8) — "tu és nosso Pai; nós, o barro".
+   - Ao Pai: perdoa o teu filho errante.
+   - Ao Oleiro: faze de mim o que quiseres.
+   - A maior: "Cristo Jesus veio ao mundo para salvar os pecadores" (1Tm 1:15).
+
+**Aplicações**
+- **Para a vida pessoal:** Reforme-se quanto puder, mas não confunda reforma com regeneração: o leopardo precisa ser feito de novo.
+- **Para a igreja:** O púlpito que exalta a dignidade do homem caído não conhece o primeiro trabalho do Espírito; ore por conversões.
+- **Apelo:** Ainda há esperança deste lado da porta do inferno: olhe para Jesus que morreu e vive, e você será salvo.
+
+**Frase:** "Devemos atravessar a sala de despojamento antes de entrar na sala de vestir."
 
 ---
 
@@ -1631,6 +1769,36 @@ Introdução: Jerusalém era falsa com o próximo, com os juramentos, com o casa
 - **Apelo:** quem ainda não crê, confie em Jesus crucificado esta noite para ser chamado pelo seu nome.
 
 **Frase:** "Se vocês podem deixá-lo, vocês nunca o conheceram."
+
+---
+
+### Jeremias 15:16 — Achadas as tuas palavras, logo as comi
+
+*[A Vida Secreta da Alma | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=oJ9CkLifDFo) · 46:55 · o vídeo trata só da vida secreta; a vida pública ("pelo teu nome sou chamado") é anunciada, mas não desenvolvida*
+
+**Ideia central:** O segredo de uma vida cristã firme, como a de Jeremias, é a recepção interior da Palavra: achá-la, comê-la e alegrar-se nela.
+
+**Esboço homilético**
+- **Título:** O óleo escondido que mantém o fogo aceso
+- **Proposição:** Quem acha, come e se alegra na Palavra de Deus permanece fiel na perseguição, porque a verdade passa a fazer parte do seu ser.
+
+1. **Achar a Palavra** — não novas revelações, mas a Bíblia concluída.
+   - Ler com hábito e devagar, um livro inteiro, não "na velocidade de um trem".
+   - Entender o sentido, pedindo luz ao Espírito, que é o autor.
+   - Achar a promessa certa para o nosso caso, como a chave certa da fechadura, sem fugir das passagens que repreendem.
+2. **Comê-la** — guardar a verdade dentro de si.
+   - Dar-lhe valor e nutrir-se dela, não só admirá-la ou fazer sermão.
+   - União íntima: a verdade comida não pode ser arrancada, como o diamante engolido.
+   - Muitas faltas dos crentes vêm de fraqueza do sangue: falta de Palavra.
+3. **Alegrar-se nela** — "gozo e alegria para o coração".
+   - Nas horas de pressão, as doutrinas da graça são tutano e gordura para a alma.
+
+**Aplicações**
+- **Para a vida pessoal:** separar uma hora fixa para ler a Bíblia, ler livros inteiros e meditar, e ler também o capítulo que nos incomoda.
+- **Para a igreja:** nenhum livro religioso deve tomar o lugar da Escritura; beber direto da fonte, não só dos copos dos pregadores.
+- **Apelo:** atar o evangelho ao coração, achando, comendo e alegrando-se na Palavra.
+
+**Frase:** "Se você pode deixá-lo, nunca o conheceu."
 
 ---
 
@@ -2130,6 +2298,68 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** olhe para Cristo como está, sujo e culpado, e confie nEle para salvá-lo.
 
 **Frase:** "Se você perdeu tudo, menos Deus, então restou-lhe tudo, pois Deus é tudo."
+
+---
+
+### Lamentações 3:28 — Assente-se solitário e fique em silêncio
+
+*[Pratique o Silêncio Submisso | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=9Jr6fM0M0hU) · 31:32 · texto lido: Lamentações 3:27-29 (o mesmo do vídeo "Tão orgulhoso quanto Lúcifer"; aqui, outra parte do sermão)*
+
+**Ideia central:** Na angústia do pecado ou da aflição, o caminho da paz é ficar a sós com Deus e calar-se diante dele em submissão.
+
+**Esboço homilético**
+- **Título:** A solidão santa e o silêncio submisso
+- **Proposição:** Quem busca a salvação, ou o crente aflito, deve sentar-se sozinho diante de Deus e guardar silêncio, até que venha a esperança.
+
+1. **A solidão santa** (v. 28) — "assente-se solitário"; vivemos em bandos e nossa vida espiritual fica rasa.
+   - Para estudar o próprio caso à luz de Deus: tomar a "latitude e longitude" da alma.
+   - Para examinar as Escrituras, "o mapa do caminho para a glória".
+   - Para falar com Deus: "Sonda-me, ó Deus" (Salmo 139:23).
+   - Para evitar distrações: soprar a primeira faísca depois do sermão, sem conversa frívola.
+2. **O silêncio submisso** (v. 28) — "e fique em silêncio".
+   - Silêncio da conversa fiada: quem está à beira do inferno não deve brincar.
+   - Silêncio das desculpas: "não é o pecado que te atormenta, és tu que vais atrás dele".
+   - Silêncio das queixas contra Deus: o restolho não luta com as chamas.
+   - Silêncio de todo mérito: ser como vaso virado, sem uma gota de justiça própria.
+   - Silêncio das palavras ousadas: Pedro devia ter calado; Demóstenes cobrava em dobro para ensinar a calar.
+
+**Aplicações**
+- **Para a vida pessoal:** reservar um tempo diário a sós para examinar o coração, ler a Bíblia e orar.
+- **Para a vida pessoal:** fugir dos lugares e companhias que alimentam o pecado: "quem não quer se molhar não sai na chuva".
+- **Para a igreja:** ao sair do culto tocado pela Palavra, ir para casa em silêncio para guardar a impressão.
+- **Apelo:** cinco minutos sinceros a sós com Deus podem ser o momento decisivo da vida, como o "levantar-me-ei e irei ter com meu pai".
+
+**Frase:** "Aquele silêncio que é o gelo da boca é o degelo da alma."
+
+---
+
+### Lamentações 3:29 — Ponha a boca no pó
+
+*[Tão orgulhoso quanto Lúcifer | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=L-JKmc6xuDo) · 22:41 · texto lido: Lamentações 3:27-29; no fim, um resumo de Lamentações 3:1-33 e 55-58*
+
+**Ideia central:** A porta do céu é larga para o maior pecador, mas tão baixa que o orgulho não passa; quem se humilha até o pó encontra esperança.
+
+**Esboço homilético**
+- **Título:** Com a boca no pó
+- **Proposição:** Muitos não acham paz com Deus porque ainda não se abaixaram o bastante; na humilhação há esperança.
+
+1. **Confessar o pecado de verdade** — a Deus, no quarto fechado, sem termos vagos nem desculpas.
+   - "Deus, tem misericórdia de mim, pecador"; deixar o bisturi entrar na ferida.
+2. **Deixar de se comparar e de criticar os outros** — "eu nunca fui tão mau quanto fulano" é o orgulho de Lúcifer.
+   - O verdadeiro penitente se vê como o pior e pensa: "se fosse tentado como ela, eu faria pior."
+3. **Reconhecer a própria nulidade diante de Deus** — sem nada a reclamar; "tu és justo quando julgas".
+4. **O caminho da tristeza que leva à paz** (Lamentações 3)
+   - A convicção do pecado: trevas, ossos quebrados, flechas nas entranhas, oração que parece não passar (v. 1-17).
+   - A esperança que sobrevive: "As misericórdias do Senhor são a causa de não sermos consumidos" (v. 22-25).
+   - "O Senhor não rejeitará para sempre" (v. 31); ele ouviu da masmorra, defendeu a causa e redimiu a vida (v. 55-58).
+
+**Aplicações**
+- **Para a vida pessoal:** entrar no quarto hoje e confessar a Deus, uma a uma, as omissões e os pecados cometidos.
+- **Para a vida pessoal:** não se apoiar em abstinência, boas obras ou ofertas para diminuir a culpa.
+- **Para a igreja:** não desprezar quem caiu publicamente; olhar para o próprio coração.
+- **Apelo:** quem buscou e não achou paz, afunde ainda mais diante de Deus: com a boca no pó, há esperança.
+
+**Frase:** "A porta do céu é tão larga que o maior pecador pode entrar, mas tão baixa que o orgulho nunca passa."
 
 ---
 
@@ -2662,6 +2892,38 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** Não se contente em ser salvo no escuro; busque conhecer a Deus e dizer com firmeza "meu Deus".
 
 **Frase:** "Eu sei o suficiente sobre veneno sem bebê-lo, e o suficiente sobre pecado sem me lançar nele."
+
+---
+
+### Daniel 11:32-33 — O povo que conhece o seu Deus
+
+*[Conhecimento Mortal, Venenoso, Infeccioso | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=3OuAv0LcWuc) · 24:46 · o vídeo desenvolve só a primeira das cinco divisões anunciadas*
+
+**Ideia central:** O conhecimento que vale é conhecer a Deus como o *nosso* Deus; esse conhecimento torna o povo forte para grandes feitos.
+
+**Esboço homilético**
+- **Título:** O povo que conhece o seu Deus será forte
+- **Proposição:** Nem todo conhecimento é bom, mas conhecer a Deus, revelado na Escritura e em Cristo, é a mais alta sabedoria.
+
+1. **Nem todo conhecimento é bom** (introdução) — como o ar, o alimento e a água, há conhecimento sadio e conhecimento venenoso.
+   - A árvore do conhecimento estava no paraíso e o arruinou.
+   - Julgue o conhecimento pela fonte, pelo caráter e pelo uso: "sei o suficiente sobre o pecado sem me lançar nele".
+2. **Um conhecimento especial: conhecer a Deus** (v. 32) — só o que ele quis revelar.
+   - Um só Deus em três pessoas: o Pai que recebe o pródigo, o Filho Deus e homem, o Espírito que põe ordem no caos da alma.
+   - Todos os atributos, sem mutilação: amor e justiça, onipresença, onipotência, soberania.
+3. **Conhecer a Deus nas suas obras e no seu plano** — criação, providência, Mar Vermelho, Débora, Senaqueribe, a volta do cativeiro.
+   - A vida de Cristo como o primeiro estudo do cristão, do berço à ascensão.
+   - Entender o plano da salvação, da eleição à segunda vinda: "não se contente em ser salvo no escuro".
+4. **"O seu Deus"** — conhecer a Deus como próprio, pela aliança, pela promessa e pela fé.
+   - Como Tomé: "Senhor meu e Deus meu".
+5. **Divisões anunciadas e não desenvolvidas no vídeo:** a força que esse conhecimento dá, como obtê-lo, o seu perigo e o dever de espalhá-lo (v. 33).
+
+**Aplicações**
+- **Para a vida pessoal:** Não pare nos rudimentos; estude a Bíblia até conhecer bem a Cristo e o plano da salvação.
+- **Para a igreja:** Os novos membros precisam ser ensinados; quem entende deve instruir a muitos.
+- **Apelo:** Que todos sejam parte do povo que pode dizer "meu Deus".
+
+**Frase:** "Não é seu dever compreender, mas aprender das verdades."
 
 ---
 
@@ -3311,6 +3573,42 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Sofonias 3:17 — O Senhor teu Deus está no meio de ti
+
+*[O Silêncio do Amor de Deus | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=droflyNFzsE) · 34:01 · texto lido: Sofonias 3:16-18; o sermão se concentra no v. 17*
+
+**Ideia central:** Nos piores momentos, o consolo da igreja é o próprio Deus: presente, poderoso para salvar, alegre com o seu povo, descansando no seu amor e cantando sobre os remidos.
+
+**Esboço homilético**
+- **Título:** O Deus que canta sobre o seu povo
+- **Proposição:** Porque o Senhor está no meio de nós e se alegra em nós, não devemos temer nem afrouxar as mãos.
+
+1. **O Senhor teu Deus, o Poderoso, está no meio de ti**
+   - Jeová imutável é todo nosso; tendo Deus, temos mais que todas as coisas.
+   - Ele está perto: Emanuel, Cristo entre os candeeiros, o Espírito na igreja.
+   - Ele salvará: oremos por avivamento, como nos dias de Whitfield.
+2. **Ele se deleitará em ti com alegria**
+   - Deus se alegra na igreja imperfeita, vendo-a como será em Cristo.
+   - O pai do pródigo se alegrava enquanto o filho chorava.
+3. **Calar-se-á por seu amor** — "descansará" e "ficará em silêncio" no seu amor.
+   - Amor imutável; a mãe que lava o rosto do filho que chora.
+   - O silêncio de Deus nas orações não é ira, mas amor; a recusa também é amor.
+4. **Regozijar-se-á em ti com júbilo** — Deus cantando, como o noivo sobre a noiva.
+   - A criação não o fez cantar; a redenção, que lhe custou o Filho, sim.
+5. **O que isso pede de nós** (v. 14 e 16)
+   - Ser felizes: só o rouxinol canta no escuro.
+   - Não temer: se o Capitão assobia, o passageiro fica em paz.
+   - Não afrouxar as mãos: planejar e esperar grandes coisas de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** quando Deus parecer calado diante da sua oração, entenda que é o silêncio do amor, não da ira.
+- **Para a igreja:** em tempos de oposição, redobrem as orações, as ofertas e o trabalho; preocupem-se mais com conversões do que com organizações.
+- **Apelo:** quem está fora de Cristo, venha a Jesus, confie nele e viva para ele nesta geração.
+
+**Frase:** "Qualquer pardal pode cantar à luz do dia; só o rouxinol pode cantar na escuridão."
+
+---
+
 ### Zacarias 4:10 — Não despreze o dia dos pequenos começos
 
 *[Encorajamento para os Deprimidos - Zacarias 4:10 | Charles Spurgeon | Sermão nº 3489](https://www.youtube.com/watch?v=6VoDBgUAiUg) · 39:16 · Sermão nº 3489 (confira)*
@@ -3400,3 +3698,34 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** vir como está, com a dureza e tudo, e olhar para Jesus agora, pois nesse olhar há perdão e um coração novo.
 
 **Frase:** "A cruz é o martelo de amor de Deus, com o qual ele golpeia os corações dos homens."
+
+---
+
+### Malaquias 3:6 — A imutabilidade de Deus
+
+*[The Immutability of God ( Malachi 3:6. ) - C. H. Spurgeon - Sermon 1](https://www.youtube.com/watch?v=PSxcXQFvTHs) · 47:33 · Sermão nº 1 (número dado pelo canal; confira) · narração em inglês*
+
+**Ideia central:** Deus não muda em nada, e é por isso, e só por isso, que os filhos de Jacó não são consumidos.
+
+**Esboço homilético**
+- **Título:** "Eu, o Senhor, não mudo"
+- **Proposição:** A imutabilidade de Deus humilha, alarga e consola a alma, e garante a preservação do seu povo.
+
+1. **Um Deus que não muda** (v. 6) — o estudo próprio do eleito de Deus é Deus.
+   - Não muda na essência (nem pela encarnação), nos atributos, nos planos e nas promessas.
+   - Também não muda nas ameaças ("quem não crer será condenado") nem nos objetos do seu amor.
+   - Provas: a ideia de Deus, a sua perfeição, a sua infinidade e a história (Filístia, Edom, Babel). O caso de Ezequias não é mudança: Deus já previra Manassés.
+2. **Quem se beneficia: os filhos de Jacó** — como reconhecê-los.
+   - Eleitos ("amei Jacó"), com direitos e títulos de filhos, e que tiveram manifestações de Deus (Betel, Maanaim, Peniel).
+   - Homens muito provados, como Jacó, e de caráter marcado pela fé e pela oração.
+3. **O benefício: não são consumidos** — nem no inferno nem nesta vida.
+   - Guardados à beira do precipício do pecado, de si mesmos e da ira de um Pai muito provocado.
+   - Ele os amou sem obras; as más obras não rompem esse amor.
+
+**Aplicações**
+- **Para a vida pessoal:** Deite-se de corpo inteiro sobre a promessa; quem só fica em pé sobre ela cai com o vento.
+- **Para a família:** A mãe ocupada demais para orar tinha tempo para se vestir; há tempo para tudo o que se quer de fato.
+- **Para a igreja:** Amigos, pastores e bens podem mudar: ensine o povo a firmar-se no único coração que não muda.
+- **Apelo:** Ao que vive sem oração: vive sem Cristo; a ameaça de Deus é tão imutável quanto a sua promessa.
+
+**Frase:** "Há um coração que nunca pode mudar: o coração de Deus."

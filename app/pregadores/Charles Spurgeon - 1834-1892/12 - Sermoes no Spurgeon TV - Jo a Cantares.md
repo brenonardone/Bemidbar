@@ -1,11 +1,12 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*53 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*57 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
+- Jó 1:8 — Observaste o meu servo Jó?
 - Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 3:23 — A pergunta da mente abatida
@@ -32,6 +33,9 @@
 - Jó 34:33 — Nunca é sábio discutir com Deus
 - Jó 36:5 — Deus é grande e não despreza ninguém
 - Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
+- Jó 40:4 — O pecado que habita em nós
+- Jó 40:4 — Eis que sou vil
+- Jó 40:4 — Eis que sou vil: a corrupção do coração
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
 - Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
@@ -59,6 +63,39 @@
 - Cantares 6:13 — Dois exércitos dentro do crente
 - Cantares 8:5 — Subindo do deserto, apoiada no Amado
 - Cantares 8:6 — O amor é forte como a morte
+
+---
+
+### Jó 1:8 — Observaste o meu servo Jó?
+
+*[Como Satanás te Observa | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=0ub-jb1XRE0) · 30:19 · o vídeo traz a primeira parte do sermão (como Satanás considera o povo de Deus)*
+
+**Ideia central:** Satanás observa os santos com espanto, inveja e malícia, mas Deus permite essa vigilância para o bem do seu povo e para a sua glória.
+
+**Esboço homilético**
+- **Título:** Satanás está observando você
+- **Proposição:** O inimigo considera os crentes para feri-los, e por isso devemos vigiar, orar e nos alegrar no Senhor.
+
+1. **Introdução: a instabilidade das coisas terrenas** — a prosperidade de Jó parecia firme, mas no céu acontecia uma cena que ninguém via.
+   - Não ponha a confiança em nada abaixo das estrelas; tesouro só no céu.
+2. **Como Satanás considera os santos**
+   - Não com boa vontade nem para aprender, mas com espanto diante da fidelidade e da paz deles.
+   - Procurando falhas: ele lê a nossa carne como um livro.
+   - Vendo-os como barreiras ao seu reino, como Lutero; mira nos oficiais e nos frutos mais maduros.
+3. **O que ele busca**
+   - Destruí-los, se pudesse; como não sabe quem são os eleitos, ataca a todos.
+   - Entristecê-los, para roubar de Deus o louvor.
+   - Arruinar a sua utilidade com uma queda que os deixa mancando.
+4. **Por que Deus o permite** — para sua glória e para nosso bem.
+   - A tentação tira a ferrugem da autoconfiança e mantém a sentinela acordada.
+
+**Aplicações**
+- **Para a vida pessoal:** combater as dúvidas que parecem humildade, mas levam à incredulidade; cantar salmos "para contrariar o diabo", como dizia Lutero.
+- **Para a vida pessoal:** vigiar especialmente quando Deus o usa mais, pois o inimigo mira os frutos mais maduros.
+- **Para a igreja:** orar pelos pastores e líderes, alvos especiais do inimigo, e guardar-se das quedas que envergonham a igreja.
+- **Apelo:** "Sede sóbrios e vigilantes", correndo para perto de Cristo quando o inimigo late.
+
+**Frase:** "Você pode se virar e apagar sua vela rapidamente, mas não pode acendê-la tão rapidamente assim."
 
 ---
 
@@ -886,6 +923,105 @@
 - **Apelo:** pecador, se Jó, Isaías e Paulo disseram "sou vil", diga também, e venha a Jesus: ele lava o mais vil agora.
 
 **Frase:** "Seus piores inimigos são os inimigos de sua própria casa."
+
+---
+
+### Jó 40:4 — O pecado que habita em nós
+
+*[El Pecado que Habita en Nosotros ( Job 40:3,4 ) C. H. Spurgeon - Sermón 83](https://www.youtube.com/watch?v=x0jb9GBiGcI) · 48:47 · Sermão nº 83 (número dado pelo canal; confira) · narração em espanhol*
+
+**Ideia central:** Até o mais santo, quando chega perto de Deus, descobre que é vil: a velha natureza continua no crente até a morte, e isso exige zelo, vigilância e dependência.
+
+**Esboço homilético**
+- **Título:** "Eis que sou vil"
+- **Proposição:** O pecado que ainda habita no crente é real, ativo e perigoso, e se revela à luz de Deus.
+
+1. **O fato: os justos ainda têm uma natureza corrompida** (v. 4) — Jó, Davi (Sl 51), Isaías e Paulo (Rm 7) confessaram.
+   - No crente há duas naturezas: a nova, nascida de Deus, e a velha, tão má quanto antes.
+   - "Se dissermos que não temos pecado, enganamo-nos a nós mesmos"; mas isso nunca desculpa o pecado.
+2. **O que esse pecado faz** — como age no coração.
+   - Freia todo o bem: distrai a oração, prende as asas da alma.
+   - Ataca, como Amaleque, e continua mau mesmo quando parece dormir, como um vulcão adormecido.
+3. **O perigo em que estamos** — o crente é um milagre contínuo.
+   - Há um traidor dentro da cidade que tem as chaves das portas.
+   - Ele tem aliados: o inferno, o mundo e o corpo; e não enfraquece com a idade.
+4. **Como descobrimos a nossa vileza** — "Eis" mostra surpresa.
+   - Descobrimos mais quando estamos mais perto de Deus: nada mostra a sujeira como a luz.
+   - Muitos só a percebem depois de lavados: "que grande pecado pedia tal Salvador!".
+5. **Os nossos deveres** — o que fazer com essa verdade.
+   - Não esfriar depois do batismo: a batalha só começou.
+   - Vigiar sempre e viver na dependência da graça, sem autossuficiência.
+
+**Aplicações**
+- **Para a vida pessoal:** Não confie no coração nem quando ele fala bonito; guarde-o, porque dele procedem as saídas da vida e da morte.
+- **Para a igreja:** Os que se esfriaram depois de entrar na igreja precisam voltar ao primeiro zelo.
+- **Apelo:** Pecador, se até os santos dizem "sou vil", diga também: "Senhor, sou vil, lava-me", e você sairá daqui justificado.
+
+**Frase:** "Nada mostra mais a sujeira do que a exposição à luz."
+
+---
+
+### Jó 40:4 — Eis que sou vil
+
+*[Vigie diariamente, Vigie perpétuamente | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=GxpgyRCv490) · 22:20 · texto lido: Jó 40:3-4*
+
+**Ideia central:** Quanto mais perto de Deus, mais o crente descobre a própria vileza; por isso precisa continuar zeloso, vigilante e dependente da graça.
+
+**Esboço homilético**
+- **Título:** Eis que sou vil
+- **Proposição:** A descoberta da corrupção que ainda mora no coração obriga o crente a perseverar, vigiar e confiar, e anima o pecador a vir a Cristo.
+
+1. **Como Deus nos mostra a nossa vileza** (v. 4) — o "eis" indica surpresa: a descoberta foi inesperada.
+   - Ela vem mais quando nos aproximamos de Deus: nada mostra a escuridão como a luz.
+   - Muitos só a percebem depois de lavados: "quão grande foi meu pecado, para precisar de tal Salvador".
+   - O velho Adão continua forte; a guerra dura até a morte.
+2. **Primeiro dever: não pensar que o trabalho acabou** — o batismo é a primeira trombeta, não o fim da batalha.
+   - Alguns esfriaram depois de entrar na igreja: cuidado com a apostasia.
+3. **Segundo dever: vigiar** — o diabo e a natureza má nunca dormem.
+   - Como quando a casa ao lado pega fogo: observar a primeira faísca.
+4. **Terceiro dever: continuar confiando em Deus** — a autossuficiência é a rede de Satanás.
+   - Fraco em si, forte em Cristo.
+5. **Uma palavra ao pecador** — se Jó, Isaías e Paulo disseram "sou vil", você também pode dizer e vir.
+
+**Aplicações**
+- **Para a vida pessoal:** vigiar diariamente e perpetuamente; não deixar o primeiro amor esfriar depois da conversão ou do batismo.
+- **Para a igreja:** os membros devem manter depois do batismo a mesma oração e frequência de antes.
+- **Apelo:** "Senhor, sou vil, lava-me": quem crer naquele que justifica o ímpio sai daqui perdoado.
+
+**Frase:** "A maneira de se fortalecer em Cristo é se tornar fraco em si mesmo."
+
+---
+
+### Jó 40:4 — Eis que sou vil: a corrupção do coração
+
+*[A Corrupção do meu Coração | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=tg4YEQLbQ8o) · 30:17 · texto lido: Jó 40:3-4*
+
+**Ideia central:** Mesmo o crente regenerado traz em si o pecado que habita no coração, e precisa vigiá-lo pela graça de Deus.
+
+**Esboço homilético**
+- **Título:** O traidor dentro dos portões
+- **Proposição:** Se até Jó, justo e íntegro, teve de dizer "sou vil", todo cristão deve conhecer, odiar e vigiar a velha natureza que ainda vive nele.
+
+1. **O fato: os santos ainda têm pecado no coração** — duas naturezas no crente.
+   - Jó, Davi (Sl 51), Isaías ("lábios impuros") e Paulo (Rm 7) confessaram.
+   - "Se dissermos que não temos pecado, enganamo-nos a nós mesmos."
+   - Nunca usar o coração mau como desculpa para uma vida má.
+2. **As ações do pecado que habita em nós**
+   - Freia todo bem: distrai a oração, enfraquece o louvor.
+   - Às vezes ataca, como Amaleque, querendo matar a nova vida.
+   - Mesmo quieto, continua mau: "um vulcão é sempre um vulcão, mesmo quando está adormecido".
+3. **O perigo a que estamos expostos**
+   - Um traidor com as chaves da cidade (a "Guerra Santa", de Bunyan).
+   - Aliados em toda parte: o inferno, o mundo, a falsa doutrina, o próprio corpo.
+   - A velha natureza não enfraquece com a idade; só o poder de Deus nos guarda.
+
+**Aplicações**
+- **Para a vida pessoal:** não confie no seu coração nem quando ele fala bonito; leve cada falha ao trono de Deus com gemido, sem desculpas.
+- **Para a vida pessoal:** de manhã você se consagra e logo é surpreendido; volte de joelhos e peça a graça que guarda.
+- **Para a igreja:** desconfie das doutrinas de perfeição que fazem o crente baixar a guarda.
+- **Apelo:** guarde o coração com toda diligência, e que Deus nos ensine nossas corrupções sem precisarmos cair em pecado aberto.
+
+**Frase:** "A pior coisa que você tem a temer é a traição do seu próprio coração."
 
 ---
 

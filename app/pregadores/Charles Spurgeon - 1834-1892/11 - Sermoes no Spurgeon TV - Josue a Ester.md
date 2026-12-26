@@ -1,12 +1,14 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*55 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*66 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Josué 1:5 — Como Deus fortalece a tua fraqueza
+- Josué 1:5 — Não te deixarei nem te desampararei
+- Josué 1:5 — Não te deixarei nem te desampararei
 - Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
 - Juízes 7:13-14 — O pão de cevada que derrubou a tenda
@@ -15,7 +17,10 @@
 - Juízes 13:22-23 — O argumento da mulher de Manoá
 - Juízes 13:23 — Ânimo para os desanimados
 - Juízes 15:18 — A sede de Sansão depois da vitória
+- Juízes 16:20-21 — Sansão e o Senhor que se retirou
+- Juízes 16:20-21 — A força do homem consagrado
 - Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
+- Rute 1:16 — O teu Deus é o meu Deus
 - 1 Samuel 1:15 — Ana, mulher atribulada de espírito
 - 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
@@ -27,8 +32,11 @@
 - 1 Samuel 27:1 — Um dia perecerei pela mão de Saul
 - 1 Samuel 27:1 — Por que Davi duvidou de Deus
 - 1 Samuel 27:1 — Uma dúvida falsa e sem prova
+- 1 Samuel 27:1 — A incredulidade de Davi
 - 2 Samuel 3:36 — A paz de deixar Deus escolher
 - 2 Samuel 3:39 — Ungido, mas fraco
+- 2 Samuel 3:39 — Fracos na carne, reis pela fidelidade de Deus
+- 2 Samuel 3:39 — Ungidos, e ainda assim fracos
 - 2 Samuel 6:20-22 — A alegria de quem foi escolhido
 - 2 Samuel 7:21 — Conforme o teu próprio coração
 - 2 Samuel 7:27 — A oração achada no coração
@@ -40,6 +48,7 @@
 - 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
 - 1 Reis 19:12-13 — A voz mansa e suave
 - 2 Reis 4:3 — Vasos vazios, e não poucos
+- 2 Reis 4:26 — A salvação das crianças
 - 2 Reis 5:12 — O senhor Questionamento Maligno
 - 2 Reis 5:13 — Lava-te e ficarás limpo
 - 2 Reis 6:17 — Senhor, abre-lhe os olhos
@@ -57,10 +66,12 @@
 - 2 Crônicas 6:28-30 — A oração e a nossa dor secreta
 - 2 Crônicas 28:23 — Ruínas: os deuses que arruinaram Acaz
 - 2 Crônicas 31:21 — De todo o coração
+- 2 Crônicas 33:13 — Então Manassés reconheceu que o Senhor era Deus
 - 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
 - Neemias 1:11 — Os servos que desejam temer o nome de Deus
 - Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
 - Neemias 9:17 — Um Deus pronto para perdoar
+- Ester 9:1 — A providência de Deus em Ester
 
 ---
 
@@ -97,6 +108,68 @@
 - **Apelo:** a alma faminta é bem-vinda à mesa das promessas: venha, aceite a expiação de Cristo e comece uma vida de fé.
 
 **Frase:** "Trabalhar como se tudo dependesse de você, então confiar em Deus sabendo que tudo depende dele."
+
+---
+
+### Josué 1:5 — Não te deixarei nem te desampararei
+
+*[Deus não é complacente com a nossa preguiça | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=mHHfZQ8n6Ko) · 27:18*
+
+**Ideia central:** A promessa feita a Josué vale para o servo de Deus hoje, mas não dispensa o esforço, não impede derrotas e provas e garante que o trabalho e o obreiro não serão abandonados.
+
+**Esboço homilético**
+- **Título:** A promessa que não falha
+- **Proposição:** Deus não deixa nem abandona quem trabalha para ele, e podemos ter certeza disso porque é a sua palavra, a sua honra e o seu amor que estão em jogo.
+
+1. **O que a promessa não exclui** — para não nos decepcionarmos.
+   - Não exclui o esforço: trabalhar como se tudo dependesse de nós e confiar sabendo que tudo depende dele ("amarre o camelo", "mantenha a pólvora seca").
+   - Não exclui derrotas ocasionais, como em Ai: a onda recua, mas o mar sobe.
+   - Não exclui provas de fé, como as de George Müller: a farinha raspada no fundo do barril.
+   - Não exclui sofrimento e morte: Paulo, Pedro e os mártires; nada disso é derrota.
+2. **O que a promessa significa** — duas certezas.
+   - O trabalho não é em vão: o ministro que ganhou só um, e esse foi Robert Moffat.
+   - O obreiro não será abandonado: na velhice, na doença e na solidão, Deus está com ele.
+3. **Por que podemos confiar** — razões firmes.
+   - É promessa de Deus, e ele não faz como Davi com Urias.
+   - O nome dele está em jogo: "que farás ao teu grande nome?"
+   - Seus propósitos não são frustrados, e ele ama seus filhos como a menina dos olhos.
+
+**Aplicações**
+- **Para a vida pessoal:** unir trabalho duro e fé; não deixar que uma derrota ou um aperto desanime.
+- **Para a família:** não se angustiar com a velhice ou a doença; pensar no que Deus fará por nós nesses dias.
+- **Para a igreja:** perseverar na classe pequena, no trabalho discreto e na pregação fiel, mesmo sob zombaria.
+- **Apelo:** ao não convertido com fome destas promessas: venha, a mesa é de graça, aceite a expiação de Cristo e comece uma vida de fé.
+
+**Frase:** "As derrotas nas mãos da fé são apenas preparativos para a vitória."
+
+---
+
+### Josué 1:5 — Não te deixarei nem te desampararei
+
+*[Achado Fiel entre os Infiéis | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=75BFFoiiaw0) · 30:38*
+
+**Ideia central:** A promessa feita a Josué no começo de uma tarefa enorme vale para todo crente que serve a Deus, conta com ele e anda nos seus caminhos.
+
+**Esboço homilético**
+- **Título:** Novas posições, novas promessas
+- **Proposição:** Deus não abandona quem ele chama; sua presença basta para a fraqueza, os inimigos, as necessidades e a solidão.
+
+1. **O consolo que a promessa deu a Josué** — veio na hora certa.
+   - Para a sua fraqueza: menor que Moisés, mas com Deus a fraqueza se fortalece.
+   - Diante dos inimigos: com Deus os anaquins viram anões e os carros de ferro, dente-de-leão.
+   - Para as necessidades do povo, sem o maná, e para a solidão e a infidelidade dos outros.
+2. **Quando a promessa se estende a nós** — nenhum texto expirou com quem o recebeu.
+   - Quando fazemos a obra de Deus, ou fazemos o trabalho comum para a glória dele ("Santo ao Senhor").
+   - Quando pomos Deus nos nossos planos: "e quantos soldados vale o teu capitão?".
+   - Quando andamos nos caminhos do Senhor: ser forte e corajoso para obedecer (v. 7).
+
+**Aplicações**
+- **Para a vida pessoal:** ao planejar um trabalho ou negócio, inclua na conta a promessa de Deus e a direção do Espírito; não conte só as suas competências.
+- **Para a família:** cuidar dos filhos e ensiná-los no temor do Senhor, e fazer da casa uma igreja, também é servir a Deus.
+- **Para a igreja:** é preciso mais coragem para manter o evangelho simples e a velha verdade do que para seguir novas especulações.
+- **Apelo:** viva para a glória de Deus e obedeça a qualquer custo; a ele a promessa diz: não te deixarei.
+
+**Frase:** "Se Deus está com nossa fraqueza, ela se fortalece."
 
 ---
 
@@ -358,6 +431,71 @@
 
 ---
 
+### Juízes 16:20-21 — Sansão e o Senhor que se retirou
+
+*[Sem Consagração Você Fracassará | Sermão nº 224 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=CbVKDUNVcbI) · 48:38 · Sermão nº 224 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Sansão, o crente é um nazireu de Deus: forte enquanto é consagrado, fraco como água quando a consagração é cortada.
+
+**Esboço homilético**
+- **Título:** O nazireu que perdeu os cabelos
+- **Proposição:** A força do crente está em Deus, e ela flui pela consagração total; quebrada esta, vem a vergonha.
+
+1. **A força do consagrado** — quem tem um só alvo é forte.
+   - Os mártires e os missionários venceram porque eram inteiramente de Deus.
+   - Também nos negócios: ganhar dinheiro para Deus e gastá-lo na sua causa.
+   - A pequenez dos crentes de hoje vem da pequenez da sua consagração.
+2. **O segredo da sua força** — não está no homem, mas em Deus.
+   - Os cabelos eram só o sinal da consagração; sem Deus, Sansão era um pobre tolo.
+   - "A nossa capacidade vem de Deus" (2Co 3:5).
+3. **O perigo do consagrado** — que o diabo lhe raspe os cabelos enquanto dorme.
+   - A navalha do orgulho, que rouba a glória de Deus.
+   - A navalha da autossuficiência.
+   - Mudar o alvo da vida e viver para si: o pregador que suaviza a doutrina, Ester se calando.
+4. **A vergonha de quem cai** — olhos furados, grilhões e o moinho.
+   - Ou era hipócrita, ou é crente caído, salvo como pelo fogo: estrelas não caem.
+   - O remédio: consagração sincera e graça buscada a cada dia, como o maná.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando ouvir por dentro "como você foi bem", reconheça a navalha do orgulho e devolva a glória a Deus.
+- **Para a família:** Sustente a casa, mas busque primeiro o reino (Mt 6:33); não faça de si mesmo o alvo da vida.
+- **Para a igreja:** O pregador consagrado entrega a mensagem, queiram ouvir ou não; orem pela fidelidade dos pastores.
+- **Apelo:** Aos que não são de Deus: a morte, como Sansão, derrubará as colunas da casa; consagrem-se hoje a Cristo.
+
+**Frase:** "Deus lhe dará uma coroa, mas não para colocar em sua própria cabeça."
+
+---
+
+### Juízes 16:20-21 — A força do homem consagrado
+
+*[A Força do Homem Consagrado | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=ZuTSf6cnRQQ) · 32:03 · o vídeo só desenvolve as duas primeiras das quatro divisões anunciadas e termina com música*
+
+**Ideia central:** Todo filho de Deus é um nazireu consagrado; sua força está inteiramente em Deus e vem pelo canal da consagração total.
+
+**Esboço homilético**
+- **Título:** O segredo de Sansão
+- **Proposição:** Quem se entrega por inteiro ao Senhor é forte, mas só enquanto permanece consagrado e confia em Deus, não em si mesmo.
+
+1. **A força do consagrado** — o homem totalmente entregue a um propósito é forte; quanto mais o que é entregue a Deus.
+   - Mártires e missionários fizeram maravilhas porque eram inteiramente do Senhor.
+   - O consagrado resiste à oferta do mundo e às ameaças dos homens.
+   - Os negócios e o trabalho comum também podem ser consagrados a Cristo.
+2. **O segredo da sua força** (v. 20) — não há força no homem; Sansão sem Deus era como os outros homens.
+   - O livre-arbítrio nunca levou uma alma ao céu; nossa capacidade vem de Deus.
+   - O canal da força é a consagração inteira.
+3. **O perigo a que está exposto** — anunciado, não desenvolvido no vídeo (brincar com a tentação, como Sansão com Dalila).
+4. **A desgraça de quem cai** (v. 21) — anunciada; ilustrada na cegueira e no moinho de Gaza.
+
+**Aplicações**
+- **Para a vida pessoal:** não confiar em força própria; renovar diante de Deus a entrega de tempo, talentos e bens.
+- **Para a família:** prover para a casa sem acumular riquezas sem fim, ganhando dinheiro também para a causa de Deus.
+- **Para a igreja:** quem cantou "tudo o que sou e tenho é teu" deve cumprir o voto; a pequenez dos cristãos vem da pequenez da consagração.
+- **Apelo:** confiar inteiramente no Deus de Israel e viver totalmente dedicado a Ele.
+
+**Frase:** "O livre-arbítrio levou muitas almas ao inferno, mas nunca uma alma ao céu."
+
+---
+
 ### Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
 
 *[Quando Deus Chama Eficazmente | Charles Spurgeon](https://www.youtube.com/watch?v=Sx3Yf9Cv1J8) · 45:17 · o vídeo abre com uma meditação do canal sobre o mesmo texto antes do sermão*
@@ -390,6 +528,39 @@
 - **Apelo:** Diga hoje "o teu Deus é o meu Deus" e una-se publicamente ao povo de Deus, sem demora.
 
 **Frase:** "Vocês nunca ganharão alma alguma para o certo, cedendo ao errado."
+
+---
+
+### Rute 1:16 — O teu Deus é o meu Deus
+
+*[Quando Deus Captura Um Coração | Sermão nº 2680 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=vRf_OLRzUvk) · 43:59 · Sermão nº 2680 (número dado pelo canal; confira)*
+
+**Ideia central:** A decisão de Rute mostra a verdadeira piedade: escolher o Deus de Israel, mesmo provada, e unir-se ao seu povo.
+
+**Esboço homilético**
+- **Título:** A escolha de Rute
+- **Proposição:** Quem escolhe a Deus como seu deve confessá-lo abertamente e unir-se ao seu povo, custe o que custar.
+
+1. **O afeto pelos piedosos deve levar à piedade** — Orfa e Rute foram atraídas por Noemi, mas só Rute decidiu.
+   - Influem a companhia, a admiração por uma vida santa e a instrução.
+   - O desejo de alegrar pais crentes e o medo da separação eterna.
+2. **A decisão pela piedade será provada** — e a de Rute passou na prova.
+   - Pela pobreza e amargura de Noemi; por ter de calcular o custo.
+   - Pela frieza e pelo silêncio de Noemi (v. 18) e pela volta de Orfa.
+3. **A verdadeira piedade está na escolha de Deus** — "o teu Deus é o meu Deus".
+   - Deus como posse maior, soberano, mestre e confiança completa.
+   - O Deus da Bíblia, não um deus novo feito ao gosto dos modernos.
+4. **Essa decisão leva a unir-se ao povo de Deus** — "o teu povo é o meu povo".
+   - Não espere igreja perfeita; Cristo amou a igreja (Ef 5:25).
+   - Como Boaz em Belém, Cristo no meio do seu povo compensa todas as falhas.
+
+**Aplicações**
+- **Para a vida pessoal:** Confesse a Cristo diante dos homens; quem o confessa uma vez ganha coragem para confessá-lo de novo.
+- **Para a família:** Pais crentes não ganham os filhos cedendo ao mundo; filhos, sua conversão encheria a casa de alegria.
+- **Para a igreja:** Crentes tristes não desanimem os novos convertidos (Sl 73:15); acolham e encorajem quem chega.
+- **Apelo:** Diga hoje "o teu Deus é o meu Deus" e una-se de uma vez, de modo bíblico, a uma igreja de Cristo.
+
+**Frase:** "Devemos nos envergonhar de nos envergonhar de Jesus."
 
 ---
 
@@ -732,6 +903,39 @@
 
 ---
 
+### 1 Samuel 27:1 — A incredulidade de Davi
+
+*[Cristão, eu não vou mimar tua incredulidade | C. H. Spurgeon | Sermão 439](https://www.youtube.com/watch?v=sUR2J_Cb7Yk) · 48:21 · Sermão nº 439 (número dado pelo canal; confira)*
+
+**Ideia central:** Duvidar da fidelidade de Deus não é fraqueza inocente, mas pecado grave, que nega a sua bondade e abre a porta para muitos outros pecados.
+
+**Esboço homilético**
+- **Título:** "Um dia perecerei pela mão de Saul"
+- **Proposição:** A incredulidade é falsa, nasce da fraqueza e da oração abandonada, e arrasta o crente para o pecado e a disciplina.
+
+1. **O que Davi pensou era falso** (v. 1) — e o nosso medo também é.
+   - Sem evidência e contra a evidência: o Deus do leão, do urso e de Golias não o abandonaria.
+   - Contra a promessa (a unção de Samuel), contra o que ele mesmo dizia e contra os fatos: Saul já ia para a sua última batalha.
+2. **Como Davi chegou a pensar assim** — por que o crente duvida.
+   - Era homem: até Elias desabou depois do Carmelo.
+   - A prova foi longa, e veio logo depois de fortes emoções (a noite no acampamento de Saul).
+   - Sobretudo, deixou de orar: aconselhou-se com o próprio coração, sem consultar o Senhor.
+3. **Os males que vieram dessa incredulidade** — de mal a pior.
+   - Voltou ao rei Aquis, onde já se fingira de louco, e virou guarda do inimigo de Israel.
+   - Mentiu e derramou sangue para esconder as suas incursões.
+   - Quase lutou contra o próprio povo; depois veio a perda de Ziclague.
+4. **A volta** — "Davi se reanimou no Senhor seu Deus".
+   - A vara levou Davi de volta ao lugar onde devia ter estado o tempo todo.
+
+**Aplicações**
+- **Para a vida pessoal:** Não trate a dúvida como virtude; trate-a como pecado, confesse-a e volte ao quarto de oração.
+- **Para a igreja:** Os mais velhos também caem quando confiam na experiência passada; ore: "Sustenta-me, e serei salvo".
+- **Apelo:** Se a incredulidade passageira é tão terrível, quanto mais a incredulidade habitual: confie em Jesus, e ele nunca o abandonará.
+
+**Frase:** "Por trás de uma providência carrancuda, ele esconde um rosto sorridente."
+
+---
+
 ### 2 Samuel 3:36 — A paz de deixar Deus escolher
 
 *[A Paz de Deixar Deus Escolher](https://www.youtube.com/watch?v=kRHlSGMegIk) · 36:47 · Sermão nº 2420 (número dado pelo canal; confira)*
@@ -795,6 +999,69 @@
 - **Apelo:** voar agora para o seio de Cristo; quem crê é salvo, e a vida eterna é realmente eterna.
 
 **Frase:** "Nunca somos fracos em nosso Deus. Sempre somos fracos em nós mesmos."
+
+---
+
+### 2 Samuel 3:39 — Fracos na carne, reis pela fidelidade de Deus
+
+*[Na Areia Movediça da Fraqueza da Carne | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=32tcSqswCVI) · 28:51 · a narração começa no meio do sermão ("em quarto lugar"); as divisões abaixo são as que aparecem nesta parte*
+
+**Ideia central:** O cristão só é fraco em si mesmo; a sua força está em Deus, e a sua fraqueza não impedirá o reinado que Deus prometeu.
+
+**Esboço homilético**
+- **Título:** Ungido, ainda que fraco
+- **Proposição:** Somos fracos só na carne, e justamente onde a carne é forte; mas a fidelidade de Deus garante que os seus ungidos reinarão.
+
+1. **Fracos apenas na carne** — O jovem Davi enfrentou Golias em nome do Senhor; o rei olha para Joabe e fraqueja.
+   - Viver pela vista, e não pela fé, faz a igreja trêmula: contamos fundos e missionários, e não contamos com Deus.
+2. **Fracos onde a carne é forte** — Joabe e Abisai eram a força e a fraqueza de Davi.
+   - Jacó, forte na astúcia, sempre suplantado; o ardor do galês e a calma do escocês também atrapalham.
+   - Gideão e o machado da Assíria: Deus lança fora o instrumento que se gloria.
+3. **A fraqueza não impede o reinado** — O trono de Davi estava firmado no juramento de Deus, não em Joabe.
+   - Os salvos perseverarão: a corrente de ouro de Romanos 8:29-30.
+4. **Por que os santos não podem perecer**
+   - Poder, amor, sabedoria e verdade de Deus seriam manchados (Jo 10:28; Rm 5:10; 8:38-39; Is 54:10; 49:15).
+   - Cristo seria cabeça de um corpo mutilado; o homem venceria a Deus.
+   - "Se um em um milhão se perde, por que não eu?": a permanência depende da graça, não de nós.
+
+**Aplicações**
+- **Para a vida pessoal:** Parar de falar do que você é ou não é; firmar-se na rocha da confiança em Deus e gloriar-se nas fraquezas.
+- **Para a igreja:** Contar primeiro com Deus na obra missionária, e não com os meios; não pôr a esperança nos dons dos obreiros.
+- **Apelo:** Pecador, voe para o seio de Cristo: quem crê é salvo, e a vida eterna é eterna mesmo.
+
+**Frase:** "Nunca somos fracos em nosso Deus; sempre somos fracos em nós mesmos."
+
+---
+
+### 2 Samuel 3:39 — Ungidos, e ainda assim fracos
+
+*[Ungidos e ainda assim Fracos | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=fVxavlY7U2I) · 24:56 · primeira parte do sermão; a continuação está em "Na Areia Movediça da Fraqueza da Carne"*
+
+**Ideia central:** Como Davi diante de Joabe, todo crente é rei ungido em Cristo e, ao mesmo tempo, sente-se fraco; isso não anula a unção.
+
+**Esboço homilético**
+- **Título:** Rei ungido, coração fraco
+- **Proposição:** Unção divina e fraqueza humana podem andar juntas, e conhecer a própria fraqueza é estar perto do triunfo.
+
+1. **O contexto** — Davi, ungido e enfim rei em Hebrom, não teve coragem de punir Joabe pelo assassinato de Abner.
+   - O destemido de outrora tornou-se, por um tempo, um bajulador.
+2. **Podemos ser ungidos e fracos**
+   - Ungidos na eleição, na exaltação de Cristo e no chamado da graça; reis por direito divino.
+   - Fracos na fé ("pouca fé" também chega ao céu), na esperança e no serviço, como Pedro diante da serva.
+   - Mesmo sem ler o título, a herança é certa.
+3. **Fracos sobretudo em posições novas**
+   - Novas tentações vêm do lado desprevenido: onde há o mel da realeza, há vespas.
+   - Novas responsabilidades: Davi falhou no seu novo dever de fazer justiça.
+4. **Fracos no começo da vida espiritual** — O reino de Davi era recém-conquistado.
+   - O velho Adão é mais experiente do que o novo; não se espantar com a fraqueza do recém-nascido.
+   - Normalmente o Senhor não faz dos meninos do tambor capitães; vamos de força em força.
+
+**Aplicações**
+- **Para a vida pessoal:** Ao mudar de posição na vida, vigiar o lado mais fraco; nunca estamos mais enganados do que quando nos julgamos fortes.
+- **Para a igreja:** Ter paciência com os novos convertidos e não exigir deles a maturidade dos veteranos.
+- **Apelo:** Dizer "sem Ele nada posso" e, ao mesmo tempo, "com Ele posso tudo": confiar no Senhor.
+
+**Frase:** "Quando não puder ler seu título, a herança é igualmente certa."
 
 ---
 
@@ -1151,6 +1418,39 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 - **Apelo:** seja um vaso vazio diante de um Cristo cheio; confesse o pecado e receba-o como seu tudo.
 
 **Frase:** "Há um Cristo cheio para pecadores vazios, mas nenhum para aqueles que estão cheios de si mesmos."
+
+---
+
+### 2 Reis 4:26 — A salvação das crianças
+
+*[Infant Salvation | 2 Kings 4:26 | Salvação Infantil | C. H. Spurgeon - Sermon 411](https://www.youtube.com/watch?v=bVTZ2FzcVkI) · 45:22 · Sermão nº 411 (número dado pelo canal; confira) · narração em inglês*
+
+**Ideia central:** As crianças que morrem na infância estão salvas, não por inocência nem por batismo, mas pela mesma graça que salva os adultos: eleição, redenção e regeneração.
+
+**Esboço homilético**
+- **Título:** "Vai bem com o menino?" "Vai bem."
+- **Proposição:** Os pequenos que Deus leva cedo estão com Cristo, e isso consola os enlutados e chama os pais a segui-los.
+
+1. **Como as crianças são salvas** (v. 26) — pelo mesmo caminho de todos.
+   - Não por inocência: caíram em Adão e nasceram em pecado (Sl 51:5).
+   - Não pelo batismo, que não faz ninguém filho de Deus.
+   - Pela eleição, pelo sangue de Cristo e pela regeneração do Espírito, como em João Batista, Jeremias e Samuel.
+2. **Por que cremos que são salvas** — as razões.
+   - A bondade de Deus, que poupou Nínive por causa das crianças (Jn 4:11).
+   - O caráter de Jesus: "deixai vir a mim os pequeninos"; e a graça que superabunda.
+   - A multidão incontável dos salvos; Davi: "eu irei a ele" (2Sm 12:23); Deus chama os bebês sacrificados de "meus filhos" (Ez 16:21).
+3. **O uso prático da doutrina** — consolo e chamado.
+   - Consolo aos pais enlutados: a cruz morta pesa menos que a viva; o filho escapou do pecado e da dor.
+   - Aos pais não convertidos: o filho no céu acena para que vocês o sigam; o primeiro degrau é o arrependimento, o segundo é a fé.
+   - Aos pais de filhos vivos: guardem as lágrimas para eles e orem até vê-los salvos.
+
+**Aplicações**
+- **Para a vida pessoal:** Já não podemos voltar à infância: só resta a porta com a marca da cruz; bata nela pela fé.
+- **Para a família:** Leve os filhos, um por um, ao trono da graça, e não desista: "crê no Senhor Jesus, e serás salvo, tu e a tua casa".
+- **Para a igreja:** Consolar os pais enlutados com esta esperança bíblica.
+- **Apelo:** Antes de sair, ore: "Deus, tem misericórdia de mim, pecador".
+
+**Frase:** "É mais fácil carregar uma cruz morta do que uma cruz viva."
 
 ---
 
@@ -1720,6 +2020,40 @@ Introdução: nos negócios, na ciência e até nas falsas religiões, prospera 
 
 ---
 
+### 2 Crônicas 33:13 — Então Manassés reconheceu que o Senhor era Deus
+
+*[Não Se Entreguem aos Braços de Satanás | Sermão nº 105 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=_NMPYpB31ew) · 50:12 · Sermão nº 105 (número dado pelo canal; confira)*
+
+**Ideia central:** Se Manassés, o maior dos pecadores, foi humilhado e perdoado, ninguém deve se desesperar de si mesmo nem do próximo.
+
+**Esboço homilético**
+- **Título:** Manassés: do trono da crueldade à masmorra da graça
+- **Proposição:** A graça soberana de Deus alcança o pecador mais ousado e o faz saber que só o Senhor é Deus.
+
+1. **Manassés como pecador** — no topo do mal.
+   - Pecou contra a luz: filho do piedoso Ezequias.
+   - Pecou com ousadia, pondo ídolos no próprio templo, e levou outros ao erro.
+   - Fez passar os filhos pelo fogo; Amom imitou o pecado, não o arrependimento.
+   - Mesmo assim foi salvo: "não se entreguem aos braços de Satanás".
+2. **Manassés como incrédulo** — crédulo para os ídolos, incrédulo para a verdade.
+   - A incredulidade exige mais fé do que crer em Deus.
+   - Suas raízes: poder sem limite, orgulho que não quer ser criança, e amor ao pecado.
+   - Odiou os profetas porque a verdade tocava os seus pecados.
+3. **Manassés como convertido** — humilhado na prisão da Babilônia (v. 12-13).
+   - Orou em lágrimas e recebeu esperança e perdão (Is 43:25).
+   - Voltou outro homem: derrubou os ídolos e restaurou o culto.
+   - Soube que o Senhor é Deus pela oração respondida e pelo pecado perdoado.
+
+**Aplicações**
+- **Para a vida pessoal:** Quem já sentiu o perdão aplicado pelo sangue não poderá duvidar de Deus; leve sua culpa a ele, por maior que seja.
+- **Para a família:** Os filhos seguem os pais no pecado mais facilmente do que no arrependimento; não ensine o seu filho contra Deus.
+- **Para a igreja:** Nunca dê ninguém por perdido: Spurgeon lê a carta de um líder dos incrédulos convertido por um sermão.
+- **Apelo:** Não se salve pelas obras, que são barco de papel; creia que Cristo Jesus veio salvar pecadores e agarre-se a ele hoje.
+
+**Frase:** "Enquanto houver vida, há esperança: não se entreguem aos braços de Satanás."
+
+---
+
 ### 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
 
 *[Quando Servir a Deus Parece Inútil - 2 Crônicas 35:2 | Charles Spurgeon](https://www.youtube.com/watch?v=rUjHQ1Bcp6w) · 48:43 · Sermão nº 1513 (número dito na narração; confira)*
@@ -1848,3 +2182,36 @@ Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou 
 - **Apelo:** a promessa do perdão é para a fé, não para a oração incrédula; confie em Jesus agora e terá perdão agora.
 
 **Frase:** "Pecaram à sombra de uma misericórdia especial."
+
+---
+
+### Ester 9:1 — A providência de Deus em Ester
+
+*[Vendo a Providência de Deus em Tudo | Sermão nº 1201 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=q93EX_wY4HE) · 50:15 · Sermão nº 1201 (número dado pelo canal; confira)*
+
+**Ideia central:** Sem nenhum milagre, Deus governou cada detalhe da história de Ester para derrubar Hamã e guardar o seu povo; ele faz o mesmo hoje.
+
+**Esboço homilético**
+- **Título:** Maravilhas sem milagre
+- **Proposição:** A providência de Deus governa os grandes e os pequenos fatos, e a igreja que confia nele está segura.
+
+1. **Deus põe os seus servos no lugar certo e refreia os inimigos** — Ester no palácio, Mordecai à porta.
+   - Cada crente está onde Deus o pôs: sirva ali, rico ou pobre, em casa piedosa ou não.
+   - A sorte de Hamã caiu no fim do ano, dando onze meses de folga (Pv 16:33).
+2. **Deus prova o seu povo** — Mordecai de pano de saco, Ester arriscando a vida.
+   - Nem o lugar alto livra da provação: o ouro vai ao cadinho.
+3. **Deus usa os menores fatos para grandes resultados** — a insônia do rei e a página lida (Et 6:1).
+   - A pressa de Hamã com a forca o levou cedo ao pátio.
+4. **Deus chama os seus a orar e agir** — "se de todo te calares agora..." (Et 4:14).
+   - A oração é uma roda da própria máquina da providência.
+   - Trabalhar como se tudo dependesse de nós e descansar sabendo que tudo depende dele.
+5. **Deus derrota os inimigos e guarda o seu povo** — Hamã na própria forca, um decreto que anula o outro.
+   - Os homens agem livremente e a vontade de Deus se cumpre, como na cruz.
+
+**Aplicações**
+- **Para a vida pessoal:** Não julgue a providência por pedaços: é um mosaico; espere em Deus na hora escura.
+- **Para a família:** Numa casa sem Deus, você é uma lâmpada pendurada no escuro: brilhe ali.
+- **Para a igreja:** Nenhum inimigo apaga a vela que Deus acendeu; temos um Advogado junto ao trono, como os judeus tinham uma rainha.
+- **Apelo:** Ao ímpio: deixe de lutar contra o Altíssimo, confesse o pecado e creia em Jesus.
+
+**Frase:** "Aquele que observa a providência jamais ficará muito tempo sem providência para observar." (John Flavel)

@@ -18,7 +18,7 @@
 | **Sermões** | *O Comum Extraordinário*: sermões pregados no canal, com a versão reescrita e a análise |
 | **Livros do autor** | *A Majestade de Cristo* e *Enchei-vos do Espírito* |
 | **Estudos de livros** | Fichamentos e estudos de leituras: Tozer (*Em Busca de Deus*), Andrew Murray (*Humildade*), Spurgeon (*Lições aos Meus Alunos*) |
-| **Pregadores** | Tozer, Spurgeon, Wesley e Dick Woodward: vida, teologia, como pregavam e lições para o nosso púlpito; em Spurgeon, fichamentos de 33 sermões narrados em português pelo canal Spurgeon TV e mais sermões por livro da Bíblia (Salmos: 131; Pentateuco: 50; Josué a Ester: 55; Jó a Cantares: 53; Isaías a Malaquias: 103; Mateus a Atos: 127; Romanos a Apocalipse: 182) com esboço homilético e aplicações (sem as transcrições) |
+| **Pregadores** | Tozer, Spurgeon, Wesley e Dick Woodward: vida, teologia, como pregavam e lições para o nosso púlpito; em Spurgeon, fichamentos de 33 sermões narrados em português pelo canal Spurgeon TV e mais sermões por livro da Bíblia (Salmos: 169; Pentateuco: 59; Josué a Ester: 66; Jó a Cantares: 57; Isaías a Malaquias: 113; Mateus a Atos: 181; Romanos a Apocalipse: 216) com esboço homilético e aplicações (sem as transcrições) |
 | **Encontro com a Palavra** | Fichamentos, minuto a minuto, do curso do Dr. Dick Woodward (Mini Bible College) |
 | **Cenários em 3D** | Maquetes no Blender da Arca de Noé e do Tabernáculo, com as medidas do texto bíblico |
 | **Anotações** | Cópia fiel das meditações do caderno do pastor, por passagem |
