@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*86 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*91 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -15,7 +15,9 @@
 - Josué 1:7 — A essência da verdadeira obediência
 - Josué 1:7 — Coragem para obedecer
 - Josué 1:7 — Nem para a direita nem para a esquerda
+- Josué 1:8 — Por que conheço tanto e não mudo
 - Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
+- Josué 23:10 — Alargamos as portas e o mundo entrou
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
 - Juízes 4:22 — Vem, e mostrar-te-ei o homem que buscas
 - Juízes 7:13-14 — O pão de cevada que derrubou a tenda
@@ -35,6 +37,7 @@
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 12:23 — Longe de mim deixar de orar por vós
 - 1 Samuel 15:22 — Obedecer é melhor do que sacrificar
+- 1 Samuel 16:12 — Davi, o escolhido que ninguém esperava
 - 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
 - 1 Samuel 17:36-37 — Como pensa uma mente consagrada
 - 1 Samuel 17:36-37 — Vencendo a batalha mental
@@ -54,8 +57,10 @@
 - 2 Samuel 7:21 — Conforme o teu próprio coração
 - 2 Samuel 7:27 — A oração achada no coração
 - 2 Samuel 7:27 — Ore para orar
+- 2 Samuel 7:28 — Prometeste este bem ao teu servo
 - 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
 - 2 Samuel 23:5 — Quando o lar não é o que devia ser
+- 1 Reis 8:56 — Nem uma só palavra falhou
 - 1 Reis 9:2-3 — Os pontos essenciais da oração
 - 1 Reis 17:8-9 — A viúva de Sarepta: quando você usa sua última carta
 - 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
@@ -392,6 +397,38 @@
 
 ---
 
+### Josué 1:8 — Por que conheço tanto e não mudo
+
+*[Por que conheço tanto mas não consigo mudar? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=w97JmyBe2uw) · 11:03 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto (cita também Salmos 1:2 e Salmos 119)*
+
+**Ideia central:** Muita pregação dá pouca prática porque falta meditação: a verdade só chega ao coração e à conduta quando a alma se demora nela.
+
+**Esboço homilético**
+- **Título:** Do ouvido ao coração: o caminho da meditação
+- **Proposição:** Sem meditar na Palavra de dia e de noite, o conhecimento fica na mente e a vida não muda.
+
+1. **O problema: muita informação, pouca prática** — o estudo junta verdade; a meditação a transforma em conduta santa.
+   - Ouvir sem meditar é "colocar uma coisa em um saco furado".
+   - Não é o toque da abelha na flor que tira o mel, mas a permanência.
+2. **O que a meditação faz na alma** — aquece o coração e enche o vaso de pensamentos santos.
+   - Coração cheio do céu não tem espaço para pensamentos maus.
+   - Sem ela a graça não cresce, a oração enfraquece e o louvor esfria.
+3. **Como meditar** — ler antes, porque a leitura é o óleo da lâmpada.
+   - Meditação sem leitura cria um deus falso.
+   - Melhor mergulhar em meia dúzia de versos o dia todo do que correr por capítulos.
+4. **A diferença entre o piedoso e o ímpio** — no princípio, na prática e no destino eterno.
+   - No piedoso, a graça e o pecado lutam; no ímpio, o pecado reina sem luta.
+   - O justo tem esperança na morte (Pv 14:32); o ímpio é lançado fora.
+
+**Aplicações**
+- **Para a vida pessoal:** depois de ouvir um sermão, separe um quarto de hora em casa para pensar nele e aplicá-lo ao próprio coração, não ao dos outros.
+- **Para a igreja:** não basta encher os bancos de ouvintes; é preciso formar gente que medita e pratica.
+- **Apelo:** cuidado, você pode saber tudo isso e continuar ímpio; só quem medita na Palavra de dia e de noite já foi mudado e seguirá mudando até ser perfeito.
+
+**Frase:** "É mais fácil andar 10 km para ouvir um sermão do que gastar um quarto de hora meditando sobre ele."
+
+---
+
 ### Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
 
 *[Não consigo superar esse hábito pecaminoso | Josué 17:18 | C. H. Spurgeon | Sermão 2049](https://www.youtube.com/watch?v=Me06xY0jSxk) · 49:36 · Sermão nº 2049 (número dado pelo canal; confira)*
@@ -420,6 +457,14 @@
 - **Apelo:** apegue-se à promessa "pouco a pouco os expulsarei": vença um pecado hoje e outro amanhã, até o último cair aos pés de Cristo.
 
 **Frase:** "Você pode ter Cristo e abandonar seu pecado, mas não pode ter Cristo e abraçar seu pecado."
+
+---
+
+### Josué 23:10 — Alargamos as portas e o mundo entrou
+
+*[Alargamos as portas e o mundo entrou | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=gnMT6mbyuQc) · 10:38 · o vídeo lê Gênesis 3:6, mas o texto que retoma o tempo todo é Josué 23:10*
+
+Não parece um sermão de Spurgeon: é um texto moderno contra a igreja que busca a maioria e se mistura com o mundo (fala de "culto antropocêntrico", pragmatismo e "pontes para o mundo"), atribuído a ele pelo canal; confira a autoria.
 
 ---
 
@@ -1039,6 +1084,40 @@
 
 ---
 
+### 1 Samuel 16:12 — Davi, o escolhido que ninguém esperava
+
+*[Eu fui escolhido antes da fundação do mundo? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=khbPBXplc7U) · 19:13*
+
+**Ideia central:** A eleição de Deus é secreta e soberana; ela se revela pelo evangelho e muitas vezes cai sobre quem os homens desprezam, como Davi.
+
+**Esboço homilético**
+- **Título:** "Levanta-te e unge-o, porque é este"
+- **Proposição:** Deus escolhe os pequenos e esquecidos, e o crente pode ter certeza da sua eleição pelos frutos do novo nascimento.
+
+1. **Como a eleição é descoberta** — não adivinhamos quem são os eleitos; o evangelho pregado os revela.
+   - O evangelho é como o fogo do ourives e o sabão do lavandeiro.
+   - O novo nascimento é a prova de que o nome está no livro da vida.
+2. **A surpresa dos irmãos** — Eliabe desprezava Davi (1 Sm 17:28).
+   - Davi era diferente: harpa, rebanho e comunhão com Deus.
+   - O desprezo da própria família não deve quebrar o coração do crente.
+3. **A surpresa do pai** — Jessé nem chamou o "menor" para o sacrifício.
+   - Às vezes o filho de quem os pais menos esperam se torna a alegria da casa.
+4. **A surpresa do profeta** — Samuel teria escolhido Eliabe pela aparência.
+   - Os ministros se enganam com boa aparência, curiosidade, educação, sensibilidade ou boa conversa.
+   - Bêbados e prostitutas convertidos passam à frente de ouvintes antigos.
+5. **A surpresa do próprio Davi** — "Quem sou eu, Senhor Deus?" (2 Sm 7:18).
+   - O crente perdoado ainda não sabe a glória a que foi chamado (1 Jo 3:2).
+
+**Aplicações**
+- **Para a vida pessoal:** não se medir pelo desprezo dos outros nem pelas próprias fraquezas; firmar-se na graça que escolheu antes da fundação do mundo.
+- **Para a família:** pais não devem marcar um filho como caso perdido nem excluí-lo das coisas de Deus.
+- **Para a igreja:** pregar a todos e não julgar pela aparência quem Deus vai chamar.
+- **Apelo:** ouvinte antigo e ainda não convertido, cuidado: os publicanos entram no reino antes de você.
+
+**Frase:** "Os mais rejeitados entre os homens são muitas vezes os amados do Senhor."
+
+---
+
 ### 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
 
 *[Vencendo raciocínios carnais](https://www.youtube.com/watch?v=P4we1GAqLlo) · 44:55 · Sermão nº 1253 (número dado pelo canal; confira)*
@@ -1632,6 +1711,37 @@
 
 ---
 
+### 2 Samuel 7:28 — Prometeste este bem ao teu servo
+
+*[Um poder que você precisa conhecer | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=5mLPKD-RYqw) · 18:15*
+
+**Ideia central:** Na oração, devemos saber o que queremos, achar na Bíblia a promessa exata para o nosso caso e apresentá-la a Deus, cumprindo as condições que ela traz.
+
+**Esboço homilético**
+- **Título:** A chave certa para cada fechadura
+- **Proposição:** Para cada necessidade do crente há uma promessa adequada; achá-la e pleiteá-la é o poder da oração.
+
+1. **Ore com precisão** — como Davi, que pediu "este bem".
+   - Oramos por tudo e praticamente não oramos por nada; "que queres que eu te faça?"
+2. **Procure a promessa exata** — há na Escritura uma palavra para cada situação.
+   - Como o chaveiro que testa chave por chave até abrir o baú.
+   - O Espírito traz à memória a palavra certa (Sl 25:13; Jl 2:25).
+3. **A promessa já está perto de você** — como o maná ao sair da cama, o poço que Agar não via, os carros de fogo ao redor de Eliseu.
+   - Há promessas para o pobre, o doente, a viúva, o órfão, o cativo e o moribundo.
+   - A chave chamada Promessa abre o Castelo da Dúvida.
+4. **Atente para as condições** — muitas promessas trazem um dever junto.
+   - "Crê no Senhor Jesus e serás salvo, tu e a tua casa"; o pecado à porta impede a bênção.
+   - A condição é uma segunda bênção; o jugo de Cristo é suave.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de orar, definir a necessidade e procurar na Bíblia a promessa que se encaixa nela; depois dizer: "Senhor, tu prometeste"; examinar se há algum dever esquecido ou pecado que impede a bênção, e obedecer sem hesitar.
+- **Para a família:** apoiar-se na promessa de salvação "a ti e à tua casa", crendo em Cristo.
+- **Apelo:** procure na sua Carta Magna, a Bíblia, a porção para esta hora; confie e não tenha medo, a promessa de Deus nunca falha.
+
+**Frase:** "Oramos por tudo de tal forma que praticamente não oramos por nada."
+
+---
+
 ### 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
 
 *[Um cântico para o teu dia mais escuro](https://www.youtube.com/watch?v=vhtl0t0rVy8) · 56:18 · Sermão nº 19 (número dado pelo canal; confira)*
@@ -1692,6 +1802,35 @@
 - **Apelo:** "pare, minha alma": o próprio Deus estende a mão e faz aliança com o pecador que crê.
 
 **Frase:** "Ainda que minha casa não seja assim com Deus agora, ainda pode ser; portanto ainda esperarei."
+
+---
+
+### 1 Reis 8:56 — Nem uma só palavra falhou
+
+*[Deus ou teus sentimentos? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=VUAPzTyL6GY) · 23:41*
+
+**Ideia central:** Deus trata conosco segundo a sua promessa, e não segundo o nosso mérito, a nossa força, os nossos sentimentos ou as probabilidades.
+
+**Esboço homilético**
+- **Título:** A regra da promessa
+- **Proposição:** Nenhuma palavra das boas promessas de Deus falhou, e nada pode anular essa regra.
+
+1. **O fato: Deus nunca falhou** — Spurgeon testemunha que nunca viu um crente se arrepender, na morte, de ter confiado em Cristo.
+   - Se houvesse um caso, os inimigos do evangelho o espalhariam em panfletos.
+2. **Por que ele não pode falhar** — não mente, não promete além do seu poder, não erra.
+   - Não muda (Nm 23:19) e não esquece: a promessa antiga é nova para a fé.
+3. **Nenhuma outra regra vence a promessa** — nem o merecimento: os méritos de Cristo cobrem os nossos deméritos.
+   - Nem a nossa capacidade: o rio não se mede pelo deserto; prenda o seu vagão à locomotiva da promessa.
+4. **Nem os sentimentos nem as probabilidades** — os sentimentos mudam mais que o vento.
+   - Somos salvos por fatos, não por fantasias; seria construir um templo sobre uma onda.
+   - Para Deus o impossível é coisa de todo dia: o camelo passa pela agulha.
+
+**Aplicações**
+- **Para a vida pessoal:** não medir a salvação pelo humor do dia; firmar-se no que Deus disse, esteja eufórico ou abatido; não confundir a própria fraqueza com a fidelidade de Deus; o braço dele não encurtou porque o nosso cansou.
+- **Para a igreja:** anunciar a esperança ao velho pecador e à mulher que vive em pecado: "quem crê em mim tem a vida eterna".
+- **Apelo:** comece hoje por esta promessa e prove: "Invoca-me no dia da angústia; eu te livrarei, e tu me glorificarás" (Sl 50:15).
+
+**Frase:** "Os sentimentos são mais inconstantes do que os ventos, mais do que as bolhas de sabão."
 
 ---
 

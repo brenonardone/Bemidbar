@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*93 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*106 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -8,11 +8,15 @@
 
 - Gênesis 1:1-5 — Luz natural e espiritual
 - Gênesis 1:1-5 — Haja luz: a nova criação na alma
+- Gênesis 1:1-5 — "Haja luz": a nova criação no coração
 - Gênesis 1:3-4 — "Haja luz": a nova criação na alma
 - Gênesis 1:3 — Haja luz: Cristo, a luz do mundo
 - Gênesis 1:3-4 — Haja luz: a nova criação na alma
 - Gênesis 1:3 — Haja luz: Cristo, a luz
+- Gênesis 1:3 — "Haja luz" na nova criação
 - Gênesis 1:4-5 — A luz é boa: separação e nomes certos
+- Gênesis 1:4 — A separação entre a luz e as trevas
+- Gênesis 1:4-5 — A luz boa, a separação e os nomes certos
 - Gênesis 2:7 — Do primeiro Adão ao último Adão
 - Gênesis 2:23 — Cristo, o Noivo, e a sua noiva
 - Gênesis 3:1 — A astúcia de Satanás
@@ -21,6 +25,9 @@
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 5:24 — Enoque andou com Deus
+- Gênesis 5:24 — Enoque andou com Deus no meio da vida comum
+- Gênesis 5:24 — O fim da caminhada de Enoque
+- Gênesis 5:24 — O que é andar com Deus
 - Gênesis 7:1 — Justo diante de Deus
 - Gênesis 8:9 — A pomba que voltou para a arca
 - Gênesis 8:21 — Depravação humana e misericórdia divina
@@ -39,6 +46,8 @@
 - Gênesis 22:2 — A prova das provas: oferecer Isaque
 - Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
 - Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
+- Gênesis 22:14 — O Senhor proverá
+- Gênesis 28:13 — A terra em que estás deitado
 - Gênesis 32:10 — Os argumentos da humildade na oração
 - Gênesis 32:10 — A humildade, postura da oração
 - Gênesis 32:10 — O que humilha também fortalece a oração
@@ -52,6 +61,7 @@
 - Gênesis 42:36 — Todas estas coisas estão contra mim
 - Gênesis 42:36 — "Todas estas coisas me sobrevêm"
 - Gênesis 42:36 — "Todas estas coisas estão contra mim"
+- Gênesis 42:36 — "Todas estas coisas são contra mim"
 - Gênesis 46:1-4 — "Não temas descer ao Egito"
 - Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
 - Gênesis 49:23-24 — Os flecheiros contra José
@@ -59,6 +69,7 @@
 - Êxodo 7:12 — A vara de Arão tragou as varas deles
 - Êxodo 8:1 — Deixa ir o meu povo
 - Êxodo 9:27 — "Eu pequei": confissão verdadeira ou falsa
+- Êxodo 9:27 — "Pequei": o endurecido, o dúbio e o insincero
 - Êxodo 10:26 — Nem uma unha ficará para trás
 - Êxodo 11:7 — O Senhor faz diferença entre o Egito e Israel
 - Êxodo 11:7 — Separando o precioso do vil
@@ -82,6 +93,7 @@
 - Números 14:24 — Sincero, alegre e constante
 - Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
+- Deuteronômio 7:19 — A conquista da Canaã interior
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
 - Deuteronômio 8:3 — Não só de pão viverá o homem
@@ -90,6 +102,7 @@
 - Deuteronômio 8:3 — De toda palavra que sai da boca do Senhor
 - Deuteronômio 8:3 — Viver da Palavra, não só olhar para ela
 - Deuteronômio 8:3 — Nem só de pão viverá o homem
+- Deuteronômio 8:3 — Viver de toda palavra que sai da boca de Deus
 - Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
 - Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
@@ -167,6 +180,39 @@
 - **Apelo:** "Necessário vos é nascer de novo"; só a nova criação escapa do fogo final.
 
 **Frase:** "É melhor pregar um sermão cheio de Cristo do que mil em que ele seja deixado de fora."
+
+---
+
+### Gênesis 1:1-5 — "Haja luz": a nova criação no coração
+
+*[Você adora a um Deus desconhecido? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=597dZE4FeXk) · 31:10*
+
+**Ideia central:** A obra do primeiro dia da criação é figura da nova criação: Deus faz brilhar a luz no coração em trevas, por sua palavra e por sua graça soberana.
+
+**Esboço homilético**
+- **Título:** E disse Deus: haja luz
+- **Proposição:** Ninguém é salvo sem a luz espiritual, e essa luz só vem quando Deus fala.
+
+1. **O estado do coração: sem forma, vazio e em trevas** (v. 2) — vale para o ignorante e para o educado sob o evangelho.
+2. **O Espírito pairava sobre as águas** (v. 2) — como a ave sobre o ninho, ele age em silêncio e desperta desejos.
+   - Estar descontente com o que você é pode ser sinal da sua obra.
+3. **O decreto divino: haja luz** (v. 3) — uma obra necessária, inicial, divina e feita pela palavra.
+   - A luz mostra o nosso estado perdido e mostra Cristo: "ele me amou e se entregou por mim".
+   - Sem ela, adoramos um Deus desconhecido, como os atenienses.
+   - Pregar só a palavra e só Cristo crucificado, o grande ímã do evangelho.
+4. **Uma luz não ajudada nem pedida pelas trevas** — pode-se lavar um cadáver, mas não pôr vida nele.
+   - Até o desejo de ser salvo foi Deus quem deu.
+   - Foi instantânea, como em Saulo no caminho de Damasco, e irresistível.
+5. **E viu Deus que a luz era boa** (v. 4) — ele olha com prazer para a sua obra em nós.
+   - Como o pai que, numa escola cheia, olha para o próprio filho.
+   - Melhor Deus ver a graça em mim do que eu ver; "o Senhor conhece os que são seus".
+
+**Aplicações**
+- **Para a vida pessoal:** se você está desanimado e não enxerga luz em si, descanse: se há desejo verdadeiro por Cristo, Deus vê a luz e a guardará.
+- **Para a igreja:** nunca confiar no homem ou só na técnica; orar para que Deus diga "haja luz" e frequentar só onde se prega Cristo crucificado.
+- **Apelo:** que o Senhor fale hoje a palavra, e o coração mais escuro comece a derreter.
+
+**Frase:** "Você pode lavar um cadáver o quanto quiser, mas não pode colocar a vida nele."
 
 ---
 
@@ -303,6 +349,38 @@
 
 ---
 
+### Gênesis 1:3 — "Haja luz" na nova criação
+
+*[O Livre arbítrio do Espírito Santo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=LDaCFdVIr50) · 23:05 · texto lido: Gênesis 1:1-5*
+
+**Ideia central:** A primeira criação é figura da nova: o coração está em trevas até que o Espírito paire sobre ele e Deus diga "haja luz".
+
+**Esboço homilético**
+- **Título:** Deus disse "haja luz" no coração
+- **Proposição:** A luz que salva é obra soberana de Deus, necessária, dada pela Palavra e num instante.
+
+1. **O estado do coração sem Deus** (v. 2) — sem forma, vazio e em trevas.
+   - Vale para os ignorantes e para os educados ao som do evangelho.
+2. **O Espírito que paira sobre as águas** (v. 2) — como a ave sobre o ninho, ele desperta desejos e descontentamento.
+   - O vento sopra onde quer (Jo 3:8).
+3. **O decreto divino: "haja luz"** (v. 3) — uma obra necessária e das primeiras.
+   - A luz mostra o nosso estado perdido, a gravidade do pecado e Cristo como substituto.
+   - No primeiro dia: saber que estou perdido em Adão e salvo no segundo Adão.
+4. **Uma obra só de Deus e pela Palavra** — lágrimas e orações do pregador não dão luz; Deus fala.
+   - Preferir o ministério cheio de Cristo: "um sermão cheio de Cristo vale mais que mil sem ele".
+   - As trevas não ajudaram nem pediram a luz; o próprio desejo de salvação vem de Deus.
+5. **Uma obra instantânea e irresistível** — como Saulo no caminho de Damasco.
+   - Quando Deus fala com poder, as trevas dão lugar à luz.
+
+**Aplicações**
+- **Para a vida pessoal:** quem sente descontentamento com o seu estado tome isso como sinal de que o Espírito está agindo e olhe para Jesus.
+- **Para a igreja:** pregar só a Palavra e Cristo crucificado e orar para que Deus faça a sua obra, sem depender de cerimônias nem do homem.
+- **Apelo:** que o Senhor diga hoje "haja luz" sobre cada coração, por mais escuro que seja.
+
+**Frase:** "Você pode lavar um cadáver o quanto quiser, mas não pode colocar a vida nele."
+
+---
+
 ### Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 
 *[A nova natureza nunca peca | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=xECvwSd5XTQ) · 29:33 · texto lido: Gênesis 1:1-5 (continuação do sermão sobre "haja luz")*
@@ -331,6 +409,68 @@
 - **Apelo:** Se isso é estranho para você, é necessário nascer de novo; só a nova criação sobrevive ao fogo final.
 
 **Frase:** "O certo nunca está errado e o errado nunca está certo."
+
+---
+
+### Gênesis 1:4 — A separação entre a luz e as trevas
+
+*[O Grande Conflito em Nossa Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=NyOjwcOpREk) · 19:58 · texto lido: Gênesis 1:1-5*
+
+**Ideia central:** Quando Deus acende a luz na alma, começa um conflito entre luz e trevas, e a graça separa, dá o nome certo às coisas e chama o crente pelo que ele será.
+
+**Esboço homilético**
+- **Título:** "Fez Deus separação entre a luz e as trevas"
+- **Proposição:** A obra da graça no crente repete a primeira criação: separa, nomeia e termina num dia sem noite.
+
+1. **A separação divina** (v. 4) — o pecador perdido vive tranquilo; o cristão começa a lutar.
+   - Dentro: "Miserável homem que sou" (Rm 7) e "nenhuma condenação" (Rm 8) juntos.
+   - Fora: deixa a religião só de aparência, procura onde Cristo é pregado e a comunhão dos santos.
+2. **A nomeação divina** (v. 5) — Deus chamou a luz de dia e as trevas de noite.
+   - Não dar nome suave ao pecado, nem nos outros nem em nós.
+   - O irmão caído só achou paz quando confessou: "Senhor, eu fiquei bêbado".
+   - O certo nunca é errado; não se faz o mal para que venha o bem.
+3. **Tarde e manhã chamadas de dia** (v. 5) — o crente é nomeado pela qualidade que prevalece.
+   - Ainda há trevas nele, mas ele é santo, filho da luz.
+4. **A noite primeiro, a manhã depois** — o que vem por último dura para sempre (Bunyan).
+   - O dia eterno com Deus será um dia sem noite.
+
+**Aplicações**
+- **Para a vida pessoal:** confessar o pecado pelo nome, sem rodeios; não se desesperar pelas fraquezas, pois Deus nos chama pelo que nos tornaremos.
+- **Para a igreja:** procurar a comunhão com os irmãos, de qualquer classe, e onde se prega só o evangelho; separar-se do mundo como Cristo.
+- **Apelo:** se isso tudo é estranho para você, você precisa nascer de novo; a velha criação não passará pelo fogo.
+
+**Frase:** "O certo nunca está errado, e o errado nunca está certo."
+
+---
+
+### Gênesis 1:4-5 — A luz boa, a separação e os nomes certos
+
+*[O cristão é um homem duplo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=qvXV01PcGjM) · 29:12 · continuação do sermão sobre Gênesis 1:1-5 ("Você adora a um Deus desconhecido?")*
+
+**Ideia central:** A luz que Deus cria no crente é boa e eterna; ela separa a luz das trevas dentro e fora dele e o ensina a chamar cada coisa pelo nome certo.
+
+**Esboço homilético**
+- **Título:** Deus separou a luz das trevas
+- **Proposição:** Quem recebeu a luz de Deus vive em luta, separa-se das trevas e é chamado pelo nome do dia.
+
+1. **A luz é boa** (v. 4) — pela origem, pela semelhança com Deus, pelos efeitos e porque glorifica a Deus.
+   - A nova natureza não peca, "porque é nascida de Deus", e nunca morrerá.
+2. **A separação divina** (v. 4) — o cristão é um homem duplo: dois princípios em guerra.
+   - Romanos 7: "Miserável homem que sou!" e, logo depois, "nenhuma condenação".
+   - Por fora: deixa a religião mundana e a companhia frívola e busca onde Cristo é pregado.
+3. **Os nomes divinos** (v. 5) — chamar a luz de dia e as trevas de noite.
+   - Não dar nome suave ao pecado: o irmão só achou paz quando disse "eu fiquei bêbado".
+   - "O certo nunca está errado, e o errado nunca está certo."
+4. **Tarde e manhã, o primeiro dia** (v. 5) — o crente é chamado pelo que predomina nele: santo.
+   - A noite vem primeiro, mas, como dizia Bunyan, o que vem por último dura para sempre.
+
+**Aplicações**
+- **Para a vida pessoal:** ao confessar, chame o pecado pelo nome, sem rodeios; e, na luta interior, lembre-se de que ela mesma é sinal de vida.
+- **Para a família:** amar pai e mãe não é desculpar o pecado deles; as trevas são noite em qualquer um.
+- **Para a igreja:** não fazer o mal para que venha o bem, nem jurar o que não se crê para manter um púlpito.
+- **Apelo:** você precisa nascer de novo; só a nova criação passará pelo fogo e cantará na nova Jerusalém.
+
+**Frase:** "O certo nunca está errado, e o errado nunca está certo."
 
 ---
 
@@ -597,6 +737,100 @@
 - **Apelo:** que o Senhor desperte os mais velhos, dedique os mais novos e traga novos recrutas das trevas para a luz.
 
 **Frase:** "Ele tinha o céu na terra; por isso deslizou da terra para o céu com tanta facilidade."
+
+---
+
+### Gênesis 5:24 — Enoque andou com Deus no meio da vida comum
+
+*[A Mente firme que nós queremos | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WVqjVINcvlk) · 11:01 · o sermão lê Gênesis 5:21-24 e Hebreus 11:5-6*
+
+**Ideia central:** Enoque andou com Deus mesmo sendo homem público, pai de família e morador de uma época perversa; nenhuma circunstância impede a comunhão com Deus.
+
+**Esboço homilético**
+- **Título:** Andar com Deus onde a providência nos colocou
+- **Proposição:** A vida que agrada a Deus não depende de condições favoráveis, mas de andar com ele pela fé.
+
+1. **Uma vida sem grande história** — "andou Enoque com Deus" resume toda a sua carreira.
+   - Feliz a nação sem história: a vida em silêncio, servindo a Deus, é a mais bela.
+   - Não é aventura suficiente andar com Deus?
+2. **Um homem público** — o sétimo depois de Adão, patriarca cheio de responsabilidades.
+   - Cargo e colegas não são desculpa para deixar a comunhão com o céu.
+3. **Um homem de família** — andou com Deus e teve filhos e filhas.
+   - Não é preciso ser eremita nem fugir do casamento para viver perto de Deus.
+4. **Uma época perversa** — viveu entre escarnecedores, pouco antes do dilúvio.
+   - Não se queixe do seu tempo nem dos seus vizinhos.
+5. **Um pregador fiel** — profetizou a vinda do Senhor em juízo (Judas 14-15).
+   - Enfrentou oposição e palavras insolentes, e ainda assim agradou a Deus até o fim.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de culpar o trabalho ou a agenda; andar com Deus no lugar de responsabilidade em que se está.
+- **Para a família:** marido e esposa não devem dizer "se eu fosse solteiro, andaria com Deus"; a casa cheia de filhos é lugar de comunhão com ele.
+- **Para a igreja:** testemunhar com firmeza num tempo de escárnio, olhando para a volta de Cristo.
+- **Apelo:** andar em fé de forma agradável a Deus, sem deixar que nada quebre a comunhão.
+
+**Frase:** "Não é preciso ser um eremita ou renunciar ao casamento para viver perto de Deus."
+
+---
+
+### Gênesis 5:24 — O fim da caminhada de Enoque
+
+*[O Fim que eu Anseio | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Y_LLVZpa9vg) · 13:03 · o sermão lê Gênesis 5:21-24 e Hebreus 11:5-6*
+
+**Ideia central:** Quem anda com Deus termina bem: Deus o leva para casa, deixa saudade entre os irmãos e faz da sua partida um testemunho.
+
+**Esboço homilético**
+- **Título:** "E já não era, porque Deus o tomou"
+- **Proposição:** O fim de quem anda com Deus não é aniquilação, mas chegada ao lar e testemunho para os que ficam.
+
+1. **Terminou cedo** — 365 anos era uma vida curta para aquela época.
+   - Fez seu trabalho com diligência e chegou ao lar ao meio-dia.
+   - Deus não deixa o trigo no campo mais tempo do que o necessário.
+2. **Não passou pela morte** — "já não era" não quer dizer aniquilação, mas "não estava mais aqui".
+   - Foi transformado, como seremos na ressurreição (1 Coríntios 15:51).
+   - Quem anda com Deus não sente o terror da morte (1 Coríntios 15:55).
+3. **Fizeram falta dele** — "não foi achado": alguém o procurou.
+   - O homem que anda com Deus deixa um vazio na igreja.
+4. **Sua partida foi um testemunho** — de que existe um estado futuro.
+   - Abel mostrou o ódio da serpente; Adão, que o castigo é certo; Enoque, que o corpo pode ser imortal.
+   - Deus vê os que andam com ele e os recompensa.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer o trabalho de Deus com diligência, sem desperdiçar a vida, sabendo que o fim é estar com ele.
+- **Para a igreja:** viver de modo que a nossa falta seja sentida; seguir o exemplo do presbítero Verdon (nome conforme a narração), que vivia para ganhar almas.
+- **Apelo:** pedir ao Senhor que levante novos soldados para preencher as fileiras e que muitos sejam trasladados das trevas para a luz.
+
+**Frase:** "Não queremos viver e morrer para que ninguém se importe se estivermos aqui na terra ou não."
+
+---
+
+### Gênesis 5:24 — O que é andar com Deus
+
+*[Por que meu coração e mente são inconstantes? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=vh4N7Savivk) · 19:19 · o sermão lê Gênesis 5:21-24 e Hebreus 11:5-6*
+
+**Ideia central:** Enoque andou com Deus pela fé, numa comunhão real, íntima, contínua e progressiva, como um filho que caminha de mãos dadas com o pai.
+
+**Esboço homilético**
+- **Título:** Trezentos anos de caminhada com Deus
+- **Proposição:** O andar com Deus começa e continua pela mesma fé simples em Cristo, e produz uma vida santa, feliz, segura e honrada.
+
+1. **Agradou a Deus pela fé** (Hebreus 11:5-6) — "andarão dois juntos se não estiverem de acordo?" (Amós 3:3).
+   - A mesma fé do ladrão na cruz está aberta a nós.
+   - "Como recebestes Cristo Jesus, assim andai nele" (Colossenses 2:6).
+2. **Sentia a presença de Deus** — uma fé real, não guardada na prateleira.
+   - Crer que Deus existe e é galardoador dos que o buscam.
+3. **Tinha comunhão íntima** — quem anda junto conta segredos.
+   - Contamos a Deus alegrias, tristezas e pecados; ele nos revela os seus segredos.
+4. **Andou sem parar e avançando** — não "deu umas voltinhas" com Deus.
+   - Sem altos e baixos; ao fim de 300 anos amava mais e conhecia mais.
+5. **Como a criança com o pai** — ilustração de John Kitto.
+   - Andar com amor, humildade e confiança; aprendendo, em santidade, alegria, segurança e honra.
+
+**Aplicações**
+- **Para a vida pessoal:** não buscar uma espiritualidade "mais elevada" nos sentimentos; olhar só para Jesus e falar com Deus todos os dias.
+- **Para a família:** a imagem do pai que leva o filho pela mão ensina o amor e a confiança com que andamos com o Pai.
+- **Apelo:** ansiar por andar com o Rei dos reis, que supre todas as necessidades.
+
+**Frase:** "Enoque não deu umas voltinhas com Deus e depois deixou sua companhia."
 
 ---
 
@@ -1201,6 +1435,71 @@
 
 ---
 
+### Gênesis 22:14 — O Senhor proverá
+
+*[Deus Proverá | Sermão 1803 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=_pAOWmNjzQY) · 51:29 · Sermão nº 1803 (número dado pelo canal; confira)*
+
+**Ideia central:** O carneiro no monte aponta para Cristo, a provisão de Deus para a nossa maior necessidade, e garante que ele proverá tudo o mais.
+
+**Esboço homilético**
+- **Título:** Jeová-Jiré: no monte do Senhor se proverá
+- **Proposição:** Quem deu o Filho como substituto não deixará faltar nada ao seu povo no lugar da prova.
+
+1. **A fé de Abraão fala e levanta memoriais** — "Deus proverá" sustentou Abraão antes de ver o carneiro.
+   - A fé que se apega à promessa fala quase como profeta.
+   - O nome do lugar honra o que Deus fez, não o que Abraão fez.
+2. **Provisão na hora extrema** — a faca já estava erguida quando Deus interveio.
+   - Assim estávamos nós, à beira da condenação, quando Cristo morreu pelos ímpios.
+   - Ninguém valoriza o substituto até sentir "a faca na garganta".
+3. **Provisão espontânea e feita só por Deus** — ninguém pediu o carneiro; ninguém pediu Cristo.
+   - Nem o Líbano nem todo o sangue de animais bastariam; só Deus podia prover o resgate.
+   - Não há nada para o pecador acrescentar: Deus provê o coração quebrantado, a força e a perseverança.
+4. **Provisão gloriosa e eficaz** — Deus deu o próprio Deus feito homem.
+   - Isaque voltou vivo para casa: o sacrifício não foi em vão.
+   - Deus não pune o substituto e depois a pessoa por quem ele pagou.
+5. **Provisão que garante todas as outras** — "como não nos dará também com ele todas as coisas?"
+   - No monte, no lugar da prova, o Senhor será visto.
+   - Até na morte; e no fim gritaremos: Jeová-Jiré, ele proveu tudo.
+
+**Aplicações**
+- **Para a vida pessoal:** na sua hora mais escura, siga a ordem de Deus e diga como Abraão: "o Senhor cuidará disso".
+- **Para a igreja:** não deixemos o plano da substituição ficar banal; ele ainda emociona os anjos.
+- **Apelo:** pecador, saia do caminho e não queira ajudar a Deus; confie em Cristo, e a provisão divina será sua.
+
+**Frase:** "Não está na natureza do homem buscar um Salvador; está em Deus dar um Salvador."
+
+---
+
+### Gênesis 28:13 — A terra em que estás deitado
+
+*[Como tomar posse das promessas | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Iwc8ZVG5XNM) · 11:33*
+
+**Ideia central:** Como Jacó, que se deitou sobre a terra prometida e dormiu, tomamos posse das promessas de Deus quando apoiamos nelas todo o nosso peso e descansamos.
+
+**Esboço homilético**
+- **Título:** Deitar-se sobre a promessa
+- **Proposição:** Quem tem fé para agarrar uma promessa pode considerá-la sua, sem medo de presunção.
+
+1. **Crer em Deus nunca é presunção** — o erro está na falta de fé, não no excesso.
+   - Quem nos dá a chave da fechadura quer que abramos a porta.
+   - "Seja-vos feito segundo a vossa fé"; ninguém foi expulso por ter entrado pela fé.
+2. **Tomar posse é descansar nela** (v. 13) — Jacó deitou-se sobre a terra e dormiu.
+   - "Crede que recebestes, e será assim convosco" (Mc 11:24).
+3. **As promessas são campo aberto, não terreno cercado** — servem a todos os que creem.
+   - O que Deus disse a Jacó, a Josué e no mar Vermelho vale para nós (Os 12:4; Hb 13:5).
+   - A Bíblia é como um retrato cujo olhar nos segue onde quer que estejamos.
+4. **As velhas promessas continuam frescas** — os poços de Abraão serviram a Isaque e a Jacó.
+   - Os homens são cisternas; o Senhor é fonte.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia como livro atual, escrito para nós, e não como almanaque antigo; tirar água dos velhos poços da salvação; quando o medo disser que é presunção, lembrar que a própria fé é a garantia para confiar.
+- **Para a igreja:** as promessas são "para vós, vossos filhos e os que estão longe": ninguém as pode trancar para si.
+- **Apelo:** faça como Jacó: tome a Bíblia por cama e as promessas por travesseiro, largue os seus fardos e descanse.
+
+**Frase:** "Seria difícil acreditar demais em Deus; é terrivelmente comum acreditar muito pouco nele."
+
+---
+
 ### Gênesis 32:10 — Os argumentos da humildade na oração
 
 *[Como Orar Poderosamente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2-wWdujrGTE) · 16:16*
@@ -1621,6 +1920,39 @@
 
 ---
 
+### Gênesis 42:36 — "Todas estas coisas são contra mim"
+
+*[Jesus chorou, mas nunca murmurou | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=VabO5EnIOiA) · 27:46*
+
+**Ideia central:** O veredito da incredulidade de Jacó parecia razoável, mas estava errado em cada palavra: o que ele chamava de "contra mim" era tudo a seu favor.
+
+**Esboço homilético**
+- **Título:** Quando tudo parece contra nós
+- **Proposição:** Nunca devemos concluir contra a fidelidade de Deus, porque a incredulidade é uma grande mentirosa.
+
+1. **Um veredito exagerado** — eram só três males, e ele disse "todas estas coisas".
+   - Aumentamos os problemas e diminuímos as misericórdias.
+   - Simeão não estava morto; Benjamin só iria ao Egito comprar trigo.
+2. **Um veredito amargo** — contra os filhos e contra Deus.
+   - Acusamos as causas secundárias, como o cão que morde a vara; a vara está na mão de Deus.
+   - As águas da aflição, provadas na fonte, junto ao trono, são doces.
+3. **Um veredito carnal e contrário à experiência** — mais Jacó do que Israel; esqueceu Betel e Peniel.
+   - Jesus chorou, mas nunca murmurou; podemos chorar, sem dar domínio aos sentimentos.
+   - Se Deus nos ajudou em dez problemas, por que não no décimo primeiro?
+4. **Um veredito totalmente errado** — José governava o Egito para sustentar a família.
+   - Deus manda misericórdias em envelopes pretos.
+   - A incredulidade leva a agir sem juízo, como Jacó ao segurar Benjamin.
+5. **Um veredito que ele viveu para desmentir** — ao ver as carroças e abraçar José.
+
+**Aplicações**
+- **Para a vida pessoal:** na dor, conte também as misericórdias e lembre os "Ebenézeres" do passado antes de concluir que Deus está contra você.
+- **Para a família:** não descarregar a tristeza em acusações duras contra os de casa, como Jacó contra os filhos.
+- **Apelo:** confie no amor do Pai, que não mede um grão de amargura a mais do que a alma precisa.
+
+**Frase:** "Deus envia suas misericórdias para nós em envelopes pretos."
+
+---
+
 ### Gênesis 46:1-4 — "Não temas descer ao Egito"
 
 *[Como Deus Destrói meus Medos | Gênesis 46:1-4 | C. H. Spurgeon | Sermão 2116](https://www.youtube.com/watch?v=u2TibPVFmUQ) · 49:38 · Sermão nº 2116 (número dado pelo canal; confira)*
@@ -1847,6 +2179,36 @@
 - **Para a vida pessoal:** cumprir os votos feitos na doença ou no perigo; confessar sem desculpas e sem duplicidade, mostrando o arrependimento na vida.
 - **Para a família:** pais e pastores não querem ficar junto à cama perguntando se o filho foi salvo; convertam-se agora, com evidências claras.
 - **Apelo:** como o pródigo, volte para casa: o Pai o verá de longe e nunca mandou embora quem veio a Cristo.
+
+**Frase:** "O arrependimento que nasceu na tempestade morreu na calmaria."
+
+---
+
+### Êxodo 9:27 — "Pequei": o endurecido, o dúbio e o insincero
+
+*[O Duro, o Dúbio e o Insincero | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Coy96iDfpww) · 19:58 · trecho do mesmo sermão sobre as confissões "eu pequei" (Êxodo 9:27, Números 22:34, 1 Samuel 15:24); versículo-chave escolhido pela ficha*
+
+**Ideia central:** Dizer "eu pequei" não vale nada se nasce só do medo, se convive com o amor ao pecado ou se é dito só para agradar.
+
+**Esboço homilético**
+- **Título:** Três confissões sem valor
+- **Proposição:** Nenhuma confissão de pecado é verdadeira se não for feita de todo o coração.
+
+1. **O pecador endurecido: Faraó** (Êx 9:27) — confessou debaixo do trovão e do granizo.
+   - O arrependimento que nasceu na tempestade morreu na calmaria, como o do marinheiro no naufrágio.
+   - Os votos feitos na doença e na epidemia ficam registrados no céu.
+2. **O homem dúbio: Balaão** (Nm 22:34) — voz de anjo no monte, conselho de demônio ao rei de Moabe.
+   - "Que eu morra a morte dos justos", mas ensinou a seduzir Israel.
+   - Ninguém pode ter dois senhores; como o rei que pintou Deus num lado do escudo e o diabo no outro.
+   - A estátua de Byron: gênio de um lado, rebeldia do outro.
+3. **O insincero: Saul** (1Sm 15:24) — "pequei", mas logo veio a desculpa: "porque temi o povo".
+   - Um dia quer matar Davi; no outro, diz que ele é mais justo.
+   - Coração de borracha: recebe a impressão e volta ao que era.
+
+**Aplicações**
+- **Para a vida pessoal:** lembre-se das promessas que você fez a Deus na doença ou no perigo, e cumpra-as.
+- **Para a igreja:** cuidado com a religião de domingo que convive com fraude e opressão durante a semana; ofertar na igreja não apaga oprimir a viúva no escritório.
+- **Apelo:** não diga "eu pequei" só com os lábios nem para agradar o pastor; confesse a Deus com sinceridade de coração.
 
 **Frase:** "O arrependimento que nasceu na tempestade morreu na calmaria."
 
@@ -2591,6 +2953,37 @@
 
 ---
 
+### Deuteronômio 7:19 — A conquista da Canaã interior
+
+*[O Poder do Pecado em Mim | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=wg6gPjf4lLU) · 19:14 · texto lido: Deuteronômio 7:19-20*
+
+**Ideia central:** Assim como Israel tinha direito a Canaã, mas os cananeus a ocupavam, Cristo tem direito a todo o nosso ser, e o crente deve lutar contra cada pecado até o fim.
+
+**Esboço homilético**
+- **Título:** Nenhuma trégua com o pecado
+- **Proposição:** O Deus que nos tirou do Egito expulsará os nossos pecados, pouco a pouco, numa guerra que dura a vida toda.
+
+1. **Cristo tem direito a todo o homem** — morreu pelo corpo, alma e espírito; deve ser Rei por compra e por coroação.
+2. **Mas o pecado está de posse** — como as rãs do Egito, entrou em todos os cômodos.
+   - Os pecados são fortes, com cidades muradas até o céu, e se aproximam delicadamente, como Agague.
+   - A nova natureza é um bebê contra um velho, mas o Espírito é o seu socorro.
+3. **Nenhuma trégua com nenhum pecado** — não dizer "é o meu temperamento"; o mau humor e o orgulho não podem ser poupados.
+   - Deus fez Nabucodonosor comer capim por causa do orgulho.
+   - "Ali está o inimigo: matem-nos ou eles vão matar vocês."
+4. **Não desanimar: a vitória é possível pela fé** (v. 19) — não pela nossa força, mas pelo sangue do Cordeiro.
+   - A obra maior, a cruz e o mar Vermelho, já foi feita; Deus não começa sem terminar.
+5. **A santificação é luta de toda a vida** — quando o pecado é perdoado, torna-se inimigo mortal.
+   - Quem não sente conflito interior talvez esteja morto; até John Knox lutou no fim contra a justiça própria.
+   - Quanto mais branca a roupa, mais se vê a mancha.
+
+**Aplicações**
+- **Para a vida pessoal:** dar nome ao pecado "pequeno" que você vem tolerando (temperamento, orgulho, preguiça, cobiça) e declarar guerra a ele, buscando força em Deus.
+- **Apelo:** coragem! Seja forte, pois o Senhor expulsará os seus pecados e tomará você como possessão santa para sempre.
+
+**Frase:** "No momento em que o pecado é perdoado, ele deixa de ser meu amigo e se torna meu inimigo mortal."
+
+---
+
 ### Deuteronômio 8:3 — Nem só de pão (sermão 418)
 
 *[Nem só de Pão Viverá o Homem - Deuteronômio 8:3 | Charles Spurgeon | Sermão 418](https://www.youtube.com/watch?v=91RBAFscSkY) · 51:38 · Sermão nº 418 (número dado pelo canal; confira)*
@@ -2846,6 +3239,37 @@
 - **Apelo:** Alimentar-se continuamente da Palavra, porque a alma que vive com Deus não se satisfaz com mais nada.
 
 **Frase:** "Meu Deus pode fazer isso por mim, se ele quiser: pode me alimentar da sua mesa."
+
+---
+
+### Deuteronômio 8:3 — Viver de toda palavra que sai da boca de Deus
+
+*[Como ser guiado por Deus | Sermão 2577 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=dMz00Go5U4M) · 46:26 · Sermão nº 2577 (número dado pelo canal; confira)*
+
+**Ideia central:** A vida não depende do pão, mas de Deus; e a alma vive da Palavra que sai da sua boca, de toda ela, recebida como alimento diário.
+
+**Esboço homilético**
+- **Título:** O pão que vem da boca de Deus
+- **Proposição:** Assim como Cristo venceu o tentador com este texto, o crente deve viver, crescer e chegar ao céu alimentado por toda a Palavra de Deus.
+
+1. **A vida depende de Deus, não do pão** — a resposta de Jesus no deserto (Mateus 4:3-4).
+   - Deus usa o pão e o remédio, mas pode sustentar sem eles: maná, água da rocha, corvos.
+2. **O que é a Palavra de Deus** — sua vontade em ação, sua verdade fiel e a revelação de si mesmo.
+   - Cristo é a Palavra; na cruz Deus se mostra mais do que na natureza.
+   - A Escritura sai da boca de Deus: inspirada até nas palavras, sempre fresca como o maná.
+3. **O uso da Palavra: viver dela** — como os esquilos vivem da faia.
+   - Não é para enfeite, briga de doutrinas nem especulação sobre o futuro.
+   - Por ela nascemos de novo, somos sustentados e seremos aperfeiçoados (João 17:17).
+4. **Toda a Palavra serve de alimento** — doutrinas, preceitos, promessas, histórias e profecias.
+   - As promessas são um talão de cheques; as histórias mostram a fé em ação.
+   - Até a palavra que fere e o texto curto, como o mel de Jônatas, alimentam.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia todos os dias como pão, não como estudo frio; usar as promessas conforme a necessidade e ler também o que ainda não se entende.
+- **Para a igreja:** pregar e receber todo o conselho de Deus, também os deveres, sem chamar isso de "legalismo"; a cura da mornidão é cear com Cristo (Apocalipse 3:20).
+- **Apelo:** busque a vida eterna na Palavra e olhe para o sangue de Cristo, para onde Deus olha (Êxodo 12:13; João 3:36).
+
+**Frase:** "Se não é alimento, é remédio."
 
 ---
 

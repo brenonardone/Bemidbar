@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*112 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*125 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -18,6 +18,7 @@
 - Jó 9:20 — Se eu me justificar, a minha boca me condenará
 - Jó 9:20 — A justiça própria se condena
 - Jó 10:2 — Faze-me saber por que contendes comigo
+- Jó 10:2 — Por que Deus contende comigo?
 - Jó 11:16 — Esquecerás a tua miséria
 - Jó 13:22 — A santa conversa entre Deus e a alma
 - Jó 13:22 — Chama tu, e eu responderei
@@ -26,6 +27,8 @@
 - Jó 13:23 — Senhor, faze-me conhecer o meu pecado
 - Jó 14:1 — Poucos dias e cheio de inquietações
 - Jó 14:4 — Quem tirará o puro do imundo?
+- Jó 14:4 — Quem pode tirar o puro do imundo?
+- Jó 14:4 — Nada do eu, tudo da graça
 - Jó 14:14 — Esperarei até que chegue a minha mudança
 - Jó 14:14 — Todos os dias da minha guerra
 - Jó 15:4 — Refreias a oração diante de Deus
@@ -37,12 +40,16 @@
 - Jó 17:9 — O justo seguirá o seu caminho
 - Jó 18:12 — Sua força será consumida pela fome
 - Jó 21:29-31 — O perverso é reservado para o dia da ira
+- Jó 23:2-4 — Uma queixa contra Deus
 - Jó 23:3-4 — Ordenar a causa e encher a boca de argumentos
 - Jó 23:3-4 — Ordenar a causa diante de Deus
 - Jó 23:3-4 — Ordenar a nossa causa diante de Deus
+- Jó 23:3-4 — Quando todos os consolos falham: ordenar a causa diante de Deus
 - Jó 23:4 — Os argumentos que vencem na oração
 - Jó 23:8-10 — Ele sabe o caminho por onde ando
 - Jó 23:13 — Deus começou, Deus vai terminar
+- Jó 23:13 — Quem o desviará do seu propósito?
+- Jó 23:13 — O propósito de Deus na nossa salvação
 - Jó 27:2 — A alma aflita consolada
 - Jó 29:2 — Consolo para os desanimados
 - Jó 34:29 — Quando Deus dá tranquilidade
@@ -53,6 +60,7 @@
 - Jó 34:29 — Quando Deus dá tranquilidade, quem perturbará?
 - Jó 34:29 — Quando Deus dá tranquilidade, quem pode perturbar?
 - Jó 34:29 — Quando Deus esconde o rosto, quem o poderá ver?
+- Jó 34:29 — Quando Deus dá tranquilidade
 - Jó 34:33 — Nunca é sábio discutir com Deus
 - Jó 35:10 — Deus dá cânticos durante a noite
 - Jó 35:10 — Deus, que dá cânticos durante a noite
@@ -69,6 +77,9 @@
 - Jó 42:5-6 — Agora os meus olhos te veem
 - Jó 42:5-6 — Agora os meus olhos te veem
 - Jó 42:5 — De ouvir falar a ver com os olhos
+- Jó 42:5-6 — "Agora os meus olhos te veem"
+- Jó 42:5 — Os olhos da fé
+- Jó 42:6 — Arrependimento no pó e na cinza
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
 - Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
@@ -81,6 +92,7 @@
 - Provérbios 4:23 — O orgulho, nosso pecado mais irracional
 - Provérbios 4:23 — Guarda o teu coração
 - Provérbios 4:23 — Guarda o teu coração
+- Provérbios 4:23 — Guardar o coração na aflição
 - Provérbios 6:22 — A Bíblia fala com você
 - Provérbios 15:11 — A morte e o inferno diante de Deus
 - Provérbios 15:11 — O inferno e os olhos de Deus
@@ -109,6 +121,7 @@
 - Cantares 1:4 — Um amor melhor do que o vinho
 - Cantares 1:6 — A vinha esquecida do obreiro
 - Cantares 1:12 — O nardo exala perfume quando o Rei está à mesa
+- Cantares 4:4 — A Escritura, o arsenal do crente
 - Cantares 5:6 — Quando o Amado se retira
 - Cantares 5:8 — Doente de amor por Cristo
 - Cantares 5:8 — Doente de amor
@@ -518,6 +531,39 @@
 
 ---
 
+### Jó 10:2 — Por que Deus contende comigo?
+
+*[Cinco propósitos para a aflição na minha vida | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=AitLgkIEO5Q) · 25:34*
+
+**Ideia central:** Se o Deus todo-poderoso contende com uma criatura tão pequena em vez de destruí-la, essa luta é de amor; e o crente provado pode buscar o propósito dela.
+
+**Esboço homilético**
+- **Título:** Mostra-me por que contendes comigo
+- **Proposição:** A contenda de Deus com o seu filho é misericórdia disfarçada, com propósitos santos.
+
+1. **Uma contenda de amor** — se Deus estivesse irado, não discutiria: destruiria.
+   - Perguntar por curiosidade é perigoso (Bete-Semes); perguntar para mudar de vida é bom.
+2. **Para mostrar o seu poder** — Deus se gloria em sustentar o fraco na prova.
+   - Ele mostra a Satanás o que um verme pode fazer, como em Jó.
+   - Às vezes Ele mesmo luta com a fé, como em Jaboque, e a sustenta com a outra mão.
+3. **Para revelar e fazer crescer as graças** — fé, amor e esperança brilham na noite.
+   - O puritano achava ninhos de pássaros no inverno, quando as folhas caem.
+   - A plantinha à sombra do carvalho só cresce quando o carvalho é cortado.
+4. **Para tirar um pecado ou evitar um pecado futuro** — Deus encontrou Moisés no caminho por um filho incircunciso.
+   - Os ratos aparecem quando a casa pega fogo; o navio desviado escapou dos rochedos escondidos.
+5. **Para nos fazer semelhantes a Cristo e humildes** — comunhão com o Homem de dores.
+   - Não se pode ser como a Cabeça coroada de espinhos sem sentir o espinho.
+   - Somos orgulhosos; a tristeza nos leva de volta às profundezas de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Na prova longa (doença, negócios, depressão), perguntar com oração qual destes propósitos se aplica e examinar se há algum "filho incircunciso" em casa: um prazer ou uma busca que desagrada a Deus.
+- **Para a vida pessoal:** Lembrar que o cálice amargo deixa um gosto doce: a aflição levou ao propiciatório, acendeu o amor e fortaleceu a fé.
+- **Apelo:** Procure o motivo: ele não está longe de quem busca.
+
+**Frase:** "Minha xícara doce costuma deixar amargo no paladar, e minha xícara amarga sempre deixa um sabor doce."
+
+---
+
 ### Jó 11:16 — Esquecerás a tua miséria
 
 *[Você Não Vai Sofrer Assim Para Sempre - Jó 11:16 | Charles Spurgeon | Sermão nº 2676](https://www.youtube.com/watch?v=E1s-QpU4TZk) · 36:38 · Sermão nº 2676 (a narração diz 2076; confira)*
@@ -777,6 +823,70 @@
 - **Para a família:** não se iludir com "filhos perfeitos": mesmo num lar piedoso eles precisam nascer de novo.
 - **Para a igreja:** pregar o novo nascimento ainda que incomode; só o poder de Deus converte almas.
 - **Apelo:** entregar-se ao Deus da graça, porque nada além da graça livre e do amor de Cristo basta ao pecador.
+
+**Frase:** "O desespero próprio é a própria porta da confiança em Deus."
+
+---
+
+### Jó 14:4 — Quem pode tirar o puro do imundo?
+
+*[Quem pode tirar o puro do imundo? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=NRqFvZ3SVM4) · 21:56 · primeira parte de um sermão continuado no vídeo "Nada do Ego, tudo da Graça!"*
+
+**Ideia central:** Da natureza humana caída não pode sair nada puro aos olhos de Deus; só um milagre da graça resolve essa impossibilidade.
+
+**Esboço homilético**
+- **Título:** As impossibilidades do coração impuro
+- **Proposição:** Ninguém pode tirar o puro do imundo; por isso precisamos inteiramente da obra de Deus.
+
+1. **Jó, o homem puro que se chamava impuro** — o próprio Deus e até o diabo testemunham sua retidão.
+   - Quanto mais puro o homem, mais alto o seu padrão e mais ele vê a sua impureza.
+   - Limpo diante dos homens não é limpo diante de Deus: a balança de Deus é perfeita.
+2. **Não pode nascer filho puro de pais caídos** — somos formados em iniquidade.
+   - Mesmo em lar piedoso o pecado cresce na criança como erva no jardim.
+   - Por isso Cristo diz: "Necessário vos é nascer de novo".
+3. **A natureza má não se educa até virar santa** — não se tira vida de um esqueleto.
+   - Ler a Bíblia, dar exemplo ou reprimir não muda o coração; o etíope não muda a pele.
+4. **Atos puros não saem de um coração impuro** — o incrédulo pode ter virtudes diante dos homens.
+   - Mas diante de Deus sua religião vai com as mãos sujas: motivo e orgulho estragam tudo.
+5. **Nem os salvos fazem obras perfeitas, nem convertem ninguém** — o pregador sofre pelo sermão imperfeito.
+   - Somos aceitos no Amado, e só Deus pode gerar fé num coração frio.
+
+**Aplicações**
+- **Para a vida pessoal:** desconfiar de toda satisfação consigo mesmo; alegrar-se no que somos em Cristo, e lamentar o que ainda somos em nós.
+- **Para a família:** não se iludir com "filhos perfeitos"; orar e pregar o novo nascimento às crianças.
+- **Para a igreja:** ao evangelizar, depender do poder de Deus, e não da habilidade humana.
+- **Apelo:** reconheça que você não pode se purificar e volte-se para o Deus que faz o que o homem não pode.
+
+**Frase:** "É sempre mau sinal quando o homem começa a pensar muito bem de si mesmo."
+
+---
+
+### Jó 14:4 — Nada do eu, tudo da graça
+
+*[Nada do Ego, tudo da Graça! | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=V9d5pvBO-xo) · 24:51 · continuação do sermão do vídeo "Quem pode tirar o puro do imundo?"*
+
+**Ideia central:** O pecador não pode se purificar, mas Deus providenciou três remédios: o Pai que cria de novo, o sangue de Cristo e a obra do Espírito Santo.
+
+**Esboço homilético**
+- **Título:** O que o homem não pode, Deus faz
+- **Proposição:** O desespero de si mesmo é a porta da confiança em Deus, que purifica o impuro pela graça.
+
+1. **Somos impuros por natureza** — é bom admitir o pecado de nascença.
+   - Como ovelhas, nos desviamos; fomos formados em iniquidade.
+2. **Precisamos ser limpos para estar com Deus** — não há como entrar no céu sujo.
+   - Nossa incapacidade não tira a nossa responsabilidade: "lavai-vos, purificai-vos".
+   - O desespero de si mesmo é o que desejamos: faz largar a agulha do remendo.
+3. **Primeiro remédio: o Deus onipotente cria de novo** — como no princípio, do caos e das trevas.
+   - "Haja luz": ele dá arrependimento, fé e todas as graças; é um Criador fiel.
+4. **Segundo remédio: o precioso sangue de Cristo** — não há pecado que ele não lave.
+   - Não olhe para o seu pecado sem olhar também para o Salvador.
+5. **Terceiro remédio: a obra do Espírito Santo** — convence, revela Cristo, produz fé e purifica como fogo.
+   - A âncora só segura quando é lançada para fora do navio: tire a esperança de si e lance-a em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de tentar se consertar e confiar no sangue de Cristo e no poder do Espírito para querer e fazer.
+- **Para a igreja:** pregar o novo nascimento com clareza, como no caso do homem que perdeu a falsa paz e só descansou ao crer em Jesus.
+- **Apelo:** entregue-se ao Deus da graça; que não haja em nós nada do eu e tudo da graça, por amor de Jesus.
 
 **Frase:** "O desespero próprio é a própria porta da confiança em Deus."
 
@@ -1148,6 +1258,37 @@
 
 ---
 
+### Jó 23:2-4 — Uma queixa contra Deus
+
+*[Um "Protesto" contra Deus | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=K9D3id9nS70) · 13:09 · o vídeo cita Jó 23:1-5; a narração não parece toda de Spurgeon (a cena da "sessão de queixas" tem tom de autor moderno; só o final soa como ele); confira*
+
+**Ideia central:** No sofrimento questionamos os motivos de Deus, mas Ele não se ajusta a nós; somos nós que precisamos ajustar a mente ao que a Escritura revela sobre Ele.
+
+**Esboço homilético**
+- **Título:** Ah, se eu soubesse onde achá-lo!
+- **Proposição:** A cura da queixa contra Deus é conhecer quem Ele é e descansar nos Seus atributos.
+
+1. **A fila das queixas** (v. 2-3) — uma cena imaginária de santos reclamando diante de Deus.
+   - Moisés não entrou em Canaã; João Batista comeu gafanhotos e perdeu a cabeça; Jó perdeu tudo.
+   - João em Patmos, Jeremias na lama, Paulo, José, Estêvão e Davi também têm suas "pastas".
+2. **Por que nos queixamos** — no sofrimento as emoções saem do controle e duvidamos da integridade de Deus.
+   - Deus é grande demais para ser contido, mas os seus filhos podem conhecê-lo pela Palavra.
+3. **Encher a mente com quem Deus é** — onze atributos para o reservatório dos pensamentos.
+   - Ele sabe tudo, é santo, é amor, é verdadeiro, não deve nada a ninguém, é todo-poderoso.
+   - É eterno, imutável, presente em todo lugar, justo e Rei de tudo, inclusive da tua situação.
+4. **Ajustar-se a Deus traz liberdade** — Ele não vai se mover; o humilde descansa nisso.
+   - Sábio é quem canta na noite, sem luz para ler as notas.
+   - É melhor aprender pelo sofrimento do que pelo pecado.
+
+**Aplicações**
+- **Para a vida pessoal:** Na dor, trocar a murmuração por uma lista dos atributos de Deus com os textos e pedir ao Espírito que os torne vivos.
+- **Para a igreja:** Quem já sofreu e se ajustou a Deus pode levar o poder curador da cruz a outros que sofrem.
+- **Apelo:** Pedir a Deus que mostre, pela graça, o que precisamos, mesmo que seja pela dor.
+
+**Frase:** "Melhor sofrer no calabouço de Deus do que se deleitar no palácio do diabo."
+
+---
+
 ### Jó 23:3-4 — Ordenar a causa e encher a boca de argumentos
 
 *[Aprendendo a Orar Eficazmente | Sermão 700 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=XNTHz0Xy-1k) · 54:16 · Sermão nº 700 (número dado pelo canal; confira) · pregado em 15/07/1866*
@@ -1247,6 +1388,37 @@
 
 ---
 
+### Jó 23:3-4 — Quando todos os consolos falham: ordenar a causa diante de Deus
+
+*[Quando todas as fontes de consolo falham | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=9ian9Itltp8) · 24:39*
+
+**Ideia central:** Quando amigos e confortos falham, o filho de Deus corre para o próprio Deus e aprende a orar com seriedade, preparando a sua causa diante dele.
+
+**Esboço homilético**
+- **Título:** "Ah, se eu soubesse onde o poderia achar!"
+- **Proposição:** A aflição empurra o crente para Deus, e diante dele a oração deve ser feita com cuidado, clareza e submissão.
+
+1. **O filho de Deus corre para casa na tempestade** (v. 3) — o primeiro desejo de Jó não foi a cura, mas ver a face de Deus.
+   - O hipócrita foge da mão que fere; o herdeiro do céu a beija.
+2. **O desejo cresce quando tudo falha** — os amigos foram "consoladores molestos".
+   - "Maldito o homem que confia no homem" (Jr 17:5-7).
+   - A pior perda é perder o sorriso de Deus; então a alma o busca com zelo dobrado.
+3. **A arte de ordenar a causa** (v. 4) — a oração não é coisa trivial nem descuidada.
+   - O sacerdote se preparava; Davi "entrou perante o Senhor" e se assentou.
+   - Davi apontava a oração como flecha e vigiava a resposta (Sl 5:3).
+4. **A verdadeira ordem da oração** — não um esquema mecânico, mas um coração em ordem.
+   - Sentir a presença real de Deus, com humildade (Gn 18:27), e vir só por Cristo.
+   - Pedir com clareza ("que viva Ismael"), examinar o pedido e submeter tudo à vontade de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Não ser zeloso nos negócios e descuidado na oração secreta; antes de orar, parar, pensar no que se pede e pedir com clareza o que se precisa hoje.
+- **Para a igreja:** Nas orações públicas, pedir de fato alguma coisa a Deus, em vez de rodeios de palavras e discursos doutrinários.
+- **Apelo:** Ore para orar; ore até poder orar, e não desista quando parecer que não consegue.
+
+**Frase:** "A pior de todas as perdas é perder o sorriso do meu Deus."
+
+---
+
 ### Jó 23:4 — Os argumentos que vencem na oração
 
 *[Peças poderosas de artilharia na batalha da oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=pIMD2qJg8tA) · 30:21 · segunda metade do sermão nº 700 (o mesmo do vídeo "Aprendendo a Orar Eficazmente")*
@@ -1339,6 +1511,70 @@
 - **Apelo:** ao não convertido: o propósito de Deus se cumprirá em você; renda-se, confesse e agarre-se a Cristo como aos chifres do altar.
 
 **Frase:** "Há muitas cenas, mas é um drama; há muitas páginas, mas é um livro."
+
+---
+
+### Jó 23:13 — Quem o desviará do seu propósito?
+
+*[O maior descanso para a mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=aXAmHo6B02A) · 28:28*
+
+**Ideia central:** Deus tem um único propósito, que não muda e que certamente se cumprirá; meditar nisso firma a doutrina e dá paz ao coração.
+
+**Esboço homilético**
+- **Título:** Terra firme no meio da tempestade
+- **Proposição:** O propósito imutável de Deus é o maior descanso para a mente cristã.
+
+1. **O proveito de meditar nos atributos de Deus** — firma a doutrina e acalma o coração.
+   - Estudar só o homem nos faz pôr Deus em segundo lugar.
+   - Como pisar em terra firme depois de muito tempo no mar, ou a criança que para de girar.
+2. **Deus tem um propósito em tudo** ("se ele resolveu alguma coisa") — dor, perda, trabalho sem fruto.
+   - Cada onda morre, mas o mar avança: nosso trabalho não se perdeu.
+   - Homens bons partem cedo; nações caem como o líquen que prepara o solo para o cedro.
+   - Há um só propósito: muitas cenas, um só drama.
+3. **Esse propósito não muda** ("quem o desviará?") — nem a queda, nem o dilúvio, nem a rebeldia de Israel o alteraram.
+   - Deus nunca precisou rasurar o seu livro; no fim todos dirão: "justos são os teus caminhos".
+4. **Esse propósito será cumprido** ("o que a sua alma quiser, isso fará") — sem resistência.
+   - O homem age livremente, conforme o seu coração, e mesmo assim o plano de Deus se cumpre.
+   - Não podemos explicar, mas podemos admirar e adorar.
+
+**Aplicações**
+- **Para a vida pessoal:** nas doenças, perdas e lutos, ver cada prova como parte do plano de Deus e não como acaso; isso nos devolve à luta quietos e serenos; ao trabalhar para Deus sem ver fruto, lembrar que nenhum esforço se perde no seu propósito.
+- **Para a igreja:** quando líderes úteis morrem, consolar-se: Deus continua governando a sua obra.
+- **Apelo:** lance-se ao largo nessas doutrinas profundas, nas horas tranquilas, e adore o grande Deus.
+
+**Frase:** "Há muitas cenas, mas é um drama; muitas páginas, mas é um livro."
+
+---
+
+### Jó 23:13 — O propósito de Deus na nossa salvação
+
+*[O golpe mortal nas dúvidas e medos da mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=xxcdabwLKOI) · 24:02 · continuação do sermão do vídeo "O maior descanso para a mente"*
+
+**Ideia central:** Na salvação, Deus tem uma só mente: ninguém pode mudá-la, e o que ele quer para os seus, isso fará.
+
+**Esboço homilético**
+- **Título:** Quem pode mudar a mente de Deus?
+- **Proposição:** O propósito imutável de Deus é o golpe mortal nas dúvidas e nos medos do crente.
+
+1. **Você está na mente de Deus** ("se ele resolveu alguma coisa") — desde a eleição até hoje.
+   - Ele nos viu caídos em Adão, mentirosos desde o ventre, mergulhados no pecado, e não mudou.
+   - Bateu à porta que fechamos muitas vezes, até a hora do chamado eficaz.
+   - Apesar das nossas quedas, seu amor não se desvia.
+2. **Ninguém pode mudar a mente de Deus** ("quem o desviará?") — como Balaão, que não pôde amaldiçoar Israel.
+   - Satanás levou Davi e Pedro ao pecado, mas Deus os disciplinou com amor, não os amaldiçoou.
+   - Nenhum conselho, súplica ou laço de família pode desviá-lo; o Filho intercede por nós.
+3. **O que ele quer, isso fará** — nossa salvação completa.
+   - Santificação perfeita: ele expulsará o último cananeu do coração.
+   - Glória: sem dor nem lágrimas, com Cristo onde ele está.
+4. **Palavra ao não convertido** — o propósito de Deus também se cumprirá em você.
+   - Resistir é loucura; ele será glorificado, por graça ou por juízo.
+
+**Aplicações**
+- **Para a vida pessoal:** quando a nossa mente muda "como o vento", descansar na mente fixa de Deus; usar este texto contra as acusações do diabo; não se sentar no monturo do desânimo: a salvação é obra dele, e ele não muda.
+- **Para a igreja:** se o mais fraco se perdesse, Cristo perderia uma ovelha; por isso os fracos devem ser fortes.
+- **Apelo:** pecador, confesse seus pecados e agarre-se a Cristo; peça: "glorifica-te em mim mostrando o que a tua graça pode fazer".
+
+**Frase:** "Se a salvação fosse sua própria obra, você poderia se desesperar; mas é obra dele, e ele não muda."
 
 ---
 
@@ -1650,6 +1886,40 @@
 - **Apelo:** clamar ao Senhor sem descanso até que ele mostre de novo o rosto e faça da sua igreja um louvor na terra.
 
 **Frase:** "Se o sol se puser, todas as velas do mundo não poderão iluminar a paisagem."
+
+---
+
+### Jó 34:29 — Quando Deus dá tranquilidade
+
+*[Tua Paz vem de Deus ou do Mundo? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=suv1Bnb2-Ug) · 24:30*
+
+**Ideia central:** Somos totalmente dependentes de Deus: quando ele dá paz, nenhum poder do céu, da terra ou do inferno pode perturbá-la.
+
+**Esboço homilético**
+- **Título:** Quem poderá perturbar?
+- **Proposição:** A paz que Deus dá é inabalável; por isso devemos buscá-la só nele e rejeitar toda paz que não venha do céu.
+
+1. **A paz de Deus na natureza e na história** — ele tira ordem do caos e firma o mundo.
+   - Depois do dilúvio, o arco-íris; no Mar Vermelho, o faraó afogado.
+   - Senaqueribe zombou, mas não lançou uma flecha contra Jerusalém.
+2. **A paz de Deus no seu povo** — nada a tira quando ele mostra a face.
+   - Na perda de amigos, bens e saúde: "ainda que a figueira não floresça" (Hc 3:17-18).
+   - Na calúnia e nas tentações, como Lutero diante do papa.
+   - Até o pecado que habita em nós cede: "graças a Deus por Jesus Cristo".
+3. **A paz de Deus para o pecador aflito** — Cristo cura o coração ferido.
+   - A lei foi cumprida por Cristo; a consciência se acalma no sangue.
+   - A Bíblia passa a brilhar com bênçãos; em casa, a perseguição vira ocasião de testemunho.
+4. **Três lições** — louvar, esperar e renunciar.
+   - Louvar a Deus pela paz recebida.
+   - Não desesperar de nenhuma alma.
+   - Pedir a Deus que quebre toda paz falsa.
+
+**Aplicações**
+- **Para a vida pessoal:** Na perda e na calúnia, buscar a face de Deus em vez de compensação nas criaturas: "mais espaço para ti, Senhor".
+- **Para a família:** Quem tem parentes que zombam da fé pode ser sal e luz em casa, com graça para suportar a injúria.
+- **Apelo:** Desista de toda outra fonte de paz; se você tem uma quietude que Deus não criou, peça que ele a quebre.
+
+**Frase:** "Se você tem uma paz que não vem do céu, é paz onde não há paz."
 
 ---
 
@@ -2156,6 +2426,98 @@
 
 ---
 
+### Jó 42:5-6 — "Agora os meus olhos te veem"
+
+*[Aflição e Arrependimento | Sermão | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=VTGcS9PbGaQ) · 49:06*
+
+**Ideia central:** Quando Deus se revela, o homem se vê como é: a visão de Deus produz humildade, aversão a si mesmo e um arrependimento que leva à consolação.
+
+**Esboço homilético**
+- **Título:** Do ouvir falar ao ver
+- **Proposição:** A aflição santificada e a revelação de Deus levam o crente ao pó, e do pó Deus o levanta.
+
+1. **Jó se aproxima de Deus em humildade** — reconhece o poder de Deus e a própria loucura.
+   - O senso de pecado não deve nos afastar de Deus, mas nos levar a ele.
+2. **Do ouvir ao ver** (v. 5) — Jó já ouvia Deus, mas agora tem uma visão mais clara.
+   - A prosperidade é um vitral que tira a luz; a adversidade deixa o vidro limpo.
+   - O abandono dos amigos o fez olhar só para Deus; mas foi preciso Deus falar do redemoinho.
+3. **A visão de Deus nos rebaixa** (v. 6) — "por isso me abomino".
+   - Deus, e não o vizinho, é a medida da retidão.
+   - Todo pecado é contra Deus: uma ofensa à bondade infinita, feita diante dele.
+4. **O verdadeiro arrependimento** — Jó se arrepende de amaldiçoar o dia do nascimento, de querer morrer, das queixas e dos desafios a Deus.
+   - Põe o homem no monturo e traz tristeza pelo pecado, não só mudança de opinião.
+   - Traz consolo: dali Deus o restaurou, quando orou pelos amigos.
+
+**Aplicações**
+- **Para a vida pessoal:** não falar demais na hora da dor; medir-se pela santidade de Deus e por Cristo, não pelos outros.
+- **Para a igreja:** a visão de Deus faz ver os outros pecadores com compaixão, como irmãos no mesmo navio que afunda.
+- **Apelo:** quem confia na própria justiça não suportará ver Deus; vista-se da justiça de Deus pela fé em Jesus Cristo.
+
+**Frase:** "Quando você foi rebaixado o máximo que pode, a próxima curva deve ser para cima."
+
+---
+
+### Jó 42:5 — Os olhos da fé
+
+*[Ainda conhecemos Deus só de ouvir falar? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=eVJmRjcb01k) · 12:54*
+
+**Ideia central:** "Agora os meus olhos te veem": a Escritura compara a fé à visão, e o olho do corpo ensina, ponto por ponto, como a fé funciona.
+
+**Esboço homilético**
+- **Título:** Do ouvir falar ao ver
+- **Proposição:** A fé verdadeira vê a Deus como realidade viva, e o olho é a figura que Deus criou para explicá-la.
+
+1. **O que Jó quis dizer** — as brumas da justiça própria se foram, e a fé passou a ver Deus.
+   - Moisés "como quem vê o Invisível"; Abraão viu o dia de Cristo.
+2. **A fé recebe e guia** — o olho não acrescenta nada ao sol; apenas recebe.
+   - Os mordidos nada deram à serpente de bronze: olharam e viveram.
+   - Quem vê não cai na vala: andamos por fé.
+3. **A fé alcança longe e abrange muito** — num instante vai da eternidade passada à glória futura.
+   - Começa fraca, como o olho da criança, e cresce até virar visão.
+4. **A fé dá certeza e deixa marca** — quem vê o sol sabe que é dia.
+   - Quem contempla a glória do Senhor é transformado na mesma imagem.
+5. **A fé é obra maravilhosa e delicada** — feita pelo mesmo poder que ressuscitou Cristo.
+   - Um cisco de pecado fere; a lágrima do arrependimento limpa.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte se você conhece Deus só de ouvir falar ou se já o viu pela fé; guarde a consciência pura e chore logo o pecado que fere a fé.
+- **Para a igreja:** A pregação deve "abrir os olhos" dos que ouvem e expor Cristo crucificado com clareza, como Paulo aos gálatas.
+- **Apelo:** Desvie os olhos da vaidade e fixe-os no Senhor, para ser transformado de glória em glória.
+
+**Frase:** "A fé não dá nada a Deus; ela simplesmente recebe."
+
+---
+
+### Jó 42:6 — Arrependimento no pó e na cinza
+
+*[Falta profundidade ao teu arrependimento | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Kg4Rv_bVk_M) · 11:12 · o texto lido é Jó 42:2-6*
+
+**Ideia central:** Deus usa a aflição para derrubar a justiça própria e levar seus filhos a um arrependimento profundo, que os prende mais firmemente a Cristo.
+
+**Esboço homilético**
+- **Título:** A lição que Jó aprendeu na escola da aflição
+- **Proposição:** Quanto mais nos abominamos pelo pecado, mais nos apegamos a Cristo e mais o conhecemos.
+
+1. **Jó antes da provação** — justo e reto, mas não sem culpa.
+   - Na dor confiou ("ainda que ele me mate"), mas também murmurou e se justificou.
+2. **O que Satanás queria e o que Deus fez** — o tentador quis afastá-lo; Deus o aproximou.
+   - A maior bênção não foi a prosperidade restaurada, mas a humildade.
+   - Enviada ou permitida, a aflição vem pela vontade soberana de Deus.
+3. **Arrependimento profundo leva a Cristo** — só o pecador que se vê perdido olha com fé verdadeira.
+   - Descobrir cada vez mais a própria indignidade é progresso real.
+   - Muito do que se chama arrependimento hoje não tem profundidade.
+4. **"Agora os meus olhos te veem"** (v. 5) — conhecer Deus de perto, na provação.
+   - No quarto da enfermidade vêm buscas do coração, orações e consolos.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando a disciplina de Deus vier, não reclame: examine o coração, procure a raiz da justiça própria e lance-se nos méritos de Cristo.
+- **Para a igreja:** Não se contentar com um arrependimento raso; ensinar que a alegria plena em Cristo nasce de um quebrantamento real.
+- **Apelo:** Se você se sente angustiado por um senso mais fundo de pecado, está aprendendo a lição de Jó: descanse em Cristo.
+
+**Frase:** "Para ninguém o sangue de Jesus parece tão precioso como para os que foram levados a se abominar pelo pecado."
+
+---
+
 ### Jó 42:10 — Deus mudou o cativeiro de Jó
 
 *[Jó sob Severa Prova Mental | Sermão 1262 | C. H. Spurgeon | Jó 42:10](https://www.youtube.com/watch?v=JbdTXAR52YI) · 51:44 · Sermão nº 1262 (número dado pelo canal; confira)*
@@ -2508,6 +2870,14 @@ Não parece ser sermão de Spurgeon: o texto é, ao que tudo indica, um trecho d
 - **Apelo:** Peça a Cristo, que ainda está no barco com a sua igreja, que acalme o seu coração; então a vida será de paz, com problemas ou com alegria.
 
 **Frase:** "A cruz no coração é o purificador da alma."
+
+---
+
+### Provérbios 4:23 — Guardar o coração na aflição
+
+*[Guarde o teu coração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=TSliPgRfjvw) · 24:09*
+
+Não é sermão de Spurgeon: a narração é a quarta parte de uma série sobre guardar o coração (no fim: "Este é o quarto vídeo da série sobre guardar o coração", ao que parece de John Flavel, puritano, *Guardando o coração*), sobre Provérbios 4:23 e as considerações para não murmurar contra Deus na adversidade.
 
 ---
 
@@ -3399,6 +3769,37 @@ Não parece ser sermão de Spurgeon: o texto é, ao que tudo indica, um trecho d
 - **Apelo:** quem nunca teve comunhão com Cristo, prove e veja que o Senhor é bom; confie nele e viva.
 
 **Frase:** "Se Jesus vier a vocês, imediatamente estarão tão cheios de vida quanto os serafins."
+
+---
+
+### Cantares 4:4 — A Escritura, o arsenal do crente
+
+*[A Arma que tua Mente Precisa | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=BMp2ewY9MIY) · 15:01*
+
+**Ideia central:** Como a torre de Davi guardava mil escudos, a Escritura é o único arsenal do pregador e do crente: suficiente, perfeita e testada em todas as lutas.
+
+**Esboço homilético**
+- **Título:** A torre de Davi, edificada para arsenal
+- **Proposição:** Não precisamos de nada além da Palavra de Deus, porque nela estão a espada para atacar e o escudo para defender.
+
+1. **A Escritura é o único tesouro** — sem este livro, Spurgeon não teria o que pregar.
+   - Os "espíritos errantes" sempre buscam e nunca chegam à verdade (2 Timóteo 3:7).
+   - Nós ancoramos no porto da Palavra: razão, consciência e coração dizem "achei".
+2. **Nada se pode acrescentar a ela** — seria juntar a sujeira das ruas ao tesouro do rei.
+   - Os novos estimulantes são "cavalos de balanço" para empurrar um trem.
+   - Nossos pensamentos são vãos; acender uma vela para iluminar o sol?
+3. **Nada se deve tirar dela** — pregar toda a Palavra, cada verdade no seu tempo.
+   - "Nem só de pão viverá o homem"; "toda palavra de Deus é pura" (Provérbios 30:5).
+4. **Ela já foi testada** — provada sete vezes, como prata no forno.
+   - A espada não se quebra nem perde o fio; converte almas como nenhuma outra doutrina.
+   - É bálsamo para o abatido que a nossa habilidade não consegue tirar do desespero.
+
+**Aplicações**
+- **Para a vida pessoal:** Buscar na Bíblia, e só nela, a resposta para a luta e o consolo para a dor.
+- **Para a igreja:** O pregador não deve buscar um "novo evangelho"; a Palavra aplicada pelo Espírito basta para converter e consolar.
+- **Apelo:** Confiar na Palavra provada: os sermões no funeral dos que a atacam serão tirados dela.
+
+**Frase:** "Se eu puser de lado este livro, não tenho mais nada para pregar."
 
 ---
 
