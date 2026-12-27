@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*71 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*90 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -21,6 +21,9 @@
 - Jó 11:16 — Esquecerás a tua miséria
 - Jó 13:22 — A santa conversa entre Deus e a alma
 - Jó 13:22 — Chama tu, e eu responderei
+- Jó 13:23 — Faz-me conhecer a minha transgressão
+- Jó 13:23 — Convicção do Espírito ou desespero do diabo?
+- Jó 13:23 — Senhor, faze-me conhecer o meu pecado
 - Jó 14:4 — Quem tirará o puro do imundo?
 - Jó 14:14 — Esperarei até que chegue a minha mudança
 - Jó 14:14 — Todos os dias da minha guerra
@@ -28,8 +31,12 @@
 - Jó 15:11 — São pequenas para ti as consolações de Deus?
 - Jó 17:9 — O justo seguirá o seu caminho
 - Jó 17:9 — O justo seguirá o seu caminho firmemente
+- Jó 17:9 — O justo seguirá o seu caminho
 - Jó 18:12 — Sua força será consumida pela fome
 - Jó 21:29-31 — O perverso é reservado para o dia da ira
+- Jó 23:3-4 — Ordenar a causa e encher a boca de argumentos
+- Jó 23:3-4 — Ordenar a causa diante de Deus
+- Jó 23:4 — Os argumentos que vencem na oração
 - Jó 23:8-10 — Ele sabe o caminho por onde ando
 - Jó 23:13 — Deus começou, Deus vai terminar
 - Jó 27:2 — A alma aflita consolada
@@ -39,18 +46,30 @@
 - Jó 34:29 — Quando Deus esconde a face
 - Jó 34:29 — Quando Deus dá tranquilidade
 - Jó 34:29 — Quando ele dá tranquilidade, quem perturbará?
+- Jó 34:29 — Quando Deus dá tranquilidade, quem perturbará?
 - Jó 34:33 — Nunca é sábio discutir com Deus
 - Jó 35:10 — Deus dá cânticos durante a noite
+- Jó 35:10 — Deus, que dá cânticos durante a noite
+- Jó 35:10 — Canções durante a noite
+- Jó 35:10 — O valor e a utilidade das canções na noite
+- Jó 35:10 — Deus, o autor das canções na noite
 - Jó 36:5 — Deus é grande e não despreza ninguém
 - Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
+- Jó 40:3-4 — Eis que sou vil
 - Jó 40:4 — O pecado que habita em nós
 - Jó 40:4 — Eis que sou vil
 - Jó 40:4 — Eis que sou vil: a corrupção do coração
+- Jó 40:4 — "Eis que sou vil"
+- Jó 42:5-6 — Agora os meus olhos te veem
+- Jó 42:5-6 — Agora os meus olhos te veem
+- Jó 42:5 — De ouvir falar a ver com os olhos
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
 - Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
 - Jó 42:10 — Quando o Senhor muda o cativeiro
 - Jó 42:10 — A escravidão da mente e o Deus que a desfaz
+- Provérbios 4:23 — Guarda o teu coração
+- Provérbios 4:23 — Guarda o teu coração
 - Provérbios 4:23 — Guarda o teu coração
 - Provérbios 6:22 — A Bíblia fala com você
 - Provérbios 15:11 — A morte e o inferno diante de Deus
@@ -573,6 +592,105 @@
 
 ---
 
+### Jó 13:23 — Faz-me conhecer a minha transgressão
+
+*[A Batalha na Consciência | Sermão 336 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=ruAU4OQ92Ow) · 57:32 · Sermão nº 336 (número dado pelo canal; confira)*
+
+**Ideia central:** Ninguém precisa sentir mais o pecado antes de vir a Cristo: esperar sentimentos suficientes é justiça própria disfarçada, e o evangelho chama pecadores como eles estão.
+
+**Esboço homilético**
+- **Título:** Venha como você está
+- **Proposição:** Quem deseja sentir mais o seu pecado deve pedir só o bastante para ser levado a Cristo, e vir a ele agora.
+
+1. **O mal de esperar mais convicção** — a velha autossuficiência com nova roupa.
+   - Pregadores descrevem o que o santo sente depois de vir a Cristo como exigência antes de vir.
+2. **Consolo para quem faz esta oração** — os melhores santos a fazem: "Sonda-me, ó Deus".
+   - Antes você fugia de pensar no seu pecado; agora deseja: é obra de Deus.
+   - Quem se entristece por não se entristecer já se entristece: é a semente de mostarda do arrependimento.
+3. **Como Deus responde** — e como buscar o conhecimento do pecado.
+   - Às vezes deixando cair ou chegar à beira do pecado; às vezes abrindo os olhos, como o raio de sol que mostra a poeira.
+   - Nomear os pecados um por um; ouvir pregação direta; estudar a lei com o comentário de Cristo, e sobretudo contemplar as dores de Cristo.
+4. **Advertências** — distinguir a obra do Espírito da imitação do diabo.
+   - O Espírito convence; o diabo desespera.
+   - Não pedir para conhecer todos os pecados, nem fazer dos sentimentos uma justiça própria.
+5. **Por que vir agora** — Cristo expiou até a dureza do coração e dá o arrependimento.
+   - "Olhai para mim e sede salvos": não para os sentimentos, mas para ele.
+
+**Aplicações**
+- **Para a vida pessoal:** trocar "eu sou pecador" em geral por uma confissão concreta, e então olhar para Cristo, não para si.
+- **Para a igreja:** pregar ao indivíduo e fazer o convite livre a todo pecador.
+- **Apelo:** venha agora, em toda a pobreza e dureza; quem confia em Cristo não perece: "quando eu vir o sangue, passarei por cima de vós".
+
+**Frase:** "Tu nunca te sentirás como deverias até que venhas a Cristo."
+
+---
+
+### Jó 13:23 — Convicção do Espírito ou desespero do diabo?
+
+*[O Espírito Santo ou o Diabo?](https://www.youtube.com/watch?v=pAfox5wzUh0) · 27:27*
+
+**Ideia central:** O Espírito mostra o pecado para levar a Cristo; o diabo usa o mesmo pecado para afastar de Cristo, e por isso o pecador deve vir agora, do jeito que está.
+
+**Esboço homilético**
+- **Título:** Venha como você está
+- **Proposição:** Nenhum sentimento prepara o pecador para Cristo; o Evangelho é para pecadores, sem adjetivo.
+
+1. **Saiba distinguir as duas vozes** — o diabo imita a obra do Espírito, como os magos do Egito.
+   - O Espírito leva ao arrependimento; o diabo, ao desespero do perdão.
+   - Pensar em se destruir ou "nunca poderei ser perdoado" vem do pai da mentira.
+2. **Não queira conhecer todos os seus pecados** — ninguém suportaria vê-los inteiros.
+   - Peça só o bastante para ser levado a Cristo.
+3. **Não faça dos sentimentos uma justiça própria** — "preciso sentir mais" é legalismo disfarçado.
+   - O doente é que precisa de médico; o sujo, de lavagem.
+   - Deus diz: "quando eu vir o sangue", não os seus sentimentos.
+4. **Por que vir agora como está** — tudo o que afasta de Cristo é pecado.
+   - Cristo também pagou pela dureza do coração.
+   - Só ele dá o arrependimento e amolece o coração.
+   - O texto diz "pecadores", e isso basta: "Olhai para mim e sede salvos".
+
+**Aplicações**
+- **Para a vida pessoal:** quando o coração parecer frio e sem lágrimas, não esperar sentir; olhar para Cristo e descansar na promessa.
+- **Para a igreja:** pregar o Evangelho a pecadores como pecadores, sem exigir preparação antes da fé.
+- **Apelo:** quem diz há sete anos "não sinto o bastante" deve parar de adiar e vir hoje, exatamente como está.
+
+**Frase:** "Olhe para mim, não para os teus sentimentos ou impressões."
+
+---
+
+### Jó 13:23 — Senhor, faze-me conhecer o meu pecado
+
+*[Que tipo de pregador você precisa ouvir?](https://www.youtube.com/watch?v=9Y7eXqIANRw) · 33:23 · primeira parte do sermão; a continuação está em "O Espírito Santo ou o Diabo?"*
+
+**Ideia central:** Quem pede para sentir mais o pecado já começou a senti-lo; não deve esperar mais preparo, mas vir a Cristo agora.
+
+**Esboço homilético**
+- **Título:** Quando o pecador quer sentir o seu pecado
+- **Proposição:** Exigir um "sentimento suficiente" antes de crer é a velha justiça própria com roupa nova.
+
+1. **O erro de hoje** — no tempo de Lutero exigiam obras; hoje exigem sentimentos.
+   - Mede-se o pecador pela experiência de outros, não pela Palavra.
+2. **Consolo para quem faz esta oração** — ela é boa.
+   - Os melhores santos oram assim ("Sonda-me, ó Deus").
+   - Antes você fugia de ouvir sobre o pecado; agora deseja: é obra de Deus.
+   - Quem lamenta não lamentar o bastante já lamenta.
+3. **Como Deus responde** — de mais de um modo.
+   - Deixando o homem cair num pecado, ou chegar à beira dele.
+   - Abrindo os olhos pelo Espírito, como o raio de sol que mostra a poeira.
+   - Peça só o bastante para ir a Cristo, não para desesperar.
+4. **Conselhos práticos** — para enxergar a culpa.
+   - Dar nome aos pecados, um por um, sem generalizar.
+   - Ouvir um pregador que fala direto à consciência, como Baxter e Bunyan.
+   - Estudar os mandamentos, pensar no fim do pecado e, acima de tudo, nas dores de Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** trocar o "sou pecador" vago pela confissão concreta: mentira, ira, avareza, oração esquecida.
+- **Para a igreja:** não se ofender com o pregador que fere a consciência; o púlpito não é lugar para palavras bonitas.
+- **Apelo:** ir ao Getsêmani e ao Calvário: se a morte de Cristo não mostra o peso do pecado, nada mais mostrará.
+
+**Frase:** "Se você lamenta porque não consegue lamentar o suficiente, então você já lamenta."
+
+---
+
 ### Jó 14:4 — Quem tirará o puro do imundo?
 
 *[Quem pode tirar o Puro do Imundo? | Sermão 2734 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=0s6IOu7Qd3o) · 45:36 · Sermão nº 2734 (número dado pelo canal; confira)*
@@ -809,6 +927,40 @@
 
 ---
 
+### Jó 17:9 — O justo seguirá o seu caminho
+
+*[Cristianismo Nominal X Cristianismo Real | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=qelhIFhMIKA) · 45:55*
+
+**Ideia central:** Quem foi de fato justificado por Deus não volta atrás: persevera na fé e na santidade até o fim, guardado pelo poder de Deus; quem cai de vez nunca teve a vida divina.
+
+**Esboço homilético**
+- **Título:** O justo prossegue
+- **Proposição:** A perseverança dos santos é a obra de Deus em nós, que nos faz continuar no caminho da fé até ver o Rei em sua beleza.
+
+1. **O que a doutrina ensina** — o justo continua andando, às vezes correndo, às vezes se arrastando.
+   - Não é "um ato de fé e pronto": exige fé, oração e vigilância diária.
+   - O crente não pode nem quer viver no pecado; se pudesse viver como deseja, viveria sem pecado.
+2. **As objeções respondidas** — advertências e exemplos de apostasia.
+   - As advertências de Hebreus são meios de Deus para guardar seu povo (Hb 6:9; 10:39).
+   - Os que caem "saíram de nós, mas não eram de nós": eram cristãos só de nome.
+3. **A vida que Deus dá** — semente incorruptível (1Pe 1:23).
+   - Fonte que salta para a vida eterna (Jo 4:14); vida eterna não pode ser temporária (Jo 3:16; 10:28-29).
+   - Cristo intercede por nós como intercedeu por Pedro (Lc 22:32; Jo 17).
+4. **O caráter de Cristo, o pacto e a fidelidade de Deus** — ele amou os seus até o fim.
+   - A nova aliança não tem "se": "eu farei" e "vós sereis" (Jr 32:40).
+   - Os dons e a vocação de Deus são sem arrependimento (Rm 11:29).
+5. **O que Deus já fez em nós** — amor eterno, união com Cristo, selo do Espírito.
+   - A corrente de Romanos 8 não se rompe; quem começou a boa obra a completará (Fp 1:6).
+
+**Aplicações**
+- **Para a vida pessoal:** examine se a sua fé é de nome ou real; a prova é continuar, dando fruto, mesmo devagar.
+- **Para a igreja:** pregar a segurança do crente também à gente simples, como Jesus fez com a samaritana.
+- **Apelo:** descansar em quem nos guarda: "o Senhor me livrará de toda má obra e me guardará para o seu reino".
+
+**Frase:** "É maravilhoso que um homem seja cristão, e uma maravilha ainda maior que ele continue assim."
+
+---
+
 ### Jó 18:12 — Sua força será consumida pela fome
 
 *[Sua força será consumida pela fome - Jó 18:12 | Charles Spurgeon | Sermão 1510](https://www.youtube.com/watch?v=sf-G5-FUqaw) · 34:10 · Sermão nº 1510 (número dado pelo canal; confira)*
@@ -873,6 +1025,111 @@
 - **Apelo:** soltar-se das próprias obras e cair nos braços de Cristo, como a criança que pula da janela da casa em chamas.
 
 **Frase:** "Ele nunca deixou uma alma cair no abismo se essa alma pulou nas suas mãos."
+
+---
+
+### Jó 23:3-4 — Ordenar a causa e encher a boca de argumentos
+
+*[Aprendendo a Orar Eficazmente | Sermão 700 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=XNTHz0Xy-1k) · 54:16 · Sermão nº 700 (número dado pelo canal; confira) · pregado em 15/07/1866*
+
+**Ideia central:** Na aflição, o crente corre para Deus; e a oração que prevalece é bem preparada diante dele e cheia de argumentos baseados na graça.
+
+**Esboço homilético**
+- **Título:** A arte da oração que prevalece
+- **Proposição:** Jó nos ensina a ordenar nossa causa diante de Deus e a encher a boca de argumentos, para depois a encher de louvor.
+
+1. **O clamor de Jó: "Quem me dera saber onde encontrá-lo"** (v. 3) — o filho corre para casa na tempestade.
+   - Os amigos falharam, e isso aumenta a sede de Deus.
+   - A pior perda é perder o sorriso de Deus.
+2. **Ordenar a causa diante de Deus** (v. 4) — orar com preparo, não de qualquer jeito.
+   - Sentir que falamos com Deus presente, com humildade de filho.
+   - Pedir pela graça, por meio de Cristo.
+   - Ser claro e direto: "Que Ismael viva diante de ti".
+   - Examinar o pedido e submetê-lo à vontade de Deus.
+3. **Encher a boca de argumentos** — não para mudar Deus, mas para o nosso bem.
+   - Mostram que valorizamos a bênção, firmam-nos na graça e acendem o fervor.
+4. **Os argumentos que vencem** — as "peças de artilharia" da oração.
+   - Os atributos de Deus (Abraão por Sodoma) e suas promessas ("Tu disseste", Jacó).
+   - O nome de Deus (Moisés), as blasfêmias dos inimigos (Ezequias), as dores do povo.
+   - O passado ("Tu tens sido meu socorro"), nossa própria indignidade e a divindade de Deus (Elias).
+   - Acima de tudo, os sofrimentos, os méritos e o nome de Cristo, como um cheque assinado.
+
+**Aplicações**
+- **Para a vida pessoal:** Não seja cuidadoso na loja e descuidado no quarto de oração. Peça com clareza e depois "vigie" a resposta.
+- **Para a igreja:** As melhores reuniões de oração são as que têm orações cheias de argumentos; use as aflições da igreja como argumento diante de Deus.
+- **Apelo:** Troque a boca cheia de queixas por uma boca cheia de oração; e o não convertido corra em oração humilde a Cristo para ter vida eterna.
+
+**Frase:** "O homem que tem a boca cheia de argumentos na oração em breve terá a boca cheia de louvor."
+
+---
+
+### Jó 23:3-4 — Ordenar a causa diante de Deus
+
+*[Aprenda a arte da Verdadeira Oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=8Q36I87gJBQ) · 28:15 · primeira metade do sermão nº 700 (o mesmo do vídeo "Aprendendo a Orar Eficazmente")*
+
+**Ideia central:** O crente aflito corre para Deus e, antes de tudo, quer a sua presença; e a oração verdadeira é preparada com reverência, clareza e submissão.
+
+**Esboço homilético**
+- **Título:** Aprendizes na escola da oração
+- **Proposição:** O clamor de Jó nos ensina a buscar o rosto de Deus e a "ordenar a nossa causa" diante dele.
+
+1. **"Quem me dera saber onde encontrá-lo"** (v. 3) — o anseio do filho aflito.
+   - O primeiro desejo não é a cura nem os bens, mas o rosto do Pai.
+   - O hipócrita foge de quem o castiga; o filho beija a mão que o feriu.
+   - Os amigos falharam, e Jó vai do cantil vazio para o poço.
+   - A pior perda é a do sorriso de Deus, mas a alma o busca com zelo dobrado.
+2. **Ordenar a causa diante dele** (v. 4) — orar com preparo.
+   - Não ler palavras sem coração, nem despejar frases sem pensar.
+   - O sacerdote se lavava antes do altar; Davi "se assentou perante o Senhor"; Abraão preparou a lenha.
+   - Davi apontava a oração como flecha e depois "vigiava" a resposta.
+3. **A verdadeira ordem da oração** — mais espiritual que mecânica.
+   - Sentir que é real: falamos com Deus presente, como filhos humildes e ousados.
+   - Pedir pela graça, por meio de Cristo e para a glória dele.
+   - Ser claro e direto: "Que Ismael viva diante de ti"; pedir o pão de hoje.
+   - Examinar o pedido e submetê-lo à vontade de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Não pule da cama para dizer qualquer coisa a Deus; ore com pedidos claros e espere a resposta. Ser cuidadoso no trabalho e descuidado na oração é dar ao mundo o melhor e a Deus o resto.
+- **Para a igreja:** Nas orações públicas, peça algo de verdade a Deus e diga o nome de quem você leva a Ele, em vez de fazer discursos sem pedido.
+- **Apelo:** Ore por orações verdadeiras e não desista quando achar que não consegue orar: é aí que muitas vezes se ora mais.
+
+**Frase:** "Ore até poder orar; ore para ser ajudado a orar."
+
+---
+
+### Jó 23:4 — Os argumentos que vencem na oração
+
+*[Peças poderosas de artilharia na batalha da oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=pIMD2qJg8tA) · 30:21 · segunda metade do sermão nº 700 (o mesmo do vídeo "Aprendendo a Orar Eficazmente")*
+
+**Ideia central:** Encher a boca de argumentos na oração não muda a Deus, mas nos faz valorizar a bênção, firma-nos na graça e acende o fervor; e a Escritura nos dá os argumentos.
+
+**Esboço homilético**
+- **Título:** A artilharia da oração
+- **Proposição:** Os santos de outrora venciam em oração apresentando a Deus argumentos tirados dele mesmo.
+
+1. **Por que usar argumentos** — "batidas na porta da misericórdia".
+   - Mostram que damos valor ao que pedimos.
+   - Ensinam que tudo vem pela graça, nunca pelo mérito.
+   - Aumentam o fervor, e orar já é uma bênção: banho fresco, asas de águia.
+2. **Argumentos tirados de Deus** — o que Ele é e o que disse.
+   - Seus atributos: Abraão por Sodoma, da justiça à misericórdia.
+   - Suas promessas: Jacó, "Tu disseste"; Deus honra sua nota promissória.
+   - Seu grande nome: Moisés e o testemunho de Müller com os órfãos.
+3. **Argumentos tirados da situação** — o que vemos.
+   - As blasfêmias dos inimigos: Ezequias abriu a carta diante do Senhor.
+   - As dores do povo: o gemido do filho comove o pai.
+   - O passado: "Tu tens sido o meu socorro, não me desampares".
+   - Nossa indignidade: "Perdoa a minha iniquidade, porque é grande".
+4. **O argumento supremo** — o nome e o sangue de Cristo.
+   - Elias pediu que Deus mostrasse que é Deus.
+   - Orar em nome de Cristo é ter um cheque assinado por Ele.
+
+**Aplicações**
+- **Para a vida pessoal:** Ao orar, use uma promessa como garantia certa; lembre a Deus o Getsêmani e o Calvário e não aceite um "não".
+- **Para a igreja:** Nas reuniões de oração, peça com razões claras; as aflições da igreja e os ataques ao evangelho são argumentos legítimos.
+- **Apelo:** Abra bem a boca, como o nobre persa que o rei encheu de pedras preciosas; e o não convertido corra a Cristo em humilde oração.
+
+**Frase:** "Cada atributo do Altíssimo é como um grande aríete para abrir as portas do céu."
 
 ---
 
@@ -1154,6 +1411,38 @@
 
 ---
 
+### Jó 34:29 — Quando Deus dá tranquilidade, quem perturbará?
+
+*[Que o Senhor arranque tua falsa paz | C. H. Spurgeon ( 1834 - 1892 )@JosemarBessa​](https://www.youtube.com/watch?v=xARN_qXHu5Q) · 30:31*
+
+**Ideia central:** A paz que Deus dá ninguém pode tirar; toda paz que não vem dele deve ser arrancada.
+
+**Esboço homilético**
+- **Título:** A paz que ninguém perturba
+- **Proposição:** Deus é totalmente suficiente para dar sossego ao seu povo, ao pecador que busca e à igreja.
+
+1. **A verdade vista na natureza e na história**
+   - O caos da criação posto em ordem; as águas do dilúvio recolhidas.
+   - O Mar Vermelho e Senaqueribe: ninguém rompe a cerca que Deus põe.
+2. **Para o povo de Deus** — com a luz do rosto do Pai, nada perturba.
+   - Nem perdas, nem calúnias ("deixe-os latir como cães"), nem as tentações do diabo, como em Lutero.
+   - Nem o pecado interior: "Graças a Deus por Jesus Cristo".
+3. **Para o pecador que busca** — o Senhor cura os quebrantados.
+   - A lei foi cumprida por Cristo; a consciência se acalma no sangue dele.
+   - A Bíblia passa a brilhar com promessas.
+4. **Para a igreja** — anos de união, apesar das falhas de cada um.
+5. **Lições** — louvar pela paz, não desesperar de ninguém, rejeitar toda falsa paz.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o conforto terreno faltar, deixar Deus preencher o vazio: "havia mais espaço para ti".
+- **Para a família:** quem tem parentes que zombam da fé recebe graça para suportar e ser sal e luz em casa.
+- **Para a igreja:** suportar e tolerar uns aos outros; "nós nos amamos por causa de Jesus e pelo amor da verdade".
+- **Apelo:** se você tem uma paz que não vem do céu, peça ao Senhor que a quebre.
+
+**Frase:** "Se você tem uma paz que não vem do céu, que o Senhor te livre dela."
+
+---
+
 ### Jó 34:33 — Nunca é sábio discutir com Deus
 
 *[Nunca é Sábio Discutir com Deus - Jó 34:33 | Charles Spurgeon | Sermão nº 2670](https://www.youtube.com/watch?v=d5MGvRBe8a4) · 37:57 · Sermão nº 2670 no título; a narração diz nº 2070 (confira)*
@@ -1215,6 +1504,130 @@
 
 ---
 
+### Jó 35:10 — Deus, que dá cânticos durante a noite
+
+*[Quando a Escuridão Invade minha Mente | Sermão 2558 | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa​](https://www.youtube.com/watch?v=dwF4leIhOms) · 52:03 · Sermão nº 2558 (número dado pelo canal; confira)*
+
+**Ideia central:** O crente também tem suas noites, mas Deus, o Criador, é quem lhe dá cânticos no escuro.
+
+**Esboço homilético**
+- **Título:** Cânticos na noite
+- **Proposição:** Os cânticos da noite vêm de Deus, falam do passado, do presente e do futuro, e são os mais sinceros e úteis de todos.
+
+1. **A fonte dos cânticos: Deus** — qualquer um canta de dia; de noite, só Deus dá a canção.
+   - Na noite, Deus é o único assunto e o único que inspira; uma promessa vira "folha de ouro".
+2. **O assunto dos cânticos**
+   - O dia que passou: a eleição, a conversão, os livramentos; e, se faltar memória, o que Deus fez por outros.
+   - A própria noite: "não fomos consumidos"; sempre há uma estrela.
+   - O dia que virá: a vinda de Cristo e o céu, como a irmã moribunda que se alegrou com as ruas de ouro.
+3. **A excelência dos cânticos** — sinceros, duradouros, sinal de fé verdadeira, coragem e amor a Cristo.
+4. **A utilidade dos cânticos** — alegram a nós, agradam a Deus, animam outros no vale e provam o evangelho melhor que mil argumentos.
+
+**Aplicações**
+- **Para a vida pessoal:** na tristeza, não buscar só consoladores; ir ao Criador e pedir a canção; reler o "diário" das misericórdias.
+- **Para a família:** cantar louvores no trabalho de casa e no campo; começar o dia olhando para Deus e descer com o rosto alegre.
+- **Para a igreja:** ser como o peregrino de Bunyan que cantava no vale e, sem saber, animava quem vinha atrás.
+- **Apelo:** há uma noite sem cânticos para os ímpios; olhe para Cristo na cruz e creia, pois ninguém que veio a ele foi mandado de volta vazio.
+
+**Frase:** "Se você tem apenas uma estrela, louve a Deus por essa, e talvez ele a transforme em duas."
+
+---
+
+### Jó 35:10 — Canções durante a noite
+
+*[O Segredo para Mentes e Corações Abatidos | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Qryr0lyS1Yw) · 21:55 · trecho de sermão; o texto é citado no início*
+
+**Ideia central:** Deus dá ao crente canções na noite: sobre o dia que passou, sobre a própria noite e sobre o amanhã que vem.
+
+**Esboço homilético**
+- **Título:** O que cantar quando é noite
+- **Proposição:** Nenhuma noite é tão escura que o filho de Deus não tenha motivo para cantar, olhando para o passado, o presente e o futuro.
+
+1. **A canção de ontem** — lembrar o que Deus fez.
+   - O amor eterno que nos escolheu e a aliança firmada antes dos montes.
+   - A hora em que Jesus nos encontrou e quebrou as correntes.
+   - As libertações ao longo do caminho: folheie o diário das memórias.
+   - Se não alcança as próprias lembranças, olhe o que Deus fez por outros: Jó, Jonas, o próprio Cristo.
+2. **A canção da própria noite** — há sempre algo para louvar.
+   - "As misericórdias do Senhor são a causa de não sermos consumidos."
+   - Não somos tão pobres quanto merecemos; poderia ser pior.
+   - Sempre há uma ou duas estrelas: louve por uma, e talvez Ele dê duas.
+3. **A canção do amanhã** — o dia que vem.
+   - A vinda do Senhor, quando o trabalho não terá sido em vão.
+   - O céu, no leito de morte: a irmã que se animou com as ruas de ouro.
+
+**Aplicações**
+- **Para a vida pessoal:** No tempo escuro, acenda "as lâmpadas de ontem": relembre as misericórdias passadas e agradeça a menor luz que ainda brilha, em vez de murmurar.
+- **Para a igreja:** Quem prega e trabalha sem ver fruto deve animar-se com a certeza do dia em que Cristo reinará.
+- **Apelo:** Siga em frente: não há noite sem manhã, e essa manhã vem logo para os que estão em Cristo.
+
+**Frase:** "Não há noite que não tenha uma manhã, e essa manhã virá em breve."
+
+---
+
+### Jó 35:10 — O valor e a utilidade das canções na noite
+
+*[Quando o Diabo coloca a Mão sobre nossa Boca | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=QWiU_S5XZ9I) · 19:10 · continuação do sermão sobre Jó 35:10*
+
+**Ideia central:** Cantar louvores na noite da tribulação é a prova mais sincera da fé e o melhor argumento a favor do evangelho.
+
+**Esboço homilético**
+- **Título:** Cantar quando o diabo tapa a nossa boca
+- **Proposição:** As canções da noite são as melhores de todas e fazem bem a nós, agradam a Deus, animam os outros e provam o evangelho.
+
+1. **As excelências das canções da noite** — por que valem mais.
+   - São sinceras: cantar quando todos cantam é fácil.
+   - São duradouras: seguem pelo Jordão até o céu.
+   - Provam fé, coragem e amor verdadeiro: andar com Cristo "em trapos".
+2. **A utilidade das canções da noite** — para quem servem.
+   - Alegram a nós mesmos: o diabo não suporta o canto, como com Saul e a harpa de Davi.
+   - Agradam a Deus, sobretudo quando Ele esconde o rosto.
+   - Animam os companheiros: o peregrino de Bunyan ouviu alguém cantar no vale.
+   - Provam o evangelho melhor que mil argumentos: a calma do crente na doença e na morte.
+3. **A noite sem canções** — um aviso aos ímpios.
+   - Há uma noite de choro e ranger de dentes para quem não se arrepende.
+   - Mas o blasfemo, a pecadora e o bêbado arrependidos têm esperança.
+
+**Aplicações**
+- **Para a vida pessoal:** Cantarole um salmo enquanto trabalha; lave-se toda manhã num "banho de louvor" e olhe para Deus antes de olhar para os homens.
+- **Para a família:** Na doença, mostre em casa resignação e paz; o vizinho e os de casa verão que há algo no evangelho.
+- **Para a igreja:** Seu rosto alegre pode erguer um irmão preso no "castelo do desespero".
+- **Apelo:** Olhe para Cristo na cruz, de mãos abertas: creia nele e será salvo agora e para sempre.
+
+**Frase:** "Mantenha a boca cheia de canções e muitas vezes manterá o coração cheio de louvores."
+
+---
+
+### Jó 35:10 — Deus, o autor das canções na noite
+
+*[Não Busque os Consoladores de Jó | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=YYWMakUgqrM) · 16:57 · primeira parte do sermão sobre Jó 35:10*
+
+**Ideia central:** O crente tem suas noites, mas só Deus pode dar-lhe canções nelas: Ele é o assunto e o autor do louvor na escuridão.
+
+**Esboço homilético**
+- **Título:** Quem dá canções na noite
+- **Proposição:** Sofremos mais quando olhamos para todos os lados e esquecemos de perguntar: "Onde está Deus, meu Criador?"
+
+1. **A causa de muito sofrimento** — Eliú acertou numa razão comum.
+   - Procuramos saída à direita e à esquerda e não olhamos para os montes.
+2. **O mundo e o homem têm suas noites** — a noite é bênção, mas também terror.
+   - A criação canta até de noite: as ondas e as estrelas louvam a Deus.
+   - O crente tem noites de tristeza, dúvida, perseguição e ansiedade.
+   - O sermão anuncia quatro pontos: a fonte, o assunto, a excelência e o uso das canções.
+3. **A fonte das canções: Deus** — ninguém compõe uma canção na noite sozinho.
+   - De dia qualquer um canta; Habacuque cantou quando a figueira não floresceu.
+   - Na noite, Deus é o único assunto: os riachos secam e bebemos só da fonte.
+   - Na noite, Deus é o único que inspira: uma palavra dele vira "folha de ouro".
+
+**Aplicações**
+- **Para a vida pessoal:** Na hora escura, não tente arrancar alegria do próprio coração seco; como a bomba que precisa de água para voltar a funcionar, vá a Deus e peça que Ele derrame alegria em você.
+- **Para a igreja:** Quem consola deve saber que palavras humanas pouco fazem ao abatido; é preciso levá-lo a ouvir a voz de Deus.
+- **Apelo:** Não procure primeiro os consoladores humanos, que acabam sendo "consoladores de Jó"; vá ao seu Criador, o grande mestre da música.
+
+**Frase:** "Uma palavra de Deus é como um pedaço de ouro, e o cristão é como o ourives que a martela por semanas."
+
+---
+
 ### Jó 36:5 — Deus é grande e não despreza ninguém
 
 *[Os Esquecidos Que Deus Escolheu - Jó 36:5 | Charles Spurgeon | Sermão nº 1379](https://www.youtube.com/watch?v=gv1FlEkx4s4) · 48:03 · Sermão nº 1379 (número dado pelo canal; confira)*
@@ -1267,6 +1680,39 @@
 - **Para a vida pessoal:** guarde o coração com toda diligência; vigie a primeira faísca antes que a casa pegue fogo.
 - **Para a igreja:** quem esfriou depois do batismo precisa voltar ao primeiro amor; a luta só começou.
 - **Apelo:** pecador, se Jó, Isaías e Paulo disseram "sou vil", diga também, e venha a Jesus: ele lava o mais vil agora.
+
+**Frase:** "Seus piores inimigos são os inimigos de sua própria casa."
+
+---
+
+### Jó 40:3-4 — Eis que sou vil
+
+*[Teu Coração Vai te Trair | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Az244OXjzp0) · 28:44 · parte do sermão sobre Jó 40:4*
+
+**Ideia central:** O crente carrega dentro de si um traidor, a velha natureza, que não enfraquece com a idade; por isso precisa de zelo, vigilância e dependência de Deus até o fim.
+
+**Esboço homilético**
+- **Título:** O traidor dentro dos portões
+- **Proposição:** Quem descobre "Eis que sou vil" deve viver alerta e dependente da graça, e o pecador vil é chamado a Cristo.
+
+1. **O perigo do coração mau** — é um milagre ser mantido crente.
+   - A cidade forte cai se houver um traidor com as chaves, como na *Guerra Santa* de Bunyan.
+   - O pecado interno tem aliados no inferno, no mundo, na falsa doutrina e no corpo.
+   - A velha natureza não enfraquece com a velhice: "Os filisteus estão sobre ti, Sansão".
+2. **Como Deus nos mostra a nossa vileza** — "Eis" indica surpresa.
+   - Descobrimos mais quando estamos mais perto de Deus: nada mostra a escuridão como a luz.
+   - Muitos só sentem a própria sujeira depois de lavados no sangue de Cristo.
+3. **Os deveres de quem é vil** — porque o inimigo continua lá.
+   - Não pensar que o trabalho acabou: alguns esfriaram depois do batismo.
+   - Vigiar sempre: o diabo e a velha natureza nunca dormem.
+   - Confiar em Deus como no começo: a autossuficiência é a rede de Satanás.
+4. **Encorajamento ao pecador** — os santos também são vis.
+   - Se Deus ama seu povo ainda imperfeito, sua vileza não o impede de vir.
+
+**Aplicações**
+- **Para a vida pessoal:** Guarde o coração com toda a diligência; quando a casa vizinha arde, tire de perto o que pega fogo: vigie a primeira faísca do pecado.
+- **Para a igreja:** Os batizados não devem diminuir o zelo nem faltar à casa de oração; o batismo é só a primeira trombeta da guerra.
+- **Apelo:** Pecador, diga "Eu sou vil, lava-me" e venha ao Cordeiro: sairá daqui perdoado, com uma veste branca de justiça.
 
 **Frase:** "Seus piores inimigos são os inimigos de sua própria casa."
 
@@ -1368,6 +1814,135 @@
 - **Apelo:** guarde o coração com toda diligência, e que Deus nos ensine nossas corrupções sem precisarmos cair em pecado aberto.
 
 **Frase:** "A pior coisa que você tem a temer é a traição do seu próprio coração."
+
+---
+
+### Jó 40:4 — "Eis que sou vil"
+
+*[As Duas Naturezas do Cristão | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WiVnjr346g8) · 22:19 · o texto é anunciado como Jó 40:3-4*
+
+**Ideia central:** Até o crente mais íntegro, quando se aproxima de Deus, descobre que ainda carrega uma natureza velha e corrupta ao lado da nova natureza nascida de Deus, e por isso confessa: "Eis que sou vil".
+
+**Esboço homilético**
+- **Título:** Duas naturezas num só coração
+- **Proposição:** O pecado perdoado ainda habita no regenerado até a morte; o verdadeiro filho de Deus o reconhece, o odeia e luta contra ele.
+
+1. **O fato: os justos ainda têm pecado dentro de si** — Jó só disse isso quando ouviu Deus no redemoinho.
+   - Davi (Sl 51), Isaías ("lábios impuros") e Paulo ("miserável homem que sou") confessaram o mesmo.
+   - "Se dissermos que não temos pecado, enganamo-nos a nós mesmos."
+   - A experiência diária confirma: a oração da manhã e, logo depois, um mau humor que nos pega de surpresa.
+2. **Um alerta: isso não é desculpa** — quem fala levianamente do pecado não é filho quebrantado.
+   - O crente nunca faz da corrupção do coração uma desculpa para a corrupção da vida.
+3. **O que o pecado que habita em nós faz** — três ações.
+   - Freia todo o bem: é o freio na roda, a gaiola do pássaro, a distração na oração.
+   - Às vezes ataca, como Amaleque ou o cananeu de carros de ferro.
+   - Mesmo quieto continua mau: vulcão adormecido, filhote de leão, serpente que dorme.
+
+**Aplicações**
+- **Para a vida pessoal:** não confiar no próprio coração nem quando ele "fala bonito"; vigiar e levar o pecado ao trono de Deus.
+- **Para a vida pessoal:** abandonar o orgulho de se julgar melhor que Jó, Davi ou Paulo; humilhar-se diante de Deus.
+- **Apelo:** gemer sobre o pecado e buscar o poder divino que o mantém sob controle, até chegar à terra onde nada contamina.
+
+**Frase:** "Um vulcão é sempre um vulcão. Mesmo quando está adormecido, não se pode confiar nele."
+
+---
+
+### Jó 42:5-6 — Agora os meus olhos te veem
+
+*[Conhecendo Deus Profundamente](https://www.youtube.com/watch?v=9_yHA_OKgNA) · 50:52 · Sermão nº 2009 (número dado pelo canal; confira)*
+
+**Ideia central:** Quando Deus se mostra de perto, o homem se vê como é, abomina a si mesmo e se arrepende, e esse lugar baixo é o ponto de virada para a bênção.
+
+**Esboço homilético**
+- **Título:** Do ouvir falar ao ver
+- **Proposição:** Uma visão verdadeira de Deus produz humildade, arrependimento e consolo.
+
+1. **Jó diante do Deus que falou** — ele confessa sua insensatez, mas não foge.
+   - Reconhece que Deus tudo pode e que falou sem entender.
+   - Aceita o convite de Deus e se aproxima, mesmo no pó.
+2. **Às vezes temos impressões vivas de Deus** (v. 5) — ver é mais que ouvir.
+   - Na prosperidade Deus é ouvido; na adversidade, é visto.
+   - O abandono dos amigos tirou os homens do caminho entre Jó e Deus.
+   - Mas é preciso que o próprio Deus se revele; a dor sozinha não basta.
+3. **Ver a Deus nos faz abominar a nós mesmos** (v. 6) — Deus é a medida.
+   - Medir-se pelos outros é usar régua falsa; o padrão é Deus, visto em Cristo.
+   - Todo pecado é contra Deus, diante dele: absurdo e atrevido.
+4. **Essa visão produz arrependimento verdadeiro** — Jó se retrata.
+   - Da maldição do dia do nascimento, do desejo de morrer, das queixas, do desespero e dos desafios.
+   - O arrependimento põe no pó, traz tristeza pelo pecado e também consolo.
+5. **Do pó para o alto** — o ponto de virada.
+   - Jó intercede pelos amigos e Deus restaura a sua sorte.
+   - Diante do trono, só a justiça de Cristo nos cobre.
+
+**Aplicações**
+- **Para a vida pessoal:** nas horas de dor, cuidar das palavras; o que dizemos na agonia talvez tenhamos de retirar.
+- **Para a igreja:** não fazer como os amigos de Jó, que feriram o aflito com censuras.
+- **Apelo:** largar a própria justiça e vestir a justiça de Deus em Cristo, para não ficar nu no dia do juízo.
+
+**Frase:** "Na prosperidade Deus é ouvido, mas na adversidade Deus é visto."
+
+---
+
+### Jó 42:5-6 — Agora os meus olhos te veem
+
+*[Eu me Abomino no Pó e na Cinza | C. H. Spurgeon ( 1834 - 1892 )@JosemarBessa​](https://www.youtube.com/watch?v=czkqwn-cZGY) · 29:56*
+
+**Ideia central:** Quanto mais vemos a Deus, menores nos vemos; essa visão produz arrependimento verdadeiro, que abre a porta da alegria.
+
+**Esboço homilético**
+- **Título:** Do ouvir falar ao ver: o arrependimento de Jó
+- **Proposição:** Uma visão real de Deus derruba o orgulho, leva ao arrependimento no pó e prepara o caminho para a restauração.
+
+1. **Deus é a medida da retidão** — não nos medimos pelos outros, mas pela santidade de Deus em Cristo.
+   - Pecado é toda falta de conformidade com a lei de Deus.
+2. **Deus é o alvo de toda transgressão** — "contra ti, contra ti somente pequei".
+   - O pecado é ofensa gratuita contra um Deus santo e amoroso, e uma insolência.
+3. **Quem vê a Deus abomina a si mesmo** — "sinto náuseas de mim mesmo".
+   - A visão de Deus nos faz humildes e solidários com os outros pecadores.
+4. **Do que Jó se arrependeu** (v. 6)
+   - De amaldiçoar o dia do nascimento, de pedir a morte, das queixas, do desespero e dos desafios a Deus.
+   - De ter falado "palavras sem conhecimento".
+5. **O arrependimento no pó e na cinza** — lugar mais baixo, tristeza pelo pecado e também consolo.
+   - Dali Deus virou a sorte de Jó, quando ele orou pelos amigos.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de dizer "não sou tão mau quanto os outros"; medir-se por Cristo e chorar o pecado, não só "mudar de ideia".
+- **Para a vida pessoal:** no dia da dor, cuidar das palavras, para não ter de engoli-las depois.
+- **Apelo:** quem confia na própria justiça ficará nu diante de Deus; vestir-se da justiça de Deus pela fé em Jesus Cristo.
+
+**Frase:** "Quanto mais você apreciar a Deus, mais depreciará a si mesmo."
+
+---
+
+### Jó 42:5 — De ouvir falar a ver com os olhos
+
+*[Antes eu te conhecia de ouvir falar | C. H. Spurgeon ( 1834 - 1892 )@JosemarBessa​](https://www.youtube.com/watch?v=2RlBJkk_j5c) · 24:27 · o vídeo traz só a primeira parte do sermão (Jó 42:5-6) e termina antes da conclusão*
+
+**Ideia central:** A aflição, o abandono dos amigos e a revelação de Deus levaram Jó de um conhecimento por ouvir a uma visão viva do Senhor.
+
+**Esboço homilético**
+- **Título:** Agora os meus olhos te veem
+- **Proposição:** Deus usa a dor para tirar o que nos tapa a visão e então se revela, levando-nos à submissão total.
+
+1. **A confissão de Jó** (42:2-4) — reconhece o poder sem limites de Deus e a própria insensatez.
+   - Repete as palavras de Deus como suas: "quem é este que obscurece o conselho?"
+   - Mesmo humilhado, não foge: aceita o convite e se aproxima.
+2. **Ouvir e ver** (v. 5) — ouvir a Deus já é sinal de vida; ver é ainda mais vivo.
+   - "Um testemunho ocular vale mais do que dez de ouvido."
+3. **O que preparou essa visão**
+   - A aflição: "a prosperidade é uma janela pintada" que tapa a luz.
+   - O abandono dos amigos, que o livrou de confiar no homem.
+   - Uma revelação especial de Deus do meio do redemoinho.
+4. **O que Deus mostrou** (cap. 38-41) — poder, sabedoria e justiça: "Eu sou Deus; quem és tu?"
+   - Deus não dá explicações; Jó se cala, adora e se humilha.
+
+**Aplicações**
+- **Para a vida pessoal:** não deixar que o sentimento de pecado ou de tolice nos afaste de Deus; deixar que ele nos empurre para o trono da graça.
+- **Para a vida pessoal:** agradecer o processo doloroso se ele nos fizer ver melhor o Senhor.
+- **Para a igreja:** não ser como os amigos de Jó, que se afastam de quem está afundando e o ferem com "observações judiciosas".
+- **Apelo:** aproximar-se de Deus com confiança de filho, mesmo quando ele parece franzir a testa: "ainda que ele me mate, esperarei nele".
+
+**Frase:** "Na prosperidade Deus é ouvido; na adversidade Deus é visto."
 
 ---
 
@@ -1535,6 +2110,68 @@
 *[Teu problema é o teu Coração | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=LwFii6SwbIU) · 33:19*
 
 Não parece ser sermão de Spurgeon: o texto é, ao que tudo indica, um trecho de *Guardando o coração* (*A Saint Indeed*), do puritano John Flavel (cita o "Sr. Roberts", Gerson e as seis razões para guardar o coração: a glória de Deus, a sinceridade da fé, a beleza da vida, o conforto da alma, o crescimento da graça e a firmeza na tentação); confira.
+
+---
+
+### Provérbios 4:23 — Guarda o teu coração
+
+*[Como Purificar teu Coração | Sermão 179 | C. H. Spurgeon](https://www.youtube.com/watch?v=lpRDrvZshmE) · 47:52 · Sermão nº 179 (número dado pelo canal; confira)*
+
+**Ideia central:** O coração é o reservatório de onde a vida corre pelos canos da boca, das mãos e dos olhos; para a vida ser boa, é preciso começar pelo coração.
+
+**Esboço homilético**
+- **Título:** O reservatório da vida
+- **Proposição:** A santidade verdadeira começa no coração renovado por Deus e guardado com diligência.
+
+1. **Começar no lugar certo** — trocar os canos (regras), o registro (o entendimento) ou a bomba (a vontade) não adianta se a fonte está envenenada.
+   - Sem o novo nascimento, enfeites numa roupa velha não a tornam nova.
+2. **Mantenha o coração cheio** — a força de um homem está na força do seu coração.
+   - Pregador ou professor sem fruto: o coração não está cheio da obra.
+   - Enche-se no Calvário, na oração secreta e na Palavra.
+3. **Mantenha o coração puro** — a fonte impura suja toda a vida.
+   - Como em Mara, lançar a árvore, a cruz de Cristo, nas águas amargas.
+4. **Mantenha o coração em paz** — o mártir que pediu ao juiz que comparasse os dois corações.
+   - Paz com Deus e amor aos irmãos, não um espírito de murmuração.
+5. **Mantenha o coração indiviso e rico** — não há vida para servir a Deus e ao mundo.
+   - Quem anda dos dois lados da rua só dá à igreja a sua sombra.
+   - Encher o coração da Palavra e de Cristo, e a vida correrá como vinho.
+
+**Aplicações**
+- **Para a vida pessoal:** cuidar do coração antes das aparências: oração, Palavra e a cruz.
+- **Para a igreja:** pregadores e professores de coração cheio; amor a todo o povo de Deus, não só à própria denominação.
+- **Apelo:** quem tem coração de pedra, clame: "Tira o meu coração de pedra e dá-me um coração de carne".
+
+**Frase:** "Nunca vi alguém tentar andar dos dois lados da rua a não ser um homem bêbado."
+
+---
+
+### Provérbios 4:23 — Guarda o teu coração
+
+*[Guarda o teu Coração | C. H. Spurgeon ( 1834 - 1892 )@JosemarBessa​](https://www.youtube.com/watch?v=gVHNkqak3M8) · 26:50*
+
+**Ideia central:** O coração é o reservatório de onde corre toda a vida; por isso precisa estar renovado, cheio e puro.
+
+**Esboço homilético**
+- **Título:** O reservatório da vida
+- **Proposição:** A verdadeira santidade começa pelo coração, e só Deus pode enchê-lo e purificá-lo.
+
+1. **Começar pelo lugar certo** — a vida flui do coração pela boca, pela mão e pelo olho.
+   - Trocar as regras de vida, instruir a mente ou forçar a vontade é trocar os canos e deixar a fonte envenenada.
+   - Sem um coração novo, "enfeites numa roupa velha" não a tornam nova.
+2. **Manter o coração cheio** — um reservatório vazio dá canos vazios.
+   - A força de um homem está no vigor do coração; vidas vazias não influenciam nem os filhos.
+   - O coração se enche no Calvário, na oração secreta, na Palavra e na comunhão com Cristo.
+3. **Manter o coração puro** — se o coração não for puro, a vida não pode ser pura.
+   - A bebida tem o gosto do recipiente; a fala impura revela a fonte.
+   - Como a árvore lançada nas águas de Mara, a cruz de Cristo no coração adoça e purifica.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar com seriedade: "Meu coração está correto aos olhos de Deus?" e começar a mudança por ali.
+- **Para a família:** o pai de coração vazio não deixa nada para os filhos imitarem; o de coração cheio os marca.
+- **Para a igreja:** professor da escola dominical ou pregador cansado do trabalho precisa de um coração cheio de amor pela obra, não de novos métodos.
+- **Apelo:** fixar a cruz no coração e pedir ao Espírito Santo que o mantenha cheio e puro.
+
+**Frase:** "A cruz no coração é o purificador da alma."
 
 ---
 

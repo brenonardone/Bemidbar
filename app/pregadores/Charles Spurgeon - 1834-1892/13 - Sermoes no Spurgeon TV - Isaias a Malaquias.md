@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*130 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*144 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -13,6 +13,7 @@
 - Isaías 5:18 — Cordas de falsidade que viram cordas de carro
 - Isaías 5:18 — A carga que cresce e o Libertador
 - Isaías 22:23-25 — O prego firmado em lugar firme
+- Isaías 26:3 — Paz, paz perfeita
 - Isaías 26:9 — Com minha alma te desejei de noite
 - Isaías 26:9 — Os maiores santos têm as suas noites
 - Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
@@ -24,18 +25,26 @@
 - Isaías 40:6-8 — O Espírito que faz murchar
 - Isaías 40:31 — Correrão e não se cansarão
 - Isaías 41:10 — Não temas, porque eu sou contigo
+- Isaías 41:10 — Não temas, porque eu sou contigo
+- Isaías 41:10 — Não temas, eu sou contigo
+- Isaías 41:10 — Não temas: cinco "eu" de Deus para cada "tu"
 - Isaías 41:17 — Deus ouve a língua que desfalece
 - Isaías 42:9 — Por que Deus promete antes de dar
 - Isaías 43:1-4, 22-25 — Não tenha medo, você é meu
 - Isaías 43:2 — Quando você passar pelo fogo
 - Isaías 43:2 — O caminho de fogo do povo de Deus
+- Isaías 43:2 — Quando passares pelo fogo
 - Isaías 43:10 — Vós sois as minhas testemunhas
+- Isaías 43:25 — "Eu, eu mesmo, sou o que apago as tuas transgressões"
 - Isaías 45:19 — Dez razões por que Deus ouvirá a sua oração
 - Isaías 45:19 — "Não disse: buscai-me em vão"
 - Isaías 45:19 — "Não disse: buscai-me em vão"
 - Isaías 45:22 — Olhem para mim e sejam salvos
 - Isaías 48:10 — Escolhido na fornalha da aflição
 - Isaías 48:10 — Escolhidos na fornalha da aflição
+- Isaías 48:10 — Escolhidos na fornalha da aflição
+- Isaías 48:10 — Os benefícios e os consolos da fornalha
+- Isaías 48:10 — Onde se encontram os eleitos de Deus
 - Isaías 50:10 — Seguindo Jesus nas trevas
 - Isaías 50:10 — Quando o filho da luz anda nas trevas
 - Isaías 51:12-13 — Medos desnecessários
@@ -90,6 +99,7 @@
 - Lamentações 3:28 — Assente-se solitário e fique em silêncio
 - Lamentações 3:29 — Ponha a boca no pó
 - Lamentações 3:58 — Tu defendeste a causa da minha alma
+- Ezequiel 9:8 — Ficando eu de resto
 - Ezequiel 15:1-2 — A videira sem fruto
 - Ezequiel 16:5-6 — "Vive!": a graça que encontra o bebê abandonado
 - Ezequiel 16:54 — Quando o povo de Deus consola os pecadores no pecado
@@ -111,9 +121,11 @@
 - Daniel 11:32 — O povo que conhece o seu Deus
 - Daniel 11:32-33 — O povo que conhece o seu Deus
 - Oseias 2:14 — Eu a atrairei e lhe falarei ao coração
+- Oseias 2:16 — A vingança do amor
 - Oseias 3:5 — Temer o Senhor e a sua bondade
 - Oseias 6:1-2 — Ele despedaçou e nos sarará
 - Oseias 8:12 — Escrevi para ele as grandes coisas da minha lei
+- Oseias 8:12 — As grandes coisas da minha lei
 - Oseias 10:2 — O coração dividido
 - Oseias 14:8 — De mim vem o teu fruto (Sermão 557)
 - Oseias 14:8 — De mim vem o teu fruto (versão curta)
@@ -123,6 +135,7 @@
 - Amós 6:1 — Ai dos que estão à vontade em Sião
 - Jonas 1:3 — Fugindo da presença do Senhor
 - Jonas 1:5-6 — Que queres dizer, ó dorminhoco?
+- Jonas 1:5 — Jonas dormindo no porão do navio
 - Jonas 1:12-13 — Remando em vão contra a tempestade
 - Miqueias 6:8 — Andar humildemente com o teu Deus
 - Miqueias 7:7 — Meu Deus me ouvirá
@@ -136,6 +149,7 @@
 - Zacarias 12:10 — Olharão para aquele a quem traspassaram
 - Malaquias 3:6 — A imutabilidade de Deus
 - Malaquias 3:6 — O Deus que não muda
+- Malaquias 3:6 — A imutabilidade de Deus
 
 ---
 
@@ -357,6 +371,37 @@
 - **Apelo:** ir a Jesus esta noite, confessar e descansar só na obra dele.
 
 **Frase:** "O eu precisa descer ou Cristo jamais poderá subir."
+
+---
+
+### Isaías 26:3 — Paz, paz perfeita
+
+*[Paz! Paz Perfeita! | Sermão nº 3175 | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=6-x004EU1gE) · 22:13 · Sermão nº 3175 (número dado pelo canal; confira) · pregado no quarto, doente, em Menton, seguindo as estrofes do hino "Paz, paz perfeita"*
+
+**Ideia central:** O Senhor guarda em paz perfeita quem confia nele, em cada situação da vida: no pecado, nos deveres, na dor, na distância, no futuro e na morte.
+
+**Esboço homilético**
+- **Título:** Paz perfeita neste mundo escuro
+- **Proposição:** Quem tem a mente firme em Deus pode ter paz em todas as circunstâncias, porque Jesus pagou a dívida, está no trono e venceu a morte.
+
+1. **Paz diante do pecado** — o sangue de Jesus sussurra paz.
+   - A consciência iluminada não descansa enquanto há culpa; a substituição pagou a dívida.
+2. **Paz no meio de muitos deveres** — fazer a vontade de Jesus é o descanso.
+   - Perguntar: "O que Jesus faria?"; o que não podemos fazer, deixamos com ele.
+3. **Paz quando as dores surgem** — no seio de Jesus só há calma.
+   - Como os pintinhos debaixo das asas da mãe (Salmo 91:4).
+4. **Paz com os queridos longe** — eles e nós estamos guardados em Jesus.
+   - A mesma lua que o avô via; não depositar o fardo no banco e voltar toda hora para buscá-lo.
+5. **Paz diante do futuro e da morte** — o futuro é desconhecido, mas Jesus está no trono.
+   - A sombra da morte não mata; Cristo fez da caverna um túnel para o céu.
+
+**Aplicações**
+- **Para a vida pessoal:** Entregar a preocupação a Cristo e não voltar a carregá-la; deitar-se sobre uma promessa, como Jacó em Betel, e tomá-la para si.
+- **Para a família:** Confiar a Deus esposa, filhos e o filho rebelde quando estiverem longe: a distância que o céu ordena é melhor que a proximidade escolhida por nós.
+- **Para a igreja:** Mostrar ao mundo calma no perigo e paciência na doença; nada convence tanto os ímpios.
+- **Apelo:** Pedir ao Senhor da paz a sua paz e graça para mantê-la até o fim.
+
+**Frase:** "A sombra de uma espada não pode matar, e a sombra da morte não pode destruir."
 
 ---
 
@@ -724,6 +769,104 @@
 
 ---
 
+### Isaías 41:10 — Não temas, porque eu sou contigo
+
+*[Pense Biblicamente sobre o Medo | Sermão 930 | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa​](https://www.youtube.com/watch?v=8vqrzvkUr8I) · 50:32 · Sermão nº 930 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus proíbe o medo do seu povo e, para cada fraqueza nossa, oferece a si mesmo: presença, aliança, força, ajuda e sustento.
+
+**Esboço homilético**
+- **Título:** Cinco vezes "eu" contra o medo
+- **Proposição:** O medo nasce do pecado e da incredulidade, mas as promessas de Deus aos seus escolhidos o vencem.
+
+1. **A quem pertence a promessa** (v. 8-9) — aos escolhidos, chamados, servos de Deus, que ele não rejeitou.
+2. **A doença comum: medo e desânimo** — entrou com o pecado (Adão se escondeu) e vive do pecado que resta.
+   - Alimenta-se de dentro (o coração) e de fora (pobreza, doença, futuro); há quem tenha uma "fábrica de problemas" em casa.
+   - Até Davi e Elias fraquejaram; mas é possível viver acima do medo.
+3. **O mandamento: não temas** — sem limite e sem exceção.
+   - O medo é pecado de incredulidade: chama Deus de mentiroso.
+   - Abre a porta à tentação, enfraquece a alegria e afasta os outros de Cristo.
+4. **As cinco promessas** — a cada "tu" corresponde um "eu".
+   - "Sou contigo": contra a solidão. "Sou teu Deus": contra a perda de tudo.
+   - "Te fortaleço": contra a fraqueza. "Te ajudo": o Pai carrega o livro e o menino.
+   - "Te sustento com a destra": a mão que temíamos agora nos segura.
+
+**Aplicações**
+- **Para a vida pessoal:** no aperto dos negócios, confiar em Deus e manter a integridade, em vez de recorrer a manobras.
+- **Para a família:** a mãe que perdeu o filho e disse "o Senhor deu, o Senhor tirou" pregou ao marido sem palavras.
+- **Para a igreja:** o professor tímido deve ir e tentar, pois Deus prometeu fortalecê-lo, como a sarça que ardia.
+- **Apelo:** quem não é de Cristo venha à árvore da cruz e confie nele; então estas promessas serão suas.
+
+**Frase:** "Há mais presunção na incredulidade do que pode haver na fé."
+
+---
+
+### Isaías 41:10 — Não temas, eu sou contigo
+
+*[O Sr. Mente Fraca | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=MNe6CcE3iRQ) · 27:32 · primeira parte do sermão sobre Isaías 41:10*
+
+**Ideia central:** A promessa "não temas" pertence aos escolhidos, chamados e servos de Deus, e é o remédio para o medo, doença comum até entre os melhores crentes.
+
+**Esboço homilético**
+- **Título:** O medo dos bons e a palavra de Deus contra ele
+- **Proposição:** Quem foi chamado por Deus e o serve pode tomar para si o "não temas" e aprender a viver acima do medo.
+
+1. **A quem pertence a promessa** (v. 8-9) — não se rouba uma promessa da Escritura.
+   - Aos escolhidos pela graça soberana.
+   - Aos chamados de forma pessoal, como Maria ao ouvir seu nome.
+   - Aos servos, que se submetem à vontade de Deus.
+   - Aos que Deus não rejeitou e preservou até hoje.
+2. **Uma doença comum: o medo e o desânimo** — entrou com o pecado de Adão.
+   - Alimenta-se de dentro: o coração inclinado a vagar.
+   - Alimenta-se de fora: pobreza, doença, passado e futuro.
+   - Há quem tenha "uma pequena fábrica de problemas" em casa.
+3. **Como tratar o medo** — com ternura e firmeza.
+   - Duvidar da palavra do Pai é orgulho, não humildade.
+   - O "Sr. Mente Fraca" é amado: melhor ser cordeiro de perna quebrada no colo de Cristo.
+   - Até Davi e Elias desfaleceram, mas é possível viver acima do medo, de coração firme.
+
+**Aplicações**
+- **Para a vida pessoal:** Pare de transformar suspeitas em realidade e de se torturar com fantasias; aceite as promessas de Deus como uma criança aceita a palavra do pai.
+- **Para a igreja:** Encoraje os fracos sem esmagá-los: um pouco de "tônico de censura", mas nunca a ponto de fazê-los pensar que não são de Deus.
+- **Apelo:** Vá além das canções de dúvida e aprenda a cantar: "Meu coração está firme", descansando nas feridas de Jesus.
+
+**Frase:** "Há mais presunção na incredulidade do que pode haver na fé."
+
+---
+
+### Isaías 41:10 — Não temas: cinco "eu" de Deus para cada "tu"
+
+*[Xeque-mate em Satanás e na Tentação | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=V8T_o8NBK84) · 27:29 · continuação do sermão sobre Isaías 41:10*
+
+**Ideia central:** Deus proíbe o medo sem exceções, porque ele é pecado e nos enfraquece, e para cada fraqueza nossa Ele dá uma promessa de si mesmo.
+
+**Esboço homilético**
+- **Título:** Por que não temer e por que não precisamos temer
+- **Proposição:** O mandamento "não temas" vem acompanhado de promessas que cobrem a solidão, a perda, a fraqueza, a falta de ajuda e o medo de cair.
+
+1. **O mandamento contra o medo** — absoluto, sem limite de tempo.
+   - O medo nasce da incredulidade, que chama Deus de mentiroso.
+   - A incredulidade abre a porta para outros pecados: o negociante sem fé recorre a manobras.
+   - A fé dá "xeque-mate em Satanás": para cada oferta do pecado, a graça dá dez vezes mais.
+2. **O medo prejudica a nós e aos outros** — rouba a alegria e o testemunho.
+   - A mãe que perdeu o filho e bendisse a Deus pregou ao marido sem palavras.
+3. **As promessas que vencem o medo** — cinco vezes "tu", cinco vezes "eu".
+   - "Eu sou contigo": contra a solidão.
+   - "Eu sou o teu Deus": contra a perda; o tesouro de Deus não tem fundo.
+   - "Eu te fortaleço": contra a fraqueza; a sarça ardeu com Deus dentro.
+   - "Eu te ajudo": contra a falta de ajuda; o pai carrega o livro e o menino.
+   - "Eu te sustento": contra o medo de cair; a mão que nos feriria agora nos segura.
+
+**Aplicações**
+- **Para a vida pessoal:** Nas dificuldades de dinheiro, mantenha a integridade e confie em Deus em vez de "se ajudar" com manobras. Leve o texto para casa e prove-o como a farinha e o azeite da viúva.
+- **Para a família:** A fé serena na hora do luto pode levar um cônjuge descrente a pensar em Cristo.
+- **Para a igreja:** O professor de uma classe difícil deve tentar, contando com o "eu te fortaleço".
+- **Apelo:** Quem não é de Cristo venha à árvore da cruz, olhe para seus sofrimentos e confie nele: então as promessas serão suas.
+
+**Frase:** "A planta de Jonas pode ter murchado, mas o Deus de Jonas não murchou."
+
+---
+
 ### Isaías 41:17 — Deus ouve a língua que desfalece
 
 *[Deus Ouve o Que Você Não Diz - Isaías 41:17 | Charles Spurgeon](https://www.youtube.com/watch?v=fTu_EJbYPxs) · 44:28 · Sermão nº 2696, segundo a narração (confira)*
@@ -884,6 +1027,38 @@
 
 ---
 
+### Isaías 43:2 — Quando passares pelo fogo
+
+*[Quando passares pelo Fogo | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=WfoN6J4xBs4) · 19:29*
+
+**Ideia central:** O fogo da prova e da tentação é real, mas o povo de Deus passa por ele sem ser consumido e sem perder nada.
+
+**Esboço homilético**
+- **Título:** Nem a chama arderá em ti
+- **Proposição:** Deus guarda a sua igreja e cada crente de tal modo que as provações não os destroem e, no fim, os deixam mais ricos.
+
+1. **O fogo é real** — a iniquidade se espalha por toda parte e muitas profissões de fé viraram cinza.
+   - Muitos puseram a mão no arado e olharam para trás, como a mulher de Ló.
+   - Quem enfrenta a tentação com as próprias forças será consumido.
+2. **A promessa vai além de sobreviver** (v. 2) — "não te queimarás" e, mais ainda, "nem a chama arderá em ti".
+   - Como os três jovens na fornalha: nem o cheiro de fogo (Daniel 3:27).
+3. **A igreja nunca foi consumida pela perseguição** — quanto mais afligida, mais cresceu.
+   - Morre um bispo, dez se apresentam no dia seguinte; das cinzas de Hus veio Lutero.
+   - Os nomes de desprezo (quakers, metodistas) viraram títulos de honra; os batistas perseguidos na América se multiplicaram.
+4. **O crente também passa pelo fogo sem perda** — as provações ensinam paciência e mostram onde está a força.
+   - O comerciante honesto que só perde; a moça pobre que costura dia e noite e recusa vender o corpo.
+   - O jovem zombado pelos colegas; a esposa perseguida pelo marido ímpio.
+
+**Aplicações**
+- **Para a vida pessoal:** Não tratar a tentação com desprezo nem confiar na própria força; na perda, lembrar que a substância está guardada com Cristo.
+- **Para a família:** Quem sofre oposição em casa por causa de Cristo não será queimado: nenhum homem nem demônio desfaz o chamado de Deus.
+- **Para a igreja:** Não temer a perseguição; ela peneira a palha, mas nenhum grão de trigo se perde.
+- **Apelo:** Aguentar firme até o fim, para dizer: foi bom carregar aquela cruz para usar esta coroa.
+
+**Frase:** "A bigorna não se rompe mesmo que você a fira, mas pode quebrar os martelos."
+
+---
+
 ### Isaías 43:10 — Vós sois as minhas testemunhas
 
 *[A verdade, toda a verdade e nada além da verdade | C. H. Spurgeon | Sermão 644](https://www.youtube.com/watch?v=zqKJote6T5U) · 47:23 · Sermão nº 644 (número dado pelo canal; confira)*
@@ -915,6 +1090,40 @@
 - **Apelo:** quem não conhece Cristo não pode testemunhar dele; se o buscar, ele será achado.
 
 **Frase:** "O cristianismo de segunda mão é uma das piores coisas do mundo."
+
+---
+
+### Isaías 43:25 — "Eu, eu mesmo, sou o que apago as tuas transgressões"
+
+*[Cansados de Deus | Sermão nº 24 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=0nVeyKeEdz4) · 41:48 · Sermão nº 24 (número dado pelo canal; confira)*
+
+**Ideia central:** Ao povo que não orava, que se cansava de Deus e o cansava com pecados, o Senhor anuncia um perdão divino, presente e completo, dado só por amor do seu próprio nome.
+
+**Esboço homilético**
+- **Título:** O perdão que apaga e esquece
+- **Proposição:** Nenhum pecador penitente é pior do que a graça de quem perdoa "por amor de mim".
+
+1. **Os que recebem a misericórdia** (v. 22-24) — o retrato do pecador.
+   - Os que não oram e os que se cansam de Deus e do domingo.
+   - Os ingratos, que recebem tudo como o porco debaixo do carvalho, e os inúteis, que nunca glorificaram a Deus.
+   - Os "pecadores de Sião", criados no evangelho, e os desviados que cansaram a Deus.
+2. **O ato da misericórdia** — "eu apago".
+   - Perdão divino: só Deus perdoa, e o perdão dele basta, mesmo que os homens não perdoem.
+   - Perdão espantoso, enquanto a lâmpada da vida ainda arde, até para quem tem 70 anos.
+   - Perdão presente e completo: a promissória rasgada; Lutero: "o sangue de Jesus nos purifica de todo pecado".
+3. **O motivo da misericórdia** — "por amor de mim".
+   - Misericórdia não se merece; Deus não precisa de nós; por isso o tamanho do pecado não impede.
+   - Como o médico que cura de graça para mostrar a sua arte.
+4. **A promessa** — "não me lembro dos teus pecados".
+   - Não os cobrará no juízo; não desconfiará de nós (Pedro pregou no Pentecostes); não diminuirá a herança.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se diante do retrato: oração, domingo, gratidão, fruto para Deus.
+- **Para a família:** quem foi criado por pais piedosos tem mais luz e, por isso, mais culpa se a desprezar.
+- **Para a igreja:** dar a Deus com alegria, porque nenhum compromisso real com ele é "barato".
+- **Apelo:** "agora ou nunca": venha como está; nenhum verdadeiro penitente jamais pereceu.
+
+**Frase:** "O pior caminho para o inferno é ir para lá passando sobre a cruz."
 
 ---
 
@@ -1108,6 +1317,98 @@
 - **Apelo:** há outra fornalha, a do inferno; só se escapa dela confiando inteiramente em Jesus, como a criança nos braços da mãe.
 
 **Frase:** "Você pensa que é a fornalha? Não é: é a porta do céu, Jesus Cristo está lá."
+
+---
+
+### Isaías 48:10 — Escolhidos na fornalha da aflição
+
+*[Construindo tua salvação em bases falsas | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=6sGGUlZT2cE) · 14:11 · o vídeo traz só as observações iniciais do sermão*
+
+**Ideia central:** O sofrimento não prova que alguém é filho de Deus, mas o filho de Deus que está na fornalha continua sendo amado e escolhido.
+
+**Esboço homilético**
+- **Título:** Eu te escolhi na fornalha
+- **Proposição:** A eleição de Deus aparece como rocha no meio do texto: ela não se prova pela dor, mas também não se perde nela.
+
+1. **As velhas doutrinas afloram como rochas** — no meio do capítulo surge de repente: "eu te escolhi".
+   - Esta época despreza a doutrina e fica na superfície; o Espírito nos lembra os fundamentos.
+2. **Nem todos os que estão na fornalha são escolhidos** — todo filho de Deus é provado, mas nem todo provado é filho de Deus.
+   - Pobreza, falência, doença e calúnia são a sorte comum dos homens.
+   - Muitos saem piores da fornalha: "pus o ouro no fogo e saiu este bezerro"; Ezequiel 22 fala de escória deixada no forno.
+   - O único teste: estou unido a Cristo e apoiado nele?
+3. **O amor de Deus não muda na fornalha** — escolhido antes de existir, na queda, na infância, no pecado, até ser chamado.
+   - Deus não é amigo de verão que foge no inverno.
+   - "Pode uma mulher esquecer-se do filho que amamenta? Eu não me esquecerei de ti."
+
+**Aplicações**
+- **Para a vida pessoal:** Não fazer curativo na alma com o próprio sofrimento, como se ele provasse a salvação; fixar os olhos em Jesus como único objeto de confiança.
+- **Para a família:** Quando pai, mãe ou amigos abandonarem, o Senhor recolherá o seu filho.
+- **Para a igreja:** Pregar as doutrinas profundas da graça, em vez de ficar na superfície.
+- **Apelo:** Na tribulação, não pensar que Deus rejeitou; o seu amor é tão quente quanto a fornalha, e ainda mais.
+
+**Frase:** "Estamos tão seguros no fogo quanto fora dele."
+
+---
+
+### Isaías 48:10 — Os benefícios e os consolos da fornalha
+
+*[Tuas aflições estão te fazendo mais parecido com Cristo?| C.H.Spurgeon (1834 - 1892) @JosemarBessa](https://www.youtube.com/watch?v=BigiFPgumLE) · 18:23 · o vídeo traz a parte final do sermão, sobre os benefícios e os consolos da fornalha*
+
+**Ideia central:** Deus não aflige o seu povo sem proveito: a fornalha purifica, molda, ilumina e até fere os inimigos, e nela o crente tem a eleição e o próprio Cristo ao seu lado.
+
+**Esboço homilético**
+- **Título:** O que Deus faz na fornalha
+- **Proposição:** A aflição do escolhido é uma oficina de Deus para torná-lo parecido com Cristo e prepará-lo para o céu.
+
+1. **A fornalha purifica** — como no estaleiro de Glasgow, a escória só sobe com o fogo.
+   - O crente aceita a dor maior para se livrar do pecado, como o doente aceita o bisturi.
+   - Quando o ouro está puro, Deus o leva para casa.
+2. **A fornalha torna maleável** — o ferro frio não toma forma a marteladas; derretido, vai para o molde.
+   - Assim Deus imprime em nós a imagem de Cristo.
+3. **A fornalha dá luz** — como as fornalhas de Birmingham à noite, a aflição ilumina a Escritura.
+4. **A fornalha fere os inimigos** — as cinzas espalhadas por Moisés viraram feridas no Egito.
+   - Nabucodonosor aqueceu demais o forno e matou os próprios soldados; a calúnia exagerada se volta contra quem a lança.
+   - Lançar o crente no fogo é pô-lo na sala de Cristo.
+5. **Os consolos da fornalha** — "eu te escolhi": a eleição é armadura à prova de fogo.
+   - O Filho do Homem está conosco no quarto do doente e na casa pobre.
+
+**Aplicações**
+- **Para a vida pessoal:** Na aflição, perguntar o que Deus está queimando e moldando, e ler a Bíblia ali, onde ela fica mais clara.
+- **Para a família:** Na casa pobre e de paredes nuas, lembrar que o Senhor da glória gosta de visitar lugares assim.
+- **Para a igreja:** Não temer a perseguição nem a calúnia: as flechas voltam contra quem as lança.
+- **Apelo:** Há outra fornalha, a do inferno; escapar dela crendo em Jesus, deitando-se nele como a criança nos braços da mãe.
+
+**Frase:** "Fé é confiar e se apoiar totalmente em Cristo e em mais nada."
+
+---
+
+### Isaías 48:10 — Onde se encontram os eleitos de Deus
+
+*[Temos a Marca dos Eleitos de Deus? | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=kuqi0wNHFQQ) · 15:34 · o vídeo traz a parte do sermão sobre o fato e as razões da fornalha*
+
+**Ideia central:** Ao longo de toda a história, o povo de Deus é encontrado na fornalha, porque a prova é o selo da aliança e o caminho para ser como Cristo.
+
+**Esboço homilético**
+- **Título:** A marca dos escolhidos
+- **Proposição:** Quem quer achar os filhos de Deus deve procurá-los na fornalha, e há boas razões para que Deus os coloque ali.
+
+1. **O fato: os escolhidos estão na fornalha** — Abel morto pelo irmão, Enoque cercado de ímpios, Noé ridicularizado.
+   - Israel nas olarias do Egito e no deserto; Josué e Calebe ameaçados de pedradas.
+   - Davi caçado nas cavernas; Elias junto ao riacho e na casa da viúva; os apóstolos e os mártires.
+   - Hoje, entre os pobres e desprezados, e não nos templos ricos apoiados pelo governo.
+2. **A fornalha é o selo da aliança** — em Gênesis 15:17, uma fornalha fumegante e uma tocha passaram entre as metades.
+   - Tirar a fornalha invalidaria a aliança.
+3. **Tudo o que é precioso precisa ser provado** — o diamante é lapidado; o ouro passa pelo crisol (Provérbios 17:3).
+   - "Tudo o que suporta o fogo fareis passar pelo fogo" (Números 31:23): o que não aguenta a prova não vale nada.
+4. **O crente é um sacrifício** — e todo sacrifício tinha de ser queimado para ser aceito.
+5. **Sem a fornalha não seríamos como Cristo** — os pés dele são como bronze refinado na fornalha (Apocalipse 1).
+
+**Aplicações**
+- **Para a vida pessoal:** Receber a calúnia e a oposição como prova do amor do Pai: elas cortam a armadura, mas não chegam ao coração.
+- **Para a igreja:** Não medir a verdadeira igreja pelo prédio, pela pompa ou pelo apoio dos poderosos.
+- **Apelo:** Avante com coragem, pisando onde o Salvador pisou, para ser como ele nos sofrimentos e na glória.
+
+**Frase:** "Os monumentos da igreja são os sepulcros dos seus mártires."
 
 ---
 
@@ -2840,6 +3141,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Ezequiel 9:8 — Ficando eu de resto
+
+*[Poupado!](https://www.youtube.com/watch?v=pb6Msu7P-HI) · 38:41 · Sermão nº 2807 (número dado pelo canal; confira) · pregado depois de uma epidemia de cólera em Londres; foi lido Ezequiel 9:1-11*
+
+**Ideia central:** Quem foi poupado da morte enquanto outros caíram deve perguntar para que Deus o poupou, e se ficará de pé no dia do juízo, quando só os marcados escaparão.
+
+**Esboço homilético**
+- **Título:** Por que eu fui poupado?
+- **Proposição:** A vida que Deus preserva é um chamado à salvação e ao serviço, antes do dia em que ninguém sem a marca escapará.
+
+1. **Um olhar para trás** — fiquei vivo entre os mortos.
+   - Nas epidemias, as flechas da morte passaram perto e não nos atingiram.
+   - Ao não convertido: foi poupado para ser salvo ou para amadurecer para a condenação?
+   - Ao cristão: Deus ainda tem uma obra para você fazer.
+2. **Poupados de modo especial** — casos que aumentam a dívida.
+   - O que veio de lar ímpio e viu os companheiros morrerem sem esperança: sirva a Cristo com o dobro do zelo.
+   - O idoso que enterrou os amigos de infância: conte aos filhos e netos a fidelidade de Deus.
+3. **Um olhar para a frente** — o dia da colheita.
+   - Cristo virá julgar; os ceifeiros amarrarão o joio em feixes.
+   - Ficarei eu? Os poupados têm a marca: confiam em Cristo e gemem pelas abominações.
+4. **Um contraste terrível** — outro modo de "ficar".
+   - O ímpio ficará sem alegria, sem amigos, sem esperança, sem Espírito e sem Cristo.
+   - Mas não escapará: o juízo o alcançará.
+
+**Aplicações**
+- **Para a vida pessoal:** depois de cada livramento de doença ou perigo, orar: "Senhor, mostra-me o que queres que eu faça".
+- **Para a família:** os mais velhos devem testemunhar aos descendentes que nenhuma promessa de Deus falhou.
+- **Para a igreja:** chorar pelo pecado ao redor, como os que receberam a marca, em vez de se acostumar com ele.
+- **Apelo:** ouvir agora o convite: "Ainda que os vossos pecados sejam como a escarlata, se tornarão brancos como a neve".
+
+**Frase:** "Ele ficou vivo entre os mortos porque foi encontrado fiel entre os infiéis."
+
+---
+
 ### Ezequiel 15:1-2 — A videira sem fruto
 
 *[O Perigo de Parecer Vivo - Ezequiel 15:1-2 | Charles Spurgeon](https://www.youtube.com/watch?v=TrbvXetnUDk) · 44:21 · Sermão nº 125 (número dado na narração; confira)*
@@ -3508,6 +3843,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Oseias 2:16 — A vingança do amor
+
+*[A Vingança do Amor | Sermão nº 2571 | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=z9b3vvKSiQs) · 39:14 · Sermão nº 2571 (número dado pelo canal; confira) · lê Oseias 2:16-17*
+
+**Ideia central:** O amor de Deus reconquista a esposa infiel: ela passa a chamá-lo "meu marido" (Ishi) em vez de "meu senhor" (Baali), e até os nomes dos ídolos saem da sua boca.
+
+**Esboço homilético**
+- **Título:** Ishi, e não mais Baali
+- **Proposição:** Quando a graça vence o coração, o crente se relaciona com Deus por amor e confiança, e odeia o que antes amava.
+
+1. **A conquista do amor** (v. 16) — Deus atraiu Israel ao deserto e falou ao seu coração.
+   - Um nome novo para Deus: conhecer a Deus é a maior sabedoria.
+   - "Marido" é nome de amor mútuo, de honra e obediência, de confiança e expectativa.
+   - É união que não se desfaz: Deus odeia o repúdio.
+2. **O zelo do amor** — "não me chamarás mais Baali", nome manchado pela idolatria.
+3. **A proximidade do amor** — Baali é o senhor que manda; Ishi é o marido amado.
+   - Já não a lei que ameaça, mas o amor de Cristo que constrange.
+   - O serviço deixa de ser escravidão e vira prazer, como a esposa que inventa modos de alegrar o marido.
+   - O menino que não roubava o pomar porque o pai nunca lhe batia.
+4. **A vingança do amor** (v. 17) — "tirarei da boca dela os nomes dos baalins".
+   - Os judeus chamaram o diabo de Belzebu: o ídolo de antes vira demônio.
+   - Não exibir os pecados passados como medalhas no testemunho.
+   - O crente traz no corpo as marcas do Senhor Jesus.
+
+**Aplicações**
+- **Para a vida pessoal:** Servir a Cristo não por medo do chicote, mas por amor, e chamar o pecado pelo nome certo, sem chamá-lo de "aproveitar a vida".
+- **Para a família:** Viver o casamento como figura do amor de Cristo: cuidado, entrega e alegria em servir.
+- **Para a igreja:** Vir ao culto com alegria, não como sacrifício; ao testemunhar, engrandecer a graça, e não a sujeira do passado.
+- **Apelo:** Não confiar só no batismo exterior, mas ter a marca de Cristo no coração.
+
+**Frase:** "Seu falso deus e seus falsos ídolos tornaram-se seu diabo, e o que você desprezava tornou-se seu Deus."
+
+---
+
 ### Oseias 3:5 — Temer o Senhor e a sua bondade
 
 *[O Perigo de Ser Muito Abençoado - Oséias 3:5 | Charles Spurgeon | Sermão nº 888](https://www.youtube.com/watch?v=NSU0-pn9X3Y) · 52:15 · Sermão nº 888 (número dado pelo canal; confira)*
@@ -3599,6 +3968,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** não deixar fechada a carta de amor de Deus; diante dele, quem nunca a leu não terá desculpa.
 
 **Frase:** "A poeira é suficiente em algumas de suas Bíblias para escrever condenação nelas com o dedo."
+
+---
+
+### Oseias 8:12 — As grandes coisas da minha lei
+
+*[Tudo que tua Mente Precisa | Sermão nº 15 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=po2fs3R4_SA) · 50:11 · Sermão nº 15 (número dado pelo canal; confira)*
+
+**Ideia central:** A Bíblia foi escrita por Deus, trata só de grandes coisas, e mesmo assim é tratada pela maioria como coisa estranha.
+
+**Esboço homilético**
+- **Título:** O livro que Deus escreveu
+- **Proposição:** Porque Deus é o autor da Bíblia e ela fala de céu, inferno e salvação, é pecado grave deixá-la fechada.
+
+1. **O autor** — "Eu escrevi".
+   - Moisés, Davi, Paulo e João escreveram, mas cada palavra veio de Deus.
+   - Daí a sua autoridade: a razão senta-se e ouve; não diz o que o livro deveria dizer.
+   - Daí a sua verdade: ouro puro, sem erro; quem corta o que não gosta revela um gosto corrompido.
+   - Daí a misericórdia: Deus não nos deixou só com a luz da natureza.
+2. **Os assuntos** — "as grandes coisas da minha lei".
+   - Tudo na Bíblia é importante; não diga que doutrina não importa.
+   - Algumas coisas são as maiores: ruína, redenção e regeneração.
+   - Estamos numa faixa estreita de terra entre dois mares: céu e inferno.
+3. **O tratamento** — "foram consideradas como coisa estranha".
+   - Estranha porque nunca foi lida: Bíblias com poeira, só passeio de domingo.
+   - Estranha porque é achada seca: só o Espírito tira as escamas dos olhos.
+   - Estranha porque é odiada e desprezada, mas o escárnio não muda a verdade.
+
+**Aplicações**
+- **Para a vida pessoal:** ler e examinar a Bíblia todo dia, até poder escrever na margem "testado e comprovado".
+- **Para a vida pessoal:** escolher onde congregar pela fidelidade à Palavra, e não só por costume da família.
+- **Para a igreja:** pregar a Palavra como ela é, sem amaciar o que Deus disse.
+- **Apelo:** vá para casa e pratique: abra a sua Bíblia, pois ela é o mapa para a eternidade.
+
+**Frase:** "Há poeira suficiente em algumas de suas Bíblias para escrever condenação nelas com o dedo."
 
 ---
 
@@ -3887,6 +4290,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** confiar em Jesus nesta manhã, pois o sono pode terminar quando for tarde demais.
 
 **Frase:** "Melhor que vocês sejam desacreditados por serem impertinentes com vossos amigos do que deixar suas almas perecerem por vossa polidez."
+
+---
+
+### Jonas 1:5 — Jonas dormindo no porão do navio
+
+*[Cristão, Você está Dormindo? | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=d9aZAv5Uv-M) · 35:45*
+
+**Ideia central:** Enquanto Deus move ventos e tempestades pela salvação dos seus, muitos crentes, como Jonas, dormem no porão quando deveriam estar acordados, orando e servindo.
+
+**Esboço homilético**
+- **Título:** Cristão, você está dormindo?
+- **Proposição:** O crente não tem desculpa para o sono espiritual, e a causa desse sono costuma ser um pecado guardado.
+
+1. **Deus estava acordado** — todas as rodas da providência giram pelo bem dos eleitos.
+   - Como as grandes rodas de Amsterdã que trabalham sobre um pequeno diamante: uma alma vale muito para Cristo.
+2. **Quem era o homem que dormia** — crente, homem de oração, profeta, com uma missão especial.
+   - Tinha "as chaves do reino" no cinto, mas não orava.
+   - Era vigia e não vigiava; ia na direção contrária à ordem do Rei.
+3. **Onde ele estava** — no porão, onde ninguém o notasse.
+   - O crente que se mudou para o interior e nunca disse nada por Cristo; o que largou a escola dominical.
+   - Ausente da "reunião de oração", indiferente aos pagãos e à igreja.
+4. **Como e quando ele dormia** — em meio ao barulho, quando todos estavam acordados e o navio afundava.
+   - Os servos do erro e dos ídolos são zelosos; o pagão gasta muito com seus deuses.
+   - Até o capitão pagão repreendeu o profeta: "Que tens, dorminhoco?"
+5. **Por que ele dormia** — o cansaço da rebeldia, o pecado que entorpece e a fuga dos pensamentos sobre Deus.
+   - "Não há ópio como a prática do pecado."
+
+**Aplicações**
+- **Para a vida pessoal:** descobrir o pecado querido que gera a indiferença e expulsá-lo.
+- **Para a família:** acordar antes que a casa cresça sem o temor de Deus.
+- **Para a igreja:** usar os bens que Deus confiou para espalhar a verdade e orar pelo país.
+- **Apelo:** desperta, reveste-te de força, pelo poder do Espírito Santo, para a oração, o serviço e o deleite em Deus.
+
+**Frase:** "Vocês, acima de todos os outros, devem ter os olhos bem abertos e vigiar dia e noite."
 
 ---
 
@@ -4309,3 +4746,34 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** confie nele; ele nunca vai enganar você, nunca vai deixar você.
 
 **Frase:** "Desde que ele os amou sem obras, ele ainda os ama sem obras."
+
+---
+
+### Malaquias 3:6 — A imutabilidade de Deus
+
+*[A Imutabilidade de Deus | Sermão nº 1 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=iuBFc9s7zKM) · 46:32 · Sermão nº 1 (número dado pelo canal; confira)*
+
+**Ideia central:** Porque o Senhor não muda, os filhos de Jacó não são consumidos.
+
+**Esboço homilético**
+- **Título:** Eu sou o Senhor e não mudo
+- **Proposição:** O Deus que nunca muda em ser, planos, promessas e amor é a única razão de o seu povo continuar de pé.
+
+1. **Um Deus imutável** — tudo o que foi criado muda; ele é sempre o mesmo.
+   - Não muda na essência nem nos atributos: poder, sabedoria, justiça, verdade e amor.
+   - Não muda nos planos, nas promessas, nas ameaças ("quem não crer será condenado") nem nos objetos do seu amor.
+2. **A prova da imutabilidade** — um Deus que muda seria um contrassenso.
+   - Ser perfeito e infinito exclui mudança.
+   - A história confirma: as nações que ele disse que cairiam caíram; o caso de Ezequias não é mudança, pois Deus decretou os fatos e os meios.
+3. **Quem se beneficia: os filhos de Jacó** — os escolhidos pela graça.
+   - Têm direitos especiais, como filhos de Deus, e encontros pessoais com ele (Betel, Peniel).
+   - Passam por provações duras, como Jacó, e são homens de fé e de oração.
+4. **O benefício: não são consumidos** — nem no inferno nem por si mesmos, pelo diabo ou pelo pecado.
+   - Ele nos amou sem obras; nossas más obras não quebram esse amor.
+
+**Aplicações**
+- **Para a vida pessoal:** Deitar-se inteiro sobre a promessa, como o escravo que "se atira de cabeça" nela, em vez de tentar ficar de pé sozinho; se a promessa perdeu o sabor, quem mudou fomos nós.
+- **Para a família:** A mãe ocupada que não teve tempo de orar teve tempo de se vestir e comer: há tempo para a oração quando há propósito.
+- **Apelo:** Amigos, cônjuges e bens podem mudar, mas há um coração que nunca muda: confiar nele.
+
+**Frase:** "Ele os amou por pura graça soberana e ainda os amará."

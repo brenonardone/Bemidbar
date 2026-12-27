@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*69 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*79 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -9,6 +9,11 @@
 - Josué 1:5 — Como Deus fortalece a tua fraqueza
 - Josué 1:5 — Não te deixarei nem te desampararei
 - Josué 1:5 — Não te deixarei nem te desampararei
+- Josué 1:5 — Não te deixarei nem te desampararei
+- Josué 1:5 — A promessa que não deixa lugar para a ansiedade
+- Josué 1:7 — A essência da verdadeira obediência
+- Josué 1:7 — Coragem para obedecer
+- Josué 1:7 — Nem para a direita nem para a esquerda
 - Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
 - Juízes 4:22 — Vem, e mostrar-te-ei o homem que buscas
@@ -35,6 +40,9 @@
 - 1 Samuel 27:1 — Por que Davi duvidou de Deus
 - 1 Samuel 27:1 — Uma dúvida falsa e sem prova
 - 1 Samuel 27:1 — A incredulidade de Davi
+- 1 Samuel 30:6-8 — Davi se fortaleceu no Senhor seu Deus
+- 1 Samuel 30:6-8 — Quando a aflição é culpa nossa
+- 1 Samuel 30:6-8 — Davi se fortaleceu no Senhor
 - 2 Samuel 3:36 — A paz de deixar Deus escolher
 - 2 Samuel 3:39 — Ungido, mas fraco
 - 2 Samuel 3:39 — Fracos na carne, reis pela fidelidade de Deus
@@ -59,6 +67,7 @@
 - 2 Reis 7:2 — Cuidado com a incredulidade
 - 2 Reis 7:19 — A incredulidade que estrangula as orações
 - 2 Reis 7:19 — A incredulidade, obra-prima de Satanás
+- 2 Reis 7:19 — O pecado dos pecados
 - 2 Reis 13:19 — O perigo de parar na terceira flecha
 - 2 Reis 17:25, 33-34 — A falsa conversão
 - 2 Reis 17:41 — Temiam ao Senhor, mas serviam aos seus ídolos
@@ -73,6 +82,7 @@
 - 2 Crônicas 35:2 — Encorajados no serviço da casa do Senhor
 - Neemias 1:11 — Os servos que desejam temer o nome de Deus
 - Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
+- Neemias 3:8 — O muro largo
 - Neemias 9:17 — Um Deus pronto para perdoar
 - Ester 9:1 — A providência de Deus em Ester
 
@@ -173,6 +183,172 @@
 - **Apelo:** viva para a glória de Deus e obedeça a qualquer custo; a ele a promessa diz: não te deixarei.
 
 **Frase:** "Se Deus está com nossa fraqueza, ela se fortalece."
+
+---
+
+### Josué 1:5 — Não te deixarei nem te desampararei
+
+*[Aprenda a confiar em Deus com Maturidade | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=LKpyeR7UlEU) · 26:39*
+
+**Ideia central:** A promessa de Deus não nos livra do trabalho, das derrotas, das provas nem da morte, mas garante que nosso trabalho não será em vão e que nunca ficaremos sozinhos.
+
+**Esboço homilético**
+- **Título:** O que a promessa não exclui e o que ela garante
+- **Proposição:** Entender bem a promessa "não te deixarei" livra da decepção e firma uma fé madura.
+
+1. **O que a promessa não exclui** — para não nos decepcionarmos.
+   - O esforço: Josué teve de lutar; trabalhe como se tudo dependesse de você e confie em Deus.
+   - Os reveses: depois de Jericó veio a derrota em Ai; a onda recua para o mar avançar.
+   - As provas frequentes: o pão vem, mas às vezes raspado do fundo do barril (o testemunho de Francke).
+   - O sofrimento e a morte: Paulo e Pedro morreram mártires, e Deus não os deixou.
+2. **O que a promessa significa** — duas garantias.
+   - Seu trabalho no Senhor não é em vão: um só convertido pode valer por mil.
+   - Você não será abandonado: na velhice, na doença e na solidão.
+3. **Por que podemos ter certeza** — razões para descansar.
+   - É promessa de Deus, e nenhuma falhou.
+   - Deus não abandona quem Ele mesmo pôs no posto difícil, como Davi fez com Urias.
+   - Sua honra está em jogo, seus planos não são frustrados e Ele nos ama como filhos.
+
+**Aplicações**
+- **Para a vida pessoal:** Não fique de braços cruzados esperando o pão; use o bom senso e todas as forças, e então descanse na promessa. Não se preocupe com a velhice: pense no que Deus fará por você nela.
+- **Para a igreja:** Quem ensina uma classe pequena ou faz um trabalho escondido deve perseverar; nenhum sermão pregado com fé e oração fracassou.
+- **Apelo:** O pecador que tem fome dessas promessas é bem-vindo: venha a Cristo, aceite a obra do Filho e comece uma vida de fé.
+
+**Frase:** "As derrotas nas mãos da fé são apenas preparativos para a vitória."
+
+---
+
+### Josué 1:5 — A promessa que não deixa lugar para a ansiedade
+
+*[Uma Mente sem espaço para a ansiedade | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=30hjw20ulLY) · 29:39 · primeira parte do sermão sobre Josué 1:5*
+
+**Ideia central:** A promessa feita a Josué no começo de uma nova tarefa cobre todas as suas fraquezas e necessidades, e vale para todo crente que está no caminho de Deus.
+
+**Esboço homilético**
+- **Título:** Não te deixarei: consolo para novas tarefas
+- **Proposição:** A palavra "não te deixarei nem te desampararei" foi exata para Josué e é nossa também, sob as mesmas condições.
+
+1. **O consolo exato para Josué** — novas posições trazem novas promessas.
+   - Para a sua fraqueza: ele se sentia menor que Moisés.
+   - Para os inimigos: diante de Deus, os gigantes viram anões.
+   - Para as necessidades: o maná acabaria, mas Deus abriria seus celeiros.
+   - Para a solidão: velhos amigos partiram e o povo era inconstante, mas Deus fica.
+2. **Quando a promessa é nossa** — os poços de Deus não se esgotam.
+   - Quando fazemos a obra de Deus, para a qual Ele nos chamou.
+   - Quando o trabalho comum é feito para a glória de Deus: medir tecido ou criar os filhos.
+3. **As condições para usufruí-la** — viver pela fé e na obediência.
+   - Pôr Deus nos planos: "E quanto vale o teu capitão?"
+   - Andar nos caminhos do Senhor: é preciso coragem para obedecer e manter a velha verdade.
+
+**Aplicações**
+- **Para a vida pessoal:** Ao planejar, conte com dois itens que quase sempre ficam de fora: a promessa do Deus vivo e a direção do Espírito. Quem vive para si e para o lucro não pode esperar a ajuda de Deus.
+- **Para a família:** Cuidar dos filhos e ensiná-los no temor do Senhor, fazendo da casa uma igreja, é servir a Deus tanto quanto liderar um exército.
+- **Para a igreja:** Pregar o evangelho simples, sem as névoas do "pensamento moderno", exige mais coragem do que seguir novidades.
+- **Apelo:** Faça o que é certo a qualquer custo e deixe as consequências com Deus, que será fiel à sua palavra.
+
+**Frase:** "Na presença de Deus os gigantes tornam-se anões."
+
+---
+
+### Josué 1:7 — A essência da verdadeira obediência
+
+*[A Essência da Verdadeira Obediência | Sermão 796 | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=943q4-rv9g4) · 50:30 · Sermão nº 796 (número dado pelo canal; confira)*
+
+**Ideia central:** As promessas de Deus não são cama para a preguiça, mas cinto para a ação; obedecer a Cristo em tudo, com exatidão e sem desviar, exige a maior coragem.
+
+**Esboço homilético**
+- **Título:** Sê forte e muito corajoso para obedecer
+- **Proposição:** A obediência exata à Palavra, que não se desvia para a direita nem para a esquerda, é a maior coragem e o caminho da verdadeira prosperidade.
+
+1. **A obediência é a maior coragem prática** — o maior feito da vida cristã é obedecer a Cristo.
+   - Josué enfrentou cidades fortificadas, fez inimigos e lutou a vida inteira; o cristão também.
+2. **A exatidão é a essência da obediência** — "tudo conforme a lei"; o teste está nas pequenas coisas.
+   - "Minha consciência pertence a Deus": não se faz nem um pequeno corte nela.
+   - A igreja deve se corrigir pelas Escrituras e não desprezar as ordenanças.
+3. **O caminho da obediência é o do meio** — nem à direita nem à esquerda.
+   - Na doutrina: soberania de Deus e responsabilidade do homem; o credo se curva à Bíblia.
+   - No ministério, nas ordenanças, nas palavras e no zelo: nem exagero nem descaso.
+   - Na certeza da salvação, no ânimo e nos negócios: nem presunção nem dúvida; alegre, não frívolo.
+4. **O caminho certo é o da verdadeira prosperidade** — talvez não em uma semana, mas a longo prazo.
+   - Quem faz concessões vive de problema em problema; o fiel acaba agradecendo.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer o que é certo "mesmo que o céu desabe", sem trapacear nos negócios.
+- **Para a família:** ter coragem de ser fiel também diante da esposa, dos filhos e dos pais não convertidos.
+- **Para a igreja:** menos conversa e mais piedade prática; alterar logo o que não estiver de acordo com a Palavra.
+- **Apelo:** corramos todos os riscos por Cristo e oremos por corações sinceros nos caminhos do Senhor.
+
+**Frase:** "Não é cristão aquele que não pode perder sua vida por Cristo."
+
+---
+
+### Josué 1:7 — Coragem para obedecer
+
+*[Coração Valente | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=Mgn1nWOmBPM) · 28:14 · primeira parte do mesmo sermão de "A Essência da Verdadeira Obediência" (Sermão 796; confira)*
+
+**Ideia central:** Obedecer a Cristo em tudo, diante de dificuldades, inimigos e uma vida inteira de luta, exige um coração valente que só o Espírito Santo dá.
+
+**Esboço homilético**
+- **Título:** Sê forte e muito corajoso
+- **Proposição:** O maior feito da vida cristã é obedecer a Cristo, com exatidão, até o fim.
+
+1. **A promessa não é cama, é cinto** — as promessas de Deus a Josué não eram desculpa para ficar parado.
+   - Usar os decretos de Deus para não fazer nada é linguagem de indolentes e fingidos.
+   - Não estamos debaixo da lei, mas a Palavra nas mãos de Cristo é regra de vida.
+2. **A obediência é a maior coragem prática** — o próprio mundo chama de valente o soldado que obedece a qualquer custo.
+   - O sentinela que não deixou passar nem o imperador.
+   - Fazer o certo diante do ridículo é mais corajoso que enfrentar um canhão por fama.
+3. **Por que Josué precisou de coragem** — e o cristão também.
+   - Dificuldades: cidades muradas e carros de ferro; para nós, uma vida coerente com a fé.
+   - Inimigos: "não vim trazer paz, mas espada"; o fiel ouve os cães do mundo latirem.
+   - Perseverança: uma guerra do início ao fim, até ouvir "bem está, servo bom e fiel".
+   - Adam Clarke não esticou o tecido curto; é preciso dizer "não" ao patrão, ao pai e ao amigo.
+4. **A exatidão é a essência da obediência** — o teste está nas coisas pequenas.
+   - "Minha consciência pertence a Deus": nem um pequeno corte nela.
+   - A igreja deve se submeter às Escrituras em tudo, inclusive nas ordenanças.
+
+**Aplicações**
+- **Para a vida pessoal:** fazer o que é certo nos negócios e no trabalho, mesmo com prejuízo.
+- **Para a família:** ter coragem de ser fiel diante da esposa e dos filhos ainda não salvos.
+- **Para a igreja:** corrigir logo o que não estiver de acordo com a Palavra.
+- **Apelo:** agarre-se firmemente ao Mestre e siga o Cordeiro para onde quer que ele vá.
+
+**Frase:** "O maior feito da vida cristã é obedecer a Cristo."
+
+---
+
+### Josué 1:7 — Nem para a direita nem para a esquerda
+
+*[Corramos todos os riscos por Cristo | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=m_CYUTyAm10) · 25:48 · segunda parte do mesmo sermão de "A Essência da Verdadeira Obediência" (Sermão 796; confira)*
+
+**Ideia central:** O caminho da obediência costuma ser o caminho do meio entre dois extremos, e é também, a longo prazo, o caminho da verdadeira prosperidade.
+
+**Esboço homilético**
+- **Título:** O caminho do meio e a verdadeira prosperidade
+- **Proposição:** Quem não se desvia da Palavra nem para a direita nem para a esquerda prospera de verdade, ainda que perca por um tempo.
+
+1. **O caminho do meio na doutrina** — crer em toda a Bíblia.
+   - A salvação é pela graça soberana, e a ruína do homem é culpa só dele.
+   - O homem tem livre agência, mas sua vontade é escrava do amor ao pecado.
+   - O credo se curva à Bíblia, e não a Bíblia ao credo.
+2. **O caminho do meio na igreja** — no ministério, nas ordenanças e no zelo.
+   - O pastor não é sacerdote, mas é dom de Deus; batismo e ceia não salvam, mas não se desprezam.
+   - Nem avivamentos inflados pela emoção, nem braços cruzados; pecadores não se convertem com erros.
+3. **O caminho do meio na vida** — na confiança, no ânimo e nos negócios.
+   - Nem presunção nem dúvida constante: "eu sei em quem tenho crido".
+   - Alegre sem ser frívolo; a natureza é espelho do rosto de Deus.
+   - Diligente nos negócios e fervoroso de espírito.
+4. **O caminho certo é o da prosperidade** — não em uma semana, mas na vida toda.
+   - Quem faz concessões vai de problema em problema; quem é fiel acaba agradecendo a Deus.
+   - Não é soldado quem não pode morrer pelo seu país.
+
+**Aplicações**
+- **Para a vida pessoal:** romper as cordas e dizer "farei o que é certo, mesmo que morra por isso".
+- **Para a família:** não deixar que o trabalho engula todo o tempo da alma, nem que a religião sirva de desculpa para não cumprir os deveres.
+- **Para a igreja:** menos conversa e mais piedade prática no dia a dia.
+- **Apelo:** corramos todos os riscos por Cristo, com a consciência em paz.
+
+**Frase:** "Não é cristão aquele que não pode perder sua vida por Cristo."
 
 ---
 
@@ -1001,6 +1177,104 @@
 
 ---
 
+### 1 Samuel 30:6-8 — Davi se fortaleceu no Senhor seu Deus
+
+*[Como reanimar meu Coração Deprimido | Sermão 1606 | C. H. Spurgeon (1834 - 1892) @JosemarBessa​](https://www.youtube.com/watch?v=kq8AM9Sku8s) · 50:14 · Sermão nº 1606 (número dado pelo canal; confira)*
+
+**Ideia central:** Mesmo quando a angústia vem por culpa nossa, a fé ainda pode correr para Deus, e ele restaura tudo.
+
+**Esboço homilético**
+- **Título:** Fortalecido no Senhor em meio às cinzas
+- **Proposição:** No pior momento, o crente deve se fortalecer em Deus, consultá-lo e agir, e o Senhor dará vitória completa.
+
+1. **A angústia de Davi** (v. 6) — Ziclague queimada, famílias levadas, homens querendo apedrejá-lo.
+   - Ele agiu sem consultar a Deus, fugiu para os filisteus e trocou a verdade pela esperteza e pela mentira.
+   - O mundo zombou: "Que fazem aqui estes hebreus?"
+2. **Davi se encorajou no Senhor** (v. 6) — não nos novos amigos, mas em Deus somente.
+   - Lembrou o amor de Deus, a unção recebida e os livramentos do leão, do urso e de Golias.
+   - O golpe duro foi um golpe de amor, para cortar o laço com os filisteus.
+3. **Davi consultou ao Senhor** (v. 7-8) — esperou a ordem antes de marchar.
+   - Contou com a ajuda de Deus, mas se dispôs a agir.
+   - Desconfiou da própria sabedoria e da própria força.
+4. **A resposta de paz** (v. 8) — "Persegue... e tudo tomarás de volta".
+   - Deus ainda tirou duzentos homens antes de dar a vitória: "não enche até que tenha esvaziado".
+   - Davi recuperou tudo e ainda ganhou despojo.
+
+**Aplicações**
+- **Para a vida pessoal:** ter fé de pecador: mesmo culpado, agarrar-se a Deus; reler o "diário" dos livramentos passados.
+- **Para a família:** confiar em Deus nas coisas do dia a dia (pão, roupa, filhos), como Davi confiou quanto aos filhos e filhas.
+- **Para a igreja:** não fazer acordo com a esperteza do mundo; ela leva a igreja à escuridão.
+- **Apelo:** que quem nunca confiou veja sua justiça própria queimar como Ziclague e se encoraje em Cristo, que recupera tudo.
+
+**Frase:** "Cartas de amor do céu muitas vezes são enviadas em envelopes pretos."
+
+---
+
+### 1 Samuel 30:6-8 — Quando a aflição é culpa nossa
+
+*[Quando você é responsável por tuas aflições | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2fXHSiOkbS4) · 23:29*
+
+**Ideia central:** Mesmo quando a angústia veio por nossa própria culpa, a fé em Deus continua disponível, e o caminho de volta é fortalecer-se no Senhor.
+
+**Esboço homilético**
+- **Título:** Davi em Ziclague: a fé do pecador que caiu
+- **Proposição:** Os atalhos da incredulidade trazem dores piores, mas quem se lança sobre Deus, mesmo culpado, encontra força e direção.
+
+1. **Onde há fé há provação** — a fé de Davi foi testada a vida inteira.
+   - Suas piores dores vieram não da fé, mas da falta dela.
+   - "Os atalhos são ainda piores" que o caminho do Rei.
+2. **A angústia que Davi trouxe sobre si** (v. 6) — ele agiu sem consultar a Deus.
+   - O medo de Saul o levou à terra dos filisteus.
+   - Trocou a verdade pela política e passou de mentira em mentira diante de Aquis.
+   - Aliou-se aos inimigos do povo de Deus e foi desprezado por eles: "Que fazem aqui estes hebreus?"
+3. **O tamanho da perda** — Ziclague queimada, famílias cativas, bens perdidos.
+   - Seus próprios homens falam em apedrejá-lo.
+   - Deus usa a vara para que ele aprenda a odiar o caminho da astúcia.
+4. **A cena esperançosa: "Davi se fortaleceu no Senhor"** — no pior momento, ele aparece no melhor.
+   - Não ficou na autocomiseração.
+   - A fé do pecador, que confia sendo indigno, é a fé que salva.
+
+**Aplicações**
+- **Para a vida pessoal:** Tenha medo de ter medo: o desânimo abre a porta para o pecado. Mesmo sabendo que merece a vara, volte para o Pai e confie no perdão.
+- **Para a igreja:** O cristão que imita o mundo para ganhar sua amizade dá ao inimigo ocasião de blasfemar; é melhor sofrer do que mentir.
+- **Apelo:** Se você está em grande angústia por sua própria tolice, confie ainda assim na misericórdia do Senhor e volte para Ele.
+
+**Frase:** "Tenha sempre medo de ter medo; a falta de fé significa falta de força."
+
+---
+
+### 1 Samuel 30:6-8 — Davi se fortaleceu no Senhor
+
+*[Quem te aconselha na tua angústia? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=eMgePTBydzU) · 30:28 · continuação do sermão sobre Ziclague*
+
+**Ideia central:** Na ruína, Davi não buscou apoio nos homens, mas encorajou-se em Deus, consultou-o antes de agir e recuperou tudo.
+
+**Esboço homilético**
+- **Título:** Encorajar-se em Deus, consultar a Deus, recuperar tudo
+- **Proposição:** Quem se agarra a Deus na angústia, até culpado, recebe direção, força e uma vitória que dá toda a glória a Ele.
+
+1. **Davi se encoraja no Senhor** (v. 6) — não nos novos aliados, mas em Deus somente.
+   - Lembra o amor e a comunhão de outros dias.
+   - Lembra a unção e o chamado: Deus não muda sua escolha.
+   - Lembra as libertações do passado: o leão, o urso, Golias, Saul.
+2. **A pancada de amor** — Ziclague queimada cortou o laço com os filisteus.
+   - "Cartas de amor do céu muitas vezes vêm em envelopes pretos."
+3. **Davi consulta o Senhor** (v. 8) — espera a palavra antes de marchar.
+   - Dá como certo que Deus vai ajudar; só pergunta como agir.
+   - Está pronto para agir, mas desconfia da própria sabedoria e força.
+4. **A resposta de paz e a vitória completa** — persegue, alcança e recupera tudo.
+   - Duzentos homens ficam pelo caminho: Deus tira até a pouca força.
+   - Nada se perdeu, e ainda houve despojo; Davi saiu mais santo e mais forte.
+
+**Aplicações**
+- **Para a vida pessoal:** Pegue seu diário e relembre as vezes em que Deus o ajudou; confie nele com uma fé de todos os dias, para o pão e a roupa, e depois trabalhe como se tudo dependesse de você.
+- **Para a família:** Davi confiou em Deus por suas esposas e filhos; a fé verdadeira entrega a Deus também as pessoas da casa.
+- **Apelo:** Quem nunca confiou em Cristo, veja sua justiça própria queimar como Ziclague e encoraje-se nele: Ele recuperará tudo.
+
+**Frase:** "Agarre-se a Deus pela fé e diga: ainda que ele me mate, nele confiarei."
+
+---
+
 ### 2 Samuel 3:36 — A paz de deixar Deus escolher
 
 *[A Paz de Deixar Deus Escolher](https://www.youtube.com/watch?v=kRHlSGMegIk) · 36:47 · Sermão nº 2420 (número dado pelo canal; confira)*
@@ -1787,6 +2061,41 @@ Introdução: em Samaria sitiada, Deus promete fartura para "amanhã"; um homem 
 
 ---
 
+### 2 Reis 7:19 — O pecado dos pecados
+
+*[O Pecado dos Pecados | Sermão nº 3 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=yCnpL3VoQtM) · 44:10 · Sermão nº 3 (número dado pelo canal; confira)*
+
+**Ideia central:** A incredulidade é a raiz e a rainha de todos os pecados, e quem duvida de Deus verá a bênção com os olhos, mas não comerá dela.
+
+**Esboço homilético**
+- **Título:** Verás, mas não comerás
+- **Proposição:** Duvidar da palavra de Deus é o pecado que gera, alimenta e sela todos os outros, e o seu castigo é ficar de fora da festa.
+
+1. **As muitas caras da incredulidade** (v. 19) — o capitão viu os sinais de Eliseu e ainda assim zombou da promessa.
+   - Disfarça-se de humildade: "tenho pecados demais".
+   - Duvida da fidelidade e do poder de Deus; no extremo, nega que Deus exista.
+2. **A incredulidade gera e sustenta o pecado** — foi pela dúvida ("é assim que Deus disse?") que a queda entrou.
+   - Sem fé, as rédeas ficam soltas e o crente busca saídas desonestas.
+   - É a trincheira atrás da qual o pecador se esconde das ameaças da lei e do convite da cruz.
+3. **A incredulidade impede toda boa obra** — sem fé é impossível agradar a Deus.
+   - As virtudes sem fé não servem como moeda no céu.
+   - Os discípulos não expulsaram o demônio; Pedro afundou nas ondas.
+4. **A incredulidade é punida com rigor** — o dilúvio, Israel no deserto, Jerusalém destruída.
+   - Quem morre na incredulidade não tem expiação.
+5. **O castigo: ver sem comer** — o capitão morreu pisoteado diante da fartura.
+   - Crentes que vêm ao culto e saem sem alimento por falta de fé.
+   - No juízo, o incrédulo verá Cristo e os salvos, mas ficará de fora.
+
+**Aplicações**
+- **Para a vida pessoal:** Chamar a dúvida de pecado, e não de humildade.
+- **Para a família:** Pensar no peso de ver a mãe, o irmão ou o cônjuge no céu e ficar de fora.
+- **Para a igreja:** Ouvir a pregação com fé: não é o quanto se ouve, mas o quanto se crê que alimenta.
+- **Apelo:** Pela cruz e pelo sangue de Cristo, crer agora, porque quem perecer terá sido condenado pela incredulidade.
+
+**Frase:** "Não é o quanto se ouve, mas o quanto se crê que faz bem para nós."
+
+---
+
 ### 2 Reis 13:19 — O perigo de parar na terceira flecha
 
 *[O Perigo de Estar Satisfeito - 2 Reis 13:19 | Charles Spurgeon](https://www.youtube.com/watch?v=GA-wenObuzk) · 49:07 · Sermão nº 569 (dito na narração; 22/3/1864, inauguração da capela de Upton, Lambeth; confira)*
@@ -2248,6 +2557,38 @@ Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou 
 - **Apelo:** A quem nunca orou: antes de sair, respire "Senhor, tem misericórdia de mim, salva-me agora".
 
 **Frase:** "O homem que orou muito é o homem que ora mais."
+
+---
+
+### Neemias 3:8 — O muro largo
+
+*[Deus como Muralha | Sermão nº 3281 | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=HnyWsR2QOIc) · 40:53 · Sermão nº 3281 (número dado pelo canal; confira)*
+
+**Ideia central:** O muro largo de Jerusalém é figura da igreja: ele fala de separação do mundo, de segurança em Deus e de deleite para quem está dentro.
+
+**Esboço homilético**
+- **Título:** Dentro do muro largo
+- **Proposição:** O povo de Deus deve viver separado do mundo, porque está guardado pelos muros da graça, onde encontra descanso e alegria.
+
+1. **Separação** — o crente está no mundo, mas não é do mundo, como Cristo, "separado dos pecadores" (Hebreus 7:26).
+   - Não em roupas ou modos de falar, mas na integridade nos negócios, nos prazeres e na casa ("que viram em tua casa?").
+   - A distância é como a da vida e da morte, da luz e das trevas, e dura por toda a eternidade.
+   - Ceder um centímetro ao pecado é dar-lhe um quilômetro; quem se mistura ao mundo perde a força para ajudá-lo.
+2. **Segurança** — quem crê em Cristo está cercado por muros que Satanás conta e não consegue escalar.
+   - O poder, o amor, a justiça e a imutabilidade de Deus.
+   - A eleição, a redenção pelo sangue, a obra do Espírito e a fiança de Cristo: "dos que me deste nenhum perdi".
+3. **Deleite** — nos muros largos do Oriente o povo passeava ao fim do dia.
+   - Lugar de descanso: "nenhuma condenação há".
+   - Lugar de comunhão com os irmãos e com Cristo.
+   - Mirante: dali se vê o rei na sua formosura e a terra distante.
+
+**Aplicações**
+- **Para a vida pessoal:** Ser mais escrupuloso que os outros no trabalho: o costume não torna certo o errado, e a palavra dada se cumpre mesmo com prejuízo.
+- **Para a família:** Organizar a casa de modo que o visitante perceba que o Senhor está ali; marido e filhos não respeitam quem abre mão da fé para agradá-los.
+- **Para a igreja:** Nada é pior para uma igreja do que se conformar ao mundo; seja um jardim fechado, onde Cristo tem comunhão com o seu povo.
+- **Apelo:** O portão ainda está aberto; entrar agora, confiando em Jesus, antes que se feche.
+
+**Frase:** "Dê ao pecado um centímetro e ele tomará um quilômetro."
 
 ---
 

@@ -1,20 +1,23 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*67 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*76 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Gênesis 1:1-5 — Luz natural e espiritual
+- Gênesis 1:1-5 — Haja luz: a nova criação na alma
 - Gênesis 1:3-4 — "Haja luz": a nova criação na alma
 - Gênesis 1:3 — Haja luz: Cristo, a luz do mundo
+- Gênesis 1:3-4 — Haja luz: a nova criação na alma
 - Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:8-9 — Deus vem ao homem na viração do dia
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 3:15 — O primeiro sermão do evangelho
+- Gênesis 5:24 — Enoque andou com Deus
 - Gênesis 7:1 — Justo diante de Deus
 - Gênesis 8:9 — A pomba que voltou para a arca
 - Gênesis 8:21 — Depravação humana e misericórdia divina
@@ -38,8 +41,12 @@
 - Gênesis 39:2 — O Senhor era com José
 - Gênesis 39:2 — O Senhor era com José
 - Gênesis 42:36 — Todas estas coisas estão contra mim
+- Gênesis 42:36 — "Todas estas coisas me sobrevêm"
+- Gênesis 42:36 — "Todas estas coisas estão contra mim"
 - Gênesis 46:1-4 — "Não temas descer ao Egito"
 - Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
+- Gênesis 49:23-24 — Os flecheiros contra José
+- Gênesis 49:23-24 — Os flecheiros e o arco que permaneceu firme
 - Êxodo 7:12 — A vara de Arão tragou as varas deles
 - Êxodo 8:1 — Deixa ir o meu povo
 - Êxodo 9:27 — "Eu pequei": confissão verdadeira ou falsa
@@ -61,6 +68,8 @@
 - Números 6:23-27 — O Senhor te abençoe e te guarde
 - Números 13:32; 14:6-7 — Os espias
 - Números 14:24 — Calebe, que seguiu plenamente ao Senhor
+- Números 14:24 — Calebe seguiu plenamente
+- Números 14:24 — Sincero, alegre e constante
 - Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
@@ -108,6 +117,39 @@
 - **Apelo:** "Importa-vos nascer de novo": quem não é nova criação não sobreviverá ao fogo que virá.
 
 **Frase:** "Os cristãos não são feitos pela educação; são feitos pela criação."
+
+---
+
+### Gênesis 1:1-5 — Haja luz: a nova criação na alma
+
+*[O Confronto - A Luz e as Trevas na minha Mente | Sermão 660 | C. H. Spurgeon](https://www.youtube.com/watch?v=m60u0fLaLwA) · 55:24 · Sermão nº 660 (número dado pelo canal; confira)*
+
+**Ideia central:** O primeiro dia da criação é figura da nova criação: Deus diz "haja luz" no coração em trevas, olha com prazer para essa luz, separa-a das trevas e dá a cada coisa o seu nome.
+
+**Esboço homilético**
+- **Título:** Haja luz
+- **Proposição:** A salvação é uma nova criação, obra soberana de Deus que começa com a luz.
+
+1. **O estado do coração** (v. 2) — sem forma, vazio e em trevas, até nos mais educados e morais.
+   - O Espírito "se movia" como ave sobre o ninho: a obra secreta começa antes da luz.
+2. **A ordem divina: "Haja luz"** (v. 3) — necessária, a primeira, divina, pela Palavra.
+   - Sem luz não vemos o nosso pecado, nem Cristo como substituto; por isso, pregar a cruz.
+   - As trevas não ajudam nem pedem a luz; o desejo de salvação já vem de Deus.
+   - É instantânea e irresistível, como em Saulo no caminho de Damasco.
+3. **Deus viu a luz e viu que era boa** (v. 4) — ele olha com cuidado para a graça que pôs em nós.
+   - É melhor Deus ver a graça em mim do que eu vê-la; ele guarda essa luz de noite e de dia.
+   - Ela é boa pela origem, pela semelhança com Deus, pelos efeitos e porque o glorifica; não morre.
+4. **Deus separou a luz das trevas** — começa a luta interior (Romanos 7) e a separação do mundo.
+   - O filho da luz busca onde Cristo é pregado e ama os irmãos.
+5. **Deus deu nome ao dia e à noite** (v. 5) — chamar cada coisa pelo seu nome.
+   - O irmão que só teve paz quando confessou: "fiquei bêbado"; nunca fazer o mal para vir o bem.
+
+**Aplicações**
+- **Para a vida pessoal:** confessar o pecado com o nome verdadeiro, sem suavizá-lo; andar como filho da luz.
+- **Para a igreja:** depender de Deus na pregação, não do homem; pregar a Palavra cheia de Cristo.
+- **Apelo:** "Necessário vos é nascer de novo"; só a nova criação escapa do fogo final.
+
+**Frase:** "É melhor pregar um sermão cheio de Cristo do que mil em que ele seja deixado de fora."
 
 ---
 
@@ -173,6 +215,40 @@
 - **Apelo:** pecador, lamente a sua escuridão e receba de graça a luz que é Cristo.
 
 **Frase:** "Aquela pregação é a pregação mais brilhante na qual se ouve mais de Cristo."
+
+---
+
+### Gênesis 1:3-4 — Haja luz: a nova criação na alma
+
+*[A Luz e as Trevas na tua Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WyFSAVeW2PE) · 32:04 · o sermão lê Gênesis 1:1-5 e o aplica à nova criação*
+
+**Ideia central:** Como no primeiro dia, a salvação começa quando Deus, por sua palavra, diz "haja luz" sobre um coração escuro e vazio, e depois guarda essa luz com olhar especial.
+
+**Esboço homilético**
+- **Título:** O primeiro dia da nova criação
+- **Proposição:** A criação da luz é figura da obra soberana de Deus que ilumina o pecador e o faz nova criatura.
+
+1. **O estado da alma: sem forma, vazia e escura** (v. 2) — assim é todo coração antes de Deus agir.
+   - Vale para os ignorantes e para os de boa moral criados ouvindo o evangelho.
+2. **O Espírito pairava sobre as águas** — a obra secreta que vem antes da luz.
+   - Como ave sobre o ninho, Ele desperta desejos e inquietação.
+3. **"Haja luz": a ordem divina** (v. 3) — como é essa luz.
+   - Necessária: mostra o nosso estado perdido, o pecado e Cristo como substituto.
+   - Precoce: é obra do primeiro dia saber "estou perdido, e há um Salvador".
+   - Divina e soberana: lágrimas e orações do pregador não a criam.
+   - Vem pela palavra: pregar Cristo, o grande ímã do evangelho.
+   - Não vem da escuridão nem é pedida por ela: um cadáver lavado e enfeitado continua morto.
+   - Instantânea e irresistível: Saulo virou Paulo num instante.
+4. **"E Deus viu que a luz era boa"** (v. 4) — o olhar especial de Deus.
+   - Ele vê a luz que pôs em nós, como o pai vê o próprio filho entre os meninos.
+   - A Escritura cita a fé de Abraão e de Raabe e cala seus tropeços.
+
+**Aplicações**
+- **Para a vida pessoal:** Se você tem desejo sincero de Cristo, esse desejo já é luz vinda de cima; descanse em que Deus vê e guarda a obra que começou, mesmo quando você não a vê.
+- **Para a igreja:** Pregue a palavra de Deus e a cruz, não ideias próprias; e ore sabendo que só Deus pode dizer "haja luz".
+- **Apelo:** Peça a Deus que fale hoje a palavra de luz ao seu coração, por mais escuro que esteja.
+
+**Frase:** "É melhor que Deus veja a graça em mim do que eu ver a graça em mim mesmo."
 
 ---
 
@@ -369,6 +445,39 @@
 - **Apelo:** Resista firme ao maligno, sabendo que ele luta uma batalha perdida contra o sangue do Cordeiro.
 
 **Frase:** "Cada convertido é uma pedra arrancada do muro do poderoso castelo de Satanás."
+
+---
+
+### Gênesis 5:24 — Enoque andou com Deus
+
+*[Enoque andou com Deus | Sermão nº 1307 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=nGptVnMvPDw) · 47:18 · Sermão nº 1307 (número dado pelo canal; confira); o sermão lê também Hebreus 11:5-6 e Judas 14-15*
+
+**Ideia central:** Andar com Deus começa pela fé simples, é possível em qualquer circunstância e termina na presença de Deus.
+
+**Esboço homilético**
+- **Título:** Uma caminhada de trezentos anos
+- **Proposição:** Como Enoque, todo crente pode andar com Deus pela fé, no meio das tarefas e de uma geração má, até que Deus o leve para casa.
+
+1. **O que significa andar com Deus** — a vida de Enoque.
+   - Agradar a Deus pela fé, a mesma fé do ladrão na cruz: "como recebestes a Cristo, assim andai nele".
+   - Sentir a presença de um Deus real que recompensa; comunhão familiar, como a de dois amigos.
+   - Caminhada contínua e progressiva; como a criança que anda de mão dada com o pai, com amor, respeito e confiança.
+2. **As circunstâncias** — onde Enoque andou com Deus.
+   - Uma vida sem aventuras: "andou com Deus" basta como biografia.
+   - Era homem público e pai de família, com filhos e filhas.
+   - Viveu numa época perversa e testemunhou contra ela, pregando a vinda do Senhor (Jd 14-15).
+3. **O fim da caminhada** — "e já não era, porque Deus o tomou".
+   - Terminou cedo: o trigo maduro é colhido logo.
+   - Não passou pela morte e sentiram a sua falta.
+   - Testemunhou que há outro mundo, que o corpo pode ser imortal e que Deus recompensa.
+
+**Aplicações**
+- **Para a vida pessoal:** não esperar uma vida no campo para andar com Deus; ande com Ele no trabalho e na rotina.
+- **Para a família:** filhos e casa cheia não impedem a comunhão com Deus; Enoque andou com Deus depois que gerou Matusalém.
+- **Para a igreja:** viver de modo que sintam a nossa falta, como o presbítero Verdon, que ganhava almas toda semana.
+- **Apelo:** que o Senhor desperte os mais velhos, dedique os mais novos e traga novos recrutas das trevas para a luz.
+
+**Frase:** "Ele tinha o céu na terra; por isso deslizou da terra para o céu com tanta facilidade."
 
 ---
 
@@ -1141,6 +1250,69 @@
 
 ---
 
+### Gênesis 42:36 — "Todas estas coisas me sobrevêm"
+
+*[Todas as coisas estão contra mim | Sermão 837 | C. H. Spurgeon](https://www.youtube.com/watch?v=reCcTUP3njg) · 51:33 · Sermão nº 837 (número dado pelo canal; confira); o sermão usa três textos: Gênesis 42:36, Isaías 38:16 e Romanos 8:37*
+
+**Ideia central:** A incredulidade diz "tudo está contra mim"; a experiência iluminada diz "nessas coisas está a vida do meu espírito"; e a fé diz "em todas essas coisas somos mais que vencedores".
+
+**Esboço homilético**
+- **Título:** Contra mim ou a meu favor?
+- **Proposição:** As aflições que parecem nossas inimigas são instrumentos do amor de Deus para o nosso bem.
+
+1. **O grito da incredulidade** (Gênesis 42:36) — Jacó perde José, Simeão e teme por Benjamin.
+   - Exagerado ("todas", eram três) e amargo com os filhos e com Deus; mais Jacó do que Israel.
+   - Contrário ao passado: Betel, Peniel e Esaú; e totalmente errado: José vivia e tudo era a seu favor.
+   - A incredulidade age mal e se arrepende depois, como Jacó ao ver os carros de José.
+2. **A filosofia da experiência** (Isaías 38:16) — "nestas coisas está a vida do meu espírito".
+   - As aflições são remédio contra o orgulho, estímulo contra a preguiça e exercício que fortalece.
+   - São escola: aprende-se mais numa hora de dor que em setenta anos de sossego; e preparam para o céu.
+3. **O triunfo da fé** (Romanos 8:37) — "somos mais que vencedores", já agora.
+   - A lista de Paulo é maior e mais escura, mas a vitória é presente: Jó louvou no meio da perda.
+   - Até a luta é ganho; e vencemos "por aquele que nos amou".
+
+**Aplicações**
+- **Para a vida pessoal:** não exagerar as dores nem diminuir as bênçãos; olhar a mão de Deus por trás das causas secundárias.
+- **Para a família:** não descarregar nos de casa a amargura da prova, como Jacó fez com os filhos.
+- **Apelo:** ouvir Cristo na fornalha: "Não se turbe o vosso coração; eu venci o mundo".
+
+**Frase:** "Deus nos envia suas misericórdias em envelopes pretos."
+
+---
+
+### Gênesis 42:36 — "Todas estas coisas estão contra mim"
+
+*[Tuas reações difamam Deus? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=GpJ_VymdDio) · 28:48*
+
+**Ideia central:** O lamento de Jacó, ditado pela incredulidade, estava errado em cada palavra: tudo o que parecia contra ele era, na verdade, Deus trabalhando a seu favor.
+
+**Esboço homilético**
+- **Título:** Quando parece que tudo está contra nós
+- **Proposição:** A incredulidade exagera as dores, diminui as bênçãos e difama a Deus; a fé lembra o passado e confia no seu amor.
+
+1. **O veredito da incredulidade** — plausível, mas falso.
+   - O mais provável nem sempre é o mais verdadeiro: creia em Deus, não nas aparências da Providência.
+2. **Um lamento exagerado e amargo** — eram só três itens, e ele disse "todas".
+   - Acusou injustamente os filhos; olhamos para as causas secundárias e esquecemos a mão de Deus.
+   - Foi amargo com Deus: nenhuma palavra de submissão, ao contrário de Jó.
+3. **Um lamento carnal e contrário à experiência** — mais Jacó do que Israel.
+   - Jesus chorou, mas não murmurou; a dor tem um limite que não deve passar.
+   - Quem viveu Betel, Peniel e o encontro com Esaú deveria confiar.
+4. **Um lamento completamente errado** — José vivia, Simeão voltaria, Benjamim seria abraçado.
+   - Deus manda misericórdias "em envelopes pretos".
+   - A incredulidade leva a decisões tolas, como reter Benjamim até a fome apertar.
+5. **Jacó viveu para ver que errou** — no Egito, nos braços de José.
+   - Se não virmos aqui o bem das provações, veremos no céu.
+
+**Aplicações**
+- **Para a vida pessoal:** conte as bênçãos com o mesmo cuidado com que conta os problemas; lembre seus "ebenézeres".
+- **Para a família:** na aflição, não descarregue a dor em acusações contra os de casa.
+- **Apelo:** confiar no Pai que não dá uma gota de tristeza a mais do que a alma precisa.
+
+**Frase:** "As nuvens que tanto temeis estão cheias de misericórdia e irão derramar bênçãos sobre vossas cabeças."
+
+---
+
 ### Gênesis 46:1-4 — "Não temas descer ao Egito"
 
 *[Como Deus Destrói meus Medos | Gênesis 46:1-4 | C. H. Spurgeon | Sermão 2116](https://www.youtube.com/watch?v=u2TibPVFmUQ) · 49:38 · Sermão nº 2116 (número dado pelo canal; confira)*
@@ -1206,6 +1378,71 @@
 - **Apelo:** Cristo foi punido pelos pecados de quem crê, e Deus não pune duas vezes; creia nele hoje e fique mais branco que a neve.
 
 **Frase:** "São tudo de vez em quando e nada por muito tempo."
+
+---
+
+### Gênesis 49:23-24 — Os flecheiros contra José
+
+*[Inveja, Tentação e Calúnia | C. H. Spurgeon](https://www.youtube.com/watch?v=6MHZxJ0gp4w) · 22:49 · a narração termina depois da primeira parte (o ataque); a parte sobre o arco que permaneceu firme não aparece*
+
+**Ideia central:** Como José, o povo de Deus é alvo de flechas lançadas de longe, mas o seu arco permanece firme porque as mãos do Poderoso de Jacó fortalecem as suas.
+
+**Esboço homilético**
+- **Título:** O arco que permaneceu firme
+- **Proposição:** Todo servo de Deus enfrentará a inveja, a tentação e a calúnia, e todas podem ser vencidas pela força de Deus.
+
+1. **A bênção de Jacó a José** — o patriarca, no leito de morte, canta o seu melhor verso ao filho das aflições.
+   - Jacó o amava por Raquel e pelos sofrimentos que ele passou.
+2. **Um ataque covarde** (v. 23) — o arqueiro fere de longe, escondido; assim são os inimigos do povo de Deus.
+3. **Os arqueiros da inveja** — os irmãos odiaram o filho amado, piedoso e honrado pelo pai.
+   - Vendido como escravo, separado de tudo o que amava.
+   - O mais duro é a inveja dos irmãos na própria casa de Deus; a fruta mais madura é a mais bicada.
+4. **Os arqueiros da tentação** — a mulher de Potifar, dia após dia.
+   - "Como posso cometer esta grande maldade e pecar contra Deus?"; fugir foi a melhor bravura.
+   - Ele não usou desculpas: preferiu a prisão ao pecado.
+5. **Os arqueiros da calúnia** — acusado falsamente e lançado na prisão, com o nome arruinado.
+   - Assim foi com Whitefield e com o próprio Mestre; não estranhe: não há estrada real para o céu.
+
+**Aplicações**
+- **Para a vida pessoal:** diante da tentação, fugir sem negociar e lembrar que o pecado é contra Deus.
+- **Para a igreja:** vigiar contra a inveja entre irmãos, que fere mais do que o inimigo de fora.
+- **Apelo:** se Deus te ama, o homem te odiará; bem-aventurados os perseguidos por amor de Cristo.
+
+**Frase:** "A fruta mais madura é mais bicada pelos pássaros."
+
+---
+
+### Gênesis 49:23-24 — Os flecheiros e o arco que permaneceu firme
+
+*[Você Deseja a Força que Deus Dá? | Sermão nº 17 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=KLtlKZ3g0zE) · 43:15 · Sermão nº 17 (número dado pelo canal; confira)*
+
+**Ideia central:** Como José, o povo de Deus é alvo de muitas flechas, mas permanece firme porque é fortalecido pelas mãos do Poderoso de Jacó.
+
+**Esboço homilético**
+- **Título:** A força que Deus dá aos seus
+- **Proposição:** O crente atacado pela inveja, pela tentação e pela calúnia fica de pé com a força real, divina e da aliança que vem de Deus, como Cristo ficou.
+
+1. **O ataque cruel** (v. 23) — os arqueiros atiram de longe, escondidos.
+   - Arqueiros da inveja: os irmãos que venderam José.
+   - Arqueiros da tentação: a mulher de Potifar; José fugiu: "como pecaria eu contra Deus?".
+   - Arqueiros da calúnia: acusado falsamente e lançado na prisão.
+2. **O guerreiro protegido** (v. 24) — "o seu arco permaneceu firme".
+   - Ele não revida: mansidão é ter força e não usá-la contra os inimigos pessoais.
+   - O arco não quebrou: castidade, fé, coragem e caráter ficaram inteiros.
+3. **A força secreta** — "pelas mãos do Poderoso de Jacó".
+   - Força real e divina; sem Deus não levantamos nem uma pedra da nossa salvação.
+   - Deus põe a mão sobre a mão do filho, como o pai ensina o menino a puxar o arco.
+   - É força da aliança eterna feita entre o Pai e Cristo.
+4. **O paralelo com Cristo** — "o Pastor e a Pedra de Israel".
+   - O Pastor foi odiado pelos falsos pastores, mas reúne o seu rebanho.
+   - A pedra rejeitada pelos construtores é a pedra principal.
+
+**Aplicações**
+- **Para a vida pessoal:** esperar inveja e calúnia sem se apressar em se defender; diante da tentação, fugir como José.
+- **Para a igreja:** cuidado com a inveja entre irmãos, a flecha que mais dói.
+- **Apelo:** coragem, cristão; se o seu Mestre passou por isso, você também passará, e Ele será exaltado.
+
+**Frase:** "Uma mentira pode dar a volta ao mundo enquanto a verdade está calçando suas botas."
 
 ---
 
@@ -1882,6 +2119,69 @@
 - **Apelo:** como o cão que se deita aos pés do dono, humilhe-se em arrependimento, confie em Cristo como você está e peça um novo espírito.
 
 **Frase:** "Um espírito de obediência parcial é um espírito de desobediência radical."
+
+---
+
+### Números 14:24 — Calebe seguiu plenamente
+
+*[Você é um Cristão Morno? | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=5BrDFiBqRK8) · 17:40*
+
+**Ideia central:** Calebe, homem "de todo o coração", seguiu o Senhor plenamente, isto é, em tudo, sem escolher quais mandamentos obedecer.
+
+**Esboço homilético**
+- **Título:** O homem de todo o coração
+- **Proposição:** Seguir a Deus de verdade é segui-lo de perto e por inteiro; obediência parcial é desobediência.
+
+1. **O nome de Calebe** — "cão" e "todo o coração".
+   - Como o cão fiel segue o dono pela lama, Calebe seguiu o seu Deus.
+   - Não era morno como Laodiceia; há pessoas "sem coração", frias como um iceberg, até para falar de Jesus.
+2. **Seguir, nunca ir à frente de Deus** — andar com Deus, não ultrapassar a sua providência.
+   - Como ovelha segue o pastor, soldado o capitão, discípulo o mestre.
+   - Quem deixa a coluna de fogo para guiar a si mesmo acaba no fogo.
+3. **"Plenamente": universalmente, sem divisões** — o advérbio é a "medalha de ouro" de Calebe (Matthew Henry).
+   - Pronto tanto para lutar contra gigantes quanto para carregar as uvas.
+   - O dever que parece pequeno, como o batismo, é sinal de reconhecer o Rei (o grão de pimenta pago ao senhor do feudo).
+   - A Páscoa em todos os detalhes; o profeta de Betel; dizimar a hortelã sem omitir o mais importante.
+4. **Três coisas para considerar** — o seguidor fiel, a recompensa que desejou e o "outro espírito" que era a fonte da sua devoção.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar diante de Deus: há algo que sei ser a vontade do meu Senhor e ainda não fiz?
+- **Para a igreja:** não escolher só os deveres doces; defender a causa de Cristo mesmo quando custa repreensão.
+- **Apelo:** ninguém terá a bênção de Calebe sem o espírito completo e universal de obediência que ele tinha.
+
+**Frase:** "Um espírito de obediência parcial é um espírito de desobediência radical."
+
+---
+
+### Números 14:24 — Sincero, alegre e constante
+
+*[A Obediência Desobediente | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=WsnbEPwUb1k) · 17:54*
+
+**Ideia central:** Calebe seguiu o Senhor plenamente: com sinceridade, com alegria e com constância, porque estava enraizado em Deus, e não nos homens.
+
+**Esboço homilético**
+- **Título:** Como Calebe seguiu o Senhor
+- **Proposição:** Seguir plenamente é obedecer sem fingir, sem reclamar e sem vacilar até o fim.
+
+1. **Sinceramente, sem dissimulação** — Calebe ficou de pé sozinho contra os dez espias.
+   - Estar disposto a sofrer pela causa é um dos testes mais seguros da sinceridade.
+   - Muitos pagam pelo quadro do mendigo, mas não dão nada ao mendigo real: amam a imagem da religião, não a religião.
+2. **Alegremente, sem disputar** — Deus é senhor do império do amor e não quer escravos.
+   - A alegria é o óleo das rodas: sem ela, o serviço esquenta e para.
+   - Dar e ir aos cultos com alegria, não por obrigação; como a cotovia, e não como a ave marinha fora do seu elemento.
+3. **Constantemente, sem vacilar** — dos 40 anos até os 85, ele seguia o Senhor plenamente.
+   - Não como o peixe-voador, que salta e volta ao seu elemento, nem como o falso mendigo que manca de dia e dança à noite.
+   - A árvore sozinha resistiu ao furacão porque lançou raízes fundas na rocha.
+4. **O segredo da constância** — Calebe se agarrava a Deus, não aos homens.
+   - A tentação vem onde há abundância, no lado da prosperidade.
+   - Usar o "anel da constância" para guardar o anel da fé.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar se servimos ao Senhor com alegria e orar: "Sustenta-me e estarei seguro".
+- **Para a igreja:** não se apoiar uns nos outros como árvores juntas demais, mas cada um firmar raízes em Deus.
+- **Apelo:** confie-se, como Calebe, à mão de Deus: obediência completa, sincera, alegre e constante.
+
+**Frase:** "É o amor que faz nossos pés alegres seguirem prontamente a obediência."
 
 ---
 
