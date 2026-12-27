@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*59 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*67 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -8,7 +8,9 @@
 
 - Gênesis 1:1-5 — Luz natural e espiritual
 - Gênesis 1:3-4 — "Haja luz": a nova criação na alma
+- Gênesis 1:3 — Haja luz: Cristo, a luz do mundo
 - Gênesis 1:4-5 — A luz é boa: separação e nomes certos
+- Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:8-9 — Deus vem ao homem na viração do dia
 - Gênesis 3:15 — O primeiro sermão do evangelho
@@ -27,6 +29,7 @@
 - Gênesis 21:19 — Visão espiritual: "Deus lhe abriu os olhos"
 - Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
 - Gênesis 22:2 — A prova das provas: oferecer Isaque
+- Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
 - Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
 - Gênesis 32:28 — Poder com Deus
 - Gênesis 32:28 — Poder com Deus
@@ -34,6 +37,7 @@
 - Gênesis 39:2 — "O Senhor era com José"
 - Gênesis 39:2 — O Senhor era com José
 - Gênesis 39:2 — O Senhor era com José
+- Gênesis 42:36 — Todas estas coisas estão contra mim
 - Gênesis 46:1-4 — "Não temas descer ao Egito"
 - Gênesis 49:4 — "Instável como a água, não serás o mais excelente"
 - Êxodo 7:12 — A vara de Arão tragou as varas deles
@@ -45,8 +49,10 @@
 - Êxodo 12:8 — Com ervas amargas o comerão
 - Êxodo 14:15 — Por que clamas a mim?
 - Êxodo 15:23-25 — As águas amargas de Mara
+- Êxodo 15:23-25 — As águas amargas de Mara
 - Êxodo 15:26 — Eu sou o Senhor que te cura
 - Êxodo 16:4 — O maná: pão do céu a cada dia
+- Êxodo 28:36-38 — A iniquidade das coisas santas
 - Êxodo 28:36-38 — A iniquidade das coisas santas
 - Êxodo 30:7-8 — O incenso e as lâmpadas
 - Êxodo 33:18 — Mostra-me a tua glória
@@ -54,6 +60,7 @@
 - Números 6:22-27 — A bênção sacerdotal
 - Números 6:23-27 — O Senhor te abençoe e te guarde
 - Números 13:32; 14:6-7 — Os espias
+- Números 14:24 — Calebe, que seguiu plenamente ao Senhor
 - Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
@@ -64,6 +71,7 @@
 - Deuteronômio 33:25 — Como os teus dias, a tua força
 - Deuteronômio 33:25 — Como os teus dias, assim a tua força
 - Deuteronômio 33:25 — Força na medida de cada dia
+- Deuteronômio 33:25 — A bênção das nossas fraquezas
 - Deuteronômio 33:27 — Por baixo estão os braços eternos
 
 ---
@@ -134,6 +142,40 @@
 
 ---
 
+### Gênesis 1:3 — Haja luz: Cristo, a luz do mundo
+
+*[Eu Sou a Luz do Mundo | C. H. Spurgeon](https://www.youtube.com/watch?v=dXz-gQV5QSs) · 19:01 · o texto pregado é Gênesis 1:3, aplicado a Cristo (João 8:12)*
+
+**Ideia central:** A primeira palavra criadora, "haja luz", é um cofre de joias do evangelho: cada propriedade da luz mostra uma face de Cristo, a verdadeira luz.
+
+**Esboço homilético**
+- **Título:** Deus disse: haja luz
+- **Proposição:** Assim como a luz foi o primeiro dom da criação, Cristo é o primeiro e maior dom da nova criação na alma.
+
+1. **A cena da criação** — a massa sem forma e vazia.
+   - Deus trabalha por um processo gradual; isso ensina a diligência paciente.
+2. **Cristo é como a luz** — propriedades da luz.
+   - Pura: passou pelo mundo de pecado sem mancha, por isso pode interceder por nós.
+   - Brilhante e encantadora: a pregação e a vida mais brilhantes são as que têm mais de Cristo.
+   - Gratuita: não se compra; venha sem dinheiro e sem preço.
+3. **O que a luz faz** — revela, fertiliza, aquece e alegra.
+   - Revela o pecado escondido e revela a cruz, o sangue e as promessas.
+   - Faz brotar os frutos da graça; acende no coração o calor que vira fogo nos lábios.
+   - Traz a alegria, estrela da manhã da glória, onde o Cordeiro é a lâmpada.
+4. **Perguntas e chamados** — você segue a verdadeira luz?
+   - Cuidado com as falsas luzes: a vela da razão, o erro e a superstição.
+   - Quem ama as trevas desce ao caminho largo; volte-se para a luz.
+
+**Aplicações**
+- **Para a vida pessoal:** se você não vê a impureza do pecado e os perigos do mundo, a luz de Cristo ainda não entrou na sua consciência.
+- **Para a família:** não descansar até que em casa, no bairro e no país se ouça: "haja luz".
+- **Para a igreja:** o crente não cria a luz, mas deve refleti-la, como o espelho e o planeta.
+- **Apelo:** pecador, lamente a sua escuridão e receba de graça a luz que é Cristo.
+
+**Frase:** "Aquela pregação é a pregação mais brilhante na qual se ouve mais de Cristo."
+
+---
+
 ### Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 
 *[A nova natureza nunca peca | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=xECvwSd5XTQ) · 29:33 · texto lido: Gênesis 1:1-5 (continuação do sermão sobre "haja luz")*
@@ -196,6 +238,38 @@
 - **Apelo:** Não temas: resiste-lhe firme na fé e prevalecerás.
 
 **Frase:** "As ovelhas nunca estão tão seguras contra o lobo como quando estão perto do pastor."
+
+---
+
+### Gênesis 3:1 — A astúcia de Satanás
+
+*[A Astúcia de Satanás | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=GhKBo-5aHj0) · 15:57*
+
+**Ideia central:** Satanás é o mais astuto dos inimigos, e a única defesa do crente é a sabedoria de Deus revelada na Escritura e encarnada em Cristo.
+
+**Esboço homilético**
+- **Título:** A serpente mais astuta e o crente seguro
+- **Proposição:** Ninguém vence a astúcia do diabo com esperteza própria, mas quem vive na Palavra e ao lado de Cristo é mais que vencedor.
+
+1. **Por que Satanás é tão astuto** (v. 1) — a malícia aguça sua esperteza, e milênios de experiência com a raça humana o tornaram hábil na tentação.
+   - Ainda assim é o maior insensato, porque toda artimanha se afasta da sabedoria.
+2. **Como ele revela sua astúcia**
+   - No ponto de ataque: não o lado forte, mas o mais fraco, o pecado habitual.
+   - Nas armas: lembranças do passado, nossa experiência, o exemplo de outros crentes.
+   - Nos agentes e no momento: usa Dalila, a esposa, o amigo próximo; ataca quando estamos doentes e fracos.
+3. **Como resistir a ele** — não sendo astutos como ele, mas buscando a sabedoria verdadeira.
+   - Fazer da Escritura comida diária, armadura e munição.
+   - Correr para Cristo, feito por Deus nossa sabedoria (1 Coríntios 1:30); o lugar mais seguro da ovelha é ao lado do pastor.
+4. **A derrota final de Satanás** — suas armas viram ferramentas de Deus.
+   - O machado vira tesoura de poda; a pedra da perseguição espalhou a igreja pelo mundo (Atos 8:4).
+
+**Aplicações**
+- **Para a vida pessoal:** conhecer o próprio ponto fraco e vigiar ali; nos dias de doença e frieza, não discutir com o tentador, mas refugiar-se em Cristo e na Palavra.
+- **Para a família:** ter cuidado para não ser, como Dalila, o instrumento usado contra quem amamos.
+- **Para a igreja:** a perseguição não apaga o rio da igreja; espalha as gotas que viram novas fontes.
+- **Apelo:** não tema; resista firme na fé, confiando no sangue de Cristo, e você prevalecerá.
+
+**Frase:** "O lugar mais seguro para a ovelha é o lado do pastor."
 
 ---
 
@@ -774,6 +848,39 @@
 
 ---
 
+### Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
+
+*[Minha Mente Descansou | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=kwLxdey9l_s) · 28:25 · o vídeo traz a introdução e a primeira parte (a provisão do Cordeiro); a segunda, sobre as demais necessidades, é só anunciada*
+
+**Ideia central:** "O Senhor proverá" sustentou Abraão antes da prova, virou memorial depois dela e aponta para a maior provisão de Deus: Cristo, o substituto, dado no momento da nossa extrema necessidade.
+
+**Esboço homilético**
+- **Título:** No monte do Senhor se proverá
+- **Proposição:** Deus vê e provê; e a fé que confia nele fala como profeta e levanta memoriais para a glória dele.
+
+1. **A verdade que governava Abraão** — para Deus, ver é prover.
+   - Diante de cada pergunta (a promessa, Sara, os vizinhos), a resposta era: "Jeová cuidará disso".
+   - Quem obedece não será envergonhado.
+2. **A linguagem da fé**
+   - É profética: "Deus proverá" foi dito antes de ver o carneiro.
+   - Levanta memoriais e é modesta: o nome do lugar fala do que Deus fez, não do que Abraão fez.
+   - O memorial se torna nova profecia para toda a semente crente.
+3. **O carneiro, figura de Cristo, o substituto**
+   - Veio na hora extrema: a faca estava menos perto de Isaque do que o inferno do pecador.
+   - Veio na maior angústia do pai: o pecador recebe Cristo quando sente a faca na garganta.
+   - Foi espontâneo e inesperado: ninguém pediu que Cristo morresse; nenhum anjo teria pensado nesse plano.
+   - Ainda não é plenamente compreendido: "só Deus conhece o amor de Deus".
+
+**Aplicações**
+- **Para a vida pessoal:** Quando o caminho parecer fechado, descansar a mente em "o Senhor proverá" e seguir obedecendo.
+- **Para a família:** Contar aos filhos os "memoriais" da fidelidade de Deus, para que as próximas gerações esperem nele.
+- **Para a igreja:** Não tratar a salvação como assunto banal; ela ainda espanta os anjos.
+- **Apelo:** Aceitar o Cordeiro que Deus proveu em nosso lugar, com alegria e gratidão.
+
+**Frase:** "É nosso pecar; é de Deus salvar."
+
+---
+
 ### Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
 
 *[O Cristão Sábio Segundo o Mundo - Gênesis 32:11-12 | Charles Spurgeon | Sermão nº 2717](https://www.youtube.com/watch?v=ZlCBiwNmQUo) · 37:51 · Sermão nº 2717 (número dado pelo canal; a narração diz 2817; confira)*
@@ -1001,6 +1108,36 @@
 - **Apelo:** trabalhar e viver de forma que todos vejam que o Senhor está conosco, até o fim da vida.
 
 **Frase:** "Começam bem aqueles que começam cedo com Cristo."
+
+---
+
+### Gênesis 42:36 — Todas estas coisas estão contra mim
+
+*[Tudo está contra mim | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=48vfWq2tEUc) · 27:48 · o sermão compara três textos: Gênesis 42:36, Isaías 38:16 e Romanos 8:37*
+
+**Ideia central:** A incredulidade diz, com Jacó, "tudo está contra mim"; a experiência iluminada diz, com Ezequias, "nessas coisas está a vida do meu espírito"; e a fé diz, com Paulo, "em todas estas coisas somos mais que vencedores".
+
+**Esboço homilético**
+- **Título:** Contra mim ou a meu favor?
+- **Proposição:** As provações que parecem contra o crente são a vida do seu espírito e o campo da sua vitória em Cristo.
+
+1. **A voz da incredulidade** (Gênesis 42:36) — Jacó vê José, Simeão e Benjamim perdidos e conclui que tudo está contra ele; estava errado.
+2. **A voz da experiência** (Isaías 38:16) — "por estas coisas os homens vivem".
+   - As aflições são remédio: como o quinino, cortam orgulho e mundanismo; Deus poda para dar fruto.
+   - São estímulo: como o soldado de Antígono, que lutava melhor enquanto doente.
+   - Fortalecem, ensinam (a vara é grande professora) e preparam para a vida do céu, como Jacó para o descanso no Egito.
+3. **A voz da fé** (Romanos 8:37) — "em todas estas coisas somos mais que vencedores".
+   - A lista de Paulo é maior e mais escura que a de Jacó, e ainda assim vencemos agora, não só depois.
+   - Cantar no leito de dor glorifica a Deus: "ainda que ele me mate, nele confiarei" (Jó).
+   - Mais que vencedores, porque a própria luta nos enriquece; até a morte é comunhão com Cristo no sepulcro.
+4. **Por meio daquele que nos amou** — Jacó não pensou nele; o Cristo de mãos feridas diz: "eu venci o mundo".
+
+**Aplicações**
+- **Para a vida pessoal:** Olhar para trás e reconhecer que o melhor do caráter foi forjado na bigorna e no martelo.
+- **Para a família:** Diante do mais querido ferido ou enfermo, ainda bendizer ao Senhor.
+- **Apelo:** Trocar o "tudo está contra mim" pela confiança no Deus que guarda o melhor vinho para o fim.
+
+**Frase:** "Quanto devemos à bigorna e ao martelo!"
 
 ---
 
@@ -1368,6 +1505,36 @@
 
 ---
 
+### Êxodo 15:23-25 — As águas amargas de Mara
+
+*[Quando Deus tira o que mais preciso | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=_mgtmkeMm7E) · 28:23 · o vídeo traz só as duas primeiras partes do sermão e termina com a leitura do texto*
+
+**Ideia central:** As provações do deserto chegam cedo, mudam de forma e tocam o essencial, e o coração humano tende a murmurar; mas por baixo de toda mudança está o amor imutável de Deus.
+
+**Esboço homilético**
+- **Título:** Quando chegamos a Mara
+- **Proposição:** Deus prova o seu povo em coisas vitais, e o crente deve vencer a murmuração pela fé no Deus que já abriu o mar.
+
+1. **Os males do deserto** (v. 23) — Mara veio três dias depois do cântico do mar Vermelho.
+   - As provações vêm cedo: logo depois da alegria da conversão chegam a tentação e a frieza dos irmãos.
+   - Mudam de forma: primeiro falta água, depois a água é amarga; a prosperidade também é prova.
+   - Tocam o essencial, e o "sabor da terra" (a areia) amarga as bênçãos quando as atribuímos a nós mesmos.
+2. **A tendência da natureza humana** (v. 24) — "o povo murmurou".
+   - Murmurar é fácil: "um gemido duplo", mais de bicho que de homem.
+   - Murmuramos contra Moisés, não contra Deus: culpamos o médico, o sócio, o "pau" em vez da mão.
+   - A murmuração é descrença: quem abriu o mar não pode adoçar uma fonte?
+3. **O remédio do Senhor** (v. 25) — Moisés clamou, e a árvore lançada nas águas as adoçou (o vídeo fecha com a leitura do versículo).
+
+**Aplicações**
+- **Para a vida pessoal:** Não pedir troca de provação; aceitar a que Deus deu e dizer com Jó: "o Senhor deu, o Senhor tirou".
+- **Para a família:** Ao perder um filho ou o cônjuge, não descarregar a dor em culpados humanos; levar a queixa a Deus em oração.
+- **Para a igreja:** Ensinar os novos convertidos a calcular o custo: há Maras para quem segue a Cristo.
+- **Apelo:** Escolher Cristo com a sua Mara antes do mundo com a sua doçura; é melhor morrer livre em Mara que viver escravo junto ao Nilo.
+
+**Frase:** "O cadinho é mudado, mas o fogo ainda queima."
+
+---
+
 ### Êxodo 15:26 — Eu sou o Senhor que te cura
 
 *[Eu Sou o SENHOR que te Cura | Charles Spurgeon | Sermão 1664](https://www.youtube.com/watch?v=V1faoZMQWJ8) · 49:51 · Sermão nº 1664 (número dado pelo canal; confira)*
@@ -1464,6 +1631,34 @@
 - **Apelo:** pecador esfarrapado, esconda-se em Cristo, que ainda veste as suas belas vestes por você.
 
 **Frase:** "É terrível ser mais eloquente do que gracioso."
+
+---
+
+### Êxodo 28:36-38 — A iniquidade das coisas santas
+
+*[A Iniquidade das Coisas Santas | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Nva59uLmrX0) · 33:29 · o vídeo traz a introdução e a primeira parte; a segunda é só anunciada*
+
+**Ideia central:** Até o melhor culto do povo perdoado vem manchado de pecado, e só é aceito porque Cristo, nosso Sumo Sacerdote, leva sobre a testa a iniquidade das nossas coisas santas.
+
+**Esboço homilético**
+- **Título:** Santidade ao Senhor na testa do Sacerdote
+- **Proposição:** Nada do que oferecemos a Deus é perfeito, mas em Jesus as nossas ofertas imperfeitas são aceitas.
+
+1. **O Sumo Sacerdote vestido de glória** (v. 36-37) — Arão é figura do Cristo vivo que apresenta o culto do povo já lavado pelo sangue.
+   - Não se trata de como o pecador chega a Deus (isso é só pelo sangue), mas de como o perdoado continua aceito.
+   - "Tal sumo sacerdote nos convinha": Deus honra os seus eleitos com um representante glorioso.
+2. **Um assunto triste: a iniquidade das coisas santas** (v. 38a)
+   - São santas pela ordem de Deus, pelo propósito divino e pela intenção sincera do adorador.
+   - Mas há pecado em tudo: omissões, apatia, falta de reverência, pensamentos errantes, fervor fingido, incredulidade na oração, orgulho e desprezo pelos outros.
+   - Sob o "microscópio" de Deus, a agulha mais polida do homem parece uma barra áspera.
+3. **Um assunto alegre: santidade ao Senhor na testa de Arão** (v. 38b) — anunciado: ela estará sempre ali "para que sejam aceitas diante do Senhor"; sem esse Sacerdote, nada nosso seria aceito.
+
+**Aplicações**
+- **Para a vida pessoal:** Confessar as omissões e a oração sem fé; lembrar que não é maravilha Deus cumprir promessa, "é apenas como ele é".
+- **Para a igreja:** Não faltar ao culto por "um pouco de chuva"; orar com gemido verdadeiro, não com lista de frases bonitas; não comparar a própria oferta com a do irmão.
+- **Apelo:** Lamentar as falhas diante de Deus em vez de se gabar da santidade diante dos homens, e olhar para o rosto do Ungido.
+
+**Frase:** "É uma coisa terrível ser mais articulado do que gracioso."
 
 ---
 
@@ -1654,6 +1849,39 @@
 - **Apelo:** quem nunca professou a fé não tem desculpa; a sinceridade de não prometer nada não diminui a culpa.
 
 **Frase:** "Digam o que quiserem de nós, mas não abusem do nosso Mestre."
+
+---
+
+### Números 14:24 — Calebe, que seguiu plenamente ao Senhor
+
+*[Calebe - você ousará ser como ele? | Sermão 538 | C. H. Spurgeon](https://www.youtube.com/watch?v=e0soLA_mHf0) · 50:29 · Sermão nº 538 (número dado pelo canal; confira)*
+
+**Ideia central:** Calebe seguiu o Senhor plenamente porque tinha "outro espírito"; Deus o recompensou com vida, vigor, honra, o serviço mais difícil e bênção para os filhos.
+
+**Esboço homilético**
+- **Título:** Outro espírito, seguimento pleno
+- **Proposição:** Quem recebe de Deus um novo espírito segue o Senhor por inteiro, e Deus cuida por inteiro de quem o segue assim.
+
+1. **Seu seguimento fiel** — nunca à frente de Deus, sempre atrás dele, "plenamente".
+   - Universalmente: obediência em tudo, nos gigantes e nas uvas; até nos mandamentos "pequenos", como o batismo.
+   - Sinceramente: ficou sozinho contra os dez espias, sob ameaça de pedras.
+   - Alegremente: a alegria é o óleo das rodas do serviço; e constantemente, dos 40 aos 85 anos, como a árvore sozinha que enraizou na rocha.
+2. **Sua recompensa** — Deus cuida de quem o serve.
+   - Vida preservada quando os dez caíram; vigor na velhice.
+   - Honra entre o povo: "aqueles que me honram, eu honrarei".
+   - O serviço mais difícil: pediu para enfrentar os gigantes de Hebrom.
+   - Bênção para os filhos: as fontes superiores e inferiores.
+3. **Seu caráter secreto: "outro espírito"** — a fonte de tudo.
+   - Cada coisa age conforme o espírito que tem, como a lâmpada com óleo ou o balão com gás leve.
+   - Espírito de fé, que gera mansidão, coragem, amor, zelo e um espírito celestial; o novo coração se acha aos pés da cruz.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar-se: há algum mandamento que sei ser vontade do Senhor e ainda não obedeci?
+- **Para a família:** quem segue plenamente ao Senhor deixa aos filhos a herança da piedade.
+- **Para a igreja:** não ser o velho "prudente" que apaga o zelo dos jovens; encorajar o pastor e pedir o posto mais difícil.
+- **Apelo:** como o cão que se deita aos pés do dono, humilhe-se em arrependimento, confie em Cristo como você está e peça um novo espírito.
+
+**Frase:** "Um espírito de obediência parcial é um espírito de desobediência radical."
 
 ---
 
@@ -1977,6 +2205,40 @@
 - **Apelo:** quem não tem Deus verá a força diminuir e os dias pesarem; o que fará nas enchentes do Jordão? Prepare-se para encontrá-lo.
 
 **Frase:** "A cama da graça nunca é menor do que um homem pode se esticar nela."
+
+---
+
+### Deuteronômio 33:25 — A bênção das nossas fraquezas
+
+*[A Benção de ninhas Fraquezas | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=p90vLE9AEFY) · 25:57 · o vídeo traz só a primeira parte do sermão (a fraqueza); termina antes de tratar da força prometida*
+
+**Ideia central:** Nossa fraqueza é a noite escura que faz brilhar a estrela da promessa: "como os teus dias, assim será a tua força".
+
+**Esboço homilético**
+- **Título:** A noite que revela as estrelas
+- **Proposição:** Deus usa a nossa fraqueza para mostrar a sua força invencível.
+
+1. **A noite e o inverno revelam belezas escondidas** — sem fraqueza, não haveria esta promessa.
+   - Sem a noite não veríamos as estrelas; sem o inverno, a neve e o gelo.
+   - Nossos pecados abrem espaço para o Salvador; nossas andanças, para o bom Pastor.
+2. **Fracos no dever** — o trabalho que Deus manda mostra que sem ele nada podemos (Jo 15:5).
+   - O peso da responsabilidade nos faz clamar por força.
+   - Spurgeon confessa sua fraqueza ao preparar e pregar o sermão.
+3. **Fracos no sofrimento** — falar da fornalha é uma coisa; estar nela é outra.
+   - A doença mostra quão pouca paciência temos.
+4. **Fracos no progresso** — tentar crescer na graça revela quanto somos fracos.
+   - Deus responde à oração por fé fazendo-nos ver o mal do coração: crescemos para baixo.
+5. **Fracos na tentação** — todos temos um calcanhar de Aquiles.
+   - A árvore firme cai numa noite de vento; Satanás conhece a passagem secreta do castelo.
+   - Sansão foi vencido pelo caminho secreto do coração: precisamos de toda a armadura de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** descobrir qual é o seu ponto fraco (vinho, sensualidade, lucro, ira, inveja) e vigiar ali com oração.
+- **Para a família:** a família e o trabalho, por pequenos que sejam, já bastam para nos ensinar a depender de Deus todos os dias.
+- **Para a igreja:** quem serve, até no púlpito, precisa começar cada tarefa pedindo força ao Senhor.
+- **Apelo:** quem pensa estar de pé, cuide para não cair; confie na força do Altíssimo.
+
+**Frase:** "Quanto mais velhos os cristãos ficam, menos eles se tornam em sua própria estimativa."
 
 ---
 

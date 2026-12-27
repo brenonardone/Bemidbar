@@ -1,25 +1,33 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*57 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*71 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Jó 1:8 — Observaste o meu servo Jó?
+- Jó 1:8 — Satanás considera os santos
+- Jó 1:21 — O Senhor deu, o Senhor tirou
 - Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 3:23 — A pergunta da mente abatida
 - Jó 7:1 — O tempo determinado
 - Jó 7:12 — Sou eu o mar ou um monstro marinho?
+- Jó 7:21 — Por que não perdoas a minha transgressão?
 - Jó 9:20 — Se eu me justificar, a minha boca me condenará
 - Jó 9:20 — A justiça própria se condena
+- Jó 10:2 — Faze-me saber por que contendes comigo
 - Jó 11:16 — Esquecerás a tua miséria
 - Jó 13:22 — A santa conversa entre Deus e a alma
 - Jó 13:22 — Chama tu, e eu responderei
+- Jó 14:4 — Quem tirará o puro do imundo?
+- Jó 14:14 — Esperarei até que chegue a minha mudança
+- Jó 14:14 — Todos os dias da minha guerra
 - Jó 15:4 — Refreias a oração diante de Deus
 - Jó 15:11 — São pequenas para ti as consolações de Deus?
 - Jó 17:9 — O justo seguirá o seu caminho
+- Jó 17:9 — O justo seguirá o seu caminho firmemente
 - Jó 18:12 — Sua força será consumida pela fome
 - Jó 21:29-31 — O perverso é reservado para o dia da ira
 - Jó 23:8-10 — Ele sabe o caminho por onde ando
@@ -30,7 +38,9 @@
 - Jó 34:29 — Quando ele dá tranquilidade, quem então pode causar problemas?
 - Jó 34:29 — Quando Deus esconde a face
 - Jó 34:29 — Quando Deus dá tranquilidade
+- Jó 34:29 — Quando ele dá tranquilidade, quem perturbará?
 - Jó 34:33 — Nunca é sábio discutir com Deus
+- Jó 35:10 — Deus dá cânticos durante a noite
 - Jó 36:5 — Deus é grande e não despreza ninguém
 - Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
 - Jó 40:4 — O pecado que habita em nós
@@ -39,6 +49,9 @@
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
 - Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
+- Jó 42:10 — Quando o Senhor muda o cativeiro
+- Jó 42:10 — A escravidão da mente e o Deus que a desfaz
+- Provérbios 4:23 — Guarda o teu coração
 - Provérbios 6:22 — A Bíblia fala com você
 - Provérbios 15:11 — A morte e o inferno diante de Deus
 - Provérbios 15:11 — O inferno e os olhos de Deus
@@ -49,6 +62,7 @@
 - Provérbios 25:2 — A glória de Deus é encobrir o pecado
 - Provérbios 27:1 — Não te glories do amanhã
 - Provérbios 27:7 — A alma farta e a alma faminta
+- Provérbios 28:13 — Os caminhos do homem e o caminho de Deus para cobrir o pecado
 - Provérbios 28:14 — Feliz o homem que teme continuamente
 - Eclesiastes 3:8 — Tempo de amar
 - Eclesiastes 8:12 — Cinco medos
@@ -96,6 +110,71 @@
 - **Apelo:** "Sede sóbrios e vigilantes", correndo para perto de Cristo quando o inimigo late.
 
 **Frase:** "Você pode se virar e apagar sua vela rapidamente, mas não pode acendê-la tão rapidamente assim."
+
+---
+
+### Jó 1:8 — Satanás considera os santos
+
+*[Na Mente de Satanás | Sermão 623 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=my9SBwio-xk) · 52:37 · Sermão nº 623 (número dado pelo canal; confira)*
+
+**Ideia central:** Satanás observa o povo de Deus para feri-lo, mas Deus considera tudo antes dele e transforma o ataque em bênção.
+
+**Esboço homilético**
+- **Título:** Quando o inimigo olha para você
+- **Proposição:** O diabo estuda os crentes com malícia, porém o Senhor limita, sustenta e santifica os seus por meio da prova.
+
+1. **Em que sentido Satanás considera o povo de Deus** — não com bondade, mas com malícia.
+   - Admira e odeia a fidelidade e a paz que ele mesmo perdeu.
+   - Procura falhas e se alegra com o pecado dos santos; vê os mais fiéis como barreiras ao seu reino.
+   - Quer, se não pode destruir, entristecer o crente e estragar a sua utilidade.
+2. **O que Satanás considera em nós** — como o negociante examina o cavalo.
+   - Nossas fraquezas peculiares e nossos estados de espírito.
+   - Nossa posição, nossa condição no mundo (rico, pobre, ocioso) e os objetos do nosso afeto, como fez com a família de Jó.
+3. **A consideração mais alta, a de Deus, que anula a do diabo** — Deus desarma a mina do inimigo.
+   - O Senhor mediu até onde a prova iria e em que ordem viria.
+   - Sustentou Jó com graça secreta e o santificou, tirando-lhe o orgulho.
+   - Preparou-lhe recompensa dobrada e um nome que consola a igreja até hoje.
+
+**Aplicações**
+- **Para a vida pessoal:** vigiar o ponto fraco que o inimigo já conhece, não viver na ociosidade e cantar louvores em vez de alimentar dúvidas.
+- **Para a família:** lembrar que Satanás pode ferir pelos afetos mais queridos (filhos, cônjuge) e vigiar em oração por eles.
+- **Para a igreja:** orar pelos pastores e pelos crentes mais firmes, alvos especiais do inimigo, para que a sua queda não envergonhe o nome de Cristo.
+- **Apelo:** entregar-se com fé à guarda de Deus e confiar em Jesus hoje, para ser mais que vencedor.
+
+**Frase:** "Você nunca será tentado sem a licença expressa do Trono onde Jesus intercede."
+
+---
+
+### Jó 1:21 — O Senhor deu, o Senhor tirou
+
+*[Quando Deus Dá e quando Deus Tira | Sermão 3025 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=ZNITIHGTWcY) · 43:36 · Sermão nº 3025 (número dado pelo canal; confira)*
+
+**Ideia central:** Tudo vem da mão de Deus e volta para ela; por isso o crente o bendiz tanto quando ele dá quanto quando tira.
+
+**Esboço homilético**
+- **Título:** Bendito, dando ou tirando
+- **Proposição:** Ver a mão de Deus em tudo leva à gratidão, à honestidade, à generosidade e à paz na perda.
+
+1. **A mão de Deus que dá** — Jó não atribuiu nada ao próprio esforço.
+   - Tudo é dom imerecido, dado com cuidado e às vezes antes da necessidade.
+   - Isso adoça o pouco, proíbe o ganho desonesto e o orgulho de ser mais rico.
+   - Leva a devolver a Deus com alegria e a adorar o Doador, não os dons (ídolos viram varas).
+2. **A mão de Deus que tira** — a febre ou a perda é só o instrumento.
+   - Olhar para a causa primeira consola; o cão morde a vara, não quem bate.
+   - Se Deus fez, está certo; nada de bom ele nega aos que andam retamente.
+   - Nada era nosso: somos mordomos, banqueiros e babás do que é dele; o Mestre colheu a rosa.
+3. **Bendizer o nome do Senhor em tudo**.
+   - Na abundância: não receber saúde e pão como direito; a gratidão enriquece e afasta a murmuração.
+   - Na perda: há tanto amor em tirar quanto em dar, como o pai que enterrou as frutas venenosas.
+   - Louvar primeiro, como a viúva de Sarepta fez o bolo para Elias primeiro.
+
+**Aplicações**
+- **Para a vida pessoal:** agradecer de manhã e à noite pelas misericórdias comuns; não ganhar nada sobre o que não se possa pedir a bênção de Deus.
+- **Para a família:** pais enlutados podem ver o filho levado como devolvido ao Dono; não fazer dos filhos ídolos.
+- **Para a igreja:** a obra de Deus não deve mendigar: dar com liberalidade, mais que o dízimo da lei.
+- **Apelo:** quem ainda não tem Deus por Pai venha confessando o pecado pelo sangue de Jesus, para também poder bendizê-lo em tudo.
+
+**Frase:** "Há tanto amor em seu tirar quanto em seu dar."
 
 ---
 
@@ -270,6 +349,39 @@
 
 ---
 
+### Jó 7:21 — Por que não perdoas a minha transgressão?
+
+*[Não seja paciente com o teu Pecado | Sermão 2705 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=SH9AOVh7gCM) · 36:06 · Sermão nº 2705 (número dado pelo canal; confira)*
+
+**Ideia central:** Podemos ser pacientes com o sofrimento, mas nunca com o pecado: ninguém deve descansar até saber que foi perdoado, e deve buscar a causa quando o perdão parece demorar.
+
+**Esboço homilético**
+- **Título:** Não seja paciente com o seu pecado
+- **Proposição:** A pergunta de Jó serve ao filho de Deus e ao pecador, e cada um deve descobrir por que ainda não tem a paz do perdão.
+
+1. **A pergunta na boca de um filho de Deus** — três situações.
+   - Por mal-entendido: Jó achava que sofria por pecado, mas Deus o estava honrando (a mulher "doce demais", de Rutherford).
+   - Por olhar só para o próprio pecado e esquecer o sangue que já o apagou.
+   - Por uma nuvem entre o filho e o Pai: o filho não deixa de ser filho, mas perde a comunhão até confessar.
+2. **A pergunta na boca de quem ainda não é salvo** — por que Deus não perdoa?
+   - Deus não pode simplesmente fechar os olhos: um mundo de pecado sem castigo seria anarquia; por isso deu o Filho.
+   - Perdão sem novo coração seria maldição, não bênção.
+3. **Razões pelas quais o perdão não chega** — exame do coração.
+   - Falta de confissão detalhada a Deus, como Davi: "livra-me dos crimes de sangue".
+   - Um pecado conhecido mantido: a briga com o irmão, a fita métrica falsa, o copo escondido, os filhos sem disciplina (Eli).
+   - Falta de sinceridade: buscar no domingo e esquecer na segunda; a samaritana deixou o cântaro.
+   - A base errada: um pé na rocha de Cristo e outro na areia do batismo ou das obras.
+
+**Aplicações**
+- **Para a vida pessoal:** trancar-se no quarto e confessar a Deus cada pecado pelo nome, sem lhe dar nome mais bonito.
+- **Para a família:** pais que não corrigem os filhos devem lembrar o juízo sobre a casa de Eli.
+- **Para a vida pessoal:** resolver a contenda com Deus antes de dormir, como o filho que diz "pai, errei".
+- **Apelo:** pôr os dois pés em Cristo somente; quem crê no Filho tem a vida eterna.
+
+**Frase:** "Vocês podem ser pacientes com o sofrimento, mas não deveriam ser pacientes com o pecado."
+
+---
+
 ### Jó 9:20 — Se eu me justificar, a minha boca me condenará
 
 *[Um Golpe na Justiça própria | Charles Spurgeon | Sermão 350](https://www.youtube.com/watch?v=S0Zso_lr70g) · 45:09 · Sermão nº 350 (número dado pelo canal; confira) · a narração diz "João 9:20"; o texto é Jó 9:20*
@@ -332,6 +444,36 @@
 - **Apelo:** abandone a própria justiça e corra para Cristo, que pode salvar totalmente os que por ele se chegam a Deus.
 
 **Frase:** "Se houver apenas um pecado não lavado pelo sangue de Jesus, sua porção deve ser com os atormentadores."
+
+---
+
+### Jó 10:2 — Faze-me saber por que contendes comigo
+
+*[Como Deus usa tuas Adversidades | Sermão 283 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=4WSvKFFjgMw) · 43:11 · Sermão nº 283 (número dado pelo canal; confira)*
+
+**Ideia central:** Se o Todo-Poderoso contende com o homem em vez de destruí-lo, é contenda de amor, e há razões dela tanto para o santo provado quanto para o pecador que busca.
+
+**Esboço homilético**
+- **Título:** Por que Deus contende comigo?
+- **Proposição:** As provações do santo e a demora da paz do pecador têm propósitos de misericórdia que devemos procurar.
+
+1. **Ao santo provado: por que Deus contende** — cinco respostas.
+   - Para mostrar o seu poder em sustentá-lo, como em Jacó no Jaboque; e para desenvolver as graças: ninhos de pássaro se acham no inverno; a plantinha cresce quando o carvalho cai.
+   - Por um pecado secreto, como o filho incircunciso de Moisés; ou para desviá-lo de um banco de areia que ele não vê.
+   - Para fazê-lo parecido com Cristo, homem de dores; e para humilhá-lo, levando-o de volta para perto de Deus.
+2. **Ao pecador que busca: por que ainda não há paz** — quatro respostas.
+   - Ainda não está bem desperto: o cirurgião abre a ferida antes de fechá-la.
+   - Deus prova a sua seriedade: "ainda que ele me mate, nele confiarei".
+   - Há um pecado abrigado: Cristo e a alma só serão um quando a alma e o pecado forem dois.
+   - Não entendeu o plano da salvação: ela está toda em Cristo crucificado; a fé nasce de olhar para ele.
+
+**Aplicações**
+- **Para a vida pessoal:** na provação, examinar qual razão se aplica, em vez de bisbilhotar os segredos de Deus; procurar e abandonar o pecado oculto.
+- **Para a vida pessoal:** lembrar que a hora do canto dos pássaros é também a hora da poda.
+- **Para a igreja:** não colocar a "sensação de necessidade" do pecador como cerca diante da cruz; apontar direto para Cristo.
+- **Apelo:** o pecador deve ir ao quarto, contemplar Cristo morrendo e crer; Spurgeon conta que creu assim, ao "ver" o Crucificado.
+
+**Frase:** "Minha xícara doce costuma deixar amargor, e minha xícara amarga sempre deixa um sabor doce."
 
 ---
 
@@ -428,6 +570,108 @@
 - **Apelo:** O que quer que você pergunte a Deus, a resposta é Jesus: creia nele e viva.
 
 **Frase:** "Nenhuma conversa pode ser muito animada se apenas um lado fala."
+
+---
+
+### Jó 14:4 — Quem tirará o puro do imundo?
+
+*[Quem pode tirar o Puro do Imundo? | Sermão 2734 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=0s6IOu7Qd3o) · 45:36 · Sermão nº 2734 (número dado pelo canal; confira)*
+
+**Ideia central:** Do coração impuro nada puro pode sair; só Deus Pai, Filho e Espírito pode fazer o pecador limpo.
+
+**Esboço homilético**
+- **Título:** O que o homem não pode, Deus faz
+- **Proposição:** Reconhecer que não podemos nos purificar é a porta para confiar no Deus que cria, lava e renova.
+
+1. **Jó, um homem puro que se via impuro** — quanto mais santo, mais se percebe a distância de Deus.
+   - Há uma pureza diante dos homens (como a de Samuel) e outra diante de Deus.
+   - A balança de Deus percebe o que os nossos olhos não veem.
+2. **Impossibilidades da natureza** — "ninguém".
+   - Pais caídos não geram filhos puros; o mal está na criança desde o início.
+   - A natureza depravada não se educa até a santidade; o etíope não muda de pele.
+   - Atos puros não saem de coração impuro, nem obras perfeitas de homens imperfeitos; nenhum de nós converte uma alma.
+3. **Lições que daí se tiram**.
+   - Somos impuros por natureza e precisamos ser limpos para ter comunhão com Deus e entrar no céu.
+   - A incapacidade não tira a responsabilidade; o desespero de si mesmo é a porta da confiança em Deus.
+4. **A provisão divina para a impossibilidade humana**.
+   - O Deus onipotente faz nova criação, como no "haja luz".
+   - O sangue de Cristo lava toda mancha.
+   - O Espírito convence, produz fé e purifica como fogo.
+
+**Aplicações**
+- **Para a vida pessoal:** não olhar para o pecado sem olhar também para o Salvador; lançar a âncora da esperança fora de si, em Cristo.
+- **Para a família:** não se iludir com "filhos perfeitos": mesmo num lar piedoso eles precisam nascer de novo.
+- **Para a igreja:** pregar o novo nascimento ainda que incomode; só o poder de Deus converte almas.
+- **Apelo:** entregar-se ao Deus da graça, porque nada além da graça livre e do amor de Cristo basta ao pecador.
+
+**Frase:** "O desespero próprio é a própria porta da confiança em Deus."
+
+---
+
+### Jó 14:14 — Esperarei até que chegue a minha mudança
+
+*[Já aprendemos a esperar em Deus? | Sermão nº 764 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=smE5YNiAFHM) · 50:16 · Sermão nº 764 (número dado pelo canal; confira); a narração diz "Jó 14:1", mas o versículo citado é Jó 14:14*
+
+**Ideia central:** A vida é um tempo marcado por Deus, uma guerra curta que se vive esperando, até a mudança da morte e da ressurreição.
+
+**Esboço homilético**
+- **Título:** Esperando a minha mudança
+- **Proposição:** Quem vê a vida como tempo determinado por Deus aprende a esperar com paciência, servindo até a grande mudança.
+
+1. **Como Jó vê a vida: um tempo determinado** — e, no original, "minha guerra".
+   - É breve; diante da eternidade, as dores são picada de alfinete.
+   - Foi marcada por Deus, não pelo acaso nem por Satanás.
+   - Vive-se em dias: um dia de cada vez, como a empregada que subiu o carvão aos poucos; e como soldado alistado que luta uma só vez.
+2. **O que fazer nela: esperar** — a palavra contém toda a vida cristã.
+   - Esperar soltos das coisas da terra, como viajantes e peregrinos.
+   - Esperar a partida: com a passagem na mão, a casa em ordem.
+   - Esperar com paciência, servindo como o servo de Lucas 17 até o último dia, e desejando ir para casa.
+3. **O que vem depois: a minha mudança** — a morte e a ressurreição.
+   - Não muda a identidade, a vida, o alvo nem a companhia: terra e céu são a mesma casa, andar de baixo e de cima.
+   - Muda o lugar, a vizinhança, as circunstâncias e o coração, livre do pecado e de Satanás.
+   - Do leito do hospital ao trono; é a última mudança.
+
+**Aplicações**
+- **Para a vida pessoal:** enfrentar as provações uma a uma, sem carregar o ano inteiro hoje; viver pronto para partir.
+- **Para a família:** deixar a casa e o testamento em ordem; não estranhar quando Deus toma de volta os bens e os entes emprestados.
+- **Para a igreja:** servir enquanto houver fôlego, como o missionário que, já sem pregar, ensinava uma criança a ler.
+- **Apelo:** quem não tem esperança em Jesus deve construir sobre a rocha antes que a mudança chegue.
+
+**Frase:** "Céu e terra para o cristão são a mesma casa; um é o andar de baixo e o outro, o andar de cima."
+
+---
+
+### Jó 14:14 — Todos os dias da minha guerra
+
+*[Basta a cada Dia o seu Mal | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=4qi0CcxMv8g) · 36:16*
+
+**Ideia central:** A vida é um tempo marcado por Deus e uma guerra que se luta uma só vez; por isso o crente espera, dia após dia, até que chegue a sua mudança.
+
+**Esboço homilético**
+- **Título:** Esperarei até que chegue a minha mudança
+- **Proposição:** Quem vê a vida como Jó a viu aprende a lutar, servir e esperar com paciência até ser chamado para casa.
+
+1. **Como Jó chama esta vida** — "tempo determinado", ou "minha guerra".
+   - É breve: comparada à eternidade, as dores são picadas de alfinete; "os sofrimentos do tempo presente não se comparam com a glória".
+   - É determinada por Deus: nem Satanás nem a peste tiram um grão da ampulheta que o Pai mediu.
+   - Vive-se em dias: "basta a cada dia o seu mal"; a pequena Mary levou toneladas de carvão aos pouquinhos.
+   - É uma guerra: o crente é soldado alistado, sem licença nem tratado de paz com o mundo.
+2. **O que fazer, já que é uma vez só**
+   - Cumprir o alistamento com honra, como os valentes de Davi.
+   - No céu não há batalhas a travar; a vitória se conquista agora.
+3. **O que quer dizer "esperarei"**
+   - Desprender-se da terra: viver como viajante e peregrino, com saudade da pátria.
+   - Estar pronto para partir: como o irmão sentado na estação, de passagem na mão.
+   - Suportar com paciência e servir sem folga, como o servo de Lucas 17, até o último dia.
+   - Desejar estar com Cristo, sem abandonar o posto antes da hora.
+
+**Aplicações**
+- **Para a vida pessoal:** enfrentar as provações uma de cada vez, como os trezentos nas Termópilas, sem carregar o ano inteiro hoje.
+- **Para a família:** pôr a casa em ordem (até o testamento), para estar igualmente pronto para a vida ou para a morte.
+- **Para a igreja:** servir a Cristo até o fim, como o missionário que, já sem poder pregar, ensinava uma criança a ler.
+- **Apelo:** viver esperando a trombeta, unindo o anseio pelo céu à perseverança paciente na vontade de Deus.
+
+**Frase:** "A comida celestial na terra é uma coisa que causa mais fome."
 
 ---
 
@@ -528,6 +772,40 @@
 - **Apelo:** a vida eterna é um diamante, não um pedaço de gelo: confie a alma a Cristo e diga: "Eu sei em quem tenho crido".
 
 **Frase:** "O ramo que carrega fruto é podado, mas nunca é lançado fora."
+
+---
+
+### Jó 17:9 — O justo seguirá o seu caminho firmemente
+
+*[Uma vez salvo, salvo para sempre? | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=gC1HMSpVnmE) · 32:02 · trecho de sermão (a narração diz "J 17 verso 9")*
+
+**Ideia central:** O verdadeiro crente persevera até o fim, não por força própria, mas porque recebeu de Deus uma vida eterna guardada por Cristo.
+
+**Esboço homilético**
+- **Título:** A perseverança dos santos
+- **Proposição:** O justo prosseguirá no caminho da fé e da santidade porque a vida que Deus lhe deu é incorruptível e Cristo intercede por ele.
+
+1. **O que o texto afirma** — o justo tem um caminho e prossegue nele.
+   - Nem sempre na mesma velocidade: às vezes corre, às vezes anda, às vezes engatinha.
+   - Perseverar é seguir crendo, orando e vigiando; não é licença para viver no pecado.
+   - O crente, se pudesse viver como quer, viveria sem pecado.
+2. **Respostas às objeções** — advertências e exemplos de apostasia.
+   - As advertências são meios de Deus para guardar os seus (Hb 6:9; 10:39).
+   - Os que caíram "saíram de nós, mas não eram de nós" (1Jo 2:19); ramo sem fruto nunca foi verdadeiro.
+3. **A prova pela natureza da nova vida** — semente incorruptível (1Pe 1:23; 1Jo 3:9).
+   - Fonte que salta para a vida eterna (Jo 4:14); fé que vence o mundo (1Jo 5:4).
+   - Vida eterna que acaba não seria eterna (Jo 3:16, 36; 6:47); ninguém as arrebata das mãos do Filho e do Pai (Jo 10:28-29).
+4. **A prova pela intercessão de Cristo** — ele salva perfeitamente (Hb 7:25).
+   - "Eu roguei por ti" a Pedro (Lc 22:32): não poupa da peneira, mas da queda total.
+   - João 17: "nenhum deles se perdeu"; porque ele vive, viveremos.
+
+**Aplicações**
+- **Para a vida pessoal:** nos dias de cansaço, mesmo engatinhando, seguir no caminho, sem desistir.
+- **Para a vida pessoal:** usar as advertências da Bíblia como freio e santo temor, não como motivo de desespero.
+- **Para a igreja:** pregar essa segurança também aos simples, como Jesus fez com a samaritana.
+- **Apelo:** quem tem Cristo intercedendo por si não precisa temer nem a terra nem o inferno.
+
+**Frase:** "É algo maravilhoso que um homem seja cristão, e maravilha ainda maior que continue a sê-lo."
 
 ---
 
@@ -841,6 +1119,41 @@
 
 ---
 
+### Jó 34:29 — Quando ele dá tranquilidade, quem perturbará?
+
+*[Quando a Terra e o Inferno estão contra mim | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=iJVtBsCEJ6Q) · 30:28*
+
+**Ideia central:** Quando Deus dá a paz, nenhum poder da terra ou do inferno pode tirá-la, seja de um homem, seja de uma igreja.
+
+**Esboço homilético**
+- **Título:** A paz que ninguém perturba
+- **Proposição:** Deus é totalmente suficiente para dar sossego, e nós dependemos totalmente dele.
+
+1. **A pergunta sem resposta na história** — Deus impõe a calma.
+   - Na criação, o caos virou ordem; depois do dilúvio, o arco-íris garante as estações.
+   - No mar Vermelho, Faraó não alcançou o rebanho; diante de Senaqueribe, Jerusalém ficou intocada.
+2. **Verdade para o povo de Deus**.
+   - Nas perdas de amigos, bens e saúde, um sorriso de Deus adoça a aflição (Hc 3:17-18).
+   - A calúnia é só cachorro latindo; as tentações são granizo no telhado, como na vida de Lutero.
+   - Até o pecado que habita em nós cede: "graças a Deus por Jesus Cristo".
+3. **Verdade para o pecador que busca**.
+   - A lei foi cumprida por Cristo; o sangue cala a consciência; a Bíblia passa a brilhar com promessas.
+   - Os amigos ímpios em casa podem ser suportados: somos sal e luz onde mais se precisa.
+4. **Verdade para a igreja**.
+   - Treze anos de união numa congregação de gente imperfeita são obra da paz de Deus.
+5. **Três lições**.
+   - Quem tem paz, adore; quem a busca, não desespere de ninguém; abandone toda paz que não vem do Senhor.
+
+**Aplicações**
+- **Para a vida pessoal:** quando tudo desmorona, buscar a face de Deus em vez de consolos humanos; responder à calúnia com serenidade.
+- **Para a família:** o crente perseguido em casa pode ver o seu lugar difícil como lugar de testemunho.
+- **Para a igreja:** agradecer pela paz e preservá-la, suportando uns aos outros com amor.
+- **Apelo:** se você tem uma quietude que Deus não criou, peça a ele que a quebre e lhe dê a paz verdadeira em Cristo.
+
+**Frase:** "Quanto mais graves se tornarem os problemas da vida, mais alto será o seu conforto, se Jesus estiver com você."
+
+---
+
 ### Jó 34:33 — Nunca é sábio discutir com Deus
 
 *[Nunca é Sábio Discutir com Deus - Jó 34:33 | Charles Spurgeon | Sermão nº 2670](https://www.youtube.com/watch?v=d5MGvRBe8a4) · 37:57 · Sermão nº 2670 no título; a narração diz nº 2070 (confira)*
@@ -866,6 +1179,39 @@
 - **Apelo:** curve-se diante da majestade de Deus, olhe para o seu Filho e aceite a graça antes que seja tarde.
 
 **Frase:** "Rainhas e limpadores de chaminés devem entrar no céu pela mesma porta ou não entrar de modo algum."
+
+---
+
+### Jó 35:10 — Deus dá cânticos durante a noite
+
+*[Quando a Escuridão me Invade | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=4qo7nZVD6Uc) · 35:11 · das quatro partes anunciadas (fonte, assunto, excelência e uso), a narração desenvolve as duas primeiras*
+
+**Ideia central:** O cristão tem noites de tristeza, mas o seu Criador lhe dá cânticos nelas: canções sobre o dia que passou, sobre a própria noite e sobre a manhã que vem.
+
+**Esboço homilético**
+- **Título:** Cânticos na noite
+- **Proposição:** Muitos sofrem mais porque, olhando para os lados, não perguntam "onde está Deus, meu Criador, que dá cânticos durante a noite?".
+
+1. **Quem dá os cânticos: Deus**
+   - Cantar de dia é fácil; o cantor hábil canta sem luz, como Habacuque "ainda que a figueira não floresça".
+   - Na noite, Deus é o único assunto: secas as cisternas, bebemos só da fonte.
+   - Só Ele inspira: uma promessa martelada como ouro reveste semanas de alegria; a bomba seca precisa receber água.
+2. **O assunto: o dia que passou**
+   - O amor eletivo e a aliança eterna; a hora em que Jesus quebrou nossas correntes.
+   - As "pedras" do caminho com inscrições de misericórdia; e, se faltar, o que Deus fez a Jó, a Jonas e a outros (Ben-Hadade e os reis misericordiosos).
+3. **O assunto: a própria noite**
+   - "As misericórdias do Senhor são a causa de não sermos consumidos": não somos tão pobres quanto merecemos.
+   - Sempre há uma estrela; louve por uma, e talvez Ele a faça duas.
+4. **O assunto: a manhã que vem**
+   - A volta de Cristo e o triunfo do evangelho.
+   - No leito de morte, a irmã se alegrou com as portas de pérola: "eu estarei lá em breve".
+
+**Aplicações**
+- **Para a vida pessoal:** em vez de buscar consoladores de Jó, ir primeiro ao Criador e pedir uma canção; reler o "diário" das misericórdias.
+- **Para a igreja:** o pregador que vê pouco fruto canta pela manhã em que os reinos serão do Senhor.
+- **Apelo:** se a noite estiver escura, lembre-se de que não há noite sem manhã, e ela vem em breve.
+
+**Frase:** "Se você tem apenas uma estrela, louve a Deus por essa, e talvez ele a transforme em duas."
 
 ---
 
@@ -1112,6 +1458,83 @@
 - **Apelo:** que ninguém ao nosso redor diga "não há ninguém que ore por mim"; e quem nunca orou por si mesmo, creia no Senhor Jesus.
 
 **Frase:** "Não deem ninguém por espiritualmente morto enquanto ele não estiver morto naturalmente."
+
+---
+
+### Jó 42:10 — Quando o Senhor muda o cativeiro
+
+*[A Liberdade da Mente | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=4NqkdNWIZ0s) · 27:31*
+
+**Ideia central:** Deus prova os seus para mostrar que a graça aguenta todo peso, e muda o cativeiro quando a provação alcança o seu propósito.
+
+**Esboço homilético**
+- **Título:** O Senhor virou o cativeiro de Jó
+- **Proposição:** A provação tem um alvo; alcançado o alvo, Deus restaura, e quem é de Deus nunca sai perdendo.
+
+1. **Por que Deus prova os seus** — para desmentir Satanás e mostrar a força da graça.
+   - Satanás acusou: Jó serve a Deus por interesse (Jó 1:9-11).
+   - Como a ponte testada pelo trem ou a arma na casa de provas, a graça suporta a carga.
+   - A prova também revelou a falha de Jó: um conceito alto de si e dureza com os outros.
+2. **Quando Deus muda o cativeiro** — os pontos decisivos da provação.
+   - Quando o pecado escondido é achado (o ídolo sob Raquel, o Acã apedrejado).
+   - Quando o espírito é quebrantado: "não seja como eu quero, e sim como tu queres".
+   - Quando aprendemos a lição: promessas escritas com tinta invisível só aparecem diante do fogo.
+   - Quando ganhamos um coração compassivo para consolar os outros.
+   - Quando oramos pelos amigos, até os que nos feriram, como Cristo na cruz.
+3. **Com Deus o crente nunca perde** — o dobro para Jó.
+   - Até os filhos em dobro: os primeiros não se perderam, só foram antes.
+   - Se ele tira o temporal e dá o espiritual, dá cem vezes mais; ninguém é credor do Altíssimo.
+
+**Aplicações**
+- **Para a vida pessoal:** na fornalha, sondar o coração até achar o pecado central e entregar a causa a Deus sem lutar contra o aguilhão.
+- **Para a família:** contar os filhos que estão no céu como ainda da família.
+- **Para a igreja:** não guardar ressentimento; a única arma de retaliação do cristão é o amor e a oração pelo adversário.
+- **Apelo:** quem está sem Cristo caminha para um cativeiro sem fim; reconcilie-se com Deus pela morte do Filho.
+
+**Frase:** "Nunca use outra arma de retaliação que não seja a arma do amor."
+
+---
+
+### Jó 42:10 — A escravidão da mente e o Deus que a desfaz
+
+*[A Escravidão da Mente | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=RYcowf2cj0E) · 25:43*
+
+**Ideia central:** O pior de Jó não foi a pobreza nem a doença, mas o cativeiro da alma; e Deus pode mudar esse cativeiro num instante.
+
+**Esboço homilético**
+- **Título:** O Senhor virou o cativeiro de Jó
+- **Proposição:** O Deus imutável, que libertou Jó, pode libertar os seus do cativeiro espiritual e do temporal.
+
+1. **Deus age por princípios fixos** — o caso de Jó serve para nós.
+   - "Justos e verdadeiros são os teus caminhos" (Ap 15:3).
+   - Não temos a riqueza nem a pobreza de Jó, mas temos o Deus de Jó; a maré mais baixa anuncia a volta do mar.
+2. **O que é o cativeiro** — a escravidão da mente.
+   - Um homem pode ser pobre ou doente e ter a alma livre.
+   - Jó perdeu a percepção da presença de Deus e a comunhão com os irmãos: como prisioneiro com a harpa nos salgueiros.
+   - "Um espírito ferido, quem o suportará?"
+3. **Deus pode libertar do cativeiro espiritual, e depressa** — pela graça, não pelas obras.
+   - Ele veio a nós quando estávamos sujos; voltará nas mesmas condições de graça.
+   - O suspiro "volta, ó pomba" é sinal de que a graça ainda está ali.
+   - Não ponha o dedo nas próprias feridas, como Tomé, mas nas feridas de Jesus.
+4. **Deus pode libertar do cativeiro temporal** — ele está na mesa da cozinha e na da comunhão.
+   - Quem espalhou a fortuna de Jó pode reuni-la; dar é mais próprio dele do que tirar.
+   - Vale para a classe sem fruto, o ministério estéril, a esposa e os pais que oram.
+
+**Aplicações**
+- **Para a vida pessoal:** no desânimo, voltar a Cristo como no primeiro dia, sem tentar "arrumar a casa" antes; ver a mão de Deus também nas finanças.
+- **Para a família:** esposas que oram pelos maridos e pais pelos filhos não devem desistir; Deus pode mudar esse cativeiro.
+- **Para a igreja:** não condenar os irmãos que choram; professores e ministros que semeiam sem fruto podem esperar a virada.
+- **Apelo:** não se desespere: nenhuma corrente é tão apertada que Deus não possa desatar.
+
+**Frase:** "Ele fez o mundo em seis dias, mas o iluminou num instante com uma única palavra."
+
+---
+
+### Provérbios 4:23 — Guarda o teu coração
+
+*[Teu problema é o teu Coração | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=LwFii6SwbIU) · 33:19*
+
+Não parece ser sermão de Spurgeon: o texto é, ao que tudo indica, um trecho de *Guardando o coração* (*A Saint Indeed*), do puritano John Flavel (cita o "Sr. Roberts", Gerson e as seis razões para guardar o coração: a glória de Deus, a sinceridade da fé, a beleza da vida, o conforto da alma, o crescimento da graça e a firmeza na tentação); confira.
 
 ---
 
@@ -1431,6 +1854,39 @@
 - **Apelo:** se você tem boca para Cristo, venha a ele e coma até se fartar.
 
 **Frase:** "O melhor molho para comida é a fome."
+
+---
+
+### Provérbios 28:13 — Os caminhos do homem e o caminho de Deus para cobrir o pecado
+
+*[Como tua Mente transforma Pecado em mais Pecados | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=rg2QzkGRG0M) · 26:25*
+
+**Ideia central:** Todo esforço humano para esconder o pecado fracassa e acrescenta pecado ao pecado; só Deus cobre o pecado, pelo sangue e pela justiça de Cristo, de quem o confessa.
+
+**Esboço homilético**
+- **Título:** Encobrir ou confessar
+- **Proposição:** Quem encobre o pecado não prospera; quem o confessa e deixa encontra em Cristo a cobertura de Deus.
+
+1. **Encobrir com desculpas** — negar o fato, negar a culpa ou culpar as circunstâncias.
+   - "A lei é severa demais, minhas paixões e meu passado me fizeram assim."
+   - Isso é culpar Deus e a sua lei santa (Rm 7:12): pecado novo sobre o velho.
+2. **Encobrir com segredo e mentira** — a Providência é um detetive.
+   - Todo pecado deixa rastro; há quem se denuncie até em sonhos.
+   - Geazi mentiu e ficou leproso; mentira pede mentira e acaba descoberta.
+3. **Encobrir com astúcia e com o tempo** — Davi tramou a morte de Urias; comerciantes falsificaram contas.
+   - O tempo não apaga o pecado: os pecados da juventude ressuscitarão no juízo.
+   - Nem lágrimas sem fim pagam um único pecado.
+4. **O caminho de Deus: cobrir o pecado** (Sl 85:2)
+   - Primeiro ele revela o pecado e tira as roupas da justiça própria.
+   - Só ele, o ofendido, pode perdoar, e perdoa com justiça: Cristo sofreu em nosso lugar.
+   - A obediência de Cristo substitui a nossa desobediência e é contada a nosso favor.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de explicar o pecado pelas circunstâncias; chamá-lo pelo nome diante de Deus e, se for o caso, restituir a quem foi prejudicado.
+- **Para a família:** não deixar mentiras escondidas corroendo a vida; a confissão traz paz.
+- **Apelo:** quem se sabe culpado e confia em Jesus terá seus pecados cobertos, hoje.
+
+**Frase:** "Você pode correr até o limite da sua corda, mas ela é curta."
 
 ---
 

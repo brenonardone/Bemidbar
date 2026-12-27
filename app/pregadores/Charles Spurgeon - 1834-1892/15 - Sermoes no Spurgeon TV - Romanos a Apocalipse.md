@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Romanos a Apocalipse
 
-*216 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*257 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -17,10 +17,13 @@
 - Romanos 3:27 — A jactância foi excluída
 - Romanos 4:20 — Forte na fé, dando glória a Deus
 - Romanos 5:1 — Justificados, temos paz com Deus
+- Romanos 5:3-5 — A esperança que não envergonha
 - Romanos 5:5 — O amor de Deus derramado no coração
+- Romanos 5:5 — A esperança que não envergonha
 - Romanos 5:5 — A esperança que não envergonha
 - Romanos 5:6 — Cristo morreu pelos ímpios
 - Romanos 5:15 — Muito mais a graça
+- Romanos 5:20 — Onde abundou o pecado, superabundou a graça
 - Romanos 6:6 — O velho homem crucificado com Cristo
 - Romanos 6:11 — Mortos para o pecado, vivos para Deus
 - Romanos 6:14 — O pecado não terá domínio sobre vós
@@ -30,21 +33,28 @@
 - Romanos 7:8-9 — Veio o mandamento, reviveu o pecado e eu morri
 - Romanos 7:13 — Para que o pecado se manifestasse como pecado
 - Romanos 7:22-23 — A guerra dentro do crente
+- Romanos 7:24 — O corpo desta morte
 - Romanos 8:7 — A mente carnal é inimizade contra Deus
 - Romanos 8:7 — A inclinação da carne é inimizade contra Deus
 - Romanos 8:9 — Se alguém não tem o Espírito de Cristo, não é dele
+- Romanos 8:12 — Devedores, mas não à justiça
 - Romanos 8:14 — Guiados pelo Espírito, filhos de Deus
+- Romanos 8:14 — Guiados pelo Espírito
 - Romanos 8:17 — Coerdeiros com Cristo
 - Romanos 8:29 — Conformes à imagem do Filho
 - Romanos 8:30 — Aos que predestinou, a esses também chamou
 - Romanos 8:34 — Quem é que condena?
 - Romanos 8:34 — Como vencer esse pecado particular?
+- Romanos 8:34 — Quem os condenará?
+- Romanos 8:37 — Mais que vencedores por aquele que nos amou
 - Romanos 9:13 — Amei Jacó, porém me aborreci de Esaú
 - Romanos 9:16 — Não depende de quem quer, mas de Deus que usa de misericórdia
 - Romanos 9:23-24 — Vasos de misericórdia preparados para a glória
 - Romanos 12:11 — Servindo ao Senhor
 - Romanos 12:11 — Servindo ao Senhor
 - Romanos 12:12 — Perseverando na oração
+- Romanos 13:14 — Revesti-vos do Senhor Jesus Cristo
+- Romanos 13:14 — Revesti-vos do Senhor Jesus Cristo: onde buscar a vestimenta
 - Romanos 15:4 — A paciência, a consolação e a esperança das Escrituras
 - Romanos 15:13 — O Deus da esperança vos encha de todo gozo e paz
 - Romanos 15:13 — O poder do Espírito Santo
@@ -71,6 +81,7 @@
 - 1 Coríntios 13:7 — O amor tudo sofre, tudo crê, tudo espera, tudo suporta
 - 1 Coríntios 13:12 — Agora em espelho, então face a face
 - 1 Coríntios 15:10 — Pela graça de Deus sou o que sou
+- 1 Coríntios 15:10 — O orgulho que transformou anjos em demônios
 - 1 Coríntios 15:31 — Eu morro diariamente
 - 1 Coríntios 15:56-57 — O aguilhão da morte é o pecado
 - 1 Coríntios 15:56-57 — A força do pecado é a lei, mas a vitória é de Cristo
@@ -86,16 +97,22 @@
 - 2 Coríntios 4:18 — Não atentando nas coisas que se veem
 - 2 Coríntios 5:7 — Andamos por fé, não por vista
 - 2 Coríntios 5:17 — Em Cristo, nova criatura
+- 2 Coríntios 6:14-16 — Que comunhão há entre a luz e as trevas?
 - 2 Coríntios 7:10 — A tristeza segundo Deus
 - 2 Coríntios 7:10 — Os passos do arrependimento bíblico
 - 2 Coríntios 10:5 — Todo pensamento cativo a Cristo
 - 2 Coríntios 12:7-9 — O espinho na carne
 - 2 Coríntios 12:7-9 — O espinho na carne
+- 2 Coríntios 12:7-9 — O perigo de se exaltar
 - 2 Coríntios 12:9 — A minha graça te basta
 - 2 Coríntios 12:9 — "A minha graça te basta"
 - 2 Coríntios 12:9 — A minha graça te basta
+- 2 Coríntios 12:9 — A minha graça te basta
 - 2 Coríntios 12:10 — Quando estou fraco, então sou forte
+- 2 Coríntios 12:10 — Quando és forte, então és fraco
 - 2 Coríntios 12:11 — Ainda que eu nada seja
+- 2 Coríntios 12:11 — Ainda que eu nada seja
+- 2 Coríntios 13:5 — Examinai a vós mesmos
 - Gálatas 1:16 — Não consultei carne e sangue
 - Gálatas 2:20 — A fé na vida comum
 - Gálatas 3:10 — Você é convertido ou não?
@@ -111,20 +128,25 @@
 - Efésios 1:6 — Aceitos no Amado
 - Efésios 1:7 — Grande perdão para grande pecado
 - Efésios 1:19-23 — O mesmo poder que ressuscitou Cristo
+- Efésios 2:8 — Pela graça sois salvos
 - Efésios 3:16-19 — A geometria celestial do amor de Cristo
 - Efésios 3:16-19 — A largura, o comprimento, a profundidade e a altura do amor de Cristo
 - Efésios 3:20-21 — Infinitamente mais do que pedimos ou pensamos
 - Efésios 4:30 — Não entristeçais o Espírito Santo
 - Efésios 4:32 — Perdoai como Deus vos perdoou em Cristo
+- Efésios 5:30 — Membros do seu corpo
 - Efésios 6:7 — Como ao Senhor e não aos homens
+- Efésios 6:11 — A armadura de Deus e o nosso Rei guerreiro
 - Efésios 6:16 — O escudo da fé
 - Efésios 6:18 — Se Deus é soberano, por que orar?
 - Filipenses 1:6 — Deus termina a obra que começou
 - Filipenses 2:1 — O Espírito é o médico, Cristo é o remédio
+- Filipenses 2:8 — A si mesmo se humilhou
 - Filipenses 2:12-13 — Desenvolver a salvação com temor e tremor
 - Filipenses 3:7-9 — Os cálculos de Paulo: ganho, perda e Cristo
 - Filipenses 3:10 — O poder da ressurreição de Cristo
 - Filipenses 3:10 — Para que eu possa conhecê-lo
+- Filipenses 3:10 — Os sete desejos de Paulo
 - Filipenses 4:6-7 — A cura para a ansiedade
 - Filipenses 4:7 — A paz que guarda o coração e a mente
 - Filipenses 4:11 — Aprendi a viver contente
@@ -146,18 +168,26 @@
 - 2 Tessalonicenses 1:3 — A fé que cresce
 - 2 Tessalonicenses 2:13-14 — A eleição
 - 2 Tessalonicenses 3:16 — O próprio Senhor da paz vos dê paz
+- 1 Timóteo 4:13 — Persiste em ler
 - 2 Timóteo 1:9 — Salvos pela graça, antes dos tempos eternos
 - 2 Timóteo 1:12 — Ele é poderoso para guardar o meu depósito
 - Tito 1:2 — O Deus que não pode mentir
+- Hebreus 1:1-2 — Deus nos falou pelo Filho
 - Hebreus 3:13 — O engano do pecado
 - Hebreus 3:13 — Para que ninguém se endureça
+- Hebreus 4:3 — Nós, os que cremos, entramos no descanso
 - Hebreus 4:9 — O descanso que resta ao povo de Deus
 - Hebreus 4:16 — O trono da graça
+- Hebreus 4:16 — O trono da graça
+- Hebreus 4:16 — O trono da graça: o espírito certo para orar
+- Hebreus 5:12 — Você nunca irá crescer?
 - Hebreus 5:14 — O alimento sólido é para os adultos
 - Hebreus 6:17-20 — A âncora da alma
 - Hebreus 6:17-18 — Duas coisas imutáveis e uma forte consolação
 - Hebreus 6:17-18 — Os herdeiros da promessa que fugiram para o refúgio
+- Hebreus 6:17-20 — A âncora da alma
 - Hebreus 6:18 — Forte consolação para os que fugiram para o refúgio
+- Hebreus 6:19 — A âncora da alma
 - Hebreus 9:13-14 — Purificados das obras mortas para servir ao Deus vivo
 - Hebreus 10:38 — O justo viverá pela fé
 - Hebreus 11:7 — A fé de Noé
@@ -173,9 +203,13 @@
 - Hebreus 13:5-6 — Nunca te deixarei, nunca te abandonarei
 - Hebreus 13:5-6 — Livres do amor ao dinheiro, contentes com o que temos
 - Hebreus 13:5 — Nunca, nunca, nunca
+- Hebreus 13:5 — Nunca, nunca te deixarei
 - Hebreus 13:8 — Jesus Cristo, o mesmo ontem, hoje e para sempre
+- Hebreus 13:8 — O mesmo ontem, hoje e eternamente
+- Hebreus 13:8 — O Cristo que não muda e o velho evangelho
 - Hebreus 13:13 — Saiamos a ele, fora do arraial
 - Tiago 1:2-4 — Tende por supremo gozo as várias provações
+- Tiago 1:18 — Segundo a sua vontade, ele nos gerou
 - Tiago 4:7-10 — Submetam-se a Deus
 - Tiago 5:11 — O Senhor é cheio de terna misericórdia e compassivo
 - 1 Pedro 1:23-25 — Nascidos de semente incorruptível
@@ -191,11 +225,16 @@
 - 2 Pedro 2:4 — A queda dos anjos, um aviso para nós
 - 2 Pedro 3:18 — Se você não crescer, vai cair
 - 2 Pedro 3:18 — Crescei na graça e no conhecimento de Cristo
+- 2 Pedro 3:18 — Crescei na graça
 - 1 João 1:7 — Andando na luz
 - 1 João 3:16 — Ele deu a sua vida por nós
 - 1 João 3:22 — O essencial para o poder na oração
 - 1 João 4:19 — Nós o amamos porque ele nos amou primeiro
+- 1 João 4:19 — Nós o amamos porque ele nos amou primeiro
+- 1 João 4:19 — Nós o amamos porque ele nos amou primeiro
 - 1 João 5:4-5 — Vença o mundo
+- 1 João 5:4 — Nascidos de Deus, vencedores do mundo
+- 1 João 5:4 — A vitória que vence o mundo
 - 1 João 5:8 — O Espírito, a água e o sangue
 - 1 João 5:13 — Como ter certeza da salvação
 - 1 João 5:13-15 — Vencendo em oração
@@ -213,6 +252,8 @@
 - Apocalipse 2:12-13 — Firmes onde está o trono de Satanás
 - Apocalipse 3:14-21 — A igreja morna e o Cristo à porta
 - Apocalipse 3:14 — Cristo, o Amém de Deus
+- Apocalipse 3:14 — Cristo, o Amém de Deus
+- Apocalipse 3:14 — Cristo, o Amém
 - Apocalipse 3:15-16 — O pecado da mornidão
 - Apocalipse 3:19 — A vara que nasce do amor
 - Apocalipse 4:1 — Uma porta aberta no céu
@@ -557,6 +598,40 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 
 ---
 
+### Romanos 5:3-5 — A esperança que não envergonha
+
+*[Minhas Dúvidas e Temores | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=07CD8SEP07w) · 22:32 · o sermão também percorre Romanos 5:6-11*
+
+**Ideia central:** A esperança do crente não o envergonha porque se apoia no amor de Deus, derramado no coração pelo Espírito Santo.
+
+**Esboço homilético**
+- **Título:** O perfume do amor derramado
+- **Proposição:** Quem sente o amor de Deus derramado pelo Espírito não tem vergonha da sua esperança, porque esse amor não pode falhar.
+
+1. **O fundamento da esperança é o amor de Deus** (v. 5)
+   - Não confio no meu amor a Deus, mas no amor de Deus por mim.
+   - Sem esse amor não haveria aliança, cruz, regeneração nem perseverança.
+2. **O que é o amor "derramado"**
+   - Como o perfume que sai do frasco de alabastro: enche tudo e permanece, como a lavanda na gaveta.
+   - Como a chuva que faz a erva levantar a cabeça e volta ao céu em louvor.
+   - Três passos: sentir a grandeza desse amor, apropriar-se dele ("me amou e se deu por mim") e amar de volta.
+3. **O que mais comove o apóstolo** (v. 6-11)
+   - Cristo morreu pelos ímpios, quando éramos fracos e inimigos.
+   - A cruz é o ápice do amor e cresce sobre nós quanto mais a conhecemos.
+   - Se nos amou inimigos, nos guardará reconciliados; já recebemos a reconciliação, embrião da glória.
+4. **Quem derrama é o Espírito Santo, que nos foi dado**
+   - Nem a carne, nem o mundo, nem a oratória fazem isso.
+   - O Espírito é penhor: onde a graça habita, a glória segue.
+
+**Aplicações**
+- **Para a vida pessoal:** nas tribulações, meditar no amor de Deus até que a dúvida e o medo sejam banidos.
+- **Para a igreja:** o pregador pode anunciar esse amor, mas só o Espírito o derrama no coração; orar por isso.
+- **Apelo:** pedir ao Espírito que o amor do Pai inflame a alma até ela arder de amor por Ele.
+
+**Frase:** "Não confio no meu amor a Deus, mas no amor de Deus para comigo."
+
+---
+
 ### Romanos 5:5 — O amor de Deus derramado no coração
 
 *[O Amor de Deus na Tua Hora Mais Escura - Romanos 5:5 | Charles Spurgeon](https://www.youtube.com/watch?v=FW0sr7RBKY4) · 49:13 · Sermão nº 829 (número dito na narração; confira)*
@@ -616,6 +691,38 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 - **Para a família:** Deixar que o perfume do amor de Deus que enche o coração perfume também a casa, os negócios e a conversa.
 - **Para a igreja:** Crentes calados e tristes escondem a esperança; uma igreja alegre em Deus atrai os famintos como a festa do pai atraiu o filho.
 - **Apelo:** Não tenha vergonha da esperança: seja como o pássaro que chama os outros para Jesus com a doçura de uma vida feliz.
+
+**Frase:** "Não confio no meu amor a Deus, mas no amor de Deus para comigo."
+
+---
+
+### Romanos 5:5 — A esperança que não envergonha
+
+*[Como nos gloriar nas Tribulações? | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=dvhzAMsczOQ) · 22:33 · texto lido: Romanos 5:3-5; o sermão trata sobretudo do v. 5*
+
+**Ideia central:** A esperança do crente não o envergonha porque se apoia no amor de Deus, derramado no coração pelo Espírito Santo.
+
+**Esboço homilético**
+- **Título:** O perfume do amor derramado
+- **Proposição:** Quem tem o amor de Deus derramado no coração pelo Espírito pode se gloriar até nas tribulações, certo da glória futura.
+
+1. **O fundamento da esperança é o amor de Deus** (v. 5) — não confio no meu amor a Deus, mas no amor de Deus por mim.
+   - Sem esse amor não haveria aliança, cruz, regeneração nem perseverança.
+2. **O que é o amor "derramado" no coração**
+   - Como o frasco de perfume aberto: enche o aposento, agrada e permanece.
+   - Como a nuvem que rega a terra e volta ao céu em vapor: produz alegria, santidade e louvor.
+   - Sem figuras: dá senso da grandeza desse amor, leva a dizer "me amou e se deu por mim" e acende o amor de volta.
+3. **O que mais tocou o apóstolo** (vv. 6-11)
+   - Cristo morreu pelos ímpios, quando ainda éramos fracos e inimigos.
+   - A cruz é o cume do amor e cresce quanto mais a conhecemos.
+   - Se nos amou inimigos, nos guardará reconciliados; a reconciliação já é o começo do céu.
+4. **O agente: o Espírito Santo que nos foi dado** — nem a carne, nem o mundo, nem a oratória do pregador fazem isso.
+   - O Espírito é o penhor da herança: onde a graça habita, a glória vem depois.
+
+**Aplicações**
+- **Para a vida pessoal:** na tribulação, meditar no amor de Deus até que ele perfume a memória, a razão e os afetos; quando a pressão passar, voltar a esse descanso.
+- **Para a igreja:** o pregador pode anunciar o amor de Deus, mas só o Espírito o derrama no coração; por isso pregar e orar.
+- **Apelo:** que o Espírito inflame nossa natureza sem amor até que ela arda de amor por Cristo.
 
 **Frase:** "Não confio no meu amor a Deus, mas no amor de Deus para comigo."
 
@@ -685,6 +792,41 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 - **Apelo:** lançar-se sem desconfiança sobre a obra perfeita de Jesus, o único fundamento.
 
 **Frase:** "A esmola precisa de um pobre e a graça precisa de um pecador."
+
+---
+
+### Romanos 5:20 — Onde abundou o pecado, superabundou a graça
+
+*[Um Poder obscuro, misterioso e sinistro | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=vwyAlvNkwqc) · 34:56*
+
+**Ideia central:** O pecado é um poder terrível, mas a graça soberana de Deus é maior; a lei faz o pecado abundar para que a graça superabunde, na conversão e na vida do crente.
+
+**Esboço homilético**
+- **Título:** As duas forças do mundo
+- **Proposição:** Só a graça divina, onipotente e imutável, vence o pecado, e Deus usa até a revelação do pecado para engrandecê-la.
+
+1. **Os dois poderes: pecado e graça** — o pecado é a caixa de Pandora de todo mal.
+   - Guerra, doença, morte e inferno vêm do pecado: um Golias contra a raça humana.
+   - Nem a bondade natural nem o esforço de guardar a lei o vencem; só a graça, com o sangue do Filho e o fogo do Espírito.
+2. **Quando a lei entra no coração** (v. 20)
+   - Desperta o pecado escondido, como o remédio que faz a doença aparecer na pele (Rm 7:7).
+   - Mostra o pecado em sua cor: o lenço branco ao lado da neve, a vara torta ao lado da régua.
+   - Traz angústia: a agulha que abre caminho para o fio de seda do evangelho.
+   - Leva ao desespero de si e pronuncia maldição (Dt 27:26), mas o evangelho responde com bênção (Sl 32:1; Rm 5:1; 8:1).
+3. **Na vida do crente, o pecado ainda abunda** — a conversão é o começo da batalha.
+   - Há pecado nos afetos, no juízo, na vontade e na memória; a graça é guarnição em terra conquistada.
+   - Até as melhores obras, vistas ao microscópio, estão manchadas; também pecamos por omissão.
+   - Tentações fortes vêm logo depois da comunhão mais doce.
+4. **Mas a graça superabunda** — "o sangue de Jesus nos purifica de todo pecado".
+   - Quem se vê perdido é quem valoriza o Salvador, como o publicano.
+   - A onda da tentação pode nos lançar mais alto sobre a Rocha.
+
+**Aplicações**
+- **Para a vida pessoal:** ao descobrir pecado onde pensava estar vencido, correr de novo ao sangue de Cristo em vez de desanimar.
+- **Para a igreja:** desconfiar de quem se diz perfeito e ensinar a vigilância contra o pecado que ainda habita em nós.
+- **Apelo:** pecador como você é, em Cristo há perdão completo: "Deus, sê propício a mim, pecador".
+
+**Frase:** "Você não pode esperar que Deus o vista até que ele o tenha despido."
 
 ---
 
@@ -968,6 +1110,38 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 
 ---
 
+### Romanos 7:24 — O corpo desta morte
+
+*[Eu sou Dois Homens em Um | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=QrK-0B_q-i4) · 26:26 · trecho de sermão; a leitura do texto não aparece, mas o sermão comenta "o corpo desta morte" e Romanos 7:18*
+
+**Ideia central:** O cristão é dois homens em um: a velha natureza, inteira e má, e a nova, santa e divina, em guerra até o fim, com a Trindade lutando a favor da nova.
+
+**Esboço homilético**
+- **Título:** Dois homens em um
+- **Proposição:** Quem nasceu de novo carrega um "corpo de morte" que não melhora, e a prova de que é filho de Deus é odiá-lo e lutar contra ele.
+
+1. **As duas naturezas** — o homem natural tem uma; o crente, duas.
+   - A bondade natural é só "horizontal"; diante de Deus a mente carnal é inimizade.
+   - O Espírito implanta uma natureza nova, raio do Pai das luzes; a velha não é retirada.
+2. **Por que Paulo a chama "corpo desta morte"** — não é o corpo físico.
+   - É um corpo inteiro, não restos de pecado; é palpável, sabemos que está lá.
+   - É como o cadáver que os tiranos amarravam ao vivo; é "o velho homem", mais velho que a graça.
+   - Não pode ser melhorada: educá-la é dar-lhe mais armas; a nova natureza não pode pecar.
+3. **O conflito** — dois inimigos presos na mesma casa.
+   - A ira vencida dá lugar ao orgulho, depois à cobiça dos olhos e à preguiça.
+   - Quem crê na própria depravação mas não a odeia não prova ser filho de Deus.
+   - A luta dura do portão estreito até o Jordão, como em *O Peregrino*.
+4. **Os aliados de cada lado** — o velho Adão chama o inferno e o mundo; a nova natureza clama, e vêm o Pai, o Filho com o seu sangue e o Espírito Consolador.
+
+**Aplicações**
+- **Para a vida pessoal:** não se espantar com o pecado que ainda habita em si, mas também não fazer paz com ele; usar oração, promessas e meios de graça para combatê-lo.
+- **Para a vida pessoal:** desconfiar até da vitória, que logo traz o orgulho de ter vencido.
+- **Apelo:** lutar com bravura, porque contra a trindade do pecado, de Satanás e do mundo há a Trindade divina, e Jeová-Nissi é a nossa bandeira.
+
+**Frase:** "Não é o meu ser corrupto que prova que sou cristão, mas que eu odeie a minha corrupção."
+
+---
+
 ### Romanos 8:7 — A mente carnal é inimizade contra Deus
 
 *[O Inimigo Interior | Romanos 8:7 | C. H. Spurgeon | Sermão 1878](https://www.youtube.com/watch?v=4TMZbjL6rmk) · 46:55 · Sermão nº 1878 (número dado pelo canal; confira)*
@@ -1062,6 +1236,31 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 
 ---
 
+### Romanos 8:12 — Devedores, mas não à justiça
+
+*[Aos Pequeninos #O1 | O Vale das Dívidas Pagas | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=QmnUy2PIIh0) · 14:12 · não é um sermão: é uma história infantil do canal ("o Vale das Dívidas Pagas"), com perguntas para conversar com as crianças, seguida de uma breve leitura devocional de Spurgeon sobre Romanos 8:12*
+
+**Ideia central:** Cristo pagou a dívida do seu povo com a justiça de Deus; por isso o crente deve infinitamente mais ao seu amor.
+
+**Esboço homilético**
+- **Título:** O Vale das Dívidas Pagas
+- **Proposição:** Quem não deve mais nada à justiça de Deus vive endividado de amor, gratidão e serviço.
+
+1. **A dívida com a justiça** — como criaturas e transgressores, devíamos a Deus o que não podíamos pagar.
+   - "Está consumado": a conta foi liquidada, o escrito da dívida pregado na cruz.
+2. **A dívida com o amor** — agora somos dez vezes mais devedores.
+   - Ao amor que deu o Filho, à graça que perdoa dez mil afrontas, ao poder que nos guarda e à fidelidade que não muda.
+3. **Como pagar a dívida do amor** — entregar-se como sacrifício vivo, servir e espalhar graça e perdão, como o viajante Cristão da história.
+
+**Aplicações**
+- **Para a vida pessoal:** viver de gratidão, não para pagar a salvação, mas porque ela já foi paga.
+- **Para a família:** contar a história às crianças e usar as perguntas do vídeo (o peso no coração, o sacrifício de Cristo, a dívida de amor); falar dessas palavras em casa e no caminho (Dt 6:6-9).
+- **Apelo:** a Deus você deve a si mesmo e tudo o que tem: entregue-se a ele.
+
+**Frase:** "Ele nunca me acusará de uma dívida já paga."
+
+---
+
 ### Romanos 8:14 — Guiados pelo Espírito, filhos de Deus
 
 *[Como saber se sou filho de Deus? | Sermão 1220 | C. H. Spurgeon | Romanos 8:14](https://www.youtube.com/watch?v=CPHAKEaj220) · 47:35 · Sermão nº 1220 (número dado pelo canal; confira)*
@@ -1092,6 +1291,41 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 - **Apelo:** Se este sermão o condenou, corra para Jesus e descanse nele, com arrependimento e confiança.
 
 **Frase:** "O espírito de Cristo é potente, mas não é uma águia; é uma pomba."
+
+---
+
+### Romanos 8:14 — Guiados pelo Espírito
+
+*[Como o Espírito Santo nos Guia? | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=zaxVrVieIH0) · 31:50*
+
+**Ideia central:** A marca segura dos filhos de Deus não é rito nem filiação a igreja, mas ser guiado pelo Espírito; e Ele guia sempre para os mesmos lugares.
+
+**Esboço homilético**
+- **Título:** Para onde o Espírito guia os filhos de Deus
+- **Proposição:** Quem é guiado pelo Espírito é filho de Deus; quem não é, deve examinar-se sem tomar nada como certo.
+
+1. **O teste do texto**
+   - Os filhos se parecem com o Pai nos traços morais e espirituais (Efésios 5:1).
+   - A paternidade é para alguns: há duas sementes (João 8:44); batismo e ceia não são o selo.
+2. **Ao arrependimento e à cruz**
+   - O Espírito abre as câmaras do coração e mostra os ídolos (Ezequiel 8); fé sem arrependimento não é a fé dos eleitos.
+   - O fardo perdido na cruz não volta, ao contrário do "banho" do Peregrino adulterado.
+   - Ele abate o homem e glorifica só a Cristo (João 16:14).
+3. **À verdade e ao amor**
+   - As ovelhas não ouvem a voz de estranhos (João 10:5); só o Espírito grava a verdade no coração.
+   - Amor aos irmãos (1 João 3:14) e falar a verdade em amor, como o bisturi do cirurgião.
+   - Amor às almas perdidas: o Espírito nunca leva à indiferença de Caim.
+4. **À santidade, à piedade e ao serviço**
+   - O fruto do Espírito (Gálatas 5:22); ortodoxos no credo e também na vida.
+   - Oração, amor à Palavra, comunhão com Deus.
+   - Utilidade: cada crente tem um talento; o Espírito nunca ensinou a preguiça.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar-se como o chefe de família examinaria um negócio em que está toda a sua riqueza.
+- **Para a igreja:** não se gabar de ser "inconformista até a medula" se o coração está conformado ao mundo; todos devem fazer algo por Jesus.
+- **Apelo:** quem não conhece essas conduções do Espírito, que peça a Deus que comece nele uma obra de graça.
+
+**Frase:** "O Espírito de Deus reduz o homem e eleva o Salvador."
 
 ---
 
@@ -1229,6 +1463,69 @@ Não é um sermão de Spurgeon: é uma meditação do canal (marcada @JosemarBes
 *[Como Vencer esse Pecado Particular? | C. H. Spurgeon | Romanos 8:34](https://www.youtube.com/watch?v=_ZD4LAM2Nxg) · 12:42*
 
 Não é um sermão de Spurgeon: é uma meditação curta e moderna, sem autor citado, sobre o céu sem pecado (Ap 21:27; Mt 13:41-43; 1 Jo 3:2-3), que não expõe Romanos 8:34.
+
+---
+
+### Romanos 8:34 — Quem os condenará?
+
+*[Desafiando o Mundo, o Céu e o Inferno | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=buPqEkAjinw) · 28:40 · trecho de sermão (trata sobretudo dos dois últimos "pilares" e do desafio final)*
+
+**Ideia central:** O eleito nunca será condenado, porque Cristo morreu, ressuscitou, está assentado à direita de Deus e intercede por nós.
+
+**Esboço homilético**
+- **Título:** Os quatro pilares da segurança do crente
+- **Proposição:** Sobre a morte, a ressurreição, o trono e a intercessão de Cristo, o crente pode desafiar céu, terra e inferno: quem condenará?
+
+1. **Cristo morreu, ou antes, ressuscitou** — os dois primeiros pilares (resumidos no trecho).
+2. **Está à direita de Deus** — "muito mais" seremos salvos pela sua vida (Rm 5:10).
+   - Está assentado: no tabernáculo não havia cadeira, porque a obra do sacerdote nunca acabava; Cristo se sentou porque a obra está consumada.
+   - Lugar de aceitação: a igreja está assentada nele nos lugares celestiais.
+   - Lugar de poder: ninguém arranca suas ovelhas da mão onipotente.
+3. **Também intercede por nós** — o argumento mais forte: salva "perfeitamente" (Hb 7:25).
+   - O sangue foi levado ao propiciatório, não derramado no chão.
+   - Ele intercede junto ao seu Pai, pelos filhos do Pai; o réu pode calar e deixar o advogado falar.
+4. **O desafio** — Paulo olha para o céu, para Satanás, para os mártires e para os homens: ninguém acusa.
+   - No dia do juízo, o Juiz no trono é o mesmo Cristo que morreu e intercede.
+
+**Aplicações**
+- **Para a vida pessoal:** quando a consciência ou o diabo acusar, responder com os quatro pilares, e não com os próprios méritos.
+- **Para a vida pessoal:** deixar a causa nas mãos de Cristo, sem querer defender a si mesmo diante de Deus.
+- **Apelo:** quem vive na incerteza e teme a morte, arrependa-se e lance-se sobre o sangue e a justiça de Cristo; a salvação será tão certa quanto a própria existência.
+
+**Frase:** "Não pode ser que o trono da condenação seja exaltado nas ruínas da cruz."
+
+---
+
+### Romanos 8:37 — Mais que vencedores por aquele que nos amou
+
+*[A Marca Distintiva de um Cristão verdadeiro | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=931oWI3h_Hc) · 14:52*
+
+**Ideia central:** A marca do cristão verdadeiro é confiar no amor de Cristo e amá-Lo de volta; esse amor fez dos primeiros cristãos testemunhas ousadas e em conflito com o mundo.
+
+**Esboço homilético**
+- **Título:** A marca dupla do cristão
+- **Proposição:** Quem crê no amor de Cristo e O ama de verdade não consegue esconder a fé, e por isso luta e vence por meio dEle.
+
+1. **A marca: fé no amor de Cristo e amor em resposta**
+   - A fé diz "me amou e se entregou por mim"; o amor responde "nós o amamos porque ele nos amou primeiro".
+   - Para os primeiros cristãos, esse amor era um cajado provado e uma rocha, não um mito.
+2. **Um amor que não fica escondido**
+   - Era uma paixão que consumia a medula dos ossos e aparecia nas coisas mais comuns.
+   - Por confiarem no amor de Cristo, não temiam; por amarem a Cristo, não fugiam.
+3. **Um amor que testemunha**
+   - Protesto contínuo contra o mal: adoravam onde outros blasfemavam; seu sim era sim.
+   - Todos falavam de Cristo: a ama, o menino na escola, o trabalhador na oficina.
+   - Zelo missionário sem limites, como Paulo, que sonhava com a Macedônia.
+4. **O contraste com a nossa geração**
+   - Queremos paz com o mundo, e por isso temos menos inimigos: somos menos cristãos.
+   - Os que vivem sob o amor de Jesus ainda enfrentam a luta, e podem dizer o texto sem falsidade.
+
+**Aplicações**
+- **Para a vida pessoal:** deixar que o amor por Cristo se veja nas palavras e nos negócios do dia a dia, sem disfarçar as convicções.
+- **Para a igreja:** cada crente é missionário; recuperar o calor das "brasas de zimbro" dos primeiros tempos.
+- **Apelo:** viver sob a influência do amor de Jesus e lutar pela soberania do Rei coroado de espinhos.
+
+**Frase:** "Um cristão ou é um missionário ou é um impostor."
 
 ---
 
@@ -1421,6 +1718,70 @@ Não é um sermão de Spurgeon: é uma meditação curta e moderna, sem autor ci
 - **Apelo:** se não sente vontade de orar, é então que mais precisa; continue lançando a rede, como os pescadores.
 
 **Frase:** "Enquanto viverem, os cristãos devem orar, pois só enquanto oram é que vivem."
+
+---
+
+### Romanos 13:14 — Revesti-vos do Senhor Jesus Cristo
+
+*[Temperamentos Transformados | C. H. Spurgeon](https://www.youtube.com/watch?v=Ac1Adw3Od5k) · 21:13*
+
+**Ideia central:** Vestir-se de Cristo é a roupa de todos os dias do crente: recebê-lo como Senhor, Salvador e Ungido, e vestir as virtudes que mostram o seu caráter, sem jamais tirá-lo.
+
+**Esboço homilético**
+- **Título:** A roupa de todos os dias
+- **Proposição:** Quem se reveste do Senhor Jesus Cristo deixa o temperamento áspero e passa a mostrar o caráter de Cristo em casa, no trabalho e na prova.
+
+1. **Os três nomes da vestimenta** — Senhor, Jesus, Cristo.
+   - Senhor: submeter-lhe tudo o que somos e temos.
+   - Jesus: Salvador que esconde, santifica e protege como armadura.
+   - Cristo: o Ungido, Profeta (cremos porque ele disse), Sacerdote (aceitos nele) e Rei (governa a vida).
+2. **O guarda-roupa de Colossenses 3:12-15** — tudo deve ser vestido, nada guardado na gaveta.
+   - Misericórdia e benignidade; humildade e mansidão, contra o espírito autoritário.
+   - Longanimidade e paciência, suportando e perdoando, sem vingança, "até setenta vezes sete".
+   - O amor, cinto que prende as demais; a paz de Cristo e a gratidão.
+3. **Vestir-se sempre e por inteiro** — não só no domingo.
+   - Como o missionário que usou o casaco de pele onze anos no Ártico: o mundo é frio demais para tirar Cristo.
+   - Quem cresce espiritualmente veste mais graças; não tirar Cristo como chapéu diante dos zombadores.
+
+**Aplicações**
+- **Para a vida pessoal:** quem é duro, impaciente ou se irrita fácil deve pedir a Cristo um novo temperamento: mansidão na língua e no coração.
+- **Para a família:** perdoar e recomeçar com quem nos feriu, vencendo o mal pelo amor.
+- **Para a igreja:** líderes não devem intimidar nem dominar; o servo não é maior que o seu Senhor.
+- **Apelo:** vista-se de Cristo com a intenção de nunca mais tirá-lo, na tentação, na prova e no ridículo.
+
+**Frase:** "A discussão termina onde Cristo começa."
+
+---
+
+### Romanos 13:14 — Revesti-vos do Senhor Jesus Cristo: onde buscar a vestimenta
+
+*[Como vencer as paixões da Carne | C. H. Spurgeon](https://www.youtube.com/watch?v=Td6qaSII4Ng) · 29:31 · mesmo sermão de Romanos 13:14, outra parte*
+
+**Ideia central:** Cristo precisa estar em nós pela fé antes de estar sobre nós pela santidade; nele o crente encontra o exemplo, o motivo e a força para vencer a carne, numa vestimenta que serve a todos.
+
+**Esboço homilético**
+- **Título:** Vestidos de Cristo da cabeça aos pés
+- **Proposição:** O justificado deve vestir, todos os dias, o próprio Cristo como a roupa da sua vida santificada.
+
+1. **Primeiro dentro, depois fora** — como a vela acesa dentro da lanterna.
+   - A fé nos veste de Cristo como manto de justiça (Isaías 61:10); mas o texto fala de santificação, da vida prática de quem já foi justificado.
+2. **Onde buscar a vestimenta: só em Cristo** — "Cristo é tudo".
+   - O exemplo: não copiar homens, nem o costume, nem os grandes, mas perguntar como Jesus agiria.
+   - O motivo: não os trovões do Sinai nem o aplauso humano, mas o amor de Cristo que constrange (2 Coríntios 5:14).
+   - A força: não a autoconfiança nem a experiência passada; "não faça dos trapos de ontem a vestimenta de amanhã".
+3. **O próprio Cristo, por inteiro** — não só esta ou aquela virtude.
+   - Comunhão tão estreita que seu caráter seja reproduzido em nós (Romanos 8:29).
+4. **Uma vestimenta que serve a cada crente** — rei ou pobre, professor, pregador, sofredor.
+   - Cada um a usa sem perder sua individualidade; maridos: amai como Cristo amou a igreja.
+   - Serve no verão e no inverno, na saúde e na doença, na vida e na morte.
+
+**Aplicações**
+- **Para a vida pessoal:** no trabalho e nos estudos, não seguir "o que todos fazem"; decidir pelo exemplo de Jesus.
+- **Para a família:** o marido toma Cristo como modelo de amor que se entrega pela esposa.
+- **Para a igreja:** professores e pregadores servem vestidos do amor e do estilo suplicante de Cristo.
+- **Apelo:** pedir graça renovada a cada dia, dizendo: "Todas as minhas fontes estão em ti".
+
+**Frase:** "O fracasso segue de perto a autoconfiança."
 
 ---
 
@@ -2256,6 +2617,38 @@ Não é um sermão de Spurgeon: é uma meditação moderna, sem o nome de Spurge
 
 ---
 
+### 1 Coríntios 15:10 — O orgulho que transformou anjos em demônios
+
+*[O que Tronsformou Anjos em Demônios? | Scarlet Letter #O1 | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=UliURKt3IqA) · 17:06 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto. Atenção: não é um sermão completo, e sim uma sequência de meditações sobre orgulho, humildade, meditação e fé; o estilo (o peixe "uranoscopus" de Galeno, por exemplo) parece de Thomas Brooks, puritano, e não de Spurgeon — conferir a autoria*
+
+**Ideia central:** O orgulho nos faz parecidos com Satanás; só a lembrança da graça de Deus nos mantém humildes: "pela graça de Deus sou o que sou".
+
+**Esboço homilético**
+- **Título:** Pela graça sou o que sou
+- **Proposição:** Quem medita na graça de Deus não tem do que se orgulhar.
+
+1. **O orgulho ataca o próprio Deus** — é o pecado que transformou anjos em demônios.
+   - Outros pecados ferem a lei; o orgulho ataca a honra e a soberania de Deus (Pv 16:5).
+   - Deus prefere ver Paulo com um espinho na carne a vê-lo cheio de orgulho.
+2. **O remédio: meditar na misericórdia de Deus** — nada quebra tanto o coração quanto o amor de Deus.
+   - A pecadora de Lucas 7 amou muito porque recebeu muita misericórdia.
+   - A mesma semente de todo pecado está em nós; se não caímos, foi pela graça (1Co 15:10).
+3. **Medite, pratique e ore sobre o que lê** — não é quem ouve mais, mas quem retém mais, que cresce.
+   - Ler muito e não praticar é caçar muito e não pegar nada.
+   - Um olho no livro e outro no céu, pedindo a bênção.
+4. **A fé, a graça mais útil** — tudo o que a fé toca vira bem para nós e glória para Deus.
+   - A fé diz: "este Deus é o meu Deus"; sem ela, orações e ofertas são perda.
+   - Sentar e se maravilhar com o amor que nos deu tais dons.
+
+**Aplicações**
+- **Para a vida pessoal:** quando olhar para o pecado de outro, reconhecer a mesma semente em si e agradecer a graça que o guardou.
+- **Para a igreja:** ouvir a Palavra com meditação, prática e oração, e não só acumular sermões.
+- **Apelo:** humilhar-se diante do amor gratuito de Deus em Cristo antes que a porta se feche.
+
+**Frase:** "A humildade faz o homem parecer com os anjos, enquanto o orgulho transforma um anjo em um demônio."
+
+---
+
 ### 1 Coríntios 15:31 — Eu morro diariamente
 
 *[Diariamente Eu Morro | 1 Coríntios 15:31 | C. H. Spurgeon | Sermão 828](https://www.youtube.com/watch?v=xNsji0TWnxU) · 48:48 · Sermão nº 828 (número dado pelo canal; confira)*
@@ -2708,6 +3101,16 @@ Não é um sermão de Spurgeon: é uma meditação moderna, sem o nome de Spurge
 
 ---
 
+### 2 Coríntios 6:14-16 — Que comunhão há entre a luz e as trevas?
+
+*[Que Comunhão Há entre a Luz e as Trevas? | C. H. Spurgeon e outros](https://www.youtube.com/watch?v=p44Ski3xRa8) · 39:32 · não é um sermão de Spurgeon: é uma coletânea de leituras devocionais curtas; o texto do título vem de A. W. Pink*
+
+Coletânea de leituras de vários autores, sem esboço próprio: de Spurgeon, "Terror noturno" (Salmos 91:5), "Prazeres fugazes", "Guia-me em tua verdade" (Salmos 25:5), "Nossas aflições" (Romanos 8:28), "Pó és" (Gênesis 3:19) e "Por que a igreja tem tão pouca influência" (Romanos 12:2); de A. W. Pink, a leitura do título, sobre a separação do crente das alianças com os ímpios e das igrejas infiéis (2 Coríntios 6:14-16); e ainda A. W. Tozer, Jeremiah Burroughs, Samuel Miller, Archibald Alexander, James Hamilton, Richard Baxter e Thomas Watson.
+
+**Frase:** "Uma razão pela qual a igreja tem tão pouca influência sobre o mundo é porque o mundo tem muita influência sobre a igreja." (Spurgeon)
+
+---
+
 ### 2 Coríntios 7:10 — A tristeza segundo Deus
 
 *[Tristeza e Tristeza - 2 Coríntios 7:10 | Charles Spurgeon | Sermão 2691](https://www.youtube.com/watch?v=JjLrmhsfbdQ) · 45:32 · Sermão nº 2691 (número dado pelo canal; confira)*
@@ -2847,6 +3250,38 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 
 ---
 
+### 2 Coríntios 12:7-9 — O perigo de se exaltar
+
+*[A Benção da Aflição | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=hd5jfITq9ng) · 26:40 · o vídeo traz a introdução e a primeira parte (o perigo); o espinho, que vem depois, é só anunciado*
+
+**Ideia central:** Até Paulo, depois de subir ao terceiro céu, corria o risco de se exaltar além da medida; se esse pilar tremeu, nós, juncos, precisamos vigiar o orgulho espiritual.
+
+**Esboço homilético**
+- **Título:** Para que eu não me exalte
+- **Proposição:** As maiores bênçãos trazem o perigo do orgulho, e por isso Deus põe lastro no barco dos seus servos.
+
+1. **Paulo, um homem como nós** — a vida secreta do apóstolo foi escrita para nosso proveito, não para curiosidade.
+   - Não pôr os santos antigos num pedestal: eles eram "homens de paixões semelhantes às nossas".
+   - Ele subiu mais alto, mas também afundou conosco: teve revelações e teve o espinho.
+2. **Um perigo real** (v. 7) — a exaltação devota degenera depressa em exaltação própria.
+   - Deus nos poupa de favores grandes demais: a plantinha precisa de orvalho, não de enchente.
+   - Muitos abençoados no ministério incharam de vaidade e caíram.
+3. **Um perigo sutil** — não era a bajulação dos homens, mas o pensamento interior: "eu vi o que outros não viram".
+   - Hoje aparece no conhecimento bíblico maior, na experiência profunda e no sucesso em ganhar almas.
+   - Também no melindre de quem se sente esquecido ou contrariado.
+4. **Um perigo sem desculpa e fatal**
+   - Toda bênção é esmola da graça: o mendigo que ganhou mais não tem do que se gabar.
+   - O orgulho rouba a glória de Deus, divide a igreja ("eu sou de Paulo"), não ganha pecadores e leva à queda, como Lúcifer.
+
+**Aplicações**
+- **Para a vida pessoal:** Desconfiar do sentimento de superioridade espiritual e devolver a Deus a glória de cada vitória.
+- **Para a igreja:** Pregador orgulhoso prega humanismo, não graça; quem é usado por Deus deve ser servo, não chefe de partido.
+- **Apelo:** Aceitar como Paulo o "lastro" que Deus manda, para não ser derrubado pela própria bênção.
+
+**Frase:** "Entre as flores da gratidão crescerá a cicuta do orgulho."
+
+---
+
 ### 2 Coríntios 12:9 — A minha graça te basta
 
 *[Orando bem no dia da Aflição | C. H. Spurgeon](https://www.youtube.com/watch?v=_CkrZCKBGbc) · 24:03 · trecho do sermão*
@@ -2940,6 +3375,38 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 
 ---
 
+### 2 Coríntios 12:9 — A minha graça te basta
+
+*[Minha Graça te Basta | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=SYOyur18mks) · 26:05 · o sermão anuncia três pontos (graça suficiente, força aperfeiçoada, poder que habita), mas o vídeo traz só o primeiro*
+
+**Ideia central:** O próprio Jesus garante ao servo provado que a sua graça basta, agora e para cada prova até a glória.
+
+**Esboço homilético**
+- **Título:** Graça que basta
+- **Proposição:** Quem tem a graça de Cristo não precisa de mais nada, porque ela é inesgotável para a necessidade de hoje.
+
+1. **A oração e a resposta** — Paulo rogou a Jesus, que venceu Satanás e conhece a tentação.
+   - Orou três vezes, como o Senhor no Getsêmani; o espinho ficou, mas veio força.
+   - A resposta continuou soando nele a vida inteira: "ele tem me dito".
+2. **"A minha graça (favor) te basta"** — o amor de Cristo é suficiente.
+   - Pobre, doente, abandonado, se o seu amor me sustenta, isso me basta.
+3. **"A minha graça" — a graça do Mediador**.
+   - É a Cabeça falando ao membro: a unção desce da cabeça a todo o corpo; nele habita toda a plenitude.
+4. **"Te basta" — agora**.
+   - A aflição presente parece maior; crer na graça para o momento é a verdadeira fé.
+   - A graça é sempre nova e misteriosa: o mistério do espinho é enfrentado pelo mistério da graça.
+5. **"A minha graça te basta" — a mim, tão pequeno**.
+   - O peixinho no Tâmisa, o rato nos celeiros do Egito: a incredulidade fica ridícula (o "riso santo" de Spurgeon e a experiência de Bunyan).
+
+**Aplicações**
+- **Para a vida pessoal:** na prova de hoje, parar de pedir só a retirada do espinho e descansar na graça de Cristo para este exato momento; orar também diretamente a Jesus.
+- **Para a igreja:** lembrar aos irmãos fracos que a graça da Cabeça é suficiente para todo o corpo, inclusive para eles.
+- **Apelo:** leve a promessa para casa pessoalmente: olhe para a graça dele, não para a sua, e verá a sua força aumentar.
+
+**Frase:** "O mistério do espinho será enfrentado pelo mistério da graça."
+
+---
+
 ### 2 Coríntios 12:10 — Quando estou fraco, então sou forte
 
 *[Você Precisa Chegar ao Fim de Si Mesmo - 2 Coríntios 12:10 | Charles Spurgeon | Sermão nº 2050](https://www.youtube.com/watch?v=DqvXyLJuEMU) · 50:12 · Sermão nº 2050 (número dado pelo canal; confira)*
@@ -2969,6 +3436,37 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 - **Apelo:** pegar de novo as ferramentas e trabalhar com alegria, porque, fracos ou fortes, a força está em Deus.
 
 **Frase:** "Quanto mais fraco você se sente, mais forte se mostra em oração."
+
+---
+
+### 2 Coríntios 12:10 — Quando és forte, então és fraco
+
+*[Quando você é forte, então você é fraco | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=OrP7J_5Jndw) · 37:30*
+
+**Ideia central:** Invertendo o texto como aviso, Spurgeon mostra que a confiança na própria força é a verdadeira fraqueza, e só o senso de fraqueza nos lança na força de Deus.
+
+**Esboço homilético**
+- **Título:** O texto de cabeça para baixo
+- **Proposição:** Quem se julga forte, seja para se salvar, seja para viver a vida cristã, está fraco; quem se reconhece fraco descansa no poder de Cristo.
+
+1. **Aviso aos não convertidos: a força imaginária**
+   - Os que esperam ser salvos pelas próprias obras, como o fariseu, que não saiu justificado.
+   - Pôr as obras no lugar de Jesus insulta a cruz.
+   - Os que dizem que podem crer e se arrepender quando quiserem: é melhor clamar "Senhor, ajuda a minha incredulidade".
+2. **Cristãos fortes no conhecimento** — os que sabem tudo e gostam de debater com a incredulidade foram os primeiros a cair em heresia.
+   - Sábios são os que se sentam tremendo aos pés de Jesus e se bastam com a Palavra.
+3. **Cristãos fortes na experiência** — acham que podem brincar à beira do abismo.
+   - "Pássaros velhos não caem com palha, mas podem ser abatidos com uma arma": a experiência certa ora "não nos deixes cair em tentação".
+4. **Cristãos fortes em prudência** — a pior tolice vem dos sábios: Salomão; Israel enganado pelos gibeonitas por não consultar o Senhor.
+   - Abraão errou no Egito quando usou astúcia, e acertou no Moriá quando, sem entender, só confiou.
+5. **Força na fraqueza para fazer e sofrer** (v. 10) — o sermão da nossa oratória vira casca; o feito regado de lágrimas dá feixes.
+
+**Aplicações**
+- **Para a vida pessoal:** desconfiar de si nos assuntos em que acha que não pode errar, e manter distância da tentação mesmo depois de anos de fé.
+- **Para a igreja:** líderes e membros antigos não estão além do alcance do inimigo.
+- **Apelo:** abandone a força imaginária e desça à fraqueza total, para descansar na salvação do Senhor.
+
+**Frase:** "Ninguém está mais em perigo do que o homem que está carnalmente seguro."
 
 ---
 
@@ -3002,6 +3500,68 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 - **Apelo:** quem é "alguém" precisa ser feito ninguém; Cristo é pleno para pecadores vazios: venha e confie nele.
 
 **Frase:** "Ele é um Cristo pleno para pecadores vazios."
+
+---
+
+### 2 Coríntios 12:11 — Ainda que eu nada seja
+
+*[O Mensageiro de Satanás | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=aAAzOYQeQv0) · 10:46 · o título fala do espinho na carne (2 Coríntios 12:7), mas o texto pregado é 2 Coríntios 12:11*
+
+**Ideia central:** O espinho na carne cumpriu seu propósito: mesmo defendendo seu apostolado, Paulo continuou humilde, com uma humildade verdadeira, sem falsidade.
+
+**Esboço homilético**
+- **Título:** A humildade verdadeira do apóstolo
+- **Proposição:** A disciplina de Deus deve nos tornar humildes de verdade: reconhecendo o que Deus fez em nós e, ainda assim, dizendo "eu nada sou".
+
+1. **A disciplina que deu certo** (vv. 7, 11) — o mensageiro de Satanás impediu Paulo de se exaltar.
+   - É fácil ser humilde falando dos próprios defeitos; difícil é sê-lo ao se defender.
+   - No meio de afirmações fortes e verdadeiras, ele diz: "embora eu nada seja".
+2. **Que o mesmo remédio faça o mesmo efeito em nós**
+   - Há quem tenha muitos espinhos e continue orgulhoso, sem nunca ter tido revelações para se exaltar.
+   - Que um pequeno espinho baste, e não sejamos como o cavalo e a mula que precisam de freio.
+3. **A humildade sem hipocrisia** — humildade é avaliar-se com justiça.
+   - Não é chamar cinco talentos de um só; negar o que Deus fez seria mentir.
+   - A falsa humildade é orgulho disfarçado: o irmão que se diz mundano na oração e se ofende na conversa; o monge que confessava todos os pecados e negava cada um.
+4. **O equilíbrio de Paulo** — não fica atrás dos maiores apóstolos, conta seus sofrimentos e a graça recebida, e termina: "embora eu nada seja".
+
+**Aplicações**
+- **Para a vida pessoal:** agradecer a Deus pelo que ele fez em você e por meio de você, sem negar nem se gabar, e dizer de coração que nada é.
+- **Para a igreja:** fugir das frases humildes usadas por moda religiosa; Deus despreza a falsa humildade.
+- **Apelo:** que a aflição seja santificada em nós como foi em Paulo, para que não sejamos exaltados acima da medida.
+
+**Frase:** "A imitação da humildade é um pedaço muito comum do orgulho."
+
+---
+
+### 2 Coríntios 13:5 — Examinai a vós mesmos
+
+*[Teu Coração Traiçoeiro | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=V8XooBk9Qjc) · 21:08 · trecho do sermão de 10/10/1858, no Music Hall de Surrey Gardens*
+
+**Ideia central:** Em vez de julgar o pregador, o ouvinte deve se examinar e se provar, para ver se vive na fé e se Cristo habita nele.
+
+**Esboço homilético**
+- **Título:** Examine a si mesmo
+- **Proposição:** Só está seguro quem se examina, se prova na vida diária e tem Cristo vivendo no coração.
+
+1. **Examinai a vós mesmos** — os coríntios julgavam Paulo; Paulo devolve a espada para o peito deles.
+   - Como o mestre que testa o aluno e o capitão que inspeciona a tropa.
+   - Como o advogado que interroga uma testemunha desonesta: o coração é o maior trapaceiro.
+   - Como o viajante que percorre o país inteiro: do nome público aos vales da vida privada e aos motivos secretos.
+2. **Provai a vós mesmos** — provar é mais do que examinar.
+   - Quem compra um cavalo o experimenta; o navio faz viagem de teste antes do alto-mar.
+   - Muita piedade passa no exame do quarto, mas desbota na lavagem da vida real.
+3. **Se estais na fé** — não basta ser ortodoxo.
+   - A fé tem de ser princípio vital, a casa onde se mora e o ar que se respira.
+4. **Jesus Cristo está em vós?** — senão sois reprovados.
+   - Cristo crido, amado, confiado, desfrutado como alimento de cada dia.
+   - Cristo no Calvário não salva quem não o tem no coração.
+
+**Aplicações**
+- **Para a vida pessoal:** ao sair do culto, perguntar "o que esta palavra diz de mim?", e não "gostei do pregador?".
+- **Para a igreja:** a igreja vem para ser julgada pela Palavra, não para julgar a Palavra; a fé deve ser testada no serviço e no dever.
+- **Apelo:** que ninguém se contente com conhecer Cristo no Calvário sem tê-lo reinando no coração.
+
+**Frase:** "O verdadeiro cristão carrega a cruz no coração, e uma cruz no coração é uma das curas mais doces para uma cruz nas costas."
 
 ---
 
@@ -3494,6 +4054,39 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 
 ---
 
+### Efésios 2:8 — Pela graça sois salvos
+
+*[Você precisa ser salvo de si mesmo | Sermão nº 3479 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=fSYjg6bLf8Y) · 36:50 · Sermão nº 3479 (número dado pelo canal; confira); título do sermão: "Qual é a base de tuas certezas"*
+
+**Ideia central:** A salvação é presente, vem toda da graça, é recebida só pela fé, não nasce de nós e é dom de Deus, por isso é segura.
+
+**Esboço homilético**
+- **Título:** Diga-lhes isto de novo
+- **Proposição:** Só a salvação pela graça, mediante a fé, pode ser presente, completa e para sempre.
+
+1. **Existe salvação presente** — "sois salvos", não "sereis" ou "talvez".
+   - Devemos saber hoje se somos salvos ou não.
+2. **A salvação presente deve ser pela graça** — salvação por obras nunca dá certeza.
+   - Roma reza pelos mortos; o legalista vive salvo hoje e perdido amanhã.
+   - A obediência futura não apaga o pecado passado; os santos morrem confiando só em Cristo.
+3. **A salvação pela graça deve ser por meio da fé** — a pinça de ouro que toma a brasa do altar.
+   - Nem cerimônias nem sentimentos servem: o sentimento é o órgão errado e muda com o tempo.
+4. **Isto não vem de vós** — nem de méritos, nem de bondade escondida, nem de poder próprio.
+   - O homem precisa ser salvo de si mesmo; a graça mata e faz viver.
+   - Cremos como Lázaro saiu do túmulo: porque Jesus disse "sai para fora".
+5. **É dom de Deus** — não é salário, não cresce de dentro, é completo e eterno.
+   - A túnica sem costura tecida por Cristo; quem tece a própria veste tece teia de aranha.
+
+**Aplicações**
+- **Para a vida pessoal:** não medir a salvação pelo que se sente no dia, mas pela promessa de Deus recebida pela fé.
+- **Para a família:** como o avô e o neto que pregaram o mesmo sermão, passar adiante o mesmo evangelho às gerações.
+- **Para a igreja:** pregar a graça sem misturá-la com obras nem cerimônias; ninguém toma para si a honra da própria conversão.
+- **Apelo:** receber de graça o que Cristo declarou consumado na cruz; quem ele salva jamais perecerá.
+
+**Frase:** "Ele pode pregar o evangelho melhor do que eu, mas não pode pregar um evangelho melhor."
+
+---
+
 ### Efésios 3:16-19 — A geometria celestial do amor de Cristo
 
 *[Como o Amor de Cristo muda tua Mente | Sermão 707 | C. H. Spurgeon | Efésios 3:16-19](https://www.youtube.com/watch?v=caBKZMIKw1c) · 55:12 · Sermão nº 707 (número dado pelo canal; confira); na narração, o título é "Geometria celestial"*
@@ -3652,6 +4245,38 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 
 ---
 
+### Efésios 5:30 — Membros do seu corpo
+
+*[Como vencemos todas as coisas | Sermão nº 2244 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=b09vOjiVWko) · 49:12 · Sermão nº 2244 (número dado pelo canal; confira)*
+
+**Ideia central:** A união do crente com Cristo é real, íntima e eterna: somos membros do seu corpo, e isso dá certeza, comunhão e serviço.
+
+**Esboço homilético**
+- **Título:** Um com Cristo
+- **Proposição:** Porque somos membros do corpo de Cristo, temos nele descanso, vida, amor e identidade, e devemos viver como quem pertence à cabeça.
+
+1. **A união é apresentada sob várias figuras** — cada uma acrescenta algo.
+   - Fundação e pedras: descanso; a pedra se cola cada vez mais à base.
+   - Videira e ramos: vida dependente e fruto; vara sem fruto é cortada.
+   - Marido e mulher: amor; e cabeça e membros: identidade, uma só vida.
+2. **A figura do texto está cheia de sentido** (v. 30) — sete uniões.
+   - De serviço e de sentimento: a mão defende a cabeça; em toda angústia deles ele foi angustiado.
+   - De necessidade mútua e de natureza: a igreja é a plenitude de Cristo; ele é verdadeiro homem.
+   - De posse, de condição e de destino: o que é dele é nosso; porque ele vive, viveremos.
+3. **As lições práticas** — viver à altura da união.
+   - Não duvidar da salvação; a dúvida é a morte do conforto.
+   - Tratar o mundo como Abraão ao rei de Sodoma; não desonrar a cabeça com o andar.
+   - Pensar nele, ter comunhão diária e servi-lo com naturalidade.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar-se há quanto tempo não tem comunhão estreita com Cristo; deitar e levantar com ele no pensamento.
+- **Para a igreja:** sofrer e alegrar-se juntos como membros de um corpo, e defender o nome de Cristo quando é desonrado.
+- **Apelo:** quem não conhece essa alegria busque o Senhor; basta o toque tímido da fé, como o da mulher na orla do manto.
+
+**Frase:** "Enquanto a cabeça de um homem está acima da água, ele não pode se afogar."
+
+---
+
 ### Efésios 6:7 — Como ao Senhor e não aos homens
 
 *[Consagração | C. H. Spurgeon (1834 - 1892 )@JosemarBessa](https://www.youtube.com/watch?v=iGAkubaUU2k) · 32:11 · o vídeo desenvolve só a primeira das três partes anunciadas*
@@ -3680,6 +4305,14 @@ Não é um sermão de Spurgeon: a narração lê, ao que tudo indica, trechos de
 - **Apelo:** viver daqui em diante só para o Senhor, até continuar esse serviço na eternidade.
 
 **Frase:** "Uma hora com Jesus compensará uma vida inteira de perseguição."
+
+---
+
+### Efésios 6:11 — A armadura de Deus e o nosso Rei guerreiro
+
+*[Como vestir a Armadura e enfrentar Satanás | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=3R3gYJuUm6M) · 15:05 · texto citado: Efésios 6:10-11*
+
+Não é um sermão de Spurgeon: é um texto devocional moderno (o autor lembra o pôster do soldado romano na escola dominical da infância e cita versículos com capítulo e verso a cada frase; parece artigo do Desiring God — conferir a autoria). Conteúdo: Satanás foi derrotado na cruz (Colossenses 2:15), mas ainda trama, engana e ataca; a armadura não é a de um soldado romano, e sim a do Rei guerreiro de Isaías (11:5; 52:7; 59:17; 49:2), e a guerra é juntar-se a Cristo na guerra dele, não lutar sozinho. Cada peça se veste pela fé no dia a dia, conforme a própria carta: cinto da verdade (falar a verdade em amor, Efésios 4:15,25), couraça da justiça e capacete da salvação (revestir-se do novo homem, 4:22-24), calçado do evangelho (evangelizar e manter a unidade, 4:1-3), escudo da fé (não temer os que matam o corpo), espada do Espírito (responder à tentação e à acusação com a Palavra, Romanos 8:1). A guerra está nas coisas comuns: confessar, perdoar, orar, evangelizar. Quando cairmos, clamar ao Rei que não deixa soldado para trás e em breve esmagará Satanás (Romanos 16:20). Frase: "Quando chegamos à batalha, não lutamos sozinhos."
 
 ---
 
@@ -3784,6 +4417,39 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno (c
 - **Apelo:** Confie em Cristo exatamente como está; ele mandou vir e não lançará fora quem vem.
 
 **Frase:** "O Espírito Santo é o médico, mas Cristo é o remédio."
+
+---
+
+### Filipenses 2:8 — A si mesmo se humilhou
+
+*[A Cura para o meu orgulho | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=djssHWCiL6E) · 25:41*
+
+**Ideia central:** Na cruz está a cura do orgulho: Cristo, já feito homem, desceu ainda mais, pela obediência, até a morte de cruz.
+
+**Esboço homilético**
+- **Título:** Os degraus da humilhação de Cristo
+- **Proposição:** Para gerar humildade e concórdia, Paulo nos leva a ver o Senhor que desceu da forma de Deus até a cruz.
+
+1. **O ponto de onde ele desceu** — "achado em forma humana".
+   - Da igualdade com Deus para o ventre da virgem: o Criador feito criatura.
+   - Não tomou a natureza dos anjos, mas a do homem mortal.
+2. **O modo como se humilhou depois de ser homem** — desceu ainda mais.
+   - Nasceu pobre, foi criança obediente em Nazaré e esperou trinta anos em silêncio.
+   - Escolheu pescadores e se sentia à vontade com publicanos e pecadores.
+   - Deixou-se tentar por Satanás, sofreu fome, injúria e o abandono: "homem de dores".
+3. **A regra da descida: a obediência** — não a humildade inventada.
+   - Não o chicote do monge nem a fala humilde orgulhosa: "obedecer é melhor do que sacrificar".
+   - Viveu para a vontade do Pai, segundo as Escrituras e em oração constante.
+4. **O fundo do abismo: a morte de cruz** — obediente até o fim.
+   - Morte voluntária e resignada: ovelha muda diante dos tosquiadores.
+   - Violenta, dolorosa, vergonhosa, de criminoso e maldita: "maldito todo aquele que for pendurado no madeiro".
+
+**Aplicações**
+- **Para a vida pessoal:** humilhar-se obedecendo, deixando até os desejos lícitos para fazer só a vontade do Pai; ir com mais frequência à cruz.
+- **Para a igreja:** onde cada um quer ser menor e põe o irmão acima de si, acabam as facções; os jovens pregadores não tenham pressa de sair "com a casca do ovo na cabeça".
+- **Apelo:** sente-se e contemple o seu Senhor obediente até a morte e morte de cruz.
+
+**Frase:** "A obediência é a melhor humildade."
 
 ---
 
@@ -3922,6 +4588,38 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno (c
 - **Apelo:** Ao crente: tenha fome e sede dele; ao incrédulo: "Senhor, tem misericórdia de mim, pecador".
 
 **Frase:** "Como a fonte é sempre mais valiosa que o riacho, assim Cristo é sempre melhor."
+
+---
+
+### Filipenses 3:10 — Os sete desejos de Paulo
+
+*[Teus Desejos te Definem | C. H. Spurgeon](https://www.youtube.com/watch?v=hh1MlyqllIM) · 25:40 · versículo-chave escolhido pela ficha; o sermão não anuncia um texto, mas percorre sete desejos de Paulo em Filipenses*
+
+**Ideia central:** O estado de um homem diante de Deus se conhece pelos desejos permanentes do seu coração; os sete grandes desejos de Paulo começavam, seguiam e terminavam em Cristo.
+
+**Esboço homilético**
+- **Título:** Como ele deseja, assim ele é
+- **Proposição:** Quem é verdadeiramente cristão tem os desejos centrados em Cristo, como Paulo, que o tinha por alfa e ômega.
+
+1. **Conhecer e ganhar a Cristo** (3:10; 3:8) — o primeiro e o maior desejo.
+   - Conhecer mais da sua pessoa, graça e obra; a eternidade será gasta aprendendo sobre Cristo.
+   - Ganhá-lo como prêmio, contando tudo como perda: açoites, prisões e a própria morte.
+2. **Engrandecer a Cristo** (1:20-21) — pela vida ou pela morte.
+   - "Que o nome de Paulo pereça, se o nome de Cristo puder ser engrandecido."
+3. **Ser achado em Cristo e conformado a ele** (3:9-10) — união e semelhança.
+   - Estar nele como Noé na arca; não com justiça própria, mas a que vem pela fé.
+   - Ser manso, paciente e amoroso como Jesus: que mudança em Saulo de Tarso!
+4. **Estar com Cristo e alegrar-se no dia de Cristo** (1:23; 2:16) — a esperança.
+   - Partir e estar com Cristo é "muito melhor"; quem prova as uvas de Canaã quer ver os vinhedos.
+   - Apresentar seus convertidos no dia da vinda, quando Cristo for glorificado nos santos.
+
+**Aplicações**
+- **Para a vida pessoal:** comparar os próprios desejos com os de Paulo e perguntar se Cristo é o centro do que você mais deseja.
+- **Para a vida pessoal:** estar disposto a abrir mão de conforto, reputação e riqueza para ganhar Cristo.
+- **Para a igreja:** trabalhar para, no dia de Cristo, poder apresentar a ele os que foram ganhos e não ter corrido em vão.
+- **Apelo:** como recebestes Cristo Jesus, assim andai nele; "para mim o viver é Cristo e o morrer é lucro".
+
+**Frase:** "Como ele deseja em seu coração, assim ele é."
 
 ---
 
@@ -4596,6 +5294,41 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno so
 
 ---
 
+### 1 Timóteo 4:13 — Persiste em ler
+
+*[Você sabe Meditar na Palavra? | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=RwPxRm63tQM) · 22:50 · a narração diz "1 Timóteo 4:3"; o versículo citado é o 13*
+
+**Ideia central:** A Bíblia só alimenta quem a lê dependendo do Espírito, meditando, aplicando a si mesmo e praticando o que lê.
+
+**Esboço homilético**
+- **Título:** Como ler a Bíblia
+- **Proposição:** A leitura que transforma não é a que vira o capítulo do primeiro ao último verso, mas a que mastiga, aplica e obedece.
+
+1. **O conselho ao ministro: leia muito**
+   - Quem nunca cita nunca será citado; o Espírito ajuda nossa fraqueza, não nossa preguiça.
+2. **Leia e dependa do Espírito**
+   - O melhor intérprete é o Autor, que mora no crente (João 16:13).
+   - A luz da Palavra é como a da lua: reflete a de Deus. Olhe para o alto antes, durante e depois de ler.
+3. **Leia e medite**
+   - "A meditação engorda a alma": ler é juntar o alimento; meditar é ruminar e digerir.
+   - Guardar um texto na boca o dia todo, como um doce; ele é um caleidoscópio, como o maná guardado no vaso de ouro.
+4. **Leia e aplique**
+   - Não ler a Bíblia como livro dos outros; ver-se nas histórias como num espelho.
+   - "Toda a religião vital está nos pronomes pessoais" (Lutero): "quando *tu* passares pelas águas".
+5. **Leia e pratique**
+   - Sem prática, lê-se para a própria condenação.
+   - O cristão é a Bíblia que o mundo lê.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de abrir a Bíblia, orar; levar um versículo para o dia e voltar a ele no descanso, como a ave volta ao ninho.
+- **Para a família:** não fechar a leitura do culto doméstico pensando que "já está feito"; pedir a bênção e aplicar.
+- **Para a igreja:** pregadores devem estudar e preparar-se, sem confundir improviso com ação do Espírito.
+- **Apelo:** que Deus nos santifique, para que a Bíblia da nossa vida concorde com a Bíblia da doutrina.
+
+**Frase:** "A leitura é o ajuntamento de nossa comida, mas a meditação é a mastigação."
+
+---
+
 ### 2 Timóteo 1:9 — Salvos pela graça, antes dos tempos eternos
 
 *[A Verdade que nos Faz Invencíveis | C. H. Spurgeon | Sermão 703](https://www.youtube.com/watch?v=AV1tweUn7yc) · 47:58 · Sermão nº 703 (número dado pelo canal; confira)*
@@ -4695,6 +5428,14 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno so
 
 ---
 
+### Hebreus 1:1-2 — Deus nos falou pelo Filho
+
+*[Você precisa de uma palavra especial de Deus? | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=0WXdHS9Wd8I) · 33:38*
+
+Não parece ser sermão de Spurgeon: o texto é uma adaptação, em estilo floreado, de uma pregação moderna sobre Hebreus 1:1-2 (o pregador fala da própria impaciência com o "silêncio de Deus", da "terra de mil lagos" e de três motivos pelos quais a palavra no Filho supera a dos profetas: é o Filho, é o herdeiro de todas as coisas e é a palavra final); ao que tudo indica, é de John Piper; confira.
+
+---
+
 ### Hebreus 3:13 — O engano do pecado
 
 *[O Pecado Não Parece Pecado - Hebreus 3:13 | Charles Spurgeon | Sermão nº 2130](https://www.youtube.com/watch?v=2Slr9OOImdk) · 52:15 · Sermão nº 2130 (número dado pelo canal; confira)*
@@ -4761,6 +5502,43 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno so
 
 ---
 
+### Hebreus 4:3 — Nós, os que cremos, entramos no descanso
+
+*[Cura para paixões insaciáveis | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=6zG2rK8oiXU) · 31:38*
+
+**Ideia central:** O homem sem Deus voa como a pomba sem achar pouso, mas quem crê em Cristo já entrou num descanso real, deste lado da sepultura.
+
+**Esboço homilético**
+- **Título:** O descanso de quem crê
+- **Proposição:** A fé em Cristo dá ao crente, já agora, um descanso que nada de fora pode perturbar.
+
+1. **A inquietação do homem sem Deus** — sempre voando, nunca pousando.
+   - A pomba fora da arca; o pássaro que cruza o salão do rei e volta ao frio.
+   - O escravo da galera preso ao remo da ambição, da luxúria, da avareza ou da ansiedade.
+2. **O descanso pintado nos tipos** — o que ele é.
+   - Canaã depois de 40 anos de deserto: Moisés tirou do Egito, Jesus, o verdadeiro Josué, dá a paz.
+   - O sábado: cessar as próprias obras, porque "está consumado".
+   - O ano sabático: viver da generosidade espontânea do céu.
+3. **O que já não tira a paz do crente** — os inimigos do descanso removidos.
+   - A culpa: o pecado foi posto sobre o Substituto, e a justiça não cobra duas vezes.
+   - O pecado que habita: desejos crucificados, que se debatem, mas morrem.
+   - As preocupações e as provações: um Piloto a bordo; "todas as coisas cooperam para o bem".
+   - O serviço: trabalhar para Cristo é descanso, como a cotovia que canta subindo.
+   - A morte: um amigo, "partir e estar com Cristo é muito melhor".
+4. **As graças que a fé produz** — de onde vem o descanso.
+   - Mente celestial: o beijo do rei vale mais que taças de ouro.
+   - Resignação: o menino que perdeu o anel e orou para ficar contente sem ele.
+   - Humildade e desprendimento: toda inquietação tem raiz no eu.
+
+**Aplicações**
+- **Para a vida pessoal:** não voltar ao legalismo; descansar na obra consumada e lançar sobre Deus todo cuidado (Fp 4:6-7).
+- **Para a igreja:** o serviço cristão é fruto da graça interior, não um peso.
+- **Apelo:** que a boca de cada um "se encha de água", como dizia Bunyan, por uma parte pessoal nesse descanso; venha a Cristo.
+
+**Frase:** "Carregamos palácios e masmorras dentro de nós."
+
+---
+
 ### Hebreus 4:9 — O descanso que resta ao povo de Deus
 
 *[Descanse Peregrino | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=19VJ2LGxvFI) · 19:56 · leitura devocional, seguida de um cântico*
@@ -4820,6 +5598,80 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno so
 - **Apelo:** ao pecador que se acha o pior de todos, o trono da graça é o lugar certo: venha de joelhos, pela fé, a Cristo.
 
 **Frase:** "O mais doce pensamento é que cada promessa da aliança foi confirmada e selada com sangue."
+
+---
+
+### Hebreus 4:16 — O trono da graça
+
+*[A Oração que Deus Ouve | C. H. Spurgeon](https://www.youtube.com/watch?v=z1OP2hNVbv0) · 29:40 · o vídeo se chama "A oração que Deus ouve", mas o sermão é "O trono da graça"*
+
+**Ideia central:** Quem ora não vai ao Sinai nem ao tribunal final, mas a um trono de graça, onde reina a graça e onde a soberania de Deus está presa às suas promessas e ao sangue de Cristo.
+
+**Esboço homilético**
+- **Título:** O trono para onde vamos quando oramos
+- **Proposição:** Porque é trono de graça, podemos nos aproximar com ousadia, mesmo fracos; porque é trono, nos aproximamos com reverência e confiança na aliança.
+
+1. **Um trono de graça: consolo para quem ora** — não um trono da lei nem de crítica severa.
+   - As falhas das nossas orações e as do próprio suplicante não impedem a resposta; Cristo aperfeiçoa a oração.
+   - Os desejos sem palavras são interpretados, como a mãe que completa a fala do filho; o Espírito ensina o que pedir.
+   - Todas as necessidades e misérias encontram misericórdia: é trono que distribui dons, não que cobra tributo.
+2. **A graça entronizada** — a graça reina hoje.
+   - Pela conquista: carregou o pecado até a cruz e o venceu.
+   - Por direito: Deus é justo ao justificar o que crê, porque Cristo pagou a dívida.
+   - Em poder e em glória: Deus se alegra em tornar sua graça ilustre.
+3. **A soberania resplandecente em graça** — ainda é trono.
+   - Deus faz o que quer; mas, para quem vem a ele em Cristo, a soberania age sempre em graça.
+4. **A soberania sob laços de amor** — Deus se obrigou a si mesmo.
+   - Pela aliança com Cristo, pelas promessas ("pedi e dar-se-vos-á") e pelo sangue que selou a carta da aliança.
+
+**Aplicações**
+- **Para a vida pessoal:** se você se sente "enferrujado" na oração, não desista: venha mais vezes, porque o trono não é de crítica, é de graça.
+- **Para a igreja:** valorizar a oração pública; orar bem é dom igual ao de pregar bem e graça maior.
+- **Apelo:** pecador, mesmo que se julgue o pior, clame ao Senhor por simples fé; a graça está no trono, não duvide nem hesite.
+
+**Frase:** "Não é um trono para receber homenagem; é o trono para distribuição de presentes."
+
+---
+
+### Hebreus 4:16 — O trono da graça: o espírito certo para orar
+
+*[O que é Orar de maneira Espiritual? | C. H. Spurgeon](https://www.youtube.com/watch?v=4xP65FftxCA) · 22:52 · o sermão é "O trono da graça" (continuação do anterior, sobre a palavra "trono")*
+
+**Ideia central:** Orar é a alma aproximar-se, pelo Espírito e por meio de Cristo, do trono do Rei dos reis; por isso a oração pede reverência, alegria, submissão, grandes pedidos, confiança e sinceridade.
+
+**Esboço homilético**
+- **Título:** Diante do trono do Rei
+- **Proposição:** Porque oramos a um Pai que está nos céus e reina, devemos chegar ao trono com o espírito de quem está na corte do grande Rei.
+
+1. **O que é a verdadeira oração** — transação espiritual com Deus, não palavras nem só desejos.
+   - Precisa da obra do Espírito Santo, que dá vida à oração.
+   - Precisa de Cristo, o Sumo Sacerdote; orar sem Salvador é insultar a Deus.
+2. **Com reverência humilde e alegria devota** — ele é o Rei dos reis, o mais santo de todos.
+   - Familiaridade, sim; ousadia ímpia, não.
+   - Mas quem poderia estar na prisão está diante do trono: alegre-se e misture louvor à oração.
+3. **Com total submissão** — não vamos ditar o que Deus deve fazer.
+   - Pedir com insistência, mas sempre: "não como eu quero, mas como tu queres".
+4. **Com expectativas grandes** — você vem a um Rei; traga grandes pedidos.
+   - O soldado de Alexandre pediu muito, e o rei disse: "ele pediu a um rei".
+5. **Com firme confiança e sinceridade profunda** — duvidar do Rei é vergonha.
+   - Não brincar na oração nem repetir fórmulas vazias; Deus busca adoradores em espírito e em verdade.
+
+**Aplicações**
+- **Para a vida pessoal:** não fazer da oração da manhã e da noite uma forma repetida sem a alma; ir ao trono com uma causa real e pedir coisas grandes.
+- **Para a igreja:** quem ora em público fala com Deus, não para agradar os ouvidos dos irmãos.
+- **Apelo:** dobre os joelhos com reverência e alegria: "Vinde, adoremos e prostremo-nos" (Salmo 95:6).
+
+**Frase:** "Você está vindo a um rei; traga consigo grandes petições."
+
+---
+
+### Hebreus 5:12 — Você nunca irá crescer?
+
+*[Você nunca irá crescer? | C. H. Spurgeon e outros](https://www.youtube.com/watch?v=draqgTnoymE) · 29:11 · não é um sermão completo de Spurgeon: é uma coletânea de leituras devocionais curtas; o texto do título vem da leitura de Spurgeon "Seremos crianças para sempre?"*
+
+Coletânea de leituras de vários autores, sem esboço próprio: de Spurgeon, "Seremos crianças para sempre?" (Hebreus 5:12; o cristão que não cresce depois de anos é como um bebê eterno), "Ele deve ser uma imagem ambulante de Jesus" (1 João 2:6), "A infinita ternura de Jesus" (Isaías 40:11) e "Um jogo perigoso" (1 Tessalonicenses 5:22); de Thomas Boston, "Você estava mais apto a ser odiado" (Efésios 2:12); de Thomas Watson, "Uma vaidade irritante" (Mateus 6:13); e de Jonathan Edwards, "Olhe para cima" (Lucas 21:28).
+
+**Frase:** "Deus nos salve de uma vida que não cresce e de um crescimento que não é saudável." (Spurgeon)
 
 ---
 
@@ -4951,6 +5803,40 @@ Não é um sermão de Spurgeon: a narração lê um artigo devocional moderno so
 
 ---
 
+### Hebreus 6:17-20 — A âncora da alma
+
+*[Estabilidade mental, espiritual e moral | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=KAjF13PKxaA) · 31:35*
+
+**Ideia central:** A esperança do crente é uma âncora forjada pela promessa e pelo juramento de Deus, presa além do véu, onde Jesus entrou por nós.
+
+**Esboço homilético**
+- **Título:** Uma âncora segura e firme
+- **Proposição:** O que nos mantém firmes em qualquer tempestade não é nossa força, mas duas coisas imutáveis nas quais é impossível que Deus minta.
+
+1. **A âncora: duas coisas imutáveis** (v. 17-18)
+   - A promessa feita a Abraão: a semente (Cristo e os que creem) será abençoada.
+   - O juramento do Salmo 110: "tu és sacerdote para sempre, segundo a ordem de Melquisedeque".
+2. **O cabo: apossar-se da esperança** (v. 18)
+   - "Refugiar-se" e agarrar com força, como o guerreiro cuja mão grudava na espada.
+   - Podemos tomá-la porque foi posta diante de nós, como a mesa servida ao faminto.
+   - Uma fé dada por Deus para agarrar uma promessa dada por Deus: a corrente do mesmo metal da âncora.
+3. **A âncora nos segura** (v. 19)
+   - Nossa segurança depende de Deus nos segurar: "muito medo, mas nem um pouquinho de perigo".
+   - Sentimos a puxada, como o menino que não vê a pipa nas nuvens.
+   - Quanto mais o navio arrasta, mais fundo ela se crava: as provas aprofundam a esperança.
+4. **Além do véu, onde Jesus entrou** (v. 19-20)
+   - Sumo sacerdote eterno, com a obra consumada.
+   - Precursor que tomou posse do céu em nome dos redimidos e nos puxa para casa.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o problema for maior, crer mais firmemente; orar com a promessa: "Senhor, tu juraste, não podes voltar atrás".
+- **Para a igreja:** pregar um evangelho sólido; o povo provado não vive de "sopas ralas".
+- **Apelo:** quem não tem âncora, que fuja já para o refúgio da esperança, pois a tempestade vem.
+
+**Frase:** "Nossa segurança depende de Deus nos segurando e não de nós nos segurando nele."
+
+---
+
 ### Hebreus 6:18 — Forte consolação para os que fugiram para o refúgio
 
 *[Paredes protetoras da minha mente | Hebreus 6:18 | C. H. Spurgeon | Sermão 1352](https://www.youtube.com/watch?v=juHpK1qOY7Q) · 49:13 · Sermão nº 1352 (número dado pelo canal; confira)*
@@ -4981,6 +5867,36 @@ Introdução: Deus deu juramento e promessa contra a culpa desconfiada, o espant
 - **Apelo:** pecador consciente da culpa, olhe agora para Jesus; pela promessa e pelo juramento de Deus você estará eternamente seguro.
 
 **Frase:** "Se você tem o mais leve aperto de Cristo, Cristo tem um firme aperto de você."
+
+---
+
+### Hebreus 6:19 — A âncora da alma
+
+*[O Segredo de uma mente firme na fé | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=Dyj1nKpyqaE) · 21:44 · texto lido: Hebreus 6:17-20*
+
+**Ideia central:** Contra a moda de exaltar a dúvida, Deus deu ao seu povo uma esperança garantida por promessa e juramento, que segura a alma como uma âncora.
+
+**Esboço homilético**
+- **Título:** A âncora segura e firme
+- **Proposição:** Deus quer que seu povo tenha certeza, e por isso nos deu verdades imutáveis que prendem a alma a ele no meio das tempestades.
+
+1. **O valor da fé** — toda a criação, a Escritura e a providência existem para gerar e educar a fé.
+   - A fé é virtude e mãe de todas as virtudes: "o justo viverá pela fé".
+   - Fé é força: Lutero, crente vivo, abalou os comerciantes de tradições mortas.
+2. **O engano da "bem-aventurança da dúvida"** — a Escritura não elogia a incredulidade; ela não consola nem dá futuro.
+3. **Deus quer certeza** (vv. 17-18) — condescendendo com nossa fraqueza, jurou, dando um evangelho duplamente certificado.
+4. **Para que serve a âncora** (v. 19)
+   - Para não naufragar sob o vento de doutrina, a tentação e as provações.
+   - Para dar descanso e "grande ânimo", em vez de sermos jogados de um lado para outro.
+   - Para não perder o progresso feito nem voltar à terra de onde saímos.
+   - Para ter constância e ser útil a outros: o indiferente à verdade gera mais incredulidade.
+
+**Aplicações**
+- **Para a vida pessoal:** firmar-se nas verdades que o Espírito ensinou e dizer "isto eu sei", sem buscar a caridade que nasce da incerteza.
+- **Para a igreja:** cuidado com mestres que espalham dúvidas sob a fama de intelectuais; a firmeza na verdade é que forma os jovens e os fracos.
+- **Apelo:** quem nunca teve essa âncora lance-a hoje pela primeira vez na esperança posta em Cristo, e sinta pelo resto da vida a forte consolação.
+
+**Frase:** "A doutrina da bem-aventurança da dúvida é tão oposta ao evangelho quanto as trevas à luz."
 
 ---
 
@@ -5478,6 +6394,35 @@ Introdução: conhecer, guardar na memória e provar as promessas; "porque ele d
 
 ---
 
+### Hebreus 13:5 — Nunca, nunca te deixarei
+
+*[Guardados até o Fim | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=5xHljLz5opw) · 25:58 · o vídeo traz a introdução e a primeira das cinco partes anunciadas*
+
+**Ideia central:** "Porque ele disse" é a arma do crente; e o que Deus disse, com cinco negações no original, é que jamais desamparará os seus: eles são guardados até o fim.
+
+**Esboço homilético**
+- **Título:** A quíntupla segurança
+- **Proposição:** O que seria pior que o inferno, ser desamparado por Deus, nunca acontecerá a quem se apoia em Jesus.
+
+1. **"Porque ele disse"** — a força das promessas.
+   - Examinar as Escrituras: pode haver no molho a chave que abre a sua prisão.
+   - Guardar as promessas na memória e prová-las na experiência, como quem apresenta o cheque de Deus no balcão.
+   - A Palavra nutre as graças (contentamento, coragem, fé, paciência, oração) e mata o pecado.
+2. **Uma terrível condição: desamparado por Deus** (aquilo que é negado)
+   - Solidão completa, pior que o deserto, e total falta de força.
+   - Falta de qualquer amigo no céu, desesperança e agonia: Cristo provou isso na cruz ("Por que me abandonaste?").
+   - O resultado seria cair de mal a pior até a perdição; nenhum santo se sustenta sem a mão secreta de Deus.
+3. **As partes seguintes (só anunciadas no vídeo):** a promessa graciosa, as ocasiões em que foi dita, as confirmações e as conclusões. Spurgeon antecipa: onde Deus começa a boa obra, ele a continua, e o eleito é guardado até o fim, sem viver como lhe apraz.
+
+**Aplicações**
+- **Para a vida pessoal:** Ler a Bíblia procurando a promessa para o seu caso e marcar as que já se cumpriram na sua vida.
+- **Para a igreja:** Na solidão do ministério, quando não há amigo na terra, lembrar: "Não vos deixarei órfãos".
+- **Apelo:** Descansar a alma em Jesus e preferir a vontade soberana de Deus à própria vontade.
+
+**Frase:** "O livre-arbítrio é o deleite dos pecadores, mas a vontade de Deus é a glória dos santos."
+
+---
+
 ### Hebreus 13:8 — Jesus Cristo, o mesmo ontem, hoje e para sempre
 
 *[O Poder sustentador da minha Mente | C. H. Spurgeon | Sermão 848](https://www.youtube.com/watch?v=PVS56hNMx5Y) · 50:34 · Sermão nº 848 (número dado pelo canal; confira). Primeiro domingo de 1869, com o texto mandado por um vigário de Surrey.*
@@ -5507,6 +6452,72 @@ Introdução: conhecer, guardar na memória e provar as promessas; "porque ele d
 - **Apelo:** pecadores devem vir agora, exatamente como estão, ao Salvador que Deus ungiu.
 
 **Frase:** "Repetições sobre Jesus são melhores do que variedades sobre qualquer outro assunto."
+
+---
+
+### Hebreus 13:8 — O mesmo ontem, hoje e eternamente
+
+*[O Mesmo Ontem e Hoje e Eternamente | Sermão 170 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=EDaaHpz3-_g) · 42:40 · Sermão nº 170 (número dado pelo canal; confira)*
+
+**Ideia central:** Num mundo de mudanças, Jesus Cristo é a rocha imutável: na pessoa, no amor, na graça, no evangelho e nas ameaças.
+
+**Esboço homilético**
+- **Título:** A rocha que não muda
+- **Proposição:** Porque Cristo não muda, o crente pode descansar nele, imitá-lo na firmeza e o pecador deve temê-lo e vir a ele.
+
+1. **O texto exposto: Cristo é o mesmo** (sermão do primeiro domingo do ano).
+   - Na sua pessoa e atributos: sempre jovem, onisciente, puro, como em Cantares 5 e Apocalipse 1.
+   - Em relação ao Pai: sempre o Filho amado e o advogado que prevalece.
+   - Para o seu povo: ama hoje tanto quanto amará no céu.
+   - Para os pecadores: o que recebeu Spurgeon, Manassés e o ladrão ainda recebe.
+   - No ensino: o velho evangelho de Paulo, Calvino e Knox não precisa ser "atualizado".
+2. **Respostas ao "senhor Incredulidade"**.
+   - "Ontem tudo era sol, hoje é trevas": quem mudou foi você, não Cristo.
+   - "Os santos antigos tinham milagres e grandes pregadores": eles também sofreram, e cada geração lamentou a anterior.
+3. **Doces conclusões**.
+   - Pôr o coração e o tesouro nele, não nas coisas que passam.
+   - Ser também firme, como ele, sem altos e baixos.
+   - Alegrar-se: aconteça o que acontecer, o crente está seguro.
+4. **Uma triste verdade para os ímpios** — ele cumprirá as ameaças como cumpre as promessas.
+
+**Aplicações**
+- **Para a vida pessoal:** em perdas, doença e falência, firmar o pé da fé em Cristo; confiar-lhe os segredos e preocupações.
+- **Para a família:** como a menina que perguntou à mãe enlutada "Deus está morto?", lembrar aos que choram que Deus continua vivo.
+- **Para a igreja:** guardar o modelo das sãs palavras e pregar com "sonido certo", sem misturas que querem agradar a todos.
+- **Apelo:** "beijai o Filho": venha agora com seus pecados, creia no Senhor Jesus e será salvo.
+
+**Frase:** "Teologia não tem nada de novo, exceto aquilo que é falso."
+
+---
+
+### Hebreus 13:8 — O Cristo que não muda e o velho evangelho
+
+*[O velho Evangelho é o mesmo! | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=FYwn5whiU0o) · 23:17*
+
+**Ideia central:** Em meio às mudanças da vida e do mundo, Jesus Cristo permanece o mesmo em sua pessoa, diante do Pai, para o seu povo e em seu evangelho.
+
+**Esboço homilético**
+- **Título:** A rocha firme num mar que muda
+- **Proposição:** Porque Cristo é o mesmo ontem, hoje e eternamente, a fé tem onde lançar âncora e a igreja não precisa de outro evangelho.
+
+1. **Tudo muda ao nosso redor** — o ano trouxe pobreza, doença, luto e lágrimas; nações, terra e céus envelhecem.
+   - O texto é para o crente o que a terra firme é para o marinheiro cansado.
+2. **O mesmo em sua pessoa** (v. 8) — nós mudamos em força, conhecimento e santidade; ele não.
+   - O amado de Cantares 5 e o glorificado de Apocalipse 1:14-16: sem ruga, sempre acessível e gentil.
+3. **O mesmo diante do Pai** — o Filho amado antes dos mundos, no batismo, na cruz e na glória.
+   - Nosso advogado continua tão perto do coração do Pai como sempre.
+4. **O mesmo para o seu povo** — o que nos amou quando não o amávamos ainda está cheio para os vazios.
+   - A fonte ainda purifica; o guarda-roupa da justiça não está vazio.
+5. **O mesmo em seu ensino** — o evangelho não evolui com a época.
+   - A verdade de Paulo, Crisóstomo, Calvino e Knox é a que se deve pregar hoje; em teologia, só o falso é novo.
+   - Promessas e ameaças permanecem sem mudança.
+
+**Aplicações**
+- **Para a vida pessoal:** depois de um ano de perdas, lançar a âncora da esperança na imutabilidade de Cristo, e não nas coisas que passam.
+- **Para a igreja:** pregar com clareza toda a verdade bíblica, sem misturas para agradar a todos, e sem polir a doutrina ao gosto do tempo.
+- **Apelo:** almas culpadas, corram para Cristo; o dia gracioso do evangelho ainda permanece.
+
+**Frase:** "Teologia não tem nada de novo, exceto aquilo que é falso."
 
 ---
 
@@ -5575,6 +6586,38 @@ Introdução: conhecer, guardar na memória e provar as promessas; "porque ele d
 - **Apelo:** recebei as provações com alegria, levai-as a Deus e deixai a perseverança completar a sua obra.
 
 **Frase:** "A aflição é a pedra que o nosso Senhor Jesus lança à testa do nosso gigante orgulho."
+
+---
+
+### Tiago 1:18 — Segundo a sua vontade, ele nos gerou
+
+*[Deus não me Deve Nada | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=HlSxIv_NyUs) · 12:48 · a narração cita antes 1 Pedro 1:23, mas o texto retomado e explicado é Tiago 1:18*
+
+**Ideia central:** O novo nascimento é privilégio dos filhos de Deus, fruto da sua vontade soberana e operado pelo Espírito por meio da palavra da verdade.
+
+**Esboço homilético**
+- **Título:** Nascidos pela vontade e pela Palavra
+- **Proposição:** Deus não nos deve nada; se nascemos de novo, foi porque Ele quis, e usou o evangelho da cruz para isso.
+
+1. **A fonte: a vontade soberana de Deus** — "segundo a sua vontade".
+   - Tudo o que podemos reclamar de Deus é justiça, isto é, castigo.
+   - "Terei misericórdia de quem me aprouver" (Romanos 9:15); essa verdade alegra quem crê.
+   - Deus nos amou mortos em pecados e antes de O buscarmos.
+2. **O privilégio: nascer de novo** — "ele nos gerou".
+   - O segundo nascimento é obra de Deus tão grande quanto o primeiro.
+   - Ninguém entra no céu sem ele, por melhor que viva (João 3:7).
+   - Quem duvida, ore: "sonda-me, ó Deus".
+3. **O meio: a palavra da verdade**
+   - Nem a pregação sem o Espírito, nem o Espírito sem a Palavra: o que Deus uniu não se separa (Hebreus 4:12).
+   - A palavra que regenera é a doutrina da cruz; a lei humilha, mas não dá vida (2 Coríntios 5:19).
+   - Tirar o sangue do evangelho é deixá-lo sem evangelho (1 João 1:7).
+
+**Aplicações**
+- **Para a vida pessoal:** quem nasceu de novo, agradeça e humilhe-se; quem não, saiba que boa conduta não abre a porta do céu.
+- **Para a igreja:** como não sabemos quem são os eleitos, pregar a todos que Cristo foi o substituto dos culpados.
+- **Apelo:** olhar para trás com gratidão e esperança pelo que Deus fez ao nos gerar pela palavra.
+
+**Frase:** "O nosso segundo nascimento é uma obra de Deus tão grande quanto o nosso primeiro nascimento."
 
 ---
 
@@ -6040,6 +7083,39 @@ Não é um sermão de Spurgeon: apesar do título, a narração é uma meditaç�
 
 ---
 
+### 2 Pedro 3:18 — Crescei na graça
+
+*[Como se manter firme todo o tempo | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=mHEgA60CAos) · 24:08 · o vídeo traz só a primeira parte do sermão ("observações sobre o crescimento na graça em geral")*
+
+**Ideia central:** O jeito de não cair da própria firmeza é seguir crescendo na graça e no conhecimento de Cristo.
+
+**Esboço homilético**
+- **Título:** Firme porque em movimento
+- **Proposição:** O crente se mantém firme progredindo, como o pião que só fica de pé enquanto gira (vv. 17-18).
+
+1. **Em que sentido não há crescimento na graça** — no favor de Deus.
+   - Desde que creu, o crente está eleito, justificado e completo em Cristo; Deus não o amará mais nem menos.
+   - O texto não fala do crescimento da graça, mas do nosso crescimento nela: estamos no mar e crescemos dentro dele.
+2. **Há, porém, desenvolvimento da graça em nós** — santificação progressiva.
+   - Existem graus: grande fé e pequena fé, grande amor e pequeno amor, ministros mais ou menos avançados.
+3. **O crescimento não se mede por anos**.
+   - Uns crescem mais numa hora com o Espírito do que outros em anos.
+   - Davi, Ló e Pedro caíram já maduros: nenhuma idade garante segurança.
+4. **Nem pelos sentimentos**.
+   - A chama da palha passa, as brasas aquecem mais; muitas plantas de Deus crescem melhor no escuro.
+   - Estamos em Cristo pela fé, não pelos sentimentos.
+5. **Nem pelo muito trabalho exterior**.
+   - Muita atividade pública pode esconder pouca devoção particular; o crescimento tem mais a ver com oração, meditação e adoração.
+
+**Aplicações**
+- **Para a vida pessoal:** guardar a oração secreta e a leitura da Bíblia; não usar o desânimo dos sentimentos como medida da vida espiritual.
+- **Para a igreja:** não desprezar o jovem convertido nem confiar na idade dos mais velhos; quem serve muito vigie o próprio vinhedo.
+- **Apelo:** que Deus conceda aos irmãos crescer na graça e no conhecimento de Jesus.
+
+**Frase:** "A maneira de manter-se firme é seguir em frente."
+
+---
+
 ### 1 João 1:7 — Andando na luz
 
 *[Andando na Luz - 1 João 1:7 | Charles Spurgeon | Sermão nº 663](https://www.youtube.com/watch?v=KwErHTFxGdA) · 47:45 · Sermão nº 663 (número dado pelo canal; confira)*
@@ -6162,6 +7238,70 @@ Não é um sermão de Spurgeon: apesar do título, a narração é uma meditaç�
 
 ---
 
+### 1 João 4:19 — Nós o amamos porque ele nos amou primeiro
+
+*[Quero voltar ao Primeiro Amor | Sermão nº 229 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=XPePJ0xPkyY) · 43:34 · Sermão nº 229 (número dado pelo canal; confira) · pregado em 19 de dezembro de 1858, no Music Hall dos Royal Surrey Gardens*
+
+**Ideia central:** Todo amor verdadeiro a Deus nasce do amor dele por nós, alimenta-se desse amor e se prova no serviço a Cristo e ao seu povo.
+
+**Esboço homilético**
+- **Título:** A origem, o alimento e a prova do amor
+- **Proposição:** Só amamos a Deus porque ele nos amou primeiro, e esse mesmo amor sustenta e move a nossa vida.
+
+1. **O pai do amor** — o amor a Deus não nasce da natureza nem do livre-arbítrio, mas da graça.
+   - Contemplar a criação gera admiração, não amor salvador.
+   - Nenhum cristão, falando da própria experiência, diz que buscou a Deus sozinho: Jesus o buscou.
+2. **O alimento do amor** — aquilo que gerou o amor é o que o nutre.
+   - Primeiro, o leite dos favores recebidos; depois, amar a Cristo porque ele merece.
+   - Amor frio se cura voltando ao lugar onde nasceu: o Getsêmani e a cruz.
+   - Voar até a eleição eterna, à providência no deserto e à promessa de que nada nos separará (Rm 8:38-39).
+3. **A caminhada do amor** — quem ama a Cristo ama a sua noiva e os seus filhos.
+   - Amar toda a igreja, não só a nossa parte do corpo.
+   - Alimentar os pobres, restaurar o irmão caído e dar ao tesouro da igreja (Mt 25:40).
+4. **As duas provas que Cristo venceu** — a exaltação e o sofrimento.
+   - Na glória ele não se envergonha de nós; muitos esfriam quando enriquecem.
+   - Na cruz ele não nos renegou; nós recuamos diante de uma zombaria.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o amor esfriar, voltar à cruz em meditação, em vez de procurar sentimentos novos.
+- **Para a família:** usar a prosperidade para receber os pobres, e não para se afastar deles.
+- **Para a igreja:** orar e se alegrar pelo avanço de outras igrejas fiéis, amando todo o povo de Cristo.
+- **Apelo:** firmar diante de Deus que, na pobreza ou na riqueza, na vida ou na morte, somos do Senhor.
+
+**Frase:** "Não há amor verdadeiro no coração senão aquele que vem de Deus."
+
+---
+
+### 1 João 4:19 — Nós o amamos porque ele nos amou primeiro
+
+*[Amor | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=pRB_DyL7XXU) · 29:37*
+
+**Ideia central:** O nosso amor a Deus nasce do amor dele por nós, alimenta-se dele e se prova no cuidado com o povo de Cristo.
+
+**Esboço homilético**
+- **Título:** O alimento e o caminhar do amor
+- **Proposição:** Quem se alimenta do amor de Deus aprende a amar a Cristo na sua igreja, mesmo na riqueza e no sofrimento.
+
+1. **O alimento do amor** — o amor se alimenta de amor.
+   - No começo, a lembrança grata das misericórdias recebidas; depois, a comunhão com Cristo, digno de ser amado.
+   - O amor doente sara onde nasceu: no Getsêmani, no pretório e na cruz.
+   - Exercitado, ele voa à eternidade (eleição), revê a jornada no deserto e olha para o futuro: nada nos separará (Rm 8:38-39).
+2. **O caminhar do amor** — o que faríamos se Cristo voltasse à terra?
+   - Amar a sua noiva, a igreja inteira, e não só a nossa parte dela.
+   - Alimentar os seus pobres (Mt 25:40), lavar os seus pés restaurando o caído, encher a sua mão com ofertas.
+3. **Duas provas que o amor de Cristo venceu**.
+   - A exaltação: na glória, ainda nos chama irmãos; muitos esfriam ao enriquecer.
+   - O sofrimento: na cruz nunca pensou em nos renegar; e nós recuamos diante de uma zombaria?
+
+**Aplicações**
+- **Para a vida pessoal:** quando o amor esfriar, voltar à cruz; não deixar que a riqueza ou a vida social tirem o tempo de oração e de culto.
+- **Para a igreja:** amar todo o povo de Cristo, também de outras denominações; socorrer os pobres e buscar os que caíram.
+- **Apelo:** declarar diante de Deus que, na pobreza ou na riqueza, na dor ou na morte, você é e sempre será do Senhor.
+
+**Frase:** "Quando eu tinha um xelim na bolsa, tinha um coração de guinéu; agora tenho um coração de xelim." (dito de uma irmã citada no sermão)
+
+---
+
 ### 1 João 5:4-5 — Vença o mundo
 
 *[Vença o Mundo - 1 João 5:4-5 | Charles Spurgeon | Sermão 2757](https://www.youtube.com/watch?v=Anr9RxRRlXU) · 48:55 · Sermão nº 2757 (número dado pelo canal; confira)*
@@ -6190,6 +7330,74 @@ Não é um sermão de Spurgeon: apesar do título, a narração é uma meditaç�
 - **Apelo:** você não pode endireitar-se sozinho, como navio tombado; chegue ao fim de si mesmo, pare de confiar nos seus méritos e confie em Deus revelado em Cristo.
 
 **Frase:** "Ou o mundo deve vencer-nos, ou então devemos vencer o mundo."
+
+---
+
+### 1 João 5:4 — Nascidos de Deus, vencedores do mundo
+
+*[A Capa da Religião | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=9IN8vYxe2H4) · 25:24 · a narração diz "1 João 1:4", mas o texto lido é 1 João 5:4 · sermão da juventude de Spurgeon (ele diz estar "no início de meus vinte e poucos anos"), pregado em Exeter Hall*
+
+**Ideia central:** O novo nascimento é uma mudança real, sobrenatural e permanente, e quem nasceu de Deus vence o mundo pela fé.
+
+**Esboço homilético**
+- **Título:** O grande nascimento e a grande vitória
+- **Proposição:** Não é a capa exterior da religião que salva, mas um coração novo, dado por Deus, que pela fé vence o mundo.
+
+1. **O que o novo nascimento não é** — não acontece por algumas gotas de água no bebê.
+   - A regeneração batismal deixa o lutador bêbado "nascido de novo": isso só serve ao diabo.
+   - Pregar a necessidade de nascer de novo (Jo 3:5) desagrada, mas é a verdade.
+2. **O que é nascer de novo**
+   - Misterioso como o vento (Jo 3:8), mas sentido e experimentado.
+   - Sobrenatural: não é largar a bebida ou mudar de igreja, mas uma nova natureza que só Deus dá.
+   - Permanente: quem Deus começou, completa; o filho de Deus pode cair, mas não peca em paz (Sl 32; 1Jo 3:9).
+3. **A vitória que vence o mundo: a nossa fé**
+   - A razão é uma vela, a fé é um sol; a razão é espada de madeira.
+   - Todo grande feito nasce da fé; a fé espiritual traz o poder emprestado de Deus.
+4. **Como a fé vence: o semelhante contra o semelhante**
+   - Vence o medo do mundo com o temor de Deus, e as esperanças do mundo com a esperança da glória.
+   - Vence o exemplo do mundo com o exemplo de Cristo, e a amizade do mundo com o amor de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** não confiar em Bíblia debaixo do braço nem em hábitos melhores: perguntar se houve um coração novo.
+- **Para a igreja:** precisamos de uma piedade que se veja na segunda-feira e no quarto de oração, não só no domingo.
+- **Apelo:** "Convertei-vos, convertei-vos; por que haveis de morrer?" (Ez 33:11); pedir a Deus a fé que vence o mundo.
+
+**Frase:** "Não é consertar o vaso, é quebrar e fazer de novo."
+
+---
+
+### 1 João 5:4 — A vitória que vence o mundo
+
+*[Satanás em seu trono manchado de sangue | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=tFBxsLw5EqA) · 26:24 · a narração diz "1 João 1:4", mas o texto é 1 João 5:4 · parece ser outra parte do mesmo sermão do vídeo "A Capa da Religião" (cita Wellington "recém-falecido", 1852); conferir*
+
+**Ideia central:** O evangelho do amor declara guerra, e o crente nascido de Deus vence o mundo em todas as suas formas: quando ele manda, ameaça, sorri ou aprisiona.
+
+**Esboço homilético**
+- **Título:** A vitória das vitórias
+- **Proposição:** Pela fé, o filho de Deus vence o mundo, que muda de forma mas nunca deixa de atacar.
+
+1. **Guerra numa carta de amor** — onde há luz, as trevas precisam ser expulsas.
+   - Satanás está em seu trono manchado de sangue; Cristo trouxe espada (Mt 10:34-35).
+   - Alexandre conquistou a terra, mas o mundo o venceu por dentro.
+2. **Uma luta da alma, por toda a vida** — não é passeio de cavaleiro nem semana de recruta.
+   - O mundo é como um camaleão: derrotado numa forma, ataca em outra (Sl 27:1).
+3. **Vencer o mundo como legislador** — os costumes da maioria.
+   - Peixe morto desce com a correnteza; só o vivo nada contra ela.
+   - Fazer o que é certo, ainda que sozinho; levar o evangelho para o balcão e o escritório.
+4. **Vencer o mundo que ameaça e o mundo que sorri**
+   - Diante da calúnia e da perseguição: "ceder jamais", como Lutero.
+   - O mundo sorridente é pior: Madame Bolha, de Bunyan; tiramos a capa no calor, não no frio.
+   - Elogio ou desprezo, o crente dá a honra a Deus (Sl 18:33).
+5. **Vencer o mundo carcereiro** — na aflição, ele oferece a chave da desonestidade.
+   - "Foi meu Pai quem me pôs aqui; não sairei por trapaça."
+   - Costureiras pobres que resistiram à imoralidade; homens que recusaram riqueza ilícita.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar diante de cada costume "isto é certo ou errado?", e não "todo mundo faz?".
+- **Para a igreja:** ser povo separado também nos negócios, sem orar no culto e trapacear na loja.
+- **Apelo:** confiar no Senhor para resistir ao mundo que ameaça e ao que bajula: "esta é a vitória, a nossa fé".
+
+**Frase:** "Só peixes vivos nadam contra a corrente."
 
 ---
 
@@ -6730,6 +7938,71 @@ Não é um sermão de Spurgeon: apesar do título, a narração é uma meditaç�
 - **Apelo:** pecador, esconda-se nas feridas de Jesus, para que ele não seja para você o Amém da condenação.
 
 **Frase:** "Jesus é o cristianismo. Jesus é a palavra de Deus; confie nele e você não duvidará mais."
+
+---
+
+### Apocalipse 3:14 — Cristo, o Amém de Deus
+
+*[Quando Deus diz Amém | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=_Z6xVnahn-Y) · 27:16 · a narração anuncia "Apocalipse 3:1", mas o texto é "o Amém" de Apocalipse 3:14; o vídeo traz só a primeira parte do sermão*
+
+**Ideia central:** Jesus é o "sim" definitivo de Deus: nele os propósitos, as profecias, a lei e as promessas divinas ficam firmes.
+
+**Esboço homilético**
+- **Título:** O Amém de Deus
+- **Proposição:** Em Cristo, Deus põe o seu "assim seja" em tudo o que planejou, prometeu e ameaçou.
+
+1. **O sentido da palavra Amém** — afirmação, consentimento e pedido.
+   - Afirmação: o "em verdade, em verdade" de Jesus.
+   - Consentimento: o povo no Ebal e no Gerizim; pedido: o "assim seja" no fim da oração (antes dito por toda a igreja).
+2. **Cristo, o Amém aos propósitos, às profecias e às figuras** — o plano eterno ficou firme com a dádiva do Filho.
+   - O menino de Belém confirma que os profetas não mentiram.
+   - Na cruz ("Está consumado") os sacrifícios do templo ganham substância.
+3. **Cristo, o Amém à lei de Deus** — mais solene que o Sinai.
+   - No Getsêmani e no Calvário o Pai disse "amém" à maldição sobre o Substituto.
+   - Ali se vê como Deus odeia o pecado: "não poupou o seu próprio Filho".
+4. **Cristo, o Amém às promessas e ao fim dos tempos** — "nele são sim e amém" (2Co 1:20).
+   - A ressurreição e a entronização garantem as bênçãos a todos os que estão nele.
+   - No juízo ele dirá "vinde, benditos" e confirmará também as ameaças contra os ímpios.
+
+**Aplicações**
+- **Para a vida pessoal:** orar com confiança, porque nossas orações chegam ao trono com o Amém de Cristo; levar a sério o pecado que custou tanto ao Filho.
+- **Para a igreja:** recuperar, com ordem e reverência, o "amém" de toda a congregação no fim da oração pública.
+- **Apelo:** que Cristo nunca seja para você o Amém da condenação; esconda-se nas feridas de Jesus e encontre nele todas as bênçãos.
+
+**Frase:** "Se você deseja ver como Deus odeia o pecado, deve vê-lo caçar esse pecado no abrigo que ele procurou em seu próprio Filho."
+
+---
+
+### Apocalipse 3:14 — Cristo, o Amém
+
+*[Como a Oração nos Conforta? | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=ID1lQzT4cCk) · 27:16 · das três partes anunciadas (o Amém em relação a Deus, em si mesmo e a nós), a narração desenvolve a primeira*
+
+**Ideia central:** Jesus é o "Amém" de Deus: nEle o Pai confirma os seus propósitos, profecias, figuras, a sua lei e todas as promessas da aliança.
+
+**Esboço homilético**
+- **Título:** O Amém de Deus
+- **Proposição:** Tudo o que Deus decretou, prometeu e ameaçou recebe em Cristo o seu "assim seja", e por isso podemos orar com confiança.
+
+1. **O que significa "amém"**
+   - Afirmação: o "em verdade, em verdade" de Jesus.
+   - Consentimento: a mulher da água do ciúme (Números 5:22), o povo em Ebal e Gerizim, Neemias.
+   - Petição: o amém no fim da oração; a igreja antiga dizia-o como um trovão.
+2. **Cristo, o Amém dos propósitos, das profecias e das figuras**
+   - O plano eterno de redenção só se firmou com a dádiva do Filho, o Cordeiro morto antes da fundação do mundo.
+   - Em Belém Deus selou as profecias; na cruz, "está consumado", terminam as sombras levíticas.
+3. **Cristo, o Amém da majestade da lei**
+   - Mais solene que o Sinai: "desperta, ó espada, contra o meu companheiro".
+   - No Getsêmani, no escárnio e no madeiro, Deus disse amém à maldição; ali se vê quanto Ele odeia o pecado.
+4. **Cristo, o Amém das promessas e do fim**
+   - "Todas as promessas de Deus têm nele o sim e o amém"; quem não poupou o Filho dará tudo com Ele.
+   - Na ressurreição, na ascensão e no juízo: "vinde, benditos" e "apartai-vos" sairão da boca do mesmo Jesus.
+
+**Aplicações**
+- **Para a vida pessoal:** orar com ousadia, porque o amém de Cristo dá força às nossas súplicas.
+- **Para a igreja:** recuperar, com ordem e sabedoria, o amém da congregação no fim da oração pública.
+- **Apelo:** que Cristo nunca seja para você o amém das ameaças; esconda-se nas suas feridas e ache nele o sim de todas as bênçãos.
+
+**Frase:** "Jeová não considera o pecado uma ninharia."
 
 ---
 

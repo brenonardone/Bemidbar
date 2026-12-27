@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*113 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*130 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -10,8 +10,12 @@
 - Isaías 2:22 — Deixai de confiar no homem
 - Isaías 5:18 — Cordas de falsidade que viram cordas de carro
 - Isaías 5:18 — Como o pecado domina o homem
+- Isaías 5:18 — Cordas de falsidade que viram cordas de carro
+- Isaías 5:18 — A carga que cresce e o Libertador
 - Isaías 22:23-25 — O prego firmado em lugar firme
 - Isaías 26:9 — Com minha alma te desejei de noite
+- Isaías 26:9 — Os maiores santos têm as suas noites
+- Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
 - Isaías 33:20-23 — A tenda que não será removida
 - Isaías 35:3 — Fortalecei as mãos fracas
 - Isaías 35:3 — Fortalecei as mãos fracas
@@ -28,12 +32,15 @@
 - Isaías 43:10 — Vós sois as minhas testemunhas
 - Isaías 45:19 — Dez razões por que Deus ouvirá a sua oração
 - Isaías 45:19 — "Não disse: buscai-me em vão"
+- Isaías 45:19 — "Não disse: buscai-me em vão"
 - Isaías 45:22 — Olhem para mim e sejam salvos
 - Isaías 48:10 — Escolhido na fornalha da aflição
+- Isaías 48:10 — Escolhidos na fornalha da aflição
 - Isaías 50:10 — Seguindo Jesus nas trevas
 - Isaías 50:10 — Quando o filho da luz anda nas trevas
 - Isaías 51:12-13 — Medos desnecessários
 - Isaías 52:2 — Um chamado aos deprimidos
+- Isaías 53:5 — Pelas suas pisaduras fomos sarados
 - Isaías 53:10 — O prazer do Senhor prosperará em sua mão
 - Isaías 53:10 — A agonia do Salvador
 - Isaías 54:1 — Canta, ó estéril
@@ -41,9 +48,15 @@
 - Isaías 55:8-9 — Deus não perdoa como nós
 - Isaías 55:8-9 — Os pensamentos de Deus mais altos que os nossos
 - Isaías 55:13 — Em lugar do espinheiro, o cipreste
+- Isaías 57:18 — Vejo os seus caminhos e o sararei
+- Isaías 57:18 — Eu vi os seus caminhos e o sararei
+- Isaías 57:18 — Um Deus que vê tudo e ainda assim cura
+- Isaías 57:18 — Eu vi os seus caminhos e o sararei
 - Isaías 59:9 — Esperamos pela luz, mas vieram trevas
 - Isaías 61:1 — Enviado para curar os quebrantados de coração
 - Isaías 61:3 — Beleza em vez de cinzas
+- Isaías 61:3 — Beleza em vez de cinzas
+- Isaías 61:3 — De onde vem a beleza em vez de cinzas
 - Isaías 62:6-7 — Não deem descanso a Deus
 - Isaías 64:3 — Ore e espere maravilhas
 - Isaías 64:6-8 — Todos nós somos como o imundo
@@ -82,9 +95,12 @@
 - Ezequiel 16:54 — Quando o povo de Deus consola os pecadores no pecado
 - Ezequiel 35:10 — O Senhor estava ali
 - Ezequiel 36:26 — O coração de carne
+- Ezequiel 36:26 — Um coração novo, não um coração remendado
 - Ezequiel 36:31 — Ter nojo de si mesmo
+- Ezequiel 36:32 — Não é por amor de vós que eu faço isto
 - Ezequiel 36:37 — A oração, prelúdio da bênção
 - Ezequiel 37:9 — O sopro que dá vida aos ossos secos
+- Daniel 3:25 — Quatro homens soltos no meio do fogo
 - Daniel 3:25 — Quatro homens soltos no meio do fogo
 - Daniel 4:34-35 — O Deus que vive e reina para sempre
 - Daniel 6:10 — Daniel de joelhos, como costumava fazer
@@ -119,6 +135,7 @@
 - Zacarias 7:5-6 — Foi para mim que jejuastes?
 - Zacarias 12:10 — Olharão para aquele a quem traspassaram
 - Malaquias 3:6 — A imutabilidade de Deus
+- Malaquias 3:6 — O Deus que não muda
 
 ---
 
@@ -246,6 +263,70 @@
 
 ---
 
+### Isaías 5:18 — Cordas de falsidade que viram cordas de carro
+
+*[Quando um Pecado Específico te Prende | C. H. Spurgeon](https://www.youtube.com/watch?v=FC_5Uku_OfY) · 26:02*
+
+**Ideia central:** O pecado prende com fios finos de vaidade que, se não forem rompidos cedo, se tornam cordas grossas de carroça, e o homem fica atrelado à carga da sua iniquidade.
+
+**Esboço homilético**
+- **Título:** Rompa o fio antes que vire corda
+- **Proposição:** Motivos fracos e hábitos pequenos escravizam a alma; é preciso quebrá-los enquanto são fios, buscando em Cristo a libertação.
+
+1. **O "ai" de Deus é uma advertência de amor** — melhor que as congratulações do diabo.
+   - O texto: laços que parecem frágeis, mas, quando se tenta quebrá-los, são cordas de carro.
+2. **A frivolidade e o ceticismo** — duas cordas da mente.
+   - O jovem que brincava com o evangelho e só notava os erros do pregador virou escarnecedor.
+   - O espírito que só questiona e nunca quer resposta termina ateu prático: "use a peneira, mas beba o leite".
+3. **A aversão ao sério e o medo dos amigos** — duas cordas do coração.
+   - Quem aceita ir ao culto, mas não quer pensar, arrepender-se nem orar.
+   - O jovem envergonhado de ser visto na igreja, que peca para agradar os companheiros.
+4. **Os maus hábitos e a falsa segurança** — duas cordas da vida.
+   - "Só meio copo": o pequeno gole vira escravidão, como a geada fina que vira gelo de mármore.
+   - O pecador acostumado ao perigo dorme como o cão do ferreiro sob as faíscas.
+
+**Aplicações**
+- **Para a vida pessoal:** identificar e nomear o seu pecado específico e rompê-lo agora, enquanto é fio; não brincar com uma cobra, mesmo pequena.
+- **Para a família:** cuidar dos jovens criados na igreja, para que a brincadeira com as coisas santas e a pressão dos amigos não os prendam.
+- **Para a igreja:** não temer o exame da Palavra, mas não alimentar o espírito de cavilação.
+- **Apelo:** que o Espírito Santo o leve a tocar a cruz e encontrar nela o poder que liberta.
+
+**Frase:** "Os ais de Deus são melhores do que as congratulações do diabo."
+
+---
+
+### Isaías 5:18 — A carga que cresce e o Libertador
+
+*[Um Verme está Roendo teu Coração | C. H. Spurgeon](https://www.youtube.com/watch?v=xfpgVU3BSz4) · 21:23 · mesmo sermão de Isaías 5:18, outra parte*
+
+**Ideia central:** Quem continua atrelado ao carro do pecado vê a carga crescer e a estrada piorar, até ser esmagado por ela; mas Jesus, que foi amarrado por nós, e o Espírito Santo podem cortar as cordas hoje.
+
+**Esboço homilético**
+- **Título:** Fora dos arreios
+- **Proposição:** O pecado escraviza cada vez mais, mas há esperança certa até para o mais preso: Cristo liberta quem confia nele.
+
+1. **A miséria presente do pecado** — "um verme está roendo o seu coração".
+   - A alegria dos ímpios é como estalo de gravetos sob a panela: barulho e cinzas.
+2. **O peso que aumenta** — a cada trecho, mais pacotes na carroça.
+   - A estrada piora com os anos: na velhice o cálice chega à borra.
+   - Chega o dia em que a carga atropela o cavalo, como a carroça na ladeira; a bebida passa a consumir o homem.
+3. **A esperança em Cristo** — Jesus veio salvar o seu povo dos seus pecados.
+   - O velho cavalo de aluguel que não tiravam dos arreios: Cristo faz uma nova criatura ("eu não sou mais Agostinho").
+   - Ele foi amarrado no Getsêmani e pregado na cruz para nos soltar; sua substituição é a nossa libertação.
+4. **O Espírito Santo e o testemunho de Spurgeon** — há um Ser que restaura o caído.
+   - O Espírito habita no coração quebrantado e espera para purificar.
+   - Aos 15 anos, Spurgeon sentia uma carga imóvel; veio "aquele que usava uma coroa de espinhos", e o peso desapareceu.
+
+**Aplicações**
+- **Para a vida pessoal:** "pisar no freio" hoje; não adiar, porque cada hora de pecado endurece o coração.
+- **Para a vida pessoal:** quem pensa que é tarde demais, depois de anos preso, confie em Jesus: há certeza de salvação.
+- **Para a igreja:** o pregador fala claro contra os pecados comuns, sem medo de ofender, porque deseja ver todos salvos.
+- **Apelo:** dê um passo para fora de si e entre em Cristo; peça a Jesus que, com a mão perfurada, rompa os seus laços.
+
+**Frase:** "Há apenas um passo entre sua miséria e a música: o passo para fora de si e para dentro de Cristo."
+
+---
+
 ### Isaías 22:23-25 — O prego firmado em lugar firme
 
 *[Você Está Pendurado em Cristo? - Isaías 22:23-25 | Charles Spurgeon | Sermão nº 3402](https://www.youtube.com/watch?v=AS3lrxbu_2Y) · 40:47 · Sermão nº 3402 (número dado pelo canal; confira)*
@@ -309,6 +390,74 @@
 - **Apelo:** não deixar para amanhã, que "é uma ilha imaginária"; crer hoje que Cristo veio salvar pecadores.
 
 **Frase:** "Quando o homem diz 'eu nunca duvido', é hora de duvidarmos dele."
+
+---
+
+### Isaías 26:9 — Os maiores santos têm as suas noites
+
+*[Os maiores Santos têm suas Noites | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=hsDntARRe50) · 26:10*
+
+**Ideia central:** O cristão passa por noites escuras, mas a vida nova se mostra justamente nelas, no desejo por Deus.
+
+**Esboço homilético**
+- **Título:** Com minha alma te desejei de noite
+- **Proposição:** Nas noites da alma o crente não tem tudo, mas tem o desejo por Deus, e isso é prova da graça.
+
+1. **O cristão nem sempre tem sol** — os melhores santos têm noites.
+   - A alegria do começo era cuidado de estufa para a planta nova; o soldado forte vai para a batalha.
+   - Noite sobre toda a igreja, quando a Palavra é retida e se ensinam tradições.
+   - Noite das perdas temporais: negócios, luto, o ímpio que prospera (Sl 73).
+   - Noite do espírito: dúvidas da salvação, medo de ser hipócrita.
+2. **A vida nova mantém a esperança na noite** — a noite é o teste.
+   - Há um evangelho "de pantufas de prata", só para os dias de hosana (Demas).
+   - O rouxinol se distingue porque canta de noite; as estrelas só aparecem quando o sol se põe.
+3. **Na noite o cristão só quer o seu Deus** — os outros desejos se calam.
+   - Como o marinheiro na tempestade, que só pensa no porto.
+   - Como a criança no escuro, que só chama pelos pais.
+4. **Às vezes tudo o que o santo pode fazer é desejar** — a testemunha que resta.
+   - As obras e a comunhão parecem caladas, mas fica: "eu te desejei".
+
+**Aplicações**
+- **Para a vida pessoal:** não concluir que deixou de ser filho porque está no escuro; guardar este texto "num pequeno frasco" para o dia do cansaço e pleiteá-lo diante do trono.
+- **Para a igreja:** orar pelas épocas em que a pregação da Palavra se apaga; os fortes não devem rir do crente fraco, pois logo podem precisar do mesmo consolo.
+- **Apelo:** mesmo sem outras evidências, leve a Deus o seu desejo: "com minha alma te desejei de noite".
+
+**Frase:** "É melhor ter as tristezas de um cristão do que as alegrias de um mundano."
+
+---
+
+### Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
+
+*[Comendo o Pão da Ansiedade | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=FUXIam2Ut7I) · 29:06*
+
+**Ideia central:** O homem foge de Deus e come o pão da ansiedade, mas o Senhor espera para ser gracioso e responde a quem clama.
+
+**Esboço homilético**
+- **Título:** Clame, e ele responderá
+- **Proposição:** Seja qual for a aflição, o caminho sábio é voltar-se para Deus, que é muito misericordioso com quem clama.
+
+1. **A loucura do homem afastado de Deus** — busca o Egito, os carros e os cavalos.
+   - Troca de confiança em confiança, é enganado e volta à mesma loucura.
+   - A aflição sozinha não o leva a Deus (como Acaz); só a graça o constrange.
+2. **Ao aflito por provações temporais** — negócios, saúde, um querido doente.
+   - Não culpar a Deus, não se desesperar nem buscar saída pelo pecado.
+   - Deus pode tirar, prevenir ou dar força para suportar: "no sossego e na confiança estará a vossa força".
+3. **Ao pecador perturbado pelo pecado**.
+   - Não se entregar ao desespero nem à mentira de "aproveitar enquanto pode".
+   - Ainda é o dia da salvação; o Pai recebe o pródigo sem penitências.
+4. **Ao desviado que se afastou do Senhor**.
+   - Pecou contra muita luz e muito amor, mas ouve: "voltai, ó filhos rebeldes".
+   - "Como te deixaria, ó Efraim?" (Os 11:8).
+5. **Ao crente em trevas e medo do futuro**.
+   - Não consultar a própria força, mas voltar com confiança de criança.
+   - O caminho de escape vem com a tentação; "não andeis ansiosos de coisa alguma".
+
+**Aplicações**
+- **Para a vida pessoal:** em vez de remoer a ansiedade de madrugada, abrir o coração diante de Deus em oração por tudo.
+- **Para a igreja:** buscar com amor os desviados, que entristecem os santos e os pastores, chamando-os de volta.
+- **Apelo:** levante-se e vá ao Pai por Jesus Cristo; ele será muito gracioso com a voz do seu clamor.
+
+**Frase:** "Ele não irá repreendê-lo por suas andanças, mas tirará seus trapos e colocará o melhor manto."
 
 ---
 
@@ -832,6 +981,41 @@
 
 ---
 
+### Isaías 45:19 — "Não disse: buscai-me em vão"
+
+*[Quem busca, encontra; quem pede, recebe | C. H. Spurgeon](https://www.youtube.com/watch?v=9GzNZDqWABg) · 39:41*
+
+**Ideia central:** Deus nunca disse, nem mesmo em seus decretos secretos, que alguém o buscaria em vão; quem o busca sinceramente por meio de Cristo não pode ser rejeitado.
+
+**Esboço homilético**
+- **Título:** Dez golpes na incredulidade
+- **Proposição:** Quem busca a Deus por meio de Jesus, do modo que ele designou, pode ser adiado por um tempo, mas nunca mandado embora.
+
+1. **O consolo do que Deus não disse** — nenhum decreto oculto diz "buscai-me em vão".
+   - Os medos e a voz da consciência não pesam se não forem apoiados pela voz de Deus.
+2. **O caráter de Deus exige que ele ouça** (argumentos 1 a 4).
+   - Seria crueldade mandar orar sem intenção de ouvir, como mandar arar a rocha.
+   - Quem ora ficaria pior do que quem não ora; e Deus seria autor de miséria inútil.
+   - Nem um homem rico zombaria assim dos mendigos; o hospital abre a porta ao caso mais desesperado.
+3. **A glória e a palavra de Deus exigem que ele ouça** (argumentos 5 e 6).
+   - Seu memorial é ser o Deus que ouve a oração, distinto de Baal no Carmelo.
+   - As promessas, de Jó a Tiago: "pedi e dar-se-vos-á"; "todo aquele que invocar o nome do Senhor será salvo".
+4. **A obra de Cristo exige que ele ouça** (argumentos 7 e 8).
+   - Para que o sangue, o lado aberto, o Mediador, o Intercessor e o Espírito que geme em nós?
+   - Se a oração em nome de Cristo fosse rejeitada, a pregação seria vã.
+5. **A esperança dos santos e o próprio inferno** (argumentos 9 e 10).
+   - Sem oração ouvida, a escada de Jacó seria recolhida ao céu.
+   - Uma alma que ora não caberia no inferno: "expulsem essa pessoa daqui".
+
+**Aplicações**
+- **Para a vida pessoal:** se a resposta demora, espere: "os navios do céu" podem demorar, mas vêm com carga mais rica.
+- **Para a vida pessoal:** não desonrar a Deus imaginando que ele rejeitará quem vem pelo sangue de Cristo.
+- **Apelo:** pecador desanimado, pelas feridas de Jesus, creia que Deus será gracioso com a voz do seu clamor.
+
+**Frase:** "A oração é Deus no homem voltando-se para Deus."
+
+---
+
 ### Isaías 45:22 — Olhem para mim e sejam salvos
 
 *[Você Está Olhando Para o Lugar Errado - Isaías 45:22 | Charles Spurgeon](https://www.youtube.com/watch?v=YXpAhUpA444) · 49:09 · Sermão nº 60 (número dado pelo canal na narração; confira)*
@@ -893,6 +1077,37 @@
 - **Apelo:** Pecadores e desviados, venham juntos à fonte do sangue de Cristo e toquem a orla da sua veste.
 
 **Frase:** "O Senhor nunca acha os rostos de seus filhos mais adoráveis do que quando estão manchados de lágrimas."
+
+---
+
+### Isaías 48:10 — Escolhidos na fornalha da aflição
+
+*[Você quer que Deus molde tua vida? | Sermão nº 35 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=UXJ4ta3l5Dk) · 50:43 · Sermão nº 35 (número dado pelo canal; confira); título do sermão: "Uma marca dos eleitos de Deus"*
+
+**Ideia central:** O povo escolhido de Deus é encontrado na fornalha, e lá o amor de Deus não muda: ele purifica, molda e acompanha os seus.
+
+**Esboço homilético**
+- **Título:** O povo de Deus na fornalha
+- **Proposição:** A aflição não prova que alguém é filho de Deus, mas todo filho de Deus passa por ela, e nela é amado, purificado e consolado.
+
+1. **Duas observações preliminares** — antes de entrar na fornalha.
+   - Nem todo aflito é escolhido: sai bezerro de ouro da fornalha; há escória que Deus deixa derreter (Ez 22:17-22).
+   - O amor de Deus não muda: escolheu antes, na queda, no pecado, e escolhe também no fogo.
+2. **O fato: o povo de Deus está na fornalha** — Abel, Enoque, Noé, Israel nas olarias, Davi nas cavernas, Elias, os apóstolos e os mártires.
+3. **As razões da fornalha** — por que Deus a acende.
+   - É o selo da aliança: a lâmpada e a fornalha fumegante (Gn 15).
+   - Toda coisa preciosa é provada; o crente é sacrifício que deve ser queimado; e deve parecer com Cristo, de pés como bronze refinado.
+4. **Os benefícios da fornalha** — o que ela faz.
+   - Purifica (a escória sobe com o calor) e deixa o metal pronto para ser moldado.
+   - Dá luz sobre as Escrituras e traz pragas aos inimigos; quem esquentou demais a fornalha de Nabucodonosor morreu.
+5. **Os confortos na fornalha** — "eu te escolhi" e o Filho do Homem andando no fogo conosco.
+
+**Aplicações**
+- **Para a vida pessoal:** não firmar a salvação no próprio sofrimento, mas em Cristo; na doença e na pobreza, repetir "Deus me escolheu".
+- **Para a igreja:** não se espantar com calúnia e perseguição; agradecer até as flechas, que não alcançam o coração.
+- **Apelo:** há outra fornalha, a do inferno; só se escapa dela confiando inteiramente em Jesus, como a criança nos braços da mãe.
+
+**Frase:** "Você pensa que é a fornalha? Não é: é a porta do céu, Jesus Cristo está lá."
 
 ---
 
@@ -1024,6 +1239,41 @@
 - **Apelo:** Venha a Cristo agora, mesmo sem estar apto, e sente-se com ele à mesa nesta noite.
 
 **Frase:** "O coração do pródigo pode mudar em relação ao seu pai, mas o coração do pai nunca muda em relação a ele."
+
+---
+
+### Isaías 53:5 — Pelas suas pisaduras fomos sarados
+
+*[Vencendo a fúria das paixões profanas | Sermão 834 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=HBV75qWnvEE) · 53:12 · Sermão nº 834 (número dado pelo canal; confira)*
+
+**Ideia central:** Os sofrimentos de Cristo, recebidos pela fé, são o remédio universal para todas as doenças da alma.
+
+**Esboço homilético**
+- **Título:** O remédio que cura tudo
+- **Proposição:** Para cada mal espiritual do crente há um só remédio: as feridas do Substituto divino, contempladas e cridas.
+
+1. **O remédio prescrito** — as pisaduras de Cristo, no corpo e na alma.
+   - Ele sofreu como representante público, o segundo Adão.
+   - Era Deus e homem; morto, nos justifica; ferido, nos santifica.
+2. **As curas que ele já fez** — compare o homem sem Cristo e o homem curado.
+   - O pecado é o inferno em embrião; no coração do crente ainda espreita.
+   - Os de vestes brancas atribuem tudo ao sangue do Cordeiro.
+3. **As doenças que ele cura** — a maldição e muito mais.
+   - O desespero, o coração de pedra, a dúvida que trava os joelhos da oração, a sonolência.
+   - O orgulho, o egoísmo, a ira, o mundanismo e a avareza.
+4. **As propriedades do remédio** — o que ele faz por dentro.
+   - Freia a paixão (como o coronel Gardner), aviva a nova natureza e restaura a força.
+   - Alivia a angústia da convicção e arranca o pecado pela raiz; a cruz é a forca onde o pecado é enforcado.
+5. **Como age e como se toma** — fé, gratidão, amor, obediência e ódio ao pecado que matou o Senhor.
+   - Aplicação simples: ouvir, crer, voltar a contemplar na Bíblia, na ceia e no silêncio.
+
+**Aplicações**
+- **Para a vida pessoal:** quando faltar vontade de orar ou o coração estiver duro, voltar à cruz como pecador, em vez de se flagelar com ameaças.
+- **Para a vida pessoal:** tratar cada pecado como assassino de Cristo, sem poupar nenhum.
+- **Para a igreja:** usar a ceia e a meditação na Paixão como remédio contínuo da comunidade.
+- **Apelo:** fé não é só crer que Jesus morreu por todos; é confiar nele, e quem confia é mudado.
+
+**Frase:** "Morto, Jesus nos justifica; ensanguentado, nos santifica."
 
 ---
 
@@ -1246,6 +1496,134 @@
 
 ---
 
+### Isaías 57:18 — Vejo os seus caminhos e o sararei
+
+*[Graça a um Grau extraordinário | Sermão nº 1279 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=E5FSex7JVMo) · 46:30 · Sermão nº 1279 (número dado pelo canal; confira); a narração anuncia "Isaías 57:1", mas depois cita corretamente Isaías 57:18*
+
+**Ideia central:** Deus vê tudo o que o pecador fez, odeia o seu pecado e, ainda assim, por graça soberana, diz: "eu o sararei".
+
+**Esboço homilético**
+- **Título:** Graça em grau extraordinário
+- **Proposição:** O pecador plenamente visto e julgado por Deus é, ainda assim, objeto de uma misericórdia que cura, guia e consola.
+
+1. **O pecador foi observado por Deus** — "tenho visto os seus caminhos".
+   - Pela onisciência: nem o pardal sem par é esquecido; Deus vê ações e motivos.
+   - Pelo juízo: Deus não é indiferente; o pecado toca a menina dos seus olhos.
+   - Pela prova: ele castigou e o povo seguiu teimoso; a aflição sem graça só endurece.
+2. **O pecador é objeto da misericórdia** — "eu o sararei", sem "se" nem "talvez".
+   - Deus fala como rei: o seu "eu vou" torna voluntária a vontade do homem.
+   - Curar é a única saída além de destruir; o evangelho é hospital, não incentivo à doença.
+3. **"E o guiarei"** — como aves assustadas pela luz no celeiro, o pecador desperto não sabe para onde ir.
+   - Deus o leva ao Filho, ao propiciatório e à Bíblia; o capitão que gritava ao diabo agora grita a Deus; Saulo mudou num instante.
+4. **"E lhe tornarei a dar consolação"** — perdão, adoção, comunhão, segurança e céu, até para quem se abatera "até o inferno" (v. 9).
+
+**Aplicações**
+- **Para a vida pessoal:** confessar como o homem que disse "a minha parte foi pecar e resistir; a de Deus foi todo o resto".
+- **Para a família:** o sermão denuncia o homem cruel com a esposa e com os pais idosos; a graça muda esse homem.
+- **Para a igreja:** levar o mesmo remédio aos piores, como John Williams aos canibais: nas ruas, prisões e covis.
+- **Apelo:** que o mais desesperado volte; o Pai vem ao seu encontro dizendo "venha e seja bem-vindo".
+
+**Frase:** "Deus me salvou e eu estava odiando o seu caminho; essa é a minha parte."
+
+---
+
+### Isaías 57:18 — Eu vi os seus caminhos e o sararei
+
+*[Sirvo a Deus como Servi ao Inimigo? | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=woZPlGhB9fU) · 22:21*
+
+**Ideia central:** Deus olha o pecador como ele é e, por graça soberana, decide curá-lo, guiá-lo e consolá-lo.
+
+**Esboço homilético**
+- **Título:** Os "eu farei" da graça soberana
+- **Proposição:** Onde Deus diz "eu farei", o pecador escolhido é curado, conduzido e consolado.
+
+1. **O tom do texto: "eu vou"** — Deus fala como Deus, sem "se" nem "talvez".
+   - Ele torna a vontade do homem disposta, sem violentá-la: "o meu povo se apresentará voluntariamente".
+   - Se dependesse da nossa vontade, ninguém seria salvo; o Pastor vai atrás da ovelha.
+2. **"Eu o sararei"** — a única saída além da destruição.
+   - Deus trata o pecado como doença e conhece todos os sintomas: "vi os seus caminhos".
+   - Esse é o espírito do missionário (John Williams entre canibais) e de Cristo, que veio aos doentes.
+   - O evangelho não incentiva o pecado, como o hospital de febre não incentiva a febre: ele arranca o câncer pela raiz.
+3. **"Eu o guiarei"** — o pecador despertado fica perdido como aves na luz da vela.
+   - Deus o leva ao Filho, ao propiciatório, à Bíblia e às veredas da justiça.
+   - O rebelde vira criança na graça: o capitão que grita orando, Saulo de Tarso.
+4. **"Eu lhe tornarei a dar consolação"** — depois de derrubar a falsa paz.
+   - Perdão, adoção, comunhão, segurança, esperança do céu e "todas as coisas cooperam para o bem".
+
+**Aplicações**
+- **Para a vida pessoal:** pôr no serviço de Deus o mesmo zelo que antes se gastava no pecado.
+- **Para a igreja:** levar o evangelho aos criminosos, aos caídos, às prisões e aos povos distantes, com o remédio que nos curou.
+- **Apelo:** pecador que treme, o Pai vem ao seu encontro: "venha e seja bem-vindo".
+
+**Frase:** "O evangelho não cobre o mal: ele cura o mal."
+
+---
+
+### Isaías 57:18 — Um Deus que vê tudo e ainda assim cura
+
+*[Um Deus desconcertante | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=THCGgzH9xnI) · 26:50*
+
+**Ideia central:** Deus conhece toda a maldade do pecador, julga-a e a castigou em vão, e mesmo assim diz: "eu o sararei".
+
+**Esboço homilético**
+- **Título:** Vi os seus caminhos, e o sararei
+- **Proposição:** A graça de Deus espanta porque se derrama sobre quem ele conhece por inteiro e sabe ser indigno.
+
+1. **O pecador é visto pela onisciência de Deus** — como abelhas numa colmeia de vidro.
+   - Ele vê as ações e pesa os motivos; nem o pardal "sem par" é esquecido.
+   - Vê os caminhos em casa, na loja, no quarto, no orgulho e na luxúria.
+2. **O que Deus viu em Israel** — zombaria, idolatria, impureza, filhos sacrificados.
+   - "Te abateste até o inferno" (Is 57:9): o bêbado abaixo do animal, o marido cruel, o blasfemo.
+   - E ainda assim: "tornarei a dar consolação".
+3. **Deus viu como Juiz** — ele não é conivente com o pecado.
+   - O pecado toca a menina do seu olho; ele se irou e se escondeu.
+   - Mesmo assim fala como o pai do pródigo: "é meu filho".
+4. **Deus já havia castigado, em vão** — "ele seguiu rebelde no caminho do seu coração".
+   - O doente que promete e esquece; a aflição, sem a graça, só endurece.
+   - Mas o propósito eterno se cumpre: a graça é mais forte que o pecado.
+5. **O testemunho pessoal** — a salvação é toda favor soberano.
+   - "Deus fez a sua parte e eu fiz a minha": a minha foi resistir; a dele, todo o resto.
+
+**Aplicações**
+- **Para a vida pessoal:** viver diante do olhar de Deus, que vê também os pensamentos; não se endurecer sob a disciplina.
+- **Para a família:** o texto denuncia a crueldade com os pais, com os filhos e com a esposa.
+- **Apelo:** se a graça olhou para o pior dos homens, olhe você para Cristo: o sangue dele purifica de todo pecado.
+
+**Frase:** "Eu apenas me perdi; é tudo o que eu fiz, e Deus me salvou."
+
+---
+
+### Isaías 57:18 — Eu vi os seus caminhos e o sararei
+
+*[Aos Corações mais Desesperados | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=eHTiBxhWO4U) · 22:19*
+
+**Ideia central:** Deus vê tudo o que o pecador é e, mesmo assim, por graça soberana, promete curá-lo, guiá-lo e devolver-lhe a consolação.
+
+**Esboço homilético**
+- **Título:** Três "eu farei" para o pecador perdido
+- **Proposição:** O Deus que vê os caminhos do pecador não o destrói, mas o cura, o guia e o consola.
+
+1. **A voz soberana de Deus** (v. 18) — "eu farei", sem talvez nem condição; ele inclina a vontade sem violentá-la.
+   - Se Deus esperasse que viéssemos sozinhos, esperaria para sempre; o pastor vai atrás da ovelha.
+2. **"Eu o sararei"** — diante do pecado, só havia destruir ou salvar; Deus escolhe curar.
+   - Ele conhece toda a história secreta do paciente.
+   - O evangelho é como o hospital de febre: recebe o doente para tirar a doença, não para incentivá-la.
+   - Esse é o espírito do missionário John Williams, que foi aos canibais porque precisavam dele.
+3. **"Eu o guiarei"** — o pecador despertado fica perdido como aves assustadas pela luz.
+   - Deus o guia a Cristo, ao propiciatório, à Bíblia e à vida diária.
+   - O rebelde vira criança: o capitão convertido, Saulo de Tarso.
+4. **"Eu lhe tornarei a dar consolação"** — primeiro derruba a falsa paz; depois restaura a verdadeira.
+   - Perdão, adoção, comunhão, segurança, esperança além da sepultura e tudo cooperando para o bem.
+
+**Aplicações**
+- **Para a vida pessoal:** você que treme pelo senso de pecado, o Pai vem ao seu encontro; se não o abraçar, a culpa é sua, não dele.
+- **Para a igreja:** não podemos deixar de fora os caídos; devemos levar a eles o mesmo remédio que nos curou, nas ruas, prisões e celas.
+- **Apelo:** proclame aos pecadores mais desesperados que, se voltarem, o Pai os receberá em nome de Jesus.
+
+**Frase:** "Ele não cobre o mal, ele cura o mal."
+
+---
+
 ### Isaías 59:9 — Esperamos pela luz, mas vieram trevas
 
 *[Eu esperava pela Luz, mas veio Trevas | Charles Spurgeon | Sermão 884](https://www.youtube.com/watch?v=amz_S5_hwjA) · 47:47 · Sermão nº 884 (número dado pelo canal; confira)*
@@ -1341,6 +1719,76 @@
 - **Apelo:** permanecer com Cristo e guardar essa beleza sem manchas, pondo todo o prazer nele.
 
 **Frase:** "Se é a ira de Deus que o quebra, deixe o amor de Deus consertá-lo."
+
+---
+
+### Isaías 61:3 — Beleza em vez de cinzas
+
+*[Quando teu Canto é um Lamento | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=K5CJHoxCC3Q) · 29:58 · o vídeo desenvolve só a primeira parte do sermão (a condição de quem chora)*
+
+**Ideia central:** Cristo veio para os que choram em Sião e troca as suas cinzas pela beleza, numa troca em que só nós ganhamos.
+
+**Esboço homilético**
+- **Título:** Para os que choram em Sião
+- **Proposição:** Os justos às vezes se sentam nas cinzas, mas o Ungido veio justamente para eles.
+
+1. **A missão de Cristo é com os que choram** — não com os altivos.
+   - Boas-novas aos pobres, cura para os quebrantados, liberdade aos cativos.
+   - Uma troca graciosa: ele tomou as nossas cinzas e a nossa tristeza no Getsêmani.
+2. **Os justos às vezes se cobrem de cinzas** — por quê.
+   - Pelo arrependimento, que acompanha a fé a vida toda.
+   - Pelas quedas na tentação, como Davi.
+   - Pelos pecados dos outros: filhos (Absalão), maridos ímpios, irmãos perdidos.
+   - Pela depravação dos tempos: pregadores pagos para negar o evangelho; o pranto de Mardoqueu e de Daniel.
+3. **Às vezes a tristeza não pode ser escondida** — e o mundo zomba.
+   - Temos alegrias que o mundo não partilha e tristezas que não entende (Lm 1:21).
+   - Não condene o crente triste: pode ser fruto de mais graça.
+4. **A tristeza desfigura e fala** — o que as cinzas dizem.
+   - Desfigura diante dos amigos e de si mesmo; a incredulidade e o descontentamento mancham.
+   - Diz: sou pó e cinza (Abraão); meu fogo se apagou; passei pela fornalha; estou como morto (Sl 88).
+
+**Aplicações**
+- **Para a vida pessoal:** não estranhar as secas da alma; os santos mais velhos passaram por elas e clamaram ao Forte.
+- **Para a família:** pais, esposas e irmãos que choram pelos seus estão no caminho de Davi e podem levar isso a Cristo.
+- **Para a igreja:** ter compaixão dos irmãos abatidos em vez de censura fria; chorar e orar pelos tempos de erro.
+- **Apelo:** traga as suas cinzas a Jesus; ele promete beleza em lugar delas.
+
+**Frase:** "Temos alegrias que os mundanos não podem compartilhar e tristezas que eles não podem compreender."
+
+---
+
+### Isaías 61:3 — De onde vem a beleza em vez de cinzas
+
+*[Temos buscado consolo (em algo, alguém) fora de Cristo? | C. H. Spurgeon (1834 -1892 )@JosemarBessa](https://www.youtube.com/watch?v=xs6fpRtTiK4) · 20:28 · continuação do sermão do vídeo "Quando teu Canto é um Lamento"*
+
+**Ideia central:** O enlutado deve buscar consolo só em Cristo e na sua Palavra; ele muda a tristeza em beleza com facilidade e de repente.
+
+**Esboço homilético**
+- **Título:** Não serei consolado até que Jesus me console
+- **Proposição:** Quem nos feriu é quem nos cura: Cristo, pelo evangelho, troca as cinzas por uma coroa.
+
+1. **Por onde vem o consolo** — pela vinda de Jesus no evangelho.
+   - Na provação o hipócrita corre ao mundo; o filho corre ao Pai.
+   - "Onde você recebeu sua dor, lá busque o seu prazer": olhe sempre para a serpente de bronze.
+   - Não buscar consolo em sonhos, Bíblia aberta ao acaso, vozes ou revelações novas: a Palavra é completa.
+2. **Com que facilidade Deus muda a condição** — no original, "cinzas" e "beleza" diferem por pouco.
+   - Da cruz à coroa, num instante: Mardoqueu, José, Jó, Davi.
+   - "Do nadir ao zênite" num salto; antes que clamem, ele responde.
+3. **O que ele dá em lugar das cinzas** — beleza, uma coroa de noivo.
+   - O perdão: a melhor roupa e o anel do pródigo.
+   - A adoção: nenhum filho pode ser "desfilhado".
+   - A união com Cristo: "o meu amado é meu e eu sou dele".
+4. **Por que beleza, e não só alegria** — porque alegra os outros.
+   - O filho que acha paz alegra a mãe e o pai; o enlutado de ontem consola os de hoje.
+   - O Senhor mesmo se deleita no seu povo (Ct 6:5).
+
+**Aplicações**
+- **Para a vida pessoal:** na dor, não chamar "outro médico"; esperar o consolo nas promessas da Escritura aplicadas pelo Espírito.
+- **Para a família:** a conversão de um filho é uma coroa de alegria para os pais.
+- **Para a igreja:** quem saiu do "castelo do Desespero" é chamado a ajudar outros a sair.
+- **Apelo:** cultive a companhia de Cristo e guarde a beleza da graça sem manchá-la.
+
+**Frase:** "Se é a ira de Deus que o quebra, deixe o amor de Deus consertá-lo, ou então permaneça quebrado."
 
 ---
 
@@ -2548,6 +2996,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Ezequiel 36:26 — Um coração novo, não um coração remendado
+
+*[Completamente Corrompido | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=_nVbJj2tJMU) · 30:09 · o vídeo trata da primeira parte do sermão (a necessidade do novo coração)*
+
+**Ideia central:** A natureza humana está tão corrompida que não pode ser consertada; Deus promete derrubar a casa velha e dar um coração novo.
+
+**Esboço homilético**
+- **Título:** Dar-vos-ei coração novo
+- **Proposição:** O homem não precisa de reforma, mas de renovação, e só Deus pode dá-la.
+
+1. **A maravilha da promessa** — Deus não teve misericórdia dos anjos caídos, mas teve do homem.
+   - "Não por amor de vós, mas por amor do meu nome": de novo na roda do oleiro.
+   - Não é reparo de telha: a casa está comida pelos cupins do teto ao alicerce.
+2. **A necessidade vista no trato com Deus** — ninguém foi tão maltratado quanto Deus.
+   - Ingratidão: nem um "aleluia" pelas misericórdias.
+   - Rebelião: desprezo do povo de Deus, do dia do Senhor, da Bíblia e da casa de oração.
+   - O ápice: Cristo pregado no madeiro e escarnecido.
+3. **A necessidade vista no orgulho** — orgulho até nas orações humildes.
+   - Orgulho da moral, da riqueza e da sabedoria em quem vive da caridade diária de Deus.
+4. **A necessidade vista no fracasso das reformas** — o cata-vento volta à posição.
+   - O etíope não muda a pele; reformar-se é varrer a casa e receber sete espíritos piores.
+5. **A necessidade vista nas alegrias do evangelho e no ódio de Deus à natureza má**.
+   - O corvo não vira pomba, nem o leão vira ovelha por treino.
+   - Deus se ira não só com a flecha, mas com o braço que arma o arco: a fonte deve ser mudada.
+
+**Aplicações**
+- **Para a vida pessoal:** parar de tentar se consertar com esforço religioso e pedir a Deus um coração novo; vigiar o orgulho até nas orações.
+- **Para a família:** a Bíblia "coberta de teias" em casa é sinal do coração que precisa ser mudado.
+- **Apelo:** a velha natureza nunca será melhorada; repudie-a e busque a nova criação pelo Espírito, sem a qual ninguém verá o rosto de Deus com favor.
+
+**Frase:** "Ele não quer reformas, mas renovação; não um coração um pouco melhorado, mas um novo coração."
+
+---
+
 ### Ezequiel 36:31 — Ter nojo de si mesmo
 
 *[O que o Eu Merece - Ezequiel 36:31 | Charles Spurgeon | Sermão nº 3506](https://www.youtube.com/watch?v=aGDfPgWdUso) · 35:23 · Sermão nº 3506 (número dado pelo canal; confira)*
@@ -2578,6 +3060,39 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** não deixe passar esta ocasião; busque a misericórdia que Deus dá em seu Filho.
 
 **Frase:** "Você mede a altura do amor do Salvador pela profundidade de sua própria queda."
+
+---
+
+### Ezequiel 36:32 — Não é por amor de vós que eu faço isto
+
+*[A Aguda faca do Amor Infinito | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WVZK-RF95wM) · 30:46*
+
+**Ideia central:** A salvação é obra de Deus do começo ao fim, e o motivo dela está no coração de Deus, não em qualquer mérito do homem.
+
+**Esboço homilético**
+- **Título:** O motivo da salvação está em Deus
+- **Proposição:** Deus salva pela sua graça soberana, sem causa em nós, para que toda a glória seja dele.
+
+1. **Dois erros entranhados nos ossos** — depender de si e exaltar a si.
+   - Abraão tentou ajudar a promessa com Agar, e Ismael trouxe tristeza (Gl 4:30).
+   - O coração tece mérito como a aranha tece a teia: o bêbado que se gaba de não blasfemar.
+2. **A escolha soberana** — anjos caídos não tiveram sacrifício; homens receberam misericórdia.
+   - "Terei misericórdia de quem eu tiver misericórdia" (Rm 9:15-16); o oleiro e o barro.
+   - Ter o evangelho pregado a nós, e não a outros povos, é pura misericórdia.
+   - A eleição eterna não teve causa em nós: todos estávamos mortos e perdidos.
+3. **A cruz e o chamado** — nenhum mérito abriu as veias do Redentor, só a faca do seu amor.
+   - Procurar a causa do amor de Deus em nós é cavar um formigueiro para achar os Alpes.
+   - O Espírito vivifica ossos secos; não havia neles razão alguma.
+4. **A preservação e o céu** — Deus começou e terminará a obra.
+   - Somos guardados e supridos por misericórdia, não por fidelidade nossa.
+   - No céu o salário será de graça e o canto será "não a nós, Senhor" (Sl 115:1).
+
+**Aplicações**
+- **Para a vida pessoal:** quando for livrado da tentação ou suprido na necessidade, agradecer à graça, não à própria fidelidade.
+- **Para a igreja:** pregar a soberania da graça, ainda que desagrade numa época centrada no homem; ninguém tem do que se gabar diante dos outros.
+- **Apelo:** render-se à graça de Deus, deixando que ele tenha toda a glória da salvação.
+
+**Frase:** "Poderão estas veias sagradas ser abertas com alguma faca senão a do seu próprio amor infinito?"
 
 ---
 
@@ -2671,6 +3186,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** há uma fornalha sem Cristo, a ira eterna; olhe hoje para o Salvador que suportou essa fornalha por quem crê.
 
 **Frase:** "O fogo não feriu, mas rompeu suas amarras."
+
+---
+
+### Daniel 3:25 — Quatro homens soltos no meio do fogo
+
+*[A Benção da Aflição | C. H. Spurgeon ( 1834 -1892 )](https://www.youtube.com/watch?v=WMkcwGObbTM) · 28:59 · mesmo título do vídeo anterior, mas é outro sermão, sobre Daniel 3:25*
+
+**Ideia central:** Na fornalha da aflição o filho de Deus só perde as cordas que o prendiam; ali ele anda livre, nada perde de valor e tem a companhia do Filho de Deus.
+
+**Esboço homilético**
+- **Título:** Soltos no meio do fogo
+- **Proposição:** A fornalha não fere os servos de Deus: liberta, firma e os aproxima de Cristo.
+
+1. **O que eles perderam: as cordas**
+   - O fogo do ódio humano rompe o medo dos homens, como em Lutero, Knox e Calvino.
+   - O fogo da tentação rompe a confiança nos sentimentos e nos leva de volta ao sangue de Cristo.
+   - O fogo da aflição corta os laços com a terra: a perda de um filho, dos bens, a doença.
+2. **O que eles fizeram: andaram**
+   - Andar é sinal de liberdade, calma e força, como Enoque andava com Deus.
+   - Os mártires (Livro dos Mártires de Foxe) e Paulo e Silas cantando no cárcere tiveram alegria no fogo.
+3. **O que não perderam: nada**
+   - Nem a vida espiritual, nem as graças, nem a veste da justiça de Cristo: nem cheiro de fogo.
+   - Como Crisóstomo diante da imperatriz: nada lhe podia ser tirado.
+4. **Quem estava com eles: o quarto, como o Filho de Deus**
+   - Cristo aparece ao seu povo na sarça ardente, com a espada, na fornalha.
+   - Quando um membro sofre, a Cabeça sofre junto.
+5. **Advertência: a fornalha sem Cristo** — Deus é fogo consumidor; a segunda morte não é aniquilação.
+
+**Aplicações**
+- **Para a vida pessoal:** Na prova, perguntar que corda Deus está queimando, e andar com calma, não fugir.
+- **Para a família:** Na perda de alguém querido, deixar que esse laço a menos com a terra seja um laço a mais com o céu.
+- **Apelo:** Deixar o pecado e olhar para Cristo, que já pisou as brasas da ira por todo o que nele crê.
+
+**Frase:** "As perdas de um verdadeiro cristão são ganhos em outra forma."
 
 ---
 
@@ -3729,3 +4278,34 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** Ao que vive sem oração: vive sem Cristo; a ameaça de Deus é tão imutável quanto a sua promessa.
 
 **Frase:** "Há um coração que nunca pode mudar: o coração de Deus."
+
+---
+
+### Malaquias 3:6 — O Deus que não muda
+
+*[O Estudo adequado dos Eleitos de Deus | C. H. Spurgeon (1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=nvDHWPxHs-A) · 14:16*
+
+**Ideia central:** O estudo mais próprio do povo de Deus é o próprio Deus, e a sua imutabilidade é a razão por que os filhos de Jacó não são consumidos.
+
+**Esboço homilético**
+- **Título:** Eu sou o Senhor e não mudo
+- **Proposição:** Porque Deus não muda, o seu povo, que nada tem para ser amado, é guardado de ser consumido.
+
+1. **O estudo adequado do crente é Deus** — a ciência mais elevada é o nome, a natureza e a obra do Deus a quem chamamos Pai.
+   - Humilha: nosso prumo não mede sua profundidade; "sou de ontem e não sei nada".
+   - Expande a mente mais que qualquer ciência natural.
+   - Consola: mergulhar no mar da divindade acalma as ondas da dor.
+2. **"Eu sou Jeová e não mudo"** (v. 6a) — o Deus que existe por si mesmo é o mesmo em todo o tempo.
+3. **O benefício: não sois consumidos** (v. 6b)
+   - Não consumidos no inferno, por causa do amor imutável.
+   - Não consumidos nesta vida: Deus nos puxou da beira do precipício do pecado.
+   - Não consumidos por nós mesmos, pelo diabo, pelo mundo nem pelo próprio Deus, diante de uma família tão rebelde.
+4. **Amados sem obras, guardados sem obras** — como as boas obras não conquistaram o seu amor, as más não quebram os elos de ouro.
+   - A mulher de John Newton: Deus a amou antes de ela nascer, ou não teria visto nada para amar depois.
+
+**Aplicações**
+- **Para a vida pessoal:** quando tudo mudar (amigos, saúde, bens, ministros), correr para o coração de Deus, onde a mudança não põe o dedo.
+- **Para a família:** o Pai suporta uma família incrédula e teimosa; isso nos ensina paciência e gratidão.
+- **Apelo:** confie nele; ele nunca vai enganar você, nunca vai deixar você.
+
+**Frase:** "Desde que ele os amou sem obras, ele ainda os ama sem obras."

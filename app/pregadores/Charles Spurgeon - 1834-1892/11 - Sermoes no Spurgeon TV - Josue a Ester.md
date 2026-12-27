@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*66 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*69 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -11,6 +11,7 @@
 - Josué 1:5 — Não te deixarei nem te desampararei
 - Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
+- Juízes 4:22 — Vem, e mostrar-te-ei o homem que buscas
 - Juízes 7:13-14 — O pão de cevada que derrubou a tenda
 - Juízes 8:4 — Cansados, mas ainda perseguindo
 - Juízes 8:4 — Cansados, mas ainda perseguindo
@@ -23,6 +24,7 @@
 - Rute 1:16 — O teu Deus é o meu Deus
 - 1 Samuel 1:15 — Ana, mulher atribulada de espírito
 - 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
+- 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 15:22 — Obedecer é melhor do que sacrificar
 - 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
@@ -47,6 +49,7 @@
 - 1 Reis 17:8-9 — A viúva de Sarepta: quando você usa sua última carta
 - 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
 - 1 Reis 19:12-13 — A voz mansa e suave
+- 1 Reis 22:14 — O que o Senhor me disser, isso falarei
 - 2 Reis 4:3 — Vasos vazios, e não poucos
 - 2 Reis 4:26 — A salvação das crianças
 - 2 Reis 5:12 — O senhor Questionamento Maligno
@@ -235,6 +238,37 @@
 - **Apelo:** se sua herança está seca, vá ao Pai como Acsa; o pecador que só ousa pedir migalhas, venha a Jesus e confie nele.
 
 **Frase:** "Dar não empobrece e reter não enriquece; ele se deleita tanto em dar quanto o sol se deleita em brilhar."
+
+---
+
+### Juízes 4:22 — Vem, e mostrar-te-ei o homem que buscas
+
+*[Pecado Assassino | Sermão 337 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=mkexpL7KX34) · 34:23 · Sermão nº 337 (número dado pelo canal; confira)*
+
+**Ideia central:** Como Baraque viu Sísera morto pela mão de Jael, o pecador que luta contra o pecado deve ver, na cruz, os seus pecados mortos.
+
+**Esboço homilético**
+- **Título:** O inimigo morto na tenda
+- **Proposição:** Não basta pôr o pecado em fuga; só em Cristo ele é perdoado e vencido para sempre.
+
+1. **O pecado, o maior tirano** — pior que todos os opressores da história, como Jabim sobre Israel.
+   - O homem nasce escravo e se julga livre; o diabo é um tirano que os homens seguem por vontade própria.
+2. **Primeiro quadro: o pecador inquieto se revolta** — o Espírito acende a insatisfação.
+   - Clama a Deus com gemidos e começa a lutar: deixa a embriaguez, a maldição, a desonestidade do ofício.
+   - Lutar contra o pecado é um dos primeiros sinais da vida divina.
+3. **Segundo quadro: não basta pôr o inimigo em fuga** — Baraque quer ver Sísera morto.
+   - Moralidade externa não salva: é preciso ferir a raiz, uma obra radical do Espírito.
+   - Lágrimas, fome e mordaças não matam o pecado; daí o clamor de Romanos 7:24.
+4. **Terceiro quadro: os pecados mortos na cruz** — "vem, e mostrar-te-ei".
+   - O pecado do que crê está perdoado, apagado e não volta a ser lançado em conta (Rm 8:33).
+   - A velha natureza ainda luta, mas o velho homem foi crucificado com Cristo (Rm 6:6) e um dia o inimigo será lançado no lago de fogo.
+
+**Aplicações**
+- **Para a vida pessoal:** perseguir cada pecado, grande ou pequeno, sem se contentar com uma melhora de fachada; olhar para os pecados como inimigos vencidos na cruz.
+- **Para a igreja:** encorajar quem luta contra o pecado e ainda não achou paz, apontando para o sangue de Cristo.
+- **Apelo:** você não pode matar seus pecados; entregue-se hoje inteiramente a Cristo e veja-os pregados na cruz.
+
+**Frase:** "A lança que perfurou o coração do Salvador perfurou o coração da sua maldade."
 
 ---
 
@@ -657,6 +691,37 @@
 - **Apelo:** derramem o óleo do louvor sobre a pedra; e que algum coração duro se entregue hoje a Cristo, a melhor forma de celebrar.
 
 **Frase:** "Vencemos pelo sangue do cordeiro. Que nosso Ebenézer seja erguido honrando-o."
+
+---
+
+### 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
+
+*[Tua História é Cheia de Deus? | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=ZnUszIZholM) · 25:41 · trecho do sermão pregado como o 500º sermão impresso; trata só do lugar onde a pedra foi posta*
+
+**Ideia central:** O Deus que agiu na vida dos santos antigos age na nossa; devemos ver a sua mão em nossa história e levantar a nossa pedra de gratidão.
+
+**Esboço homilético**
+- **Título:** Até aqui nos ajudou o Senhor
+- **Proposição:** Lembrando derrotas, pecados e tristezas, junto com o arrependimento e a aliança renovada, erguemos nosso Ebenézer ao Deus que nos ajudou.
+
+1. **A mão de Deus na nossa própria vida** — não só na de Davi, Manassés ou Ezequias.
+   - Também tivemos livramentos, fornalhas, manifestações e orações respondidas.
+   - Como Noé, Abraão, Jacó, Miriã e Josué, devemos registrar a bondade de Deus.
+2. **O lugar da pedra lembra as derrotas** — ali Israel caíra vinte anos antes e a arca fora tomada.
+   - Nossas derrotas quando lutamos em nossa força ou confiamos em cerimônias.
+3. **O lugar lembra os pecados e as tristezas** — fundo escuro onde a misericórdia brilha.
+   - A tragédia de Surrey Gardens: calúnias e mortes, mas Deus tirou dela grande bem.
+4. **O lugar era de arrependimento, de clamor e de aliança renovada** — Mispá, a torre de vigia.
+   - Penitência e louvor cantam juntos: o arrependimento faz as notas graves.
+   - Pedir de novo a graça e vigiar à espera do Senhor.
+
+**Aplicações**
+- **Para a vida pessoal:** relembrar os livramentos de Deus e registrá-los, para que a memória alimente a gratidão.
+- **Para a vida pessoal:** caçar o pecado por dentro; Deus vencerá os problemas de fora.
+- **Para a igreja:** olhar para as dores do passado como lugar onde Deus fez o bem, e clamar por avivamento.
+- **Apelo:** renovar hoje a aliança, pôr as mãos nas mãos de Cristo e cantar juntos: até aqui nos ajudou o Senhor.
+
+**Frase:** "A penitência e o louvor devem sempre cantar juntos."
 
 ---
 
@@ -1382,6 +1447,39 @@ Introdução: Elias abatido; Deus o restaura primeiro com sono e comida, depois 
 - **Apelo:** "Que fazes aqui?" Arrependa-se, confie em Jesus e saiba que seus pecados foram apagados.
 
 **Frase:** "Deus pode devorar seus inimigos com leões, mas seus amigos ele conquista com amor."
+
+---
+
+### 1 Reis 22:14 — O que o Senhor me disser, isso falarei
+
+*[Se Deus Disse, tua opinião não importa | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=oBVwhdEjPek) · 30:22 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto (palestra a pregadores; cita Micaías)*
+
+**Ideia central:** Há verdade e há mentira; o pregador não fabrica a mensagem, repete o que Deus disse, com firmeza, na vida e nos lábios.
+
+**Esboço homilético**
+- **Título:** Firmes na verdade
+- **Proposição:** Porque Deus falou, devemos ser decididos naquilo que pregamos, mostrar essa decisão e mantê-la numa época de dúvida.
+
+1. **Em que devemos ser decididos** — nos fundamentos.
+   - Deus, a Bíblia inspirada e infalível, a Trindade, o sangue substituto de Cristo.
+   - O Espírito Santo e o novo nascimento, o mal do pecado e o castigo eterno.
+   - A salvação só pela graça e a justificação pela fé, sem "estes são só os meus pontos de vista".
+2. **Como mostrar essa decisão** — o servo repete o recado do senhor.
+   - No tom, como Lutero, que falava em trovões porque havia raio em sua fé.
+   - Na vida diária e nos sacrifícios: comprar a verdade a qualquer preço e não vendê-la por preço nenhum.
+   - No zelo, sem pregação sonolenta e sem a repetição monótona do realejo.
+3. **Como fortalecê-la** — pela experiência.
+   - Creio na eleição porque eu nunca teria escolhido a Deus; creio na depravação porque a vejo em mim.
+   - Um olhar para o Crucificado e para a eternidade cura o "pensamento moderno".
+4. **Por que agora** — é uma era de dúvida, cheia de céticos como o Egito de rãs; é hora de firmar o pé na rocha.
+
+**Aplicações**
+- **Para a vida pessoal:** firmar a fé no que se experimentou de Cristo, e não nas modas do pensamento.
+- **Para a igreja:** pregar o novo nascimento a todos, sem supor, como o ministro escocês, que não há não regenerados na congregação.
+- **Para a igreja:** que a vida do pregador confirme a mensagem; a verdade na boca de um homem mau é farinha em saco de carvão.
+- **Apelo:** voltar à raiz e permanecer naquilo que Deus revelou, testemunhando o que vimos e ouvimos.
+
+**Frase:** "Estamos determinados a comprar a verdade a qualquer preço e não vendê-la por preço nenhum."
 
 ---
 
