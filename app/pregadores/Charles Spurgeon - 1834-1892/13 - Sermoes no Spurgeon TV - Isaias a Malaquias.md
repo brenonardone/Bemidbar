@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*144 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*145 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -127,6 +127,7 @@
 - Oseias 8:12 — Escrevi para ele as grandes coisas da minha lei
 - Oseias 8:12 — As grandes coisas da minha lei
 - Oseias 10:2 — O coração dividido
+- Oseias 14:4 — "Eu os amarei livremente"
 - Oseias 14:8 — De mim vem o teu fruto (Sermão 557)
 - Oseias 14:8 — De mim vem o teu fruto (versão curta)
 - Joel 2:25 — Restituirei os anos que o gafanhoto comeu
@@ -4037,6 +4038,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 **Frase:** "Aqueles que têm dois alvos para tirar não acertarão nenhum."
 
 *No fim do vídeo há uma narração do canal sobre "Nunca te deixarei", que não faz parte do sermão.*
+
+---
+
+### Oseias 14:4 — "Eu os amarei livremente"
+
+*[O Pecado abundante não é obstáculo | Sermão 501 | C. H. Spurgeon | Oséas 14:4](https://www.youtube.com/watch?v=SH0a2iy6U6M) · 47:50 · Sermão nº 501 (número dado pelo canal; confira)*
+
+**Ideia central:** Deus ama o seu povo de graça, sem preço, sem pedido e sem mérito; por isso nada no homem é causa do seu amor, e nada no homem pode impedi-lo.
+
+**Esboço homilético**
+- **Título:** O amor livre de Deus
+- **Proposição:** Como o amor de Deus nasce só dele, o pior pecador não está mais longe dele que o melhor dos homens.
+
+1. **O sentido de "livremente"** — o tom de todo o texto.
+   - Sem dinheiro e sem preço; dado a indignos e inimigos; antes de ser buscado.
+   - Como o sol, o vento e a chuva, que caem sobre bons e maus sem serem convidados.
+   - Cristo não morreu para que o Pai nos amasse: morreu porque o Pai nos amou.
+2. **Nada no homem atrai o amor de Deus** — cinco provas.
+   - O amor é eterno, anterior a qualquer bem; o bem é efeito da graça, não causa.
+   - A aliança da graça é o oposto da aliança das obras: "eu farei", sem "se".
+   - O presente é grande demais: o Filho na cruz não se merece.
+   - Os amados são publicanos e meretrizes; a vida eterna é dom.
+3. **Nada no homem impede o amor de Deus** — o pecado abundante não é obstáculo.
+   - Davi, Manassés e Paulo, o principal dos pecadores, foram salvos.
+   - O pecado é ato de criatura; a graça é infinita: "onde abundou o pecado, superabundou a graça".
+   - Há remédio: o sangue de Cristo limpa todo pecado; o Espírito abre o coração duro e faz o incrédulo crer.
+
+**Aplicações**
+- **Para a vida pessoal:** quem confia na própria justiça terá de vir a Deus no mesmo pé que o pior dos homens.
+- **Para a vida pessoal:** quem se sente "inapto" deve vir assim mesmo; quebrantamento não é condição.
+- **Para a igreja:** esperar pelo pior e trabalhar pelo mais sem esperança; Deus transforma zombadores.
+- **Apelo:** ao desviado e ao pecador: "venha como está" e caia aos pés da cruz.
+
+**Frase:** "Ele não ama porque Cristo morreu; Cristo morreu porque o Pai amou."
 
 ---
 
