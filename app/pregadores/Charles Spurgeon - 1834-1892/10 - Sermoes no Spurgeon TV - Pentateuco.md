@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*76 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*93 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -11,7 +11,10 @@
 - Gênesis 1:3-4 — "Haja luz": a nova criação na alma
 - Gênesis 1:3 — Haja luz: Cristo, a luz do mundo
 - Gênesis 1:3-4 — Haja luz: a nova criação na alma
+- Gênesis 1:3 — Haja luz: Cristo, a luz
 - Gênesis 1:4-5 — A luz é boa: separação e nomes certos
+- Gênesis 2:7 — Do primeiro Adão ao último Adão
+- Gênesis 2:23 — Cristo, o Noivo, e a sua noiva
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:8-9 — Deus vem ao homem na viração do dia
@@ -27,12 +30,18 @@
 - Gênesis 15:11 — Enxotando as aves do sacrifício
 - Gênesis 17:1-2 — Anda diante de mim e sê perfeito
 - Gênesis 19:15 — Os anjos apressaram Ló
+- Gênesis 19:20 — "Não é pequena?": a mentira do pecado pequeno
 - Gênesis 19:27-28 — A fumaça de Sodoma vista do lugar da oração
 - Gênesis 21:19 — Quando Deus abre os olhos
 - Gênesis 21:19 — Visão espiritual: "Deus lhe abriu os olhos"
+- Gênesis 21:19 — Visão física, mental e espiritual
 - Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
 - Gênesis 22:2 — A prova das provas: oferecer Isaque
 - Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
+- Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
+- Gênesis 32:10 — Os argumentos da humildade na oração
+- Gênesis 32:10 — A humildade, postura da oração
+- Gênesis 32:10 — O que humilha também fortalece a oração
 - Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
 - Gênesis 32:28 — Poder com Deus
 - Gênesis 32:28 — Poder com Deus
@@ -59,6 +68,7 @@
 - Êxodo 15:23-25 — As águas amargas de Mara
 - Êxodo 15:26 — Eu sou o Senhor que te cura
 - Êxodo 16:4 — O maná: pão do céu a cada dia
+- Êxodo 16:4 — O maná: a escola de Deus no deserto
 - Êxodo 28:36-38 — A iniquidade das coisas santas
 - Êxodo 28:36-38 — A iniquidade das coisas santas
 - Êxodo 30:7-8 — O incenso e as lâmpadas
@@ -74,9 +84,16 @@
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
+- Deuteronômio 8:3 — Não só de pão viverá o homem
+- Deuteronômio 8:3 — Viver de toda a palavra de Deus
+- Deuteronômio 8:3 — Viver da Palavra como o esquilo vive na árvore
+- Deuteronômio 8:3 — De toda palavra que sai da boca do Senhor
+- Deuteronômio 8:3 — Viver da Palavra, não só olhar para ela
+- Deuteronômio 8:3 — Nem só de pão viverá o homem
 - Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
 - Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
+- Deuteronômio 32:9 — A porção do Senhor é o seu povo
 - Deuteronômio 33:25 — Como os teus dias, a tua força
 - Deuteronômio 33:25 — Como os teus dias, assim a tua força
 - Deuteronômio 33:25 — Força na medida de cada dia
@@ -252,6 +269,40 @@
 
 ---
 
+### Gênesis 1:3 — Haja luz: Cristo, a luz
+
+*[A Palavra de Deus e o meu Caos | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=vwLW1oNcMQ4) · 16:34*
+
+**Ideia central:** A primeira palavra da criação, "haja luz", é uma figura de Cristo: tudo o que a luz é e faz, ele é e faz na alma.
+
+**Esboço homilético**
+- **Título:** Disse Deus: haja luz
+- **Proposição:** Assim como a luz trouxe ordem ao caos, Cristo, a luz do mundo, traz pureza, beleza, vida e alegria ao coração escuro.
+
+1. **A cena da criação** — o caos sem forma, vazio e escuro.
+   - Deus trabalhou por etapas: aprendemos o valor do esforço paciente.
+2. **Cristo é como a luz** — nas suas qualidades.
+   - Pura: passa pelo mundo de pecado sem se manchar; por isso pode ser mediador.
+   - Brilhante e bela: o sermão mais brilhante é o que tem mais de Cristo.
+   - Gratuita: não se compra; basta abrir a janela do coração.
+3. **Cristo é como a luz** — nos seus efeitos.
+   - Revela o pecado escondido e revela a si mesmo, a cruz e o sangue.
+   - Dá fruto e calor: acende o amor no ministro e no missionário.
+   - Traz alegria, como o fim das trevas do Egito; é a estrela da manhã da glória.
+4. **O exame e o dever** — há luzes falsas: a vela da razão e os meteoros dos púlpitos.
+   - Sinais de quem viu o sol: odiar o pecado, crucificar a carne, desejar mais luz.
+   - O crente não cria luz, mas deve refleti-la como o espelho.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar se já vejo a sujeira do pecado; se não, a luz ainda não entrou. Clamar: "lava-me e ficarei mais branco que a neve".
+- **Para a família:** não descansar até que em casa, na vizinhança e no mundo se ouça "haja luz".
+- **Para a igreja:** pregar e ler buscando "a maior parte de Cristo"; desconfiar de cruzes enfeitadas e luzes falsas.
+- **Apelo:** quem ama mais as trevas, pare na estrada larga e volte-se para a verdadeira luz.
+
+**Frase:** "O cristão mostra Cristo, como o espelho devolve a imagem."
+
+---
+
 ### Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 
 *[A nova natureza nunca peca | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=xECvwSd5XTQ) · 29:33 · texto lido: Gênesis 1:1-5 (continuação do sermão sobre "haja luz")*
@@ -280,6 +331,74 @@
 - **Apelo:** Se isso é estranho para você, é necessário nascer de novo; só a nova criação sobrevive ao fogo final.
 
 **Frase:** "O certo nunca está errado e o errado nunca está certo."
+
+---
+
+### Gênesis 2:7 — Do primeiro Adão ao último Adão
+
+*[O Poderoso Ídolo do Amor Próprio| C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=CiQXdPcTpzU) · 17:03*
+
+**Ideia central:** O homem é pó com uma alma imortal soprada por Deus; em Adão, nosso representante, caímos na morte, mas em Cristo, o último Adão, todo o povo da graça é vivificado.
+
+**Esboço homilético**
+- **Título:** Em Adão todos morrem, em Cristo todos são vivificados
+- **Proposição:** A queda de Adão explica a miséria do mundo, e a obra de Cristo, cabeça da nova família, é a única esperança.
+
+1. **O homem formado** (v. 7) — pó da terra e fôlego de Deus.
+   - O rei e Lázaro têm a mesma origem: o orgulho fica debaixo da palavra "você é pó".
+   - Mas a caixa de barro guarda uma joia: a alma imortal.
+2. **O homem obediente e provado** — um jardim, comunhão com Deus e um só mandamento.
+   - "No dia em que dela comeres, certamente morrerás": nenhum pecado é trivial.
+   - O menor pecado ergue o ídolo do amor-próprio e expulsa Deus do coração.
+3. **O homem caído** — o dia mais escuro da terra.
+   - Espinhos, pestes e luto falam de um mundo debaixo da maldição.
+   - A maldição mais amarga caiu sobre o coração: "não há quem busque a Deus".
+4. **Adão como representante** — toda a raça estava nele, como a floresta na semente.
+   - Nele pecamos, nele fomos condenados; por isso as crianças morrem.
+5. **Cristo, o último Adão** — espírito vivificante e pai da família da graça.
+   - Nele os eleitos recebem novo coração, novos gostos e desejos.
+   - Nele sofremos a ira, ressuscitamos e nos assentamos nos lugares celestiais.
+
+**Aplicações**
+- **Para a vida pessoal:** Abandonar o orgulho e a ilusão da bondade humana, e perguntar com seriedade: o novo nascimento me trouxe ao mundo da graça?
+- **Para a igreja:** Pregar a queda sem suavizá-la, para que a obra de Cristo brilhe como única saída.
+- **Apelo:** Clame a Cristo, que ajuda os indefesos; se você o deseja de verdade, é porque o Espírito já soprou vida em você.
+
+**Frase:** "Grande foi a perda em Adão, mas muito maior é o ganho em Cristo."
+
+---
+
+### Gênesis 2:23 — Cristo, o Noivo, e a sua noiva
+
+*[Esta é agora osso dos meus ossos | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=huNlUG01Ofg) · 16:47*
+
+**Ideia central:** O primeiro casamento no Éden é sombra da união eterna entre Cristo e sua igreja: do lado ferido do segundo Adão, adormecido na cruz, nasce a noiva que ele ama, sustenta e um dia levará às bodas.
+
+**Esboço homilético**
+- **Título:** Osso dos meus ossos
+- **Proposição:** Toda a ternura do casamento é apenas uma gota do oceano de amor com que Jesus se une ao seu povo.
+
+1. **O emblema escolhido pelo Espírito** — Pai, mãe, irmão e amigo não bastam; a figura completa é a do noivo.
+   - Ela aparece no Éden e acompanha a Bíblia até "o Espírito e a noiva dizem: Vem".
+2. **A noiva tirada do lado do segundo Adão** — o sono da morte na cruz e o lado aberto pela lança.
+   - Sangue para expiar cada pecado e água para lavar cada mancha.
+   - Ele deixou o céu, desceu à nossa condição e cortejou a noiva com cartas, ministros e o Espírito.
+3. **A união realizada pelo Espírito** — ele vence a inimizade e a alma deixa a casa do pai.
+   - A noiva recebe o nome dele: "O Senhor, justiça nossa".
+4. **Os privilégios da noiva** — comunhão, simpatia e dote.
+   - "Quem toca em vós toca na menina dos seus olhos."
+   - Sabedoria, poder, justiça, céu e trono dele são dela; nada a separa dos seus braços.
+5. **As bodas futuras e o chamado à fidelidade** — "Eis o noivo!", e o Aleluia das bodas do Cordeiro.
+   - Cuidado com falsos amigos do noivo que exaltam a noiva e as ordenanças em vez dele.
+   - Quem está casado com o príncipe deste mundo tem por cama as chamas.
+
+**Aplicações**
+- **Para a vida pessoal:** Levar ao Noivo todas as necessidades, medos e esperanças, e guardar o coração para ele em cada pensamento, porque ele é zeloso do nosso amor.
+- **Para a família:** Ver o casamento como figura do amor de Cristo: o marido que se doa e a união que gera fruto para Deus.
+- **Para a igreja:** Discernir os pregadores pelo sinal: exaltam a Cristo ou a própria igreja e seus ritos?
+- **Apelo:** Rompa os laços com o senhor sombrio deste mundo e una-se a Cristo; "Maranata, vem, Senhor Jesus".
+
+**Frase:** "A vida é apenas apoiar-se em seu braço; a morte é apenas dormir em seu peito."
 
 ---
 
@@ -784,6 +903,37 @@
 
 ---
 
+### Gênesis 19:20 — "Não é pequena?": a mentira do pecado pequeno
+
+*[A Sutileza do Inimigo ao atacar tua Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=hHkrEZ58xKA) · 25:53 · Spurgeon usa a frase de Ló como lema, sem explicar o contexto*
+
+**Ideia central:** Satanás engana com "medidas falsas", dizendo que o pecado é só um pequeno; mas o pecado pequeno é perigoso, cresce, se multiplica e, no fundo, é grande.
+
+**Esboço homilético**
+- **Título:** Não existe pecado pequeno
+- **Proposição:** O crente deve responder ao "é só um pouquinho" do diabo com as razões da Palavra.
+
+1. **Os melhores homens temeram os pequenos pecados** — preferiram sofrer a dar um passo fora da verdade.
+   - Daniel orou de janela aberta; os três jovens não se curvaram nem uma vez.
+   - Marcos de Aretusa morreu picado por vespas, mas não deu nem um grão de incenso ao ídolo.
+2. **Os pequenos pecados levam a grandes** — a ponta fina da cunha racha a alma.
+   - Pensamento, desejo, olhar, toque, ato, hábito: como Acã viu, cobiçou, tomou e escondeu.
+   - A centelha na pradaria, o filete na barragem, a criança que o ladrão põe na janela.
+3. **Os pequenos pecados se multiplicam** — como gafanhotos, piolhos e moscas do Egito.
+   - A semente de cardo que entrou na Austrália "por ser pouca" virou praga.
+4. **Os pequenos pecados são grandes** — quebram o princípio da obediência.
+   - Adão tinha o paraíso inteiro e roubou um só fruto.
+   - Pecar quase sem tentação, por um centavo, é pecar como o diabo.
+
+**Aplicações**
+- **Para a vida pessoal:** vigiar os começos (um olhar, um pensamento) e cortar o pecado quando ainda é "semente".
+- **Para a vida pessoal:** quando a tentação disser "não é nada demais", lembrar que o povo de Deus sempre a viu como grande.
+- **Apelo:** busquem a graça de Deus e o Espírito Santo para manter longe os pequenos pecados assim que Satanás os apresentar.
+
+**Frase:** "A centelha é a mãe do inferno, embora seja tão pequena."
+
+---
+
 ### Gênesis 19:27-28 — A fumaça de Sodoma vista do lugar da oração
 
 *[Sodoma e Gomorra | Gênesis 19:27-28 | C. H. Spurgeon | Sermão 602](https://www.youtube.com/watch?v=MGgWg6_wo1A) · 45:41 · Sermão nº 602 (número dado pelo canal; confira)*
@@ -888,6 +1038,37 @@
 
 ---
 
+### Gênesis 21:19 — Visão física, mental e espiritual
+
+*[Visão Física, Mental e Espiritual | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=gJ0MxrfMrmk) · 18:03*
+
+**Ideia central:** A fonte já estava perto de Agar; ela só precisava que Deus lhe abrisse os olhos, e se os nossos olhos fossem abertos veríamos maravilhas de Deus em toda parte.
+
+**Esboço homilético**
+- **Título:** E abriu-lhe Deus os olhos
+- **Proposição:** O Deus que faz grandes coisas também faz as pequenas, e abrir os nossos olhos é o que mais precisamos para louvá-lo e confiar nele.
+
+1. **O Deus das pequenas coisas** (v. 19) — Não criou fonte nova; abriu os olhos de uma pobre mulher.
+   - Ele conta as estrelas e os cabelos; preparou o grande peixe e também o verme.
+   - Coisas pequenas são as dobradiças da história: a raça de Ismael foi preservada.
+2. **Olhos naturais abertos** — O telescópio e o microscópio revelaram a glória do Criador.
+   - A asa de uma mariposa supera toda arte humana; Deus é grande no grande e no pequeno.
+3. **Olhos abertos para o passado e o futuro** — Andamos pela vida como em neblina.
+   - Perdas e cruzes eram disciplina; se víssemos o que teria acontecido, daríamos graças.
+   - Não é sábio querer espiar o futuro: confie e "entrega o teu caminho ao Senhor".
+4. **Olhos abertos para o invisível** — Os anjos e o céu.
+   - Como o moço de Eliseu, veríamos cavalos e carros de fogo ao nosso redor.
+   - A morte tirará as escamas dos olhos, e veremos Jesus no trono.
+
+**Aplicações**
+- **Para a vida pessoal:** Na aflição, pedir a Deus olhos abertos: o socorro pode estar mais perto do que parece.
+- **Para a família:** Diante da perda de um filho ou de um cônjuge, confiar que a providência ordenou tudo com sabedoria.
+- **Apelo:** Quem vive sem perdão está em perigo; corra a Jesus agora mesmo, para salvação imediata.
+
+**Frase:** "A fonte já estava lá, mas Agar não podia vê-la."
+
+---
+
 ### Gênesis 22:1 — "Eis-me aqui": Deus prova Abraão
 
 *[Se é Tua Vontade, é minha vontade - Gênesis 22:1 | Charles Spurgeon | Sermão nº 2223](https://www.youtube.com/watch?v=O4eMB7I28Qo) · 47:37 · Sermão nº 2223 (número dado pelo canal; confira)*
@@ -987,6 +1168,133 @@
 - **Apelo:** Aceitar o Cordeiro que Deus proveu em nosso lugar, com alegria e gratidão.
 
 **Frase:** "É nosso pecar; é de Deus salvar."
+
+---
+
+### Gênesis 22:14 — Jeová-Jiré: o Senhor proverá
+
+*[A Libertação que tua Mente precisa | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=X9veJ9USo8o) · 19:25*
+
+**Ideia central:** O Deus que vê a nossa necessidade e provê o substituto no monte deu, em Cristo, a maior provisão de todas, garantia de que suprirá tudo o mais.
+
+**Esboço homilético**
+- **Título:** No monte do Senhor se proverá
+- **Proposição:** Abraão descansou na certeza de que Deus cuidaria de tudo, e o carneiro no lugar de Isaque aponta para o Cordeiro que morreu em nosso lugar.
+
+1. **A verdade que governava Abraão** — "Jeová cuidará disso" libertou sua mente de todo pensamento desconfiado.
+   - Diante da promessa, de Sara e dos vizinhos, ele descansou: Deus justificaria a própria ordem.
+2. **A fé fala como profeta** — "Deus proverá" foi dito antes de ver o carneiro.
+   - Quem se agarra às promessas "deixa cair pérolas de confiança" que viram provérbios na igreja.
+3. **A fé levanta memoriais a Deus, não a si mesma** — o nome do lugar fala do que Deus fez, não da fé de Abraão.
+   - Fé forte se esvazia e põe a coroa onde ela deve estar; o memorial vira nova profecia para as gerações.
+4. **A provisão maior: Cristo, o substituto** — Deus provê na hora da necessidade extrema.
+   - O pecador estava mais perto do inferno do que Isaque da faca.
+   - Em geral, só quem sente a faca na garganta, pela obra do Espírito, enxerga o Cordeiro.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o caminho parecer fechado, diga como Abraão: "o Senhor cuidará disso", e siga obedecendo; ele pode adiar a ajuda até a hora mais escura, mas não falhará.
+- **Para a família:** conte aos filhos o que Deus fez por você; os memoriais da fé ensinam as próximas gerações a esperar a mão do Senhor.
+- **Para a igreja:** não deixe a mensagem da substituição ficar banal; ela ainda espanta os anjos.
+- **Apelo:** Aceite hoje o Senhor Jesus como o seu substituto, o Cordeiro que Deus providenciou para um mendigo e criminoso condenado.
+
+**Frase:** "Para Deus, ver é prover."
+
+---
+
+### Gênesis 32:10 — Os argumentos da humildade na oração
+
+*[Como Orar Poderosamente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2-wWdujrGTE) · 16:16*
+
+**Ideia central:** Diante de Esaú, Jacó orou com poder porque a verdadeira humildade lhe deu argumentos: a própria indignidade, as muitas misericórdias e a verdade de Deus, a condição de servo, a lembrança do cajado e a responsabilidade maior.
+
+**Esboço homilético**
+- **Título:** Com o meu cajado passei este Jordão
+- **Proposição:** Quem se humilha diante de Deus encontra na própria humildade os argumentos para prevalecer em oração.
+
+1. **"Não sou digno"** — a confissão de indignidade é argumento, não obstáculo.
+   - O centurião disse o mesmo e foi o homem mais elogiado por Cristo pela fé.
+   - "Fui indigno e tu me abençoaste; continuo indigno e tu és o mesmo: faze ainda mais."
+2. **"Todas as tuas misericórdias e toda a tua verdade"** — os favores de Deus vêm em tropas.
+   - Misericórdia para o passado, o presente e o futuro.
+   - Misericórdia e verdade são duas chaves que abrem os tesouros de Deus.
+3. **"Teu servo"** — Jacó estava no caminho do dever, e o Senhor guarda quem o serve.
+   - Assim oraram Davi e os homens de Deus (Sl 31:16; 86:2).
+4. **"Com o meu cajado passei este Jordão"** — a lembrança do passado humilha e fortalece.
+   - Quem o tirou da pobreza pode guardá-lo no perigo presente.
+5. **"Agora me tornei em dois bandos"** — maior bênção traz maior responsabilidade.
+   - Antes podia fugir sozinho; agora tem família e servos e precisa de mais graça.
+   - Quanto mais Deus nos levanta, mais baixo devemos nos prostrar.
+
+**Aplicações**
+- **Para a vida pessoal:** Orar lembrando a Deus as suas misericórdias e promessas, e não usar a prosperidade como capa para o orgulho ou desculpa para a preguiça.
+- **Para a família:** O pai que tem mulher e filhos sob seus cuidados tem mais razão para clamar pela proteção de Deus.
+- **Para a igreja:** Responder às bênçãos recebidas orando mais, crendo mais e trabalhando mais pelo nome de Jesus.
+- **Apelo:** Somos "devedores afogados" num oceano de amor: vivamos como amantes vivos de Cristo.
+
+**Frase:** "Os favores nunca vêm sozinhos; eles nos visitam em tropas."
+
+---
+
+### Gênesis 32:10 — A humildade, postura da oração
+
+*[Quando tua Oração nasce morta | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=7VhgIn3qcBQ) · 13:20*
+
+**Ideia central:** A oração morre quando nasce do orgulho; Jacó, que diante de Labão defendeu com razão o seu direito, diante de Deus confessa "não sou digno", e é dessa profundeza que a oração sobe mais rápido.
+
+**Esboço homilético**
+- **Título:** Não sou digno
+- **Proposição:** Só ora de verdade quem tira as vestes da justiça própria e se prostra diante de Deus.
+
+1. **Humildade é estimativa correta de si** — não é dizer mentiras contra si mesmo.
+   - Diante de Labão, Jacó podia lembrar o calor do dia e a geada da noite.
+   - Diante de Deus, o mesmo homem diz com sinceridade: "não sou digno".
+2. **O orgulho mata a oração** — "graças te dou porque não sou como os demais" não é oração.
+   - Tire os sapatos em solo santo, mesmo os que servem para enfrentar vilões.
+   - Quem alega mérito não suplica, cobra uma dívida; e o que nos é devido é o tormento.
+3. **A aflição ajuda a achar a postura certa** — o faminto implora, não se gaba.
+   - Se você se acha justo, não terá a justiça de Cristo; se rico, sairá de mãos vazias.
+   - "Das profundezas a ti clamo": nenhuma oração sobe mais rápido.
+4. **"Não sou", e não "não era"** — nem todas as misericórdias o fizeram digno.
+   - A graça não é filha nem mãe da dignidade humana: somos servos inúteis.
+   - "Não a nós, Senhor, mas ao teu nome dá glória" (Sl 115:1); Jó se abomina no pó.
+
+**Aplicações**
+- **Para a vida pessoal:** Antes de orar, deixar de lado os elogios recebidos e os méritos do trabalho, e começar confessando a própria indignidade e apelando à graça soberana.
+- **Para a igreja:** Rejeitar toda conversa de perfeição e merecimento; a glória das bênçãos é só de Deus.
+- **Apelo:** Prostre-se diante do trono: quando você for nada, ele será o seu tudo.
+
+**Frase:** "Na humildade está a nossa força para suplicar."
+
+---
+
+### Gênesis 32:10 — O que humilha também fortalece a oração
+
+*[Observe a Força da nossa Oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=MRjgTLEdeeg) · 14:53*
+
+**Ideia central:** Jacó se humilhou reconhecendo que tudo o que tinha era misericórdia de Deus, e essas mesmas razões de humildade se tornaram argumentos para orar com força.
+
+**Esboço homilético**
+- **Título:** Tudo é misericórdia
+- **Proposição:** Quem reconhece a obra de Deus na sua prosperidade, contempla suas misericórdias e lembra de onde veio, ora com humildade e com poder.
+
+1. **A obra de Deus em toda a prosperidade** — Jacó não chama os rebanhos de fruto do seu trabalho, mas de "misericórdias".
+   - O "homem que se fez sozinho" tem um criador muito ruim e tende a adorá-lo.
+   - Nabucodonosor, que se gabou da Babilônia, foi lançado entre as feras; o machado não se orgulha contra quem o usa.
+2. **As misericórdias de Deus humilham** — a bondade derruba mais que a batalha.
+   - O barco de Pedro afundou de tanto peixe, e ele caiu aos pés de Jesus.
+   - Ninguém merece que o Filho de Deus morra por ele; o orgulho se afoga nesse mar de misericórdia.
+   - Como a mulher cananeia, pedimos migalhas: as migalhas de Deus são maiores que os pães dos homens.
+3. **Comparar o passado com o presente** — "com o meu cajado passei este Jordão; agora tenho dois bandos".
+   - O amigo de Spurgeon guardou o eixo da carroça com que chegou a Londres.
+   - Jacó não se gaba de família nobre, mas admite a pobreza inicial.
+4. **O que humilha encoraja a orar** — "Tu me deste estes bandos; não os deixes cair pela espada de Esaú".
+
+**Aplicações**
+- **Para a vida pessoal:** Ao prosperar, chamar cada bem de misericórdia e não de conquista própria, e transformar essa lembrança em oração de dependência.
+- **Para a família:** Não ter vergonha da origem humilde nem dos pais simples; contar aos filhos de onde Deus nos tirou.
+- **Apelo:** Diante de um Salvador tão grande e de um céu tão grande, sente-se diante do Senhor e pergunte: "Por que eu?"
+
+**Frase:** "Se nós nos fizemos, temos um criador muito ruim."
 
 ---
 
@@ -1839,6 +2147,37 @@
 
 ---
 
+### Êxodo 16:4 — O maná: a escola de Deus no deserto
+
+*[A Lição que Amadurece tua Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Ir7mSO-iZY4) · 25:15*
+
+**Ideia central:** Pelo maná que caía cada manhã, Deus ensinou ao seu povo quem ele é e o provou, para que vivesse em dependência diária dele.
+
+**Esboço homilético**
+- **Título:** O pão de cada dia que vem do céu
+- **Proposição:** Deus usa o sustento diário para se revelar a nós e para provar se confiamos nele.
+
+1. **O que Deus ensinou de si mesmo pelo maná** — o grande desejo dele era que o povo o conhecesse.
+   - Seu cuidado pessoal e contínuo: cada pessoa tinha a sua porção, cada manhã, onde a tenda estava armada.
+   - Sua grandeza e sua generosidade: pão do céu num deserto, por 40 anos, sem nenhum pagamento.
+2. **O Deus que não muda e que é sábio** (v. 18) — o maná nunca faltou e veio na medida certa.
+   - O mesmo maná do primeiro ao último dia: "Jeová ainda vive", mesmo quando o ribeiro seca.
+   - Alimento leve, adequado ao deserto, nem sobrando nem faltando.
+3. **O Deus que é bom** — não deu restos de mendigo, mas "o pão dos anjos" (Sl 78:25), doce como bolo de mel.
+4. **O maná como prova** (v. 4) — dado a cada dia, sem reserva, sem lugar para a ganância.
+   - Assim é a graça: ninguém tem graça de sobra guardada; a graça guardada apodrece em orgulho.
+   - A porção dobrada da sexta-feira: Deus prova a obediência quando muda a regra.
+
+**Aplicações**
+- **Para a vida pessoal:** Não confiar em "estoques" de graça ou de fé; buscar a graça de hoje para hoje, e a graça de morrer só quando a hora chegar.
+- **Para a família:** Cada pai recolhia para a esposa e os filhos o suficiente do dia; confiar que Deus sustenta a casa dia após dia.
+- **Para a igreja:** Cada um precisa da sua graça, tanto quem prega quanto quem ouve; ninguém vive da graça do outro.
+- **Apelo:** Depender inteiramente de Deus é a verdadeira independência; viva pela fé, um dia de cada vez.
+
+**Frase:** "Aquele que tem mais é aquele que retém menos, pois está livre da preocupação de cuidar do excesso."
+
+---
+
 ### Êxodo 28:36-38 — A iniquidade das coisas santas
 
 *[O Pecado Que Veio Para Adorar - Êxodo 28:36-38 | Charles Spurgeon](https://www.youtube.com/watch?v=qvtM5W5HzWU) · 46:53 · Sermão nº 2153 (número dado na narração; confira)*
@@ -2317,6 +2656,199 @@
 
 ---
 
+### Deuteronômio 8:3 — Não só de pão viverá o homem
+
+*[Confio em Deus à maneira de Deus? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=ExhkyWJrxJg) · 11:07*
+
+**Ideia central:** A nossa vida depende de Deus, e não do pão; ele usa os meios comuns, mas pode sustentar os seus por caminhos que nunca imaginamos.
+
+**Esboço homilético**
+- **Título:** Confiar em Deus à maneira de Deus
+- **Proposição:** O pão e o remédio são meios de Deus, mas é a palavra dele que nos mantém vivos.
+
+1. **A vida é o principal, mas não a qualquer preço** — de que adianta ganhar o mundo e perder a vida?
+   - Mas não é verdade que "temos de viver" a todo custo: os mártires preferiram morrer a desonrar Cristo.
+2. **A tentação de Cristo no deserto** — "transforma estas pedras em pães".
+   - Satanás dizia: deixe de confiar no Pai e use o seu poder em proveito próprio.
+   - Jesus respondeu com a espada da Palavra: "está escrito"; não há outra arma como ela.
+3. **O sustento vem de Deus, não do pão** — é Deus quem dá ao alimento o poder de nutrir.
+   - Isso é um milagre contínuo: os milagres são a regra das obras de Deus.
+4. **Confiar à maneira de Deus** — usar os meios sem pôr a confiança neles.
+   - Não é sábio deixar de comer ou de tomar remédio "por fé"; nem pensar que o pão ou o remédio fazem a obra sozinhos.
+   - Deus pode usar corvos, uma viúva, o maná, a água da rocha, a esposa do juiz ou a fornalha para sustentar os seus.
+
+**Aplicações**
+- **Para a vida pessoal:** na falta de pão, nunca estenda a mão à desonestidade para se sustentar; trabalhe, use os meios, e confie que o sustento vem do Senhor.
+- **Para a família:** na doença, cuide com o remédio que Deus providenciou e ore, sabendo que é ele quem cura.
+- **Para a igreja:** use a Palavra como Cristo usou contra a tentação; ela é a melhor arma dos servos de Deus.
+- **Apelo:** Pergunte a si mesmo sempre: "Confio em Deus à maneira de Deus?"
+
+**Frase:** "Eu confio em Deus, mas confio em Deus à maneira de Deus."
+
+---
+
+### Deuteronômio 8:3 — Viver de toda a palavra de Deus
+
+*[Como ver Deus Olho no Olho | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=KL6XpFOSW0k) · 14:41*
+
+**Ideia central:** A alma só tem saúde completa quando se alimenta de toda a Palavra de Deus, e a vida eterna está em olhar para Cristo, para onde o próprio Deus olha.
+
+**Esboço homilético**
+- **Título:** Uma dieta completa para a alma
+- **Proposição:** O homem vive de cada palavra que sai da boca do Senhor, e nenhuma parte dela é desnecessária.
+
+1. **A doutrina é alimento** — quem diz não gostar de doutrina diz que não gosta de ser ensinado.
+   - Até o "pó" da verdade é precioso, como o pó de diamante.
+   - Spurgeon viu pessoas convertidas pela doutrina da eleição e da ressurreição.
+2. **Os preceitos e as promessas** — vivemos dos mandamentos tanto quanto das doutrinas.
+   - O dever não é "legalismo"; os mandamentos são mais doces que o mel.
+   - As promessas são um talão de cheques para descontar pela fé no banco da graça.
+3. **As histórias e as profecias** — a fé vista em ação fala mais ao coração.
+   - Os retratos de batalha prendem mais que os retratos parados.
+   - Como o menino que ouve o pai, lendo o que não entendemos acabamos aprendendo (George Müller).
+4. **As advertências e os textos curtos** — o sermão que entristece pode servir mais que o que agrada.
+   - Há textos que são como o mel de Jônatas: só dá para provar com a ponta da vara.
+5. **Olhar para onde Deus olha** — a vida eterna está na palavra da promessa.
+   - "Quando eu vir o sangue": Deus olha para Cristo; olhe você também, e os olhos se encontram.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia inteira, não só as partes preferidas, incluindo histórias, profecias e advertências.
+- **Para a igreja:** pregar e receber todo o conselho de Deus, doutrina, dever e promessa, sem escolher só o que agrada.
+- **Apelo:** quem busca a vida eterna a encontre na Palavra, crendo no Filho, pois "aquele que crê no Filho tem a vida eterna".
+
+**Frase:** "Se não for comida, é remédio."
+
+---
+
+### Deuteronômio 8:3 — Viver da Palavra como o esquilo vive na árvore
+
+*[Como ser forte no Senhor e na força do seu poder? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=snk6tp_s_BA) · 10:41*
+
+**Ideia central:** A Bíblia não foi dada para brincar, brigar ou especular, mas para ser o pão do qual a alma vive todos os dias.
+
+**Esboço homilético**
+- **Título:** A Palavra é casa e comida
+- **Proposição:** Começamos a viver pela Palavra de Deus, crescemos por ela e seremos aperfeiçoados por ela.
+
+1. **Como usar a Palavra: viver dela** — como o esquilo na faia, que ali tem casa, rua e alimento.
+   - Ela deve ser lar, comida, remédio e roupa da alma.
+2. **Os maus usos da Palavra** — brincar, brigar e adivinhar.
+   - Pão não é posto na mesa para ser recortado em formas, mas para ser comido.
+   - Há quem sacuda a doutrina como o cachorro sacode o tapete, só para provocar briga.
+   - A Bíblia não é bola de cristal para especular sobre o futuro.
+3. **Como vivemos da Palavra** — Deus falou e passamos a existir.
+   - A semente incorruptível nos deu a vida espiritual e nos sustenta até hoje.
+   - "Santifica-os na verdade": a Palavra completará a obra até o céu.
+4. **A Palavra cura os mornos** — a Laodiceia, Cristo oferece uma ceia com Ele.
+   - A cura da mornidão é uma boa ceia com Cristo pela Palavra.
+   - Não começar pela fé e passar para as obras: quem é de Sara não volta para Agar.
+
+**Aplicações**
+- **Para a vida pessoal:** não buscar vida nos sentimentos, mas em crer nas promessas e alimentar-se da Palavra todo dia.
+- **Para a igreja:** usar a doutrina para alimentar, não como arma de controvérsia; a igreja morna precisa voltar à mesa com Cristo.
+- **Apelo:** quem tem fome ou se afastou, venha e alimente-se de novo da Palavra, para ser forte no Senhor.
+
+**Frase:** "O pior instrumento com o qual você pode derrubar um homem ou a si mesmo é a Bíblia."
+
+---
+
+### Deuteronômio 8:3 — De toda palavra que sai da boca do Senhor
+
+*[Quando minha mente está sobrecarregada | | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=GY8Rn1sGCRU) · 15:13*
+
+**Ideia central:** A alma vive de toda a Palavra de Deus, não de uma parte só; doutrinas, preceitos, promessas, histórias, profecias e até ameaças são alimento necessário.
+
+**Esboço homilético**
+- **Título:** Uma dieta completa para a alma
+- **Proposição:** Quem quer saúde espiritual deve alimentar-se de cada palavra que sai da boca do Senhor.
+
+1. **As doutrinas** — Quem diz que não gosta de doutrina diz que não gosta de ser discípulo.
+   - Toda verdade é como pó de diamante: até a menor é preciosa.
+   - Spurgeon viu pessoas convertidas pela doutrina da ressurreição e da eleição.
+2. **Os preceitos** — Os mandamentos são "mais desejáveis do que o ouro" (Sl 19).
+   - Quem foge das partes práticas da Bíblia tem a consciência acusando a negligência.
+3. **As promessas e as histórias** — As promessas são um talão de cheques para o banco da graça.
+   - As histórias mostram as promessas em ação, como os quadros de batalha em Versalhes.
+4. **As profecias, as partes difíceis e as ameaças** — Como o menino que ouve o pai falar do que ainda não entende (George Müller).
+   - O sermão que "ara" o coração também é para o nosso bem.
+5. **A Palavra que dá a vida eterna** — Buscar a vida na Palavra, antes mesmo da própria oração.
+   - "Quando eu vir o sangue": olhe para Cristo, para onde Deus olha.
+
+**Aplicações**
+- **Para a vida pessoal:** Ler a Bíblia inteira, inclusive o Antigo Testamento, as histórias e as partes que ainda não entende.
+- **Para a vida pessoal:** Juntar as promessas para cada situação (doença, calúnia, aflição) e apresentá-las a Deus pela fé.
+- **Para a igreja:** Aceitar a pregação que corrige e humilha, e não só a que consola.
+- **Apelo:** Quem busca a vida eterna confie a alma a Cristo: "Quem crê no Filho tem a vida eterna".
+
+**Frase:** "Se não for comida, é remédio."
+
+---
+
+### Deuteronômio 8:3 — Viver da Palavra, não só olhar para ela
+
+*[Porque o teu Coração e Mente desfalecem | | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=PXobn6Xtxlk) · 10:46*
+
+**Ideia central:** A Palavra de Deus não foi dada para ser admirada, usada como arma ou como telescópio de especulações, mas para ser o alimento de que a alma vive todos os dias.
+
+**Esboço homilético**
+- **Título:** Como o esquilo na faia
+- **Proposição:** Ou vivemos da Palavra de Deus, ou morremos; ela é a casa, o alimento e o remédio da alma.
+
+1. **O uso certo da Palavra** — Viver dela, como o esquilo vive na sua árvore.
+   - Os galhos são suas ruas, ali está sua casa e dali vem seu alimento.
+   - O pão não é posto na mesa para ser cortado em formas e olhado, mas para ser comido.
+2. **Os maus usos da Palavra** — Três desvios.
+   - Brincar com ela, só estudando histórias e pesquisas.
+   - Brigar por ela, como o cachorro que traz o tapete só para latir; a Bíblia é o pior instrumento para derrubar alguém.
+   - Fazer dela telescópio de profecias especulativas, ou dizer que nada é para nós hoje.
+3. **A Palavra é a nossa vida** — Por ela fomos gerados de novo e por ela somos sustentados.
+   - Por ela crescemos, e por ela seremos aperfeiçoados: "Santifica-os na verdade" (Jo 17:17).
+   - Não crescemos por sentimentos, mas crendo nas promessas.
+4. **A Palavra cura a mornidão** — "Eis que estou à porta e bato" (Ap 3:20), dito a uma igreja morna.
+   - A cura é cear com Cristo; quem começou pela fé não deve continuar pelas obras.
+
+**Aplicações**
+- **Para a vida pessoal:** Se está com fome ou se afastou, voltar a se alimentar da Palavra; tudo o mais é casca.
+- **Para a igreja:** Pregar as doutrinas da graça como pão, não como motivo de briga.
+- **Apelo:** Continuar vivendo da Palavra pela fé, para ser forte no Senhor e na força do seu poder.
+
+**Frase:** "O pior instrumento com o qual você pode derrubar um homem é a Bíblia."
+
+---
+
+### Deuteronômio 8:3 — Nem só de pão viverá o homem
+
+*[Como o Poder de Deus age na minha mente | | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=fYhKW3Fh_yA) · 19:33*
+
+**Ideia central:** Nossa vida não depende, no fundo, do pão, mas de Deus, que usa o pão como meio; e a alma vive da palavra que sai da boca do Senhor, sempre fresca.
+
+**Esboço homilético**
+- **Título:** Toda palavra que sai da boca de Deus
+- **Proposição:** O mesmo Deus que sustenta o corpo pelos meios que quer sustenta a alma pela sua Palavra viva.
+
+1. **A tentação de Cristo** — "Manda que estas pedras se transformem em pães."
+   - Satanás sugeriu desconfiar do Pai e usar o poder em proveito próprio.
+   - Jesus venceu com a espada do Espírito: "Está escrito".
+2. **O sustento vem de Deus, não do pão** — O pão nutrir o corpo e a alma é milagre contínuo.
+   - Usar os meios (comer, tomar remédio), mas lembrar que é Deus quem age por eles.
+   - Ele pode sustentar sem meios: os corvos de Elias, o maná, a água da rocha, a fornalha.
+3. **O que é a palavra de Deus** — Três sentidos.
+   - Sua vontade em ação: "Haja luz, e houve luz".
+   - Sua verdade e fidelidade: ele pode e quer cumprir o que promete.
+   - A revelação de si mesmo: Cristo é a Palavra, e a cruz mostra o coração de Deus.
+4. **A Palavra que sai da boca** — Recebê-la sempre fresca, como o maná de cada manhã.
+   - Pedir que o Espírito a fale ao coração, em vez de só discutir o pergaminho.
+   - Crer na inspiração de toda a Escritura; quem duvida faz dela remédio, não comida.
+
+**Aplicações**
+- **Para a vida pessoal:** Na falta e na fome, não estender a mão ao pecado; é melhor morrer do que desonrar a Cristo.
+- **Para a vida pessoal:** Ler a Bíblia como o Pai falando agora, e não como registro velho.
+- **Apelo:** Alimentar-se continuamente da Palavra, porque a alma que vive com Deus não se satisfaz com mais nada.
+
+**Frase:** "Meu Deus pode fazer isso por mim, se ele quiser: pode me alimentar da sua mesa."
+
+---
+
 ### Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
 
 *[Eleição, Santidade e Libertinagem | Deuteronômio 10:14-16 | C. H. Spurgeon | Sermão 303](https://www.youtube.com/watch?v=SiNOJOffkOM) · 50:04 · Sermão nº 303 (número dado pelo canal; confira)*
@@ -2408,6 +2940,36 @@
 - **Apelo:** desconfie de si e confie em Jesus; se nunca foi a ele, vá agora; se já foi, vá de novo.
 
 **Frase:** "Desconfie de si mesmo, mas confie em Jesus."
+
+---
+
+### Deuteronômio 32:9 — A porção do Senhor é o seu povo
+
+*[Presa de várias concupiscências e poderes malignos | C. H. Spurgeon ( 1834 - 1892 ) #josemarbessa](https://www.youtube.com/watch?v=Oq4xTQGo8Iw) · 12:05*
+
+**Ideia central:** Embora o mundo inteiro seja de Deus, o seu povo é dele de modo especial; e, como as tribos em Canaã, ele conquista a sua porção e expulsa dela todo pecado.
+
+**Esboço homilético**
+- **Título:** A herança particular de Deus
+- **Proposição:** Assim como Canaã foi repartida entre as tribos, Deus separou para si um povo, que ele conquista e purifica por completo.
+
+1. **A porção é dele em particular** — todas as coisas são de Deus, mas o seu povo é especialmente seu.
+   - Como um homem rico possui os filhos de modo diferente dos bens.
+   - Você é nada aos próprios olhos, mas "precioso" aos olhos de Deus (Isaías 43:4); guarde isto debaixo da língua como um doce.
+2. **A porção teve de ser conquistada** — éramos presas de várias concupiscências e poderes malignos.
+   - Sermões, lágrimas de mãe, conselhos de pai, febres e naufrágios não nos derreteram.
+   - Mas a graça soberana venceu a vontade e nos trouxe ao pé da cruz.
+3. **Os antigos moradores tinham de ser expulsos** — Deus decidiu arrancar todos os nossos pecados.
+   - Sozinhos, o pecado mais fraco nos venceria.
+   - Chegará o dia sem inclinação nenhuma para o mal; quanto mais disso aqui, mais céu na terra.
+
+**Aplicações**
+- **Para a vida pessoal:** quando se sentir insignificante, lembre que o Senhor olha para você com olhos de amor e o tem como propriedade sua; e, na luta diária contra o pecado, confie que ele não deixará um só "cananeu" na terra.
+- **Para a família:** pais e mães que veem filhos endurecidos não desistam: Deus conquistou corações que resistiam a lágrimas e conselhos.
+- **Para a igreja:** o povo de Deus é "geração eleita, povo de propriedade exclusiva" (1 Pedro 2:9); vivamos como quem pertence só ao Senhor.
+- **Apelo:** Curve-se de bom grado, preso nos grilhões de seda do amor, diante do Príncipe da Paz, e dê glória ao Vencedor.
+
+**Frase:** "Santidade é a estrada real para a felicidade; a morte do pecado é uma vida de alegria."
 
 ---
 

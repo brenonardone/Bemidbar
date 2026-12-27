@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*145 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*174 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -12,11 +12,13 @@
 - Isaías 5:18 — Como o pecado domina o homem
 - Isaías 5:18 — Cordas de falsidade que viram cordas de carro
 - Isaías 5:18 — A carga que cresce e o Libertador
+- Isaías 5:18 — Cordas de vaidade, cordas de carro
 - Isaías 22:23-25 — O prego firmado em lugar firme
 - Isaías 26:3 — Paz, paz perfeita
 - Isaías 26:9 — Com minha alma te desejei de noite
 - Isaías 26:9 — Os maiores santos têm as suas noites
 - Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
+- Isaías 31:4-5 — O Leão e as aves que protegem Sião
 - Isaías 33:20-23 — A tenda que não será removida
 - Isaías 35:3 — Fortalecei as mãos fracas
 - Isaías 35:3 — Fortalecei as mãos fracas
@@ -28,6 +30,12 @@
 - Isaías 41:10 — Não temas, porque eu sou contigo
 - Isaías 41:10 — Não temas, eu sou contigo
 - Isaías 41:10 — Não temas: cinco "eu" de Deus para cada "tu"
+- Isaías 41:10 — Não temas, porque eu sou contigo
+- Isaías 41:10 — Não temas: a harpa para os dias difíceis
+- Isaías 41:10 — O grande poder do medo e do desânimo
+- Isaías 41:14 — Não temas, verme de Jacó
+- Isaías 41:14 — Não temas, verme de Jacó: eu te ajudo
+- Isaías 41:14 — O sentimento da própria fraqueza
 - Isaías 41:17 — Deus ouve a língua que desfalece
 - Isaías 42:9 — Por que Deus promete antes de dar
 - Isaías 43:1-4, 22-25 — Não tenha medo, você é meu
@@ -50,10 +58,13 @@
 - Isaías 51:12-13 — Medos desnecessários
 - Isaías 52:2 — Um chamado aos deprimidos
 - Isaías 53:5 — Pelas suas pisaduras fomos sarados
+- Isaías 53:5 — "Pelas suas pisaduras fomos sarados"
 - Isaías 53:10 — O prazer do Senhor prosperará em sua mão
 - Isaías 53:10 — A agonia do Salvador
 - Isaías 54:1 — Canta, ó estéril
 - Isaías 54:11-12 — A tempestade não será o fim
+- Isaías 54:11-12 — Pedras preciosas tiradas da fornalha
+- Isaías 54:11-12 — A tempestade que leva a Cristo
 - Isaías 55:8-9 — Deus não perdoa como nós
 - Isaías 55:8-9 — Os pensamentos de Deus mais altos que os nossos
 - Isaías 55:13 — Em lugar do espinheiro, o cipreste
@@ -61,6 +72,7 @@
 - Isaías 57:18 — Eu vi os seus caminhos e o sararei
 - Isaías 57:18 — Um Deus que vê tudo e ainda assim cura
 - Isaías 57:18 — Eu vi os seus caminhos e o sararei
+- Isaías 57:18 — Vi os seus caminhos e o sararei
 - Isaías 59:9 — Esperamos pela luz, mas vieram trevas
 - Isaías 61:1 — Enviado para curar os quebrantados de coração
 - Isaías 61:3 — Beleza em vez de cinzas
@@ -71,6 +83,11 @@
 - Isaías 64:6-8 — Todos nós somos como o imundo
 - Isaías 65:5 — O pecado que se veste de santidade
 - Isaías 66:2 — Os que tremem da Palavra
+- Isaías 66:13 — Consolados em Jerusalém
+- Isaías 66:13 — Como a mãe consola o filho
+- Isaías 66:13 — Quem nos consola
+- Jeremias 3:14 — Convertei-vos, porque eu vos desposei
+- Jeremias 3:14 — Eu vos desposei, filhos rebeldes
 - Jeremias 4:20, 30 — Tendas destruídas de repente
 - Jeremias 4:20 — De repente foram destruídas as minhas tendas
 - Jeremias 5:3 — Os olhos de Deus sobre a verdade
@@ -96,24 +113,32 @@
 - Jeremias 50:6 — Esqueceram o seu lugar de repouso
 - Lamentações 3:12-13 — As flechas de Satanás e as flechas de Deus
 - Lamentações 3:21 — A memória que dá esperança
+- Lamentações 3:21 — A memória que traz esperança
 - Lamentações 3:28 — Assente-se solitário e fique em silêncio
+- Lamentações 3:28-29 — Assente-se solitário e fique em silêncio
 - Lamentações 3:29 — Ponha a boca no pó
+- Lamentações 3:56 — Não escondas o teu ouvido ao meu suspiro
 - Lamentações 3:58 — Tu defendeste a causa da minha alma
 - Ezequiel 9:8 — Ficando eu de resto
 - Ezequiel 15:1-2 — A videira sem fruto
 - Ezequiel 16:5-6 — "Vive!": a graça que encontra o bebê abandonado
 - Ezequiel 16:54 — Quando o povo de Deus consola os pecadores no pecado
+- Ezequiel 16:54 — Quando a igreja consola os ímpios em seus pecados
+- Ezequiel 16:62-63 — Quando eu te houver perdoado
 - Ezequiel 35:10 — O Senhor estava ali
 - Ezequiel 36:26 — O coração de carne
 - Ezequiel 36:26 — Um coração novo, não um coração remendado
+- Ezequiel 36:27 — "Porei dentro de vós o meu Espírito"
 - Ezequiel 36:31 — Ter nojo de si mesmo
 - Ezequiel 36:32 — Não é por amor de vós que eu faço isto
 - Ezequiel 36:37 — A oração, prelúdio da bênção
 - Ezequiel 37:9 — O sopro que dá vida aos ossos secos
 - Daniel 3:25 — Quatro homens soltos no meio do fogo
 - Daniel 3:25 — Quatro homens soltos no meio do fogo
+- Daniel 3:25 — O lugar dos santos: a fornalha
 - Daniel 4:34-35 — O Deus que vive e reina para sempre
 - Daniel 6:10 — Daniel de joelhos, como costumava fazer
+- Daniel 6:10 — A oração habitual de Daniel
 - Daniel 6:20 — O Deus a quem tu serves continuamente
 - Daniel 8:19 — No tempo designado, o fim chegará
 - Daniel 9:19 — Ó Senhor, ouve; ó Senhor, perdoa
@@ -122,11 +147,15 @@
 - Daniel 11:32-33 — O povo que conhece o seu Deus
 - Oseias 2:14 — Eu a atrairei e lhe falarei ao coração
 - Oseias 2:16 — A vingança do amor
+- Oseias 2:16-17 — Chamar-me-ás "Meu marido", e não "Meu Baal"
+- Oseias 2:16-17 — Ishi, e não Baali: a proximidade do amor
+- Oseias 2:16-17 — A conquista do amor: "Meu marido"
 - Oseias 3:5 — Temer o Senhor e a sua bondade
 - Oseias 6:1-2 — Ele despedaçou e nos sarará
 - Oseias 8:12 — Escrevi para ele as grandes coisas da minha lei
 - Oseias 8:12 — As grandes coisas da minha lei
 - Oseias 10:2 — O coração dividido
+- Oseias 10:2 — A doença do coração dividido
 - Oseias 14:4 — "Eu os amarei livremente"
 - Oseias 14:8 — De mim vem o teu fruto (Sermão 557)
 - Oseias 14:8 — De mim vem o teu fruto (versão curta)
@@ -342,6 +371,38 @@
 
 ---
 
+### Isaías 5:18 — Cordas de vaidade, cordas de carro
+
+*[Como o Pecado escraviza tua Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Fw8KPVGNNmM) · 22:52*
+
+**Ideia central:** O pecado prende o homem por motivos tão finos quanto teias de aranha, mas, com o tempo, esses fios se tornam cordas grossas que o mantêm atrelado à carroça da sua iniquidade.
+
+**Esboço homilético**
+- **Título:** Quebre o fio antes que vire corda
+- **Proposição:** Os laços do pecado começam frágeis e se tornam escravidão; por isso devem ser rompidos já, pelo poder da cruz.
+
+1. **O "ai" de Deus é misericórdia** — os ais de Deus são melhores que os parabéns do diabo.
+   - Ele mostra o mal no fim do caminho para que nos desviemos.
+2. **O sentido do texto** — razões sem força, fracas como vaidade, prendem como cordas de carroça.
+3. **Cordas da frivolidade e da contestação**
+   - O jovem que brincava com os sermões acabou zombando de tudo o que é santo.
+   - O espírito que só questiona e nunca quer resposta termina ateu na prática: "use a peneira, mas também o moinho".
+4. **Cordas da aversão às coisas sérias e do medo dos homens**
+   - Vão ao culto, mas fogem de pensar, orar e se arrepender.
+   - O jovem envergonhado de ser visto na igreja virou escravo dos amigos; muitos perdem a alma para parecer respeitáveis.
+5. **Cordas dos hábitos e da falsa segurança**
+   - "Só meio copo" acaba em embriaguez; como a geada fina que vira gelo capaz de suportar uma carroça.
+   - O pecador endurecido dorme sob os sermões como o ferreiro sob as faíscas.
+
+**Aplicações**
+- **Para a vida pessoal:** Identificar o "fio" que hoje parece pequeno, seja piada com o sagrado, dúvida cultivada, um gole ou o medo da opinião alheia, e rompê-lo agora, pedindo a graça de Deus.
+- **Para a família:** Vigiar os jovens criados na igreja para que a familiaridade com o evangelho não vire brincadeira e desprezo.
+- **Apelo:** Não seja o construtor da sua própria prisão: toque a cruz e encontre nela o poder que liberta.
+
+**Frase:** "Os ais de Deus são melhores do que as congratulações do diabo."
+
+---
+
 ### Isaías 22:23-25 — O prego firmado em lugar firme
 
 *[Você Está Pendurado em Cristo? - Isaías 22:23-25 | Charles Spurgeon | Sermão nº 3402](https://www.youtube.com/watch?v=AS3lrxbu_2Y) · 40:47 · Sermão nº 3402 (número dado pelo canal; confira)*
@@ -504,6 +565,36 @@
 - **Apelo:** levante-se e vá ao Pai por Jesus Cristo; ele será muito gracioso com a voz do seu clamor.
 
 **Frase:** "Ele não irá repreendê-lo por suas andanças, mas tirará seus trapos e colocará o melhor manto."
+
+---
+
+### Isaías 31:4-5 — O Leão e as aves que protegem Sião
+
+*[Tocando no lugar mais sensível de Deus | C. H. Spurgeon ( 1834 - 1892 ) #josemarbessa](https://www.youtube.com/watch?v=gHmbKbB5O9s) · 19:03 · o vídeo desenvolve só a primeira imagem (o leão); a segunda (as aves) é anunciada, mas o vídeo termina antes*
+
+**Ideia central:** Todo o poder de Deus, sempre jovem e inteiramente desperto, está empenhado na defesa do seu povo, e os inimigos não o assustam.
+
+**Esboço homilético**
+- **Título:** Tocar o povo de Deus é tocar a menina dos olhos dele
+- **Proposição:** Em vez de confiar no Egito, o povo deve confiar no Senhor, que defende os seus como um leão defende a presa.
+
+1. **O contexto: a falsa confiança** — Israel buscava o Egito; mas os egípcios são homens, e não Deus.
+   - Deus se rebaixa a usar imagens de animais para que o entendamos.
+2. **O Leão: a força de Deus** (v. 4) — todo o poder de Deus está comprometido com os que confiam nele.
+   - Duvidar é duvidar da onipotência.
+   - Não é um leão velho, mas o leão jovem: Deus não envelheceu; o que falhou foi a nossa fé.
+3. **O leão sobre a presa: a intensidade do propósito** — Deus está inteiro desperto para guardar os seus.
+   - "Aquele que tocar em vós toca na menina dos seus olhos" (Zacarias 2:8).
+   - Todos os atributos dele estão unidos para salvar o seu povo.
+4. **Os pastores que gritam: a calma de Deus diante dos inimigos** — ele não se assusta com o barulho.
+   - "Ri-se aquele que habita nos céus" (Salmos 2); o mar cobriu os que diziam "perseguirei, alcançarei".
+
+**Aplicações**
+- **Para a vida pessoal:** da próxima vez que tiver medo, lembre que você está desconfiando do Todo-Poderoso; meça a sua fé pelos recursos de Deus, que não têm limite.
+- **Para a igreja:** não pense que vivemos tempos fracos demais para Deus agir; o mesmo Deus de Abraão e Davi está pronto a fazer as mesmas maravilhas.
+- **Apelo:** Se Deus é por nós, quem será contra nós? Por que você ainda está com tanto medo?
+
+**Frase:** "Tocar um santo é tocar Deus em seu lugar mais sensível."
 
 ---
 
@@ -865,6 +956,200 @@
 - **Apelo:** Quem não é de Cristo venha à árvore da cruz, olhe para seus sofrimentos e confie nele: então as promessas serão suas.
 
 **Frase:** "A planta de Jonas pode ter murchado, mas o Deus de Jonas não murchou."
+
+---
+
+### Isaías 41:10 — Não temas, porque eu sou contigo
+
+*[Posso sorrir para a raiva de Satanás | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=l3CO9_OHRqI) · 13:20 · trecho que explica o sentido da promessa*
+
+**Ideia central:** A promessa "eu sou contigo" é como uma harpa de várias cordas; tocada uma a uma, cada uma consola a alma aflita.
+
+**Esboço homilético**
+- **Título:** As cordas da harpa da presença de Deus
+- **Proposição:** Deus está com o seu povo de cinco maneiras, e cada uma afasta o medo.
+
+1. **Na mais profunda simpatia** — Cristo sente o que sofremos.
+   - "Cristo não me conduz por salas mais escuras do que ele passou antes" (Baxter).
+   - "Por que me persegues?": a cabeça sente o toque no membro mais fraco.
+2. **Na comunhão de interesses** — a nossa causa é a causa dele.
+   - Lutero: "o papa contra Lutero e o Deus de Lutero".
+   - O guia dos Alpes amarrado ao viajante: "chegamos os dois, ou nenhum".
+3. **Na ajuda da providência** — Deus tem servos prontos em cada ponto da estrada.
+   - Ele nunca chega antes da hora nem atrasa um segundo, como na saída do Egito.
+4. **No poder de sustento secreto** — força dada por dentro.
+   - Depois da oração, o coração que chorava enfrenta o problema; como quem sai de um banho de ferro.
+5. **Na presença sentida** — a alegria e a paz que excedem o entendimento.
+   - Momentos em que o chão vira terra santa, como para Moisés; então "posso sorrir para a raiva de Satanás".
+
+**Aplicações**
+- **Para a vida pessoal:** quando perder um amigo ou apoio, lembrar que Deus levanta outro; levar a dor à oração e sair dela fortalecido.
+- **Para a igreja:** quem combate o erro e busca a glória de Cristo pode contar com Deus na sua briga.
+- **Apelo:** não passar depressa por estas palavras; tocar cada corda a sós, nesta tarde, e mergulhar na promessa.
+
+**Frase:** "Deus nunca perdeu um compromisso ainda."
+
+---
+
+### Isaías 41:10 — Não temas: a harpa para os dias difíceis
+
+*[A vida interior é um mundo de mistérios | C. H. Spurgeon ( 1834 - 1892 ) @JosemarBessa](https://www.youtube.com/watch?v=PPoKZaTvLjo) · 22:44 · primeira parte do sermão (quando a promessa é mais necessária)*
+
+**Ideia central:** Deus leva nossos medos a sério e, para cada ocasião de aflição, toca a mesma nota: "não temas, porque eu sou contigo".
+
+**Esboço homilético**
+- **Título:** Quando precisamos ouvir "Eu sou contigo"
+- **Proposição:** Em cada fase da vida da fé, e até depois da morte, a presença de Deus vence o medo.
+
+1. **O medo é um mal sério** — por isso Deus o proíbe tantas vezes.
+   - Lutero: consolar um abatido é como ressuscitar mortos; mas Deus ressuscita os dois.
+   - Como Davi com a harpa diante de Saul, o texto expulsa o espírito do desespero.
+2. **Os que sempre precisam de consolo** — os de espírito triste e toda a vida de fé.
+   - A vida interior é um mundo de mistérios: andamos sem ver, mas sobre a rocha.
+3. **As ocasiões especiais** — quando a harpa soa mais doce.
+   - Na dor do corpo, antes da faca do cirurgião; no luto dos que amamos.
+   - Na perda dos bens e na pobreza, como a viúva costurando de noite.
+   - Em grandes responsabilidades, no trabalho sem fruto e na oposição ao erro.
+4. **Na morte e depois dela** — o rio escuro fica claro como cristal.
+   - Diante do juízo e do mundo em chamas, a fé espera sem tremer.
+5. **A marcha dos santos** — Israel no mar, no deserto e no Jordão.
+   - A visão da escada de luz: cada degrau aparece firme quando se pisa pela fé.
+
+**Aplicações**
+- **Para a vida pessoal:** no hospital, no luto ou no desemprego, repetir a promessa e lançar o fardo sobre o Altíssimo.
+- **Para a igreja:** o obreiro sem resultados não deve fugir como Jonas; Deus está com ele também no insucesso.
+- **Apelo:** dar mais um passo no escuro, confiando no guia que não erra.
+
+**Frase:** "Com ele nunca é noite; onde ele está, tudo é luz."
+
+---
+
+### Isaías 41:10 — O grande poder do medo e do desânimo
+
+*[O Grande Poder do Medo e do Desânimo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=ke-KhTY6Fow) · 22:16*
+
+**Ideia central:** O medo nasce do pecado e se alimenta de dentro e de fora, mas os escolhidos de Deus têm a promessa: "Não temas, porque eu sou contigo".
+
+**Esboço homilético**
+- **Título:** Não temas, eu sou contigo
+- **Proposição:** A promessa de Isaías 41:10 pertence a quem foi escolhido, chamado e guardado por Deus, e ela é o remédio contra o medo.
+
+1. **A quem pertence a promessa** (v. 8-9) — Não se toma promessa alheia como carteira de outro.
+   - Aos escolhidos pela graça soberana, conhecidos pelo chamado eficaz (como Maria, chamada pelo nome).
+   - Aos servos, que submetem a vontade à de Deus, e aos que ele guardou e não rejeitou.
+2. **A doença do medo** — Veio com o pecado: Adão só se escondeu depois de comer o fruto.
+   - Alimenta-se de dentro: o coração inclinado a vaguear.
+   - Alimenta-se de fora: pobreza, doença, passado e futuro; alguns têm "uma pequena fábrica de problemas em casa".
+3. **O medo travestido de humildade** — Há mais presunção na incredulidade do que na fé.
+   - Crer na palavra do Pai é dever de criança, não orgulho.
+   - Mas os fracos não devem ser esmagados: melhor ir ao céu rastejando do que ao inferno presumindo.
+4. **Até os fortes temem, mas não precisam ficar assim** — Davi se cansou na batalha; Elias pediu a morte.
+   - Vivendo mais perto de Deus, o medo diminui.
+   - Há santos que por anos cantaram: "Firme está o meu coração".
+
+**Aplicações**
+- **Para a vida pessoal:** Fechar a "fábrica de problemas" da imaginação e trocar o medo do que nunca aconteceu pela promessa de Deus.
+- **Para a igreja:** Encorajar os temerosos sem condená-los; um cordeiro de perna quebrada ainda está no coração de Cristo.
+- **Apelo:** Buscar a fé firme como ambição de todo crente e descansar nas feridas de Jesus.
+
+**Frase:** "É melhor ser um cordeiro de perna quebrada no coração de Cristo do que ser o mais forte bode do rebanho de Satanás."
+
+---
+
+### Isaías 41:14 — Não temas, verme de Jacó
+
+*[Não Temas | Sermão nº 156 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=ylSt__1m7A0) · 37:13 · Sermão nº 156 (número dado pelo canal; confira)*
+
+**Ideia central:** Para servir bem a Deus é preciso sentir a própria fraqueza, confiar na força prometida e expulsar o medo, porque o Senhor diz: "eu te ajudo".
+
+**Esboço homilético**
+- **Título:** Vermes que vencem montanhas
+- **Proposição:** O crente desanimado, novo ou veterano, é preparado para grandes obras quando reconhece que não é nada e descansa na ajuda do seu Redentor.
+
+1. **O sentimento da própria fraqueza** — "verme de Jacó": Deus não sai com quem sai na própria força.
+   - Deus esvazia os celeiros antes de enchê-los: o seu vazio é preparo para ser cheio.
+   - Aprendemos que somos vermes contemplando a grandeza de Deus, sofrendo e tentando grandes obras (Lutero, Calvino, Paulo).
+   - O orgulho nasce conosco e só morre conosco.
+2. **A confiança na força prometida** — "eu te ajudo, diz o Senhor".
+   - O rei examinou a espada, mas não o braço que a empunhava.
+   - A ajuda vem na hora certa: graça para morrer quando chegar a hora de morrer.
+   - Ser ajudado por Deus é a maior honra do homem.
+3. **O medo deve ser expulso** — você é verme, mas não tenha medo.
+   - O medo atormenta, enfraquece, desonra a Deus e nos rebaixa.
+   - "É infantil duvidar; é a glória da vida madura confiar."
+4. **Ousemos grandes coisas** — Deus fez maravilhas com uma queixada, uma funda e um aguilhão de bois.
+   - A força do verme está na boca; a nossa também: na oração e na adoração.
+
+**Aplicações**
+- **Para a vida pessoal:** se você quer desistir da vida cristã porque a luta contra a carne parece grande demais, não volte atrás; diga ao Senhor que é fraco e peça a ajuda prometida para o dia de hoje.
+- **Para a igreja:** pregadores e obreiros desanimados não sejam desertores; tomem de novo as armas, pois quem ordenou o serviço dará a força para fazê-lo.
+- **Apelo:** Não tema os poderes da terra e do inferno, a falta de pão nem o túmulo; o Santo de Israel é o seu Redentor.
+
+**Frase:** "O seu vazio é apenas a preparação para você ser preenchido."
+
+---
+
+### Isaías 41:14 — Não temas, verme de Jacó: eu te ajudo
+
+*[Você precisa de Poder? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=FAIfNKnC1po) · 10:13*
+
+**Ideia central:** O crente é fraco como um verme, mas quem tem Deus ao seu lado faz o que nenhum verme faria, pois a força vem do braço que empunha a espada.
+
+**Esboço homilético**
+- **Título:** A espada e o braço
+- **Proposição:** Antes de fazer qualquer grande obra para Cristo, precisamos confiar na força que Deus prometeu: "eu te ajudo".
+
+1. **O segredo dos vermes vitoriosos** — não é a espada, é o braço e o coração que a guiam.
+   - O rei examinou a espada do capitão e não viu nada de especial.
+   - Quem começa dizendo "não posso fazer isso sem Deus" volta com bandeiras levantadas.
+2. **Uma promessa suficiente** — "eu te ajudarei".
+   - Spurgeon confessa que também queria fugir para Társis e anima o irmão desanimado.
+   - Com Deus no braço, a queixada de jumento e a funda bastam; nos lábios, falamos sem medo.
+3. **Uma ajuda que chega na hora certa** — nem um minuto antes, nem um minuto depois.
+   - Graça para morrer só vem na hora da morte.
+   - Spurgeon raramente se sentia forte antes de pregar, mas Deus o animava a caminho do púlpito.
+4. **Uma ajuda que honra** — ser ajudado por Deus é a coisa mais alta que o homem alcança.
+   - O querubim não diz "não tenho força"; diz "vou para obedecer".
+
+**Aplicações**
+- **Para a vida pessoal:** não desistir da vida cristã por causa de uma semana difícil; pegar de novo as armas.
+- **Para a vida pessoal:** não exigir hoje a força de amanhã; orar e esperar a graça quando ela for necessária.
+- **Apelo:** conhecer a própria fraqueza e crer na força de Deus, dizendo: "Tu ordenas; é o suficiente, será feito".
+
+**Frase:** "Eu não enviei o braço que a empunhava."
+
+---
+
+### Isaías 41:14 — O sentimento da própria fraqueza
+
+*[Esse Demônio do Orgulho "nasceu" Conosco | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=z46QArc6iPc) · 19:48 · mesmo texto de "Você precisa de Poder?"*
+
+**Ideia central:** Antes de grandes coisas para Cristo, Deus nos esvazia, pois só enche os celeiros que antes esvaziou; a promessa é para quem se sabe verme.
+
+**Esboço homilético**
+- **Título:** Verme de Jacó, não temas
+- **Proposição:** O preparo para servir a Deus é sentir a própria fraqueza, confiar na força prometida e perder o medo pela promessa.
+
+1. **As noites escuras do crente** — palavra para os desanimados.
+   - O jovem convertido descobre que deixar velhos hábitos é como arrancar o olho direito.
+   - O veterano também enfrenta tempestades; Spurgeon diz que prega para si mesmo.
+2. **Primeira qualificação: sentir a fraqueza** — Deus não sai com quem sai na própria força.
+   - "Não por força nem por poder, mas pelo meu Espírito."
+   - O vazio é preparo para ser cheio; a prostração, preparo para a elevação.
+3. **Como aprender que somos vermes** — por três caminhos.
+   - Contemplando a grandeza de Deus nos céus e na eternidade.
+   - Sofrendo: um toque de Deus num nervo nos derruba.
+   - Tentando uma grande obra: Lutero e Calvino não tinham como se orgulhar; "quem é suficiente para estas coisas?".
+4. **O demônio do orgulho nasceu conosco** — e não morrerá uma hora antes de nós.
+   - Quem diz que é humilde é profundamente orgulhoso.
+   - Todos amamos o elogio disfarçado, como os cortesãos de César.
+
+**Aplicações**
+- **Para a vida pessoal:** não se desesperar com o vazio interior, mas vê-lo como preparo de Deus; confessar o orgulho todos os dias.
+- **Para a igreja:** líderes e pregadores não devem cuidar da própria dignidade, mas lançar-se ao trabalho que mostra a própria insuficiência.
+- **Apelo:** curvar-se diante de Deus e pedir que Ele ensine quão pequenos somos, para poder reivindicar a promessa "não temas".
+
+**Frase:** "Deus esvaziará tudo o que você tem antes de pôr nele tudo o que é seu."
 
 ---
 
@@ -1579,6 +1864,37 @@
 
 ---
 
+### Isaías 53:5 — "Pelas suas pisaduras fomos sarados"
+
+*[Para uma Fé Débil e Insegura | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=nHoykBz_in8) · 19:56*
+
+**Ideia central:** Para toda doença da alma (fé fraca, amor frio, oração sem força) há um único remédio: os sofrimentos de Cristo, nosso substituto, contemplados com fé e amados no coração.
+
+**Esboço homilético**
+- **Título:** O remédio universal para a alma
+- **Proposição:** As feridas de Cristo não só nos perdoam, mas também curam o nosso caráter.
+
+1. **O remédio receitado: as pisaduras do Salvador** — as folhas da árvore da vida são para a cura das nações.
+   - Os açoites reais dos judeus e dos romanos.
+   - Os açoites invisíveis da justiça do Pai sobre a sua alma, quando se fez maldição por nós.
+2. **Por que essas feridas curam** — ele sofreu como representante público, o segundo Adão.
+   - Substituto designado e aceito por Deus, e ele mesmo Deus e homem: por isso o seu sofrimento basta para multidões.
+   - Sem fé nele como substituto divino, o seu exemplo só condena; com fé, o seu amor nos transforma pelo Espírito.
+3. **A doença, vista sem o Salvador** — o pecado é um câncer escondido.
+   - No homem educado ele dorme como víbora enrolada; solto, mostra o veneno.
+   - Até no crente ele ainda espreita; "o pecado é o inferno em embrião".
+4. **A cura, vista nos que creram** — no lugar da urtiga cresce a murta (Is 55:13).
+   - A cura ainda não é perfeita aqui; é completa nos que estão de branco diante do trono, lavados no sangue do Cordeiro.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando a fé enfraquece ou falta vontade de orar, não buscar remédios em si mesmo, mas voltar a contemplar a cruz.
+- **Para a igreja:** Pregar Cristo crucificado como o remédio para todos os males do povo de Deus.
+- **Apelo:** Olhe para as feridas de Jesus e junte-se ao coro: "Por suas pisaduras fomos curados".
+
+**Frase:** "O pecado na verdade é o inferno em embrião."
+
+---
+
 ### Isaías 53:10 — O prazer do Senhor prosperará em sua mão
 
 *[Por que a Graça veio a mim? - Isaías 53:10 | Charles Spurgeon | Sermão nº 2963](https://www.youtube.com/watch?v=lG-XpBdc-Wg) · 44:53 · Sermão nº 2963 (número dado pelo canal; confira)*
@@ -1701,6 +2017,65 @@
 - **Apelo:** a promessa é só dos que estão em Cristo; quem não está, receba-o e creia nele.
 
 **Frase:** "É maravilhoso como a aflição limpa as janelas da alma."
+
+---
+
+### Isaías 54:11-12 — Pedras preciosas tiradas da fornalha
+
+*[A Profunda Solidão Mental | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2sUTAIHaAsk) · 14:27 · outro trecho do mesmo sermão aparece em "Quando tua Mente está Sobrecarregada"*
+
+**Ideia central:** Deus usa a aflição do crente para reconstruir a casa da sua alma com joias: experiência firme, fundamentos sólidos, visão do céu, defesas contra a tentação e comunhão mais íntima com Cristo.
+
+**Esboço homilético**
+- **Título:** A casa reconstruída com joias
+- **Proposição:** A aflição santificada não é perda; é a oficina onde Deus transforma as pedras comuns da nossa vida em pedras preciosas.
+
+1. **As pedras com cores formosas** (v. 11) — na provação aprendemos a verdade de um jeito que nenhuma aula ensina.
+   - Como a casa queimada cujas pedras viram joias ao amanhecer.
+   - A verdade gravada pela aflição nos deixa "à prova de balas" contra o erro.
+2. **Os fundamentos de safira** (v. 11) — a provação testa a base, e a mão de Deus a firma.
+   - A verdade deixa de ser abstrata e passa a ser o chão da nossa esperança.
+3. **As janelas de ágata** (v. 12) — a aflição limpa as janelas da alma para olharmos para o céu.
+   - Também baluartes: aprendemos a correr para a Rocha e nos esconder em Cristo.
+4. **As portas de carbúnculo** (v. 12) — uma comunhão mais próxima com Cristo.
+   - O cristão de conversa saborosa e zelo manso, em regra, passou por muitas aflições.
+   - Como a viagem pelo mar: a solidão quebra os laços com o cotidiano e muda os pensamentos (Lamentações 3:27-28).
+
+**Aplicações**
+- **Para a vida pessoal:** No tempo de tristeza, aguente com paciência e pergunte que lição Deus está gravando em você; a solidão pode ser lugar de reflexão e de encontro com Cristo.
+- **Para a igreja:** Valorizar os irmãos provados como conselheiros maduros e lembrar que a maturidade não vem só nos dias claros.
+- **Apelo:** Que possamos dizer que todas as tempestades até aqui nos foram abençoadas e aumentaram a nossa velocidade rumo ao porto.
+
+**Frase:** "As gemas mais brilhantes de Deus tiveram o maior polimento nas rodas do lapidário."
+
+---
+
+### Isaías 54:11-12 — A tempestade que leva a Cristo
+
+*[Quando tua Mente está Sobrecarregada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=q02XKt30TCc) · 14:54 · outro trecho do mesmo sermão aparece em "A Profunda Solidão Mental"*
+
+**Ideia central:** Quase todo cristão nasce de uma tempestade: a aflição pelo pecado, a agitação da alma e a falta de consolo humano são o caminho pelo qual Deus nos leva a um fundamento seguro em Cristo.
+
+**Esboço homilético**
+- **Título:** Aflito, sacudido e não consolado
+- **Proposição:** As três palavras do texto descrevem a alma convencida do pecado, e a promessa garante que Deus a reconstruirá com pedras preciosas.
+
+1. **"Aflita"** (v. 11) — a dor do pecado é a mais aguda de todas.
+   - O pecado afia a faca da aflição; os pecados que antes davam prazer agora atormentam.
+   - Melhor sofrer a consciência ferida agora do que descobrir o erro tarde demais; corra para o sacrifício de Jesus.
+2. **"Sacudida pela tempestade"** — a falsa esperança não era âncora; a alma vai de um lado para o outro.
+   - Deus promete fundamentos de safira, que nenhuma circunstância estraga.
+   - Ele abala o que pode ser abalado para ficar o reino que não se abala (Hebreus 12:26-28).
+3. **"Não consolada"** — o mundo, os parentes e o pecado não trazem alívio.
+   - Quando nenhum remédio humano cura, Deus se deleita em mostrar o poder da sua graça.
+   - Como Jonas no ventre do peixe: "A salvação vem do Senhor" (Jonas 2:9).
+
+**Aplicações**
+- **Para a vida pessoal:** Se o peso do pecado o aflige, não procure abafá-lo com distrações nem desespere; leve a consciência ferida a Jesus, que veio curar os quebrantados.
+- **Para a igreja:** Acolher quem está sob convicção de pecado, apontando para a cruz em vez de dar consolos superficiais.
+- **Apelo:** Não murmure contra Deus; clame a ele, e os seus suspiros serão transformados em canções.
+
+**Frase:** "Nossas perdas mais pesadas nos enriqueceram com nossos ganhos mais seletos."
 
 ---
 
@@ -1923,6 +2298,37 @@
 - **Apelo:** proclame aos pecadores mais desesperados que, se voltarem, o Pai os receberá em nome de Jesus.
 
 **Frase:** "Ele não cobre o mal, ele cura o mal."
+
+---
+
+### Isaías 57:18 — Vi os seus caminhos e o sararei
+
+*[Que tipo de homem são os Eleitos? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=wExnqTmOny0) · 26:09 · o vídeo traz só a primeira parte do sermão; a segunda não aparece*
+
+**Ideia central:** Deus viu tudo o que o pecador é e fez, julgou o seu pecado e o castigou em vão, e mesmo assim diz: "e o sararei"; a graça é mais forte que o pecado.
+
+**Esboço homilético**
+- **Título:** A graça que vê tudo e ainda cura
+- **Proposição:** Deus não dá a sua graça por engano, sem conhecer o pecador; ele a derrama sobre os indignos sabendo exatamente quem são.
+
+1. **Deus viu os seus caminhos: onisciência** (v. 18) — o homem rebelde é visto como as abelhas numa colmeia de vidro.
+   - Nem o pardal "de brinde" é esquecido; nenhum pensamento escapa a Deus.
+   - Viu os zombadores, os idólatras e os que se rebaixaram "até o inferno" (v. 9): bêbados, filhos cruéis, maridos que maltratam a esposa. E ainda diz: "o sararei".
+2. **Deus viu os seus caminhos: julgamento** — ele não é conivente com o pecado; é fogo consumidor.
+   - O pecado toca a menina dos seus olhos, e ainda assim ele olha com piedade: "é meu filho", como o pai do pródigo.
+3. **Deus viu os seus caminhos: provação** — castigou, e o homem seguiu obstinado (v. 17).
+   - Sem a graça, a doença, a pobreza e a aflição só endurecem; o homem recua das promessas ao sarar.
+4. **E o sararei** — o decreto da graça vence a testa de bronze e o pescoço de ferro.
+   - Não é caso raro como Newton: Spurgeon se inclui; como o ladrão na cruz, a salvação é só favor.
+   - "Deus me salvou, e eu estava no caminho."
+
+**Aplicações**
+- **Para a vida pessoal:** Não se esconder de Deus nem pensar que algum pecado é grande demais para a graça; reconhecer, com lágrimas, que não havia em nós nada que atraísse o olhar de Deus.
+- **Para a família:** Os pecados contra pais, filhos e esposa são vistos por Deus; quem os cometeu também pode ouvir: "o sararei".
+- **Para a igreja:** Pregar a livre graça sem fazer de Deus conivente com o pecado.
+- **Apelo:** Renda-se à graça que tudo conquista: Deus salva livre e soberanamente quem nada de bom tem em si.
+
+**Frase:** "A graça é mais forte que o pecado."
 
 ---
 
@@ -2251,6 +2657,164 @@
 - **Apelo:** quem nunca tremeu diante de Deus, trema agora e busque estar entre os contritos; no fim, "não a nós, Senhor".
 
 **Frase:** "Pão diário pedimos, não açúcar diário."
+
+---
+
+### Isaías 66:13 — Consolados em Jerusalém
+
+*[Trocar de Problema não te dará Paz | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=abydsGa7uqE) · 10:19 · trecho de um sermão sobre o versículo; a outra parte está em "Nunca mais serei Feliz"*
+
+**Ideia central:** Deus consola o seu povo no próprio lugar da dor e, de modo especial, na reunião da igreja; não é preciso fugir da cruz para encontrar consolo.
+
+**Esboço homilético**
+- **Título:** Consolo no lugar da dor
+- **Proposição:** "Em Jerusalém sereis consolados": Deus conforta onde estamos e por meio dos meios de graça que ele deu.
+
+1. **Consolados no lugar do problema** — Jerusalém era a cidade da tristeza, e ali Deus prometeu consolar.
+   - A videira não está no lugar errado porque recebe a poda.
+   - Cuidado com a pressa de trocar de problema: solteiro, casado, servo ou patrão, cada um tem a sua cruz.
+   - Daniel na cova e os três amigos na fornalha: Deus não os tirou logo, mas esteve com eles.
+2. **Consolados aqui embaixo** — não é preciso ter "asas de pomba" para fugir.
+   - Há céu no futuro, mas também alegria agora: "estamos marchando pelo solo de Emanuel".
+3. **Consolados na igreja de Deus** — o lugar do conforto é a assembleia do povo de Deus (Hb 10:25).
+   - Quem nunca vai ao culto não deve se espantar de não ter óleo na lâmpada.
+   - O consolo vem pelos pastores, mas vem do próprio Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Não invejar a vida dos outros nem fugir da própria cruz; buscar o consolo de Deus onde ele o colocou.
+- **Para a família:** Contentar-se com o estado em que Deus o pôs, solteiro ou casado, sem correr atrás de outros problemas.
+- **Para a igreja:** Não deixar de congregar, inclusive nos cultos da semana, e orar pelos pastores.
+- **Apelo:** Que pecadores aflitos olhem para Cristo e encontrem nele o consolo, para glória dele.
+
+**Frase:** "A videira não está no lugar errado porque o agricultor usa frequentemente a faca."
+
+---
+
+### Isaías 66:13 — Como a mãe consola o filho
+
+*[Nunca mais serei Feliz | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Dse4V3-ZJfE) · 11:45 · trecho de um sermão sobre o versículo; a outra parte está em "Trocar de Problema não te dará Paz"*
+
+**Ideia central:** Quando fala de consolo, Deus se compara à mãe, porque ele nos conforta com ternura, simpatia, perseverança, no tempo certo, de modo eficaz e por toda a vida.
+
+**Esboço homilético**
+- **Título:** O consolo materno de Deus
+- **Proposição:** Deus consola os seus filhos melhor do que a mais terna das mães.
+
+1. **Com carinho** — a mãe não dá o remédio de longe; põe o copo nos lábios e o filho no colo.
+   - Como o pai do pródigo, Deus corre, abraça e beija.
+2. **Com simpatia** — a mãe sente a dor do filho.
+   - A criança que chorava com a viúva; Jesus ainda se entristece com o seu povo.
+3. **Com perseverança** — a mãe repete vinte vezes, porque dezenove não bastam.
+   - Ela não se cansa; Deus é mais bondoso do que qualquer mãe.
+4. **No tempo certo e com eficácia** — a mãe sábia guarda o consolo para a hora da dor.
+   - Na proporção das aflições vêm as consolações (2 Co 1:5); ao filho rebelde, a mão; ao que confessa, o perdão.
+   - A criança que dizia "nunca mais serei feliz" sai sorrindo depois de cinco minutos.
+5. **Por toda a vida** — "mãe é mãe a vida toda"; e ainda que uma mãe esqueça, Deus não esquece.
+
+**Aplicações**
+- **Para a vida pessoal:** Na prova que parece sem saída, ir a Deus com fé humilde; o coração dele está tão perto agora quanto nos dias de alegria.
+- **Para a família:** As mães são um retrato vivo do consolo de Deus: carinho, paciência e presença incansável.
+- **Apelo:** Seja como criança diante de Deus e deixe que ele o console.
+
+**Frase:** "Se houver uma tonelada de problemas, haverá uma tonelada de consolo."
+
+---
+
+### Isaías 66:13 — Quem nos consola
+
+*[Como Deus Conforta tua Mente Aflita | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=rvhFzVsY-ug) · 14:50 · primeira parte do sermão (quem, como e onde Deus consola); as outras estão em "Nunca mais serei Feliz" e "Trocar de Problema não te dará Paz"*
+
+**Ideia central:** O próprio Deus, Pai, Filho e Espírito Santo, assume a obra de consolar o seu povo, pela providência, pela ação secreta no coração e pelas promessas já preparadas.
+
+**Esboço homilético**
+- **Título:** Eu te consolarei
+- **Proposição:** O crente precisa de consolo, e o consolo verdadeiro vem diretamente de Deus.
+
+1. **Por que precisamos de consolo** — somos homens, "nascidos para a angústia", e somos cristãos, corrigidos pelo Pai.
+   - Não despreze hoje as consolações de que ainda não precisa; a tempestade vem, como o pão de Elias para 40 dias.
+2. **Quem consola: o próprio Deus** — não um anjo nem o pastor; somos cisternas que só transbordam quando ele enche.
+   - O Pai: "meu Pai" adoça o cálice amargo.
+   - O Filho, a Consolação de Israel: aos pés da cruz, as dores perdem o peso.
+   - O Espírito Santo, o Consolador, que nos lembra as palavras de Jesus.
+3. **As maneiras de Deus consolar** — ele tem vários meios.
+   - Pela providência: a maré vira quando o mar baixa ao máximo; a noite é mais escura antes do amanhecer.
+   - Pela ação secreta no coração: uma calma inexplicável e uma alegria no meio da dor.
+   - Pelas promessas já guardadas: há uma chave para cada fechadura, como Isaías 41:10.
+
+**Aplicações**
+- **Para a vida pessoal:** Guardar na memória promessas como "Não temas, porque eu sou contigo" para os dias de prova.
+- **Para a igreja:** Os pregadores são vasos de barro; o consolo que passa por eles vem de Deus.
+- **Apelo:** Espere em Deus, porque ainda o louvará; ele mesmo se comprometeu a consolar você.
+
+**Frase:** "No grande molho de chaves daquele bom e velho livro há uma chave para cada fechadura."
+
+---
+
+### Jeremias 3:14 — Convertei-vos, porque eu vos desposei
+
+*[Como é um Verdadeiro Casamento? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=D9tZ_UJriSs) · 24:14*
+
+**Ideia central:** Deus se uniu ao seu povo como marido, e esse casamento traz deveres, confidências, bens e alegrias em comum.
+
+**Esboço homilético**
+- **Título:** O casamento entre Cristo e a sua igreja
+- **Proposição:** Quem entende que está casado com Cristo vive para agradá-lo, abre-lhe o coração e encontra nele o seu prazer.
+
+1. **Responsabilidades mútuas** — o Marido nutre, protege e pagou as dívidas da esposa na cruz.
+   - "Maridos, amai vossas mulheres, como Cristo amou a igreja."
+   - A esposa não pergunta "qual é o mínimo?", mas "o que posso fazer por Ele?".
+2. **Confidências mútuas** — "o segredo do Senhor é para os que o temem".
+   - "Se não fosse assim, eu vo-lo teria dito": Cristo não esconde nada.
+   - Contar tudo a Ele, como a menina que corria para "contar a alguém".
+3. **Comunhão de bens** — Ele nos deu até o seu nome: "Senhor, Justiça Nossa".
+   - Se Ele é rei, ela é rainha; o pouco que temos é dele, e servimos a Ele servindo a igreja.
+4. **Prazer mútuo** — "Tu és toda formosa, meu amor".
+   - Ele nos vê como seremos, como o escultor vê a estátua no mármore.
+   - Não há prazer igual à comunhão com Cristo; o coração é a pomba que só descansa na arca.
+5. **O chamado** — aos que ficam de longe e aos que ainda não o conhecem.
+   - Muitos aprovam o credo, mas se curvam na casa de Rimom.
+   - A fé é o anel de ouro: "Desposar-te-ei comigo para sempre" (Oseias 2:19-20).
+
+**Aplicações**
+- **Para a vida pessoal:** fazer de Jesus o confidente de todas as dores e alegrias, mesmo as pequenas.
+- **Para a família:** o casamento cristão deve espelhar o amor de Cristo; gravar esse amor no coração dos filhos.
+- **Para a igreja:** servir os irmãos como quem serve o próprio Cristo e falar bem dele ao mundo.
+- **Apelo:** quem deseja Cristo, entregue-lhe o coração, deixe as próprias obras e descanse só nele.
+
+**Frase:** "A fé é o anel de ouro do vínculo matrimonial."
+
+---
+
+### Jeremias 3:14 — Eu vos desposei, filhos rebeldes
+
+*[O Livre-arbítrio do Espírito Santo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=OzSmVfKmBsg) · 21:35 · mesmo texto do vídeo "Como é um Verdadeiro Casamento?", com outras divisões*
+
+**Ideia central:** Deus diz "eu vos desposei" não a crentes em festa, mas a filhos rebeldes; é graça na maré mais alta.
+
+**Esboço homilético**
+- **Título:** O casamento da graça
+- **Proposição:** A união entre Deus e o crente não vem do nascimento, mas da aliança, da escolha dos dois lados e do amor.
+
+1. **A quem o texto fala** — aos "filhos rebeldes", não aos que estão no monte da transfiguração.
+   - Resposta a Satanás, que acusa: "você não pode ser casado com o Santo".
+   - Os abatidos podem tirar água viva deste poço.
+2. **Não é por nascimento, mas por aliança** — como os noivos que antes eram estranhos.
+   - A queda abriu um abismo entre a luz e as trevas.
+   - Só Cristo, em sua pessoa e paixão, cobriu essa distância (1 Coríntios 6:9-11).
+3. **É fruto de escolha mútua** — Deus escolheu primeiro, antes da fundação do mundo.
+   - Ninguém é salvo contra a vontade: "o teu povo se apresentará voluntariamente" (Salmos 110:3).
+   - Quem defende o livre-arbítrio do homem deveria admitir também o livre-arbítrio de Deus.
+   - Duas verdades juntas: a eleição de Deus e a responsabilidade humana.
+4. **É fundamentado no amor** — o amor de Deus causará espanto por toda a eternidade.
+   - "Tu sabes que te amo": nosso amor é fruto, não raiz.
+   - Quem ama a Deus pode ter certeza de que é amado por Ele.
+
+**Aplicações**
+- **Para a vida pessoal:** quando o diabo acusar pela frieza e pelos desvios, responder com o texto: Deus falou assim a rebeldes.
+- **Para a vida pessoal:** lembrar o que éramos, para engrandecer a graça que nos abraçou na baixeza.
+- **Apelo:** alegrar-se porque o Salvador nos amou e se entregou por nós, e responder com Pedro: "Senhor, tu sabes que te amo".
+
+**Frase:** "É o oceano da graça em sua maré alta."
 
 ---
 
@@ -3051,6 +3615,39 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Lamentações 3:21 — A memória que traz esperança
+
+*[Para Mentes Desesperadas | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=oRtGWRivEgA) · 21:50*
+
+**Ideia central:** A mesma memória que afunda o aflito no desânimo pode, guiada pela Palavra e pela oração, tornar-se a escada de degraus que o leva de volta à esperança.
+
+**Esboço homilético**
+- **Título:** A chave chamada promessa
+- **Proposição:** Quem se lembra do que Deus é e faz encontra, no fundo da angústia, motivos crescentes de consolo.
+
+1. **A memória pode ferir ou curar** (v. 20-21) — Jeremias se lembrou e se abateu; depois se lembrou e esperou.
+   - No Castelo da Dúvida, de Bunyan, a lembrança dos pecados era o bastão do gigante.
+   - A mesma lembrança achou a chave da promessa que abriu as portas.
+2. **Primeiros degraus: não fomos consumidos e as misericórdias se renovam** (v. 22-23)
+   - Compare sua dor com a dos perdidos: há mais motivo para cantar que para chorar.
+   - Sempre há alguém em pior condição; a criança agradeceu até pela porta do porão.
+3. **O Senhor é a minha porção** (v. 24) — perder tudo menos Deus é ainda ter tudo.
+   - Se a vela apagou, o sol continua brilhando.
+4. **O Senhor é bom para quem o busca** (v. 25) — a estrada da oração nunca se fecha.
+   - Milhares bateram à sua porta e ninguém foi mal recebido.
+5. **É bom ser afligido, e a aflição não dura** (v. 27, 31)
+   - Promessas escritas com tinta invisível só aparecem ao fogo da prova.
+   - O jardineiro arrancou as flores para tirar a pedra que as impedia de crescer; a noite termina em dia.
+
+**Aplicações**
+- **Para a vida pessoal:** Na hora do desânimo, contar as misericórdias presentes e trazer à mente as promessas, em vez de remoer só as falhas.
+- **Para a família:** Ensinar aos filhos, como a criança da porta do porão, a achar motivo de gratidão mesmo no aperto.
+- **Apelo:** Peça ao Espírito Santo que faça da sua memória uma fonte de alegria e cante até no meio das chamas, porque logo estará para sempre com o Senhor.
+
+**Frase:** "Muitas promessas são escritas com tinta invisível, que só se lê quando o fogo da aflição a aquece."
+
+---
+
 ### Lamentações 3:28 — Assente-se solitário e fique em silêncio
 
 *[Pratique o Silêncio Submisso | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=9Jr6fM0M0hU) · 31:32 · texto lido: Lamentações 3:27-29 (o mesmo do vídeo "Tão orgulhoso quanto Lúcifer"; aqui, outra parte do sermão)*
@@ -3083,6 +3680,39 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Lamentações 3:28-29 — Assente-se solitário e fique em silêncio
+
+*[A Poeira sobre tua Bíblia te Condenará | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=h2fjbdK37iU) · 16:32 · o vídeo traz só a primeira parte do sermão, a solidão santa*
+
+**Ideia central:** Quem está sob o peso do pecado ou da angústia deve buscar a solidão diante de Deus, para se conhecer, ouvir a Palavra e falar com Ele.
+
+**Esboço homilético**
+- **Título:** A santa solidão
+- **Proposição:** Na hora da grande aflição, ficar a sós com Deus, em silêncio e humilhação, é o caminho para a esperança.
+
+1. **A conduta do homem gracioso na angústia** (v. 28-29) — senta-se só, cala-se e põe a boca no pó.
+   - Submeter-se totalmente a Deus é a única esperança no fim da tristeza.
+   - O mesmo vale para quem ainda busca a salvação: é o caminho até a fé em Cristo.
+2. **Ficar a sós para considerar o próprio caso** — poucos se olham no espelho da Palavra.
+   - Para ser curado é preciso saber que está doente.
+   - Medir a longitude e a latitude da alma antes de bater nas rochas.
+3. **Ficar a sós para estudar a Escritura** — muitos frequentam cultos há anos e não conhecem o evangelho.
+   - "A poeira sobre a Bíblia de muitos homens os condenará."
+4. **Ficar a sós para falar com Deus** — como o pródigo: "levantar-me-ei e irei ter com meu pai".
+   - Dizer-lhe toda a verdade: a culpa, a frieza, a incredulidade.
+   - "Sonda-me, ó Deus, e conhece o meu coração."
+5. **Ficar a sós para evitar distrações** — guardar a primeira impressão do sermão.
+   - Como a faísca da pederneira, que se assopra devagar até virar chama.
+
+**Aplicações**
+- **Para a vida pessoal:** separar um tempo diário a sós para examinar a alma, ler a Bíblia e orar, longe da correria da cidade.
+- **Para a igreja:** depois do culto, não apagar com conversa fútil o que Deus falou; ir para casa guardando a palavra.
+- **Apelo:** quem está angustiado, afaste-se do barulho, fale com Deus agora; cinco minutos sinceros com Ele podem mudar a vida.
+
+**Frase:** "A poeira sobre a Bíblia de muitos homens os condenará."
+
+---
+
 ### Lamentações 3:29 — Ponha a boca no pó
 
 *[Tão orgulhoso quanto Lúcifer | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=L-JKmc6xuDo) · 22:41 · texto lido: Lamentações 3:27-29; no fim, um resumo de Lamentações 3:1-33 e 55-58*
@@ -3110,6 +3740,39 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** quem buscou e não achou paz, afunde ainda mais diante de Deus: com a boca no pó, há esperança.
 
 **Frase:** "A porta do céu é tão larga que o maior pecador pode entrar, mas tão baixa que o orgulho nunca passa."
+
+---
+
+### Lamentações 3:56 — Não escondas o teu ouvido ao meu suspiro
+
+*[Como Orar com a Mente Angustiada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=wlLsFAObHUo) · 13:33*
+
+**Ideia central:** Deus ouve até o mais fraco suspiro do seu servo; quando não conseguimos orar como devemos, devemos orar como podemos, e nunca parar.
+
+**Esboço homilético**
+- **Título:** Quando a oração é só um suspiro
+- **Proposição:** Nenhuma fraqueza do corpo, da mente ou da alma, nem circunstância alguma, é motivo para deixar de orar.
+
+1. **Consolo para os desanimados** — Não se comparar com os cristãos maduros.
+   - É tolo como o cordeirinho que duvida ser do rebanho por não ser carneiro.
+2. **Os graus da oração** (v. 56) — Voz, clamor, gemido, lágrima, o pio da andorinha (Is 38:14).
+   - Abaixo de tudo, o suspiro, que só Deus ouve.
+3. **Orar na fraqueza do corpo e da mente** — Se o joelho não dobra, o coração dobra.
+   - Como Ezequias, virar o rosto para a parede; como Cristo no Getsêmani, orar mais na angústia.
+   - Não orar por estar mal é como não tomar remédio por estar doente; ore até conseguir orar.
+4. **Orar na frieza da alma** — Quando a fé cambaleia e o tentador diz "agora não".
+   - Ninguém fica apto ficando longe do trono; arrependa-se de não conseguir se arrepender.
+5. **Orar em qualquer circunstância** — Muitas necessidades são motivo para orar mais.
+   - Como Abraão, espantar as aves do sacrifício; como a viúva, fechar a porta às distrações (2Rs 4:4).
+   - Na perseguição, como Daniel, abrir a janela e orar.
+
+**Aplicações**
+- **Para a vida pessoal:** Na doença ou na depressão, fazer de cada respiração uma oração, sem esperar sentir vontade.
+- **Para a vida pessoal:** Fechar a porta aos "vizinhos bisbilhoteiros", tudo o que distrai e zomba da fé, no momento de orar.
+- **Para a igreja:** Consolar os fracos que acham que não oram bem: "Consolai, consolai o meu povo" (Is 40:1).
+- **Apelo:** Se não pode falar, chore; se não pode chorar, gema; se não pode gemer, suspire, e Deus aceitará.
+
+**Frase:** "Quando você não consegue orar como deve, cuide para orar como você pode."
 
 ---
 
@@ -3268,6 +3931,67 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Ezequiel 16:54 — Quando a igreja consola os ímpios em seus pecados
+
+*[Oh, esta é a grande maldição da igreja | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=G5H0N45sto8) · 22:08*
+
+**Ideia central:** Os pecados e as incoerências dos que professam a fé dão ao mundo uma desculpa para continuar no pecado; isso fere a causa de Cristo mais do que todas as perseguições.
+
+**Esboço homilético**
+- **Título:** A vergonha que consola o pecador
+- **Proposição:** A vida incoerente da igreja tira a força do seu testemunho e endurece os ímpios.
+
+1. **As incoerências de todo dia** — pecados tão comuns que quase ninguém condena.
+   - Cobiça nos negócios: ora "perdoa as nossas dívidas" e depois aperta o devedor pela garganta.
+   - Mundanismo e vaidade: uma "crucificação" muito alegre e uma cruz de ouro no peito.
+   - Orgulho e busca de status, quando a glória da igreja é o evangelho pregado aos pobres.
+   - Brigas e divisões: ministro maltratado, diáconos em armas.
+2. **Os escândalos graves** — cedros que caem: líderes que viram bêbados, falidos ou fraudadores.
+   - "Esta é a grande maldição da igreja": hora de pano de saco e cinzas.
+   - Um membro incoerente desfaz mais do que Paulo e Apolo constroem.
+3. **As murmurações** — cristãos sempre queixosos fazem o mundo dizer: "o seu Deus trata você muito mal".
+4. **A frieza e a indiferença** — a igreja morna, sem o fervor dos puritanos e do País de Gales.
+   - O mundo gosta da igreja de Laodiceia porque ela não o repreende; Deus a vomita.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar os negócios, a vaidade e as queixas; nossa vida prega mais alto que o púlpito.
+- **Para a família:** trocar a murmuração em casa pela alegria visível de quem confia em Deus.
+- **Para a igreja:** chorar pelas falhas do povo de Deus mais do que pelas provações pessoais; buscar paz entre irmãos e fervor no culto.
+- **Apelo:** que a igreja se humilhe, confesse sua frieza e peça a Deus purificação, para não ser mais consolo dos ímpios.
+
+**Frase:** "A igreja que o mundo mais gosta é aquela que Deus abomina e vomita de sua boca."
+
+---
+
+### Ezequiel 16:62-63 — Quando eu te houver perdoado
+
+*[O Anjo Destruidor Pode Vê-lo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=0Qp4e-vzBvQ) · 23:17 · Spurgeon anuncia três divisões (a condição do crente, o conhecimento dado a ele e o silêncio da vergonha); o vídeo traz só a primeira*
+
+**Ideia central:** Ezequiel 16 mostra duas coisas sem medida, o pecado e a graça; e o crente, por pior que tenha sido, está numa condição bendita: Deus está "pacificado" com ele por tudo o que fez.
+
+**Esboço homilético**
+- **Título:** Pecado e graça: as duas coisas sem medida
+- **Proposição:** Em Cristo, o pecado do crente está coberto de uma vez por todas, e a paz de Deus com ele não depende do que ele sente.
+
+1. **O pecado espantoso de Israel** — pior que Sodoma e Samaria, como a esposa infiel que esquece a aliança.
+   - O Espírito aplica o capítulo a nós, e bebemos o pó dos nossos ídolos.
+2. **A graça espantosa de Deus** — achou a criança no seu sangue, lavou-a, vestiu-a e, depois de tanta infidelidade, ainda estabelece a aliança eterna (v. 60-62).
+   - Só Cristo mediu as duas coisas, e as mediu suando sangue.
+3. **Deus está pacificado com o crente** (v. 63) — a palavra de perdão é "cobrir", como o piche que cobriu a arca por dentro e por fora.
+   - Os pecados foram levados pelo Substituto, como o bode expiatório, e enterrados no seu túmulo; Deus não pune duas vezes (Jeremias 50:20).
+   - Vale sempre, mesmo quando o crente não sente: no Egito, "quando eu vir o sangue", e não quando vocês o virem (Êxodo 12:13).
+4. **Não diminuir o pecado** — ninguém jamais exagerou o próprio pecado.
+   - Um pequeno pecador recebe um pequeno Salvador; a grandeza do pecado revela a grandeza do sacrifício.
+
+**Aplicações**
+- **Para a vida pessoal:** Nos dias em que você só enxerga a sua culpa e não consegue sentir o perdão, descanse: Deus vê o sangue, e a sua paz com ele não mudou.
+- **Para a igreja:** Não interromper quem está angustiado pelo pecado nem dar a ele um consolo barato; deixá-lo sentir o peso e então apresentar uma expiação infinita.
+- **Apelo:** Venham, filhos errantes, voltem para casa: Deus está pacificado com os culpados que descansam em Cristo.
+
+**Frase:** "Quando eu mesmo não posso ver o sangue de Cristo, meu Deus pode vê-lo."
+
+---
+
 ### Ezequiel 35:10 — O Senhor estava ali
 
 *[Não Estou Sozinho na Aflição - Ezequiel 35:10 | Charles Spurgeon](https://www.youtube.com/watch?v=vrRIfNbjsXs) · 47:10 · Sermão nº 536 (número dado na narração; confira)*
@@ -3363,6 +4087,36 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** a velha natureza nunca será melhorada; repudie-a e busque a nova criação pelo Espírito, sem a qual ninguém verá o rosto de Deus com favor.
 
 **Frase:** "Ele não quer reformas, mas renovação; não um coração um pouco melhorado, mas um novo coração."
+
+---
+
+### Ezequiel 36:27 — "Porei dentro de vós o meu Espírito"
+
+*[O que os Mortos podem fazer? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=G3zV_5qZyfE) · 19:48*
+
+**Ideia central:** Se Deus prometeu pôr o seu Espírito em nós, é porque a obra do Espírito Santo é absolutamente necessária para a salvação: o homem está morto, e os meios, sozinhos, não dão vida.
+
+**Esboço homilético**
+- **Título:** O que os mortos podem fazer?
+- **Proposição:** Ninguém é salvo sem a ação soberana do Espírito Santo, nem pela própria força nem pela força dos meios.
+
+1. **Nenhuma promessa de Deus é inútil** — como os milagres de Cristo, todas têm um fim prático; se Deus prometeu o Espírito, precisamos dele.
+2. **A necessidade vista na natureza do homem** — ele está morto em delitos e pecados (Ef 2:1).
+   - Os mortos não saem sozinhos do túmulo; como os ossos secos, precisam do sopro do Espírito.
+   - Pior: o homem é inimigo de Deus (Rm 8:7) e "não quer vir" a Cristo (Jo 5:40).
+   - Todo erro teológico diminui a queda: o arminiano exalta a vontade; o antinomiano nega a responsabilidade.
+3. **A necessidade vista na fraqueza dos meios** — a pregação é o meio principal, mas não tem poder em si.
+   - Pregadores eruditos e eloquentes muitas vezes não ganham almas; Deus abençoa os simples (1 Co 1:22-31).
+   - "Não viste o braço que a maneja?": a queixada nas mãos de Sansão; Melâncton e o velho Adão.
+4. **Também as ordenanças precisam do Espírito** — no batismo e na ceia não há poder na água nem no pão.
+   - Elas são meios de graça porque o Espírito testifica por meio delas.
+
+**Aplicações**
+- **Para a vida pessoal:** Quem busca a salvação deve reconhecer que está morto e clamar pelo Espírito, em vez de confiar na própria vontade.
+- **Para a igreja:** O pregador deve gloriar-se nas fraquezas e pedir o Espírito; sem ele produz só "filhos da carne", cristãos de nome.
+- **Apelo:** Peça a Deus que cumpra em você a promessa: "Porei dentro de vós o meu Espírito".
+
+**Frase:** "Haveria mais esperança de ressuscitar os mortos sussurrando-lhes aos ouvidos do que salvar almas pela pregação, sem o Espírito."
 
 ---
 
@@ -3559,6 +4313,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Daniel 3:25 — O lugar dos santos: a fornalha
+
+*[Quando você está no Reino da Tristeza | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=cbabBW0RxvE) · 18:55*
+
+**Ideia central:** A fornalha é o lugar comum do povo de Deus, mas os santos são lançados nela por serem preciosos, e o Filho de Deus está no fogo com eles.
+
+**Esboço homilético**
+- **Título:** Quatro homens soltos no meio do fogo
+- **Proposição:** Seja qual for a fornalha, o crente está seguro, porque é ouro nas mãos do Ourives e não está sozinho nela.
+
+1. **Uma palavra aos jovens: integridade acima de tudo** — perca tudo, menos a consciência limpa.
+   - Deus nunca será devedor de ninguém; se não pagar em prata terrena, paga no ouro da alegria espiritual.
+2. **A fornalha que os homens acendem**
+   - A perseguição: "se o mundo vos odeia, odiou a mim primeiro".
+   - A opressão de patrões e senhores, e a calúnia, que bica a fruta mais madura.
+3. **A fornalha que Satanás sopra com três foles**
+   - A tentação, sob medida para os nossos pontos fracos.
+   - A acusação: "seus pecados destruíram você".
+   - As sugestões de blasfêmia que ele põe à nossa porta como se fossem nossas.
+4. **A fornalha que o próprio Deus prepara**
+   - A dor física, o luto e as perdas nos negócios.
+   - O ouro vai à parte mais quente do fogo; a escória não; quem não tem cruz é como Moabe, assentado nas suas fezes.
+   - Às vezes aquecida sete vezes mais, e caímos amarrados no meio dela.
+5. **Seguros no fogo** — onde Deus coloca seus santos eles estão seguros, porque Ele está na fornalha conosco.
+
+**Aplicações**
+- **Para a vida pessoal:** Não estranhar as provas, nem negociar a consciência no trabalho para fugir delas; ver nelas o refino de Deus.
+- **Para a igreja:** Esperar ser mal compreendida e caluniada, e mesmo assim defender a justiça para os oprimidos.
+- **Apelo:** Deixe que o Senhor escolha a sua herança, até entre as brasas: a paz no meio da fornalha é a presença dele.
+
+**Frase:** "O caminho da tristeza, e só ele, leva ao lugar onde a tristeza é desconhecida."
+
+---
+
 ### Daniel 4:34-35 — O Deus que vive e reina para sempre
 
 *[Eu sou Deus e não há outro além de Mim | Daniel 4:34-35 | C. H. Spurgeon | Sermão 949](https://www.youtube.com/watch?v=5msd2oGQt0E) · 53:05 · Sermão nº 949 (número dado pelo canal; confira)*
@@ -3620,6 +4408,37 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** contar o custo e, pela força do Espírito, decidir nunca se desviar do que é certo e seguir a Cristo em tudo.
 
 **Frase:** "Seu dever é fazer o que é certo. As consequências estão com Deus."
+
+---
+
+### Daniel 6:10 — A oração habitual de Daniel
+
+*[O segredo da firmeza inabalável | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2baNzAwVXyM) · 19:48*
+
+**Ideia central:** O segredo da firmeza de Daniel diante da prova foi o hábito de orar, com gratidão, diante do seu Deus da aliança, com as janelas abertas para Jerusalém.
+
+**Esboço homilético**
+- **Título:** Janelas abertas para o Calvário
+- **Proposição:** Quem mantém comunhão constante com Deus em oração fica de pé quando a prova chega.
+
+1. **Daniel prosperou sem se perder** — o sucesso não lhe subiu à cabeça, mas trouxe inveja.
+   - Melhor o beijo da graça de Deus do que a taça de ouro do mundo.
+2. **Uma devoção habitual** (v. 10) — "como costumava fazer": a oração é o fôlego da vida espiritual.
+   - Orava por si (contra o orgulho e as armadilhas), por seu povo cativo, por Jerusalém e pela glória de Deus.
+   - "E dava graças": oração sem gratidão rouba a Deus; oração e louvor são como inspirar e expirar.
+3. **Diante do seu Deus** — oração verdadeira é entrar na presença de Deus, e não falar ao vento.
+   - "Seu Deus": o Deus da aliança, a quem se pedem misericórdias já prometidas.
+4. **Os detalhes do texto** — três vezes ao dia, de joelhos, com as janelas abertas.
+   - Três refeições para a alma: orientação de manhã, refrigério ao meio-dia, perdão à noite.
+   - De joelhos, como quem nada merece; e não mudou o costume por ordem de um tirano.
+   - Janelas para Jerusalém: nós oramos voltados para a cruz.
+
+**Aplicações**
+- **Para a vida pessoal:** Ter horários fixos de oração e não abandoná-los quando a pressão chegar; incluir sempre ações de graças.
+- **Para a igreja:** Interceder pelos irmãos que sofrem como se estivéssemos presos com eles.
+- **Apelo:** Ore sempre com as janelas abertas para o Calvário, olhando para o sangue precioso e para o Senhor que intercede.
+
+**Frase:** "Ore sempre com suas janelas abertas para o Calvário."
 
 ---
 
@@ -3878,6 +4697,98 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Oseias 2:16-17 — Chamar-me-ás "Meu marido", e não "Meu Baal"
+
+*[Sou eu o Guardião do meu Irmão? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=7nGaTlKhBH0) · 10:08 · trecho do sermão sobre o texto: o zelo do amor*
+
+**Ideia central:** O amor a Cristo é zeloso e abandona até coisas boas em si mesmas quando ficaram ligadas ao mal, para não desonrar o Senhor nem fazer o irmão tropeçar.
+
+**Esboço homilético**
+- **Título:** O zelo do amor
+- **Proposição:** Como Israel deixou de chamar Deus de "Baal", palavra manchada pela idolatria, o crente deve se afastar de tudo o que sugere o mal.
+
+1. **Por que não mais "Baal"** — a palavra significava marido, e Deus mesmo a usara.
+   - Mas fora associada aos falsos deuses, e por isso Deus a tirou da boca do povo.
+   - Assim aconteceu com palavras como "tirano": o uso as manchou.
+2. **O princípio para hoje** — mil coisas, certas em si, hoje estão ligadas ao mal.
+   - "Evite a própria aparência do mal."
+   - O pagão que ouvisse o israelita orar "ó Baal" pensaria que ele adorava o mesmo ídolo.
+3. **O zelo por amor de Deus e de nós mesmos** — nada além da pureza deve aparecer diante dele.
+   - Melhor ser preciso demais do que negligente; a esposa de César deve estar acima de suspeita.
+4. **O zelo por amor dos outros** — Paulo não comeria carne se isso escandalizasse o irmão.
+   - Mas sem legalismo: Paulo não fazia concessões aos fariseus.
+   - "Sou eu o guardião do meu irmão?" foi a fala de Caim.
+
+**Aplicações**
+- **Para a vida pessoal:** você que acabou de se unir ao povo de Deus, peça um amor zeloso: afaste-se do que, mesmo permitido, ficou ligado ao pecado na mente das pessoas.
+- **Para a igreja:** somos guardiões dos nossos irmãos; façamos só o que é seguro para os outros imitarem.
+- **Apelo:** Que Deus nos ajude a pôr esse ensino em prática todos os dias, para a glória de Cristo, nosso marido.
+
+**Frase:** "É sempre melhor ser muito preciso do que ser muito negligente."
+
+---
+
+### Oseias 2:16-17 — Ishi, e não Baali: a proximidade do amor
+
+*[Se não há mais condenação, por que obedecer? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=LmpmsCC7loU) · 12:19 · trecho do sermão sobre o texto: a proximidade do amor*
+
+**Ideia central:** Deus quer ser chamado "meu marido amado", e não "meu senhor"; o crente obedece não por medo da lei, mas por amor.
+
+**Esboço homilético**
+- **Título:** Meu marido, e não meu senhor
+- **Proposição:** Em Cristo, Deus governa o seu povo pelo amor, e isso muda a obediência, o serviço e o medo.
+
+1. **A diferença das duas palavras** — "Baali" é o marido que manda; "Ishi" é o marido amado.
+2. **O amor governa, não a lei** — "o amor de Cristo nos constrange".
+   - O mundano teme o inferno; o cristão, livre da condenação, odeia o pecado porque não quer entristecer quem ama.
+   - Agar criou Ismael pela regra do castigo; Sara criou Isaque de outro modo.
+3. **O amor transforma servidão em honra** — o culto deixa de ser um peso.
+   - A mulher que "perdeu a semana" se preparando para a ceia no dia errado.
+   - O filho de Deus vem à casa de oração alegre; a esposa amorosa pensa em cem coisas para agradar o marido.
+4. **O amor troca o medo pela confiança** — o escravo treme diante do chicote; o filho descansa em Cristo.
+   - O menino que não roubou o pomar porque o pai nunca lhe batia.
+
+**Aplicações**
+- **Para a vida pessoal:** diante da tentação, diga ao Senhor: "isso te ofende; eu te amo demais para fazer isso"; deixe o amor, e não o medo, ser o motivo da obediência.
+- **Para a família:** a esposa que serve com alegria e o filho que não quer entristecer o pai bondoso são retratos de como servir a Deus.
+- **Para a igreja:** venha ao culto e à ceia com alegria, como quem vem a uma festa, e não como quem cumpre um sacrifício.
+- **Apelo:** A lei não salva; conheça o amor de Deus em Cristo e chame-o de "meu Ishi" até o último fôlego.
+
+**Frase:** "É o amor que faz os nossos pés se moverem em pronta obediência."
+
+---
+
+### Oseias 2:16-17 — A conquista do amor: "Meu marido"
+
+*[Nossos antigos Amantes | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=ZNY3R0OSU70) · 18:45 · Spurgeon anuncia quatro pontos (a conquista, o zelo, a proximidade e a vingança do amor); este vídeo desenvolve só o primeiro*
+
+**Ideia central:** A graça de Deus atrai a esposa infiel ao deserto, fala ao seu coração e a conquista de tal modo que ela passa a chamá-lo "Ishi", meu marido.
+
+**Esboço homilético**
+- **Título:** A grande conquista do amor
+- **Proposição:** Quando a graça conquista o coração, o pecador conhece a Deus de verdade e se une a ele numa aliança de amor que nunca se desfaz.
+
+1. **O contexto: a esposa infiel reconquistada** — Deus cercou de espinhos o seu caminho e depois a atraiu ao deserto e falou ao seu coração.
+   - Quem está certo com Deus está certo em tudo.
+2. **Um nome novo para Deus** — conhecer a Deus é a mais alta sabedoria, e não conhecer a si mesmo.
+   - O homem natural toma o nome de Deus emprestado da Bíblia, mas não o ama.
+3. **"Ishi" é um nome de amor e de honra** — amor mútuo: a igreja é a plenitude de Cristo (Efésios 1:23).
+   - Ele é a cabeça: "fazei tudo o que ele vos disser"; obedecer-lhe é alegria.
+4. **"Ishi" é um nome de confiança e de expectativa** — não trouxemos dote nenhum, só miséria (Ezequiel 16).
+   - Da sua plenitude recebemos graça sobre graça.
+5. **"Ishi" é um nome de união indissolúvel** — "grande é este mistério" (Efésios 5:32).
+   - O Senhor odeia o repúdio; nada nos separará do amor de Deus em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** se você é cristão só de nome, peça a Deus que se revele ao seu coração; quem o conhece de verdade o ama e confia nele.
+- **Para a família:** o casamento cristão, com amor, obediência e confiança, é um retrato de Cristo e da igreja.
+- **Para a igreja:** a vontade de Cristo é a nossa lei e o seu ensino é a nossa doutrina; nada deve contradizer a menor palavra dele.
+- **Apelo:** Deixe que o amor que conquistou inimigos e estranhos conquiste também você, para chamá-lo para sempre "meu marido".
+
+**Frase:** "A mais alta sabedoria de todas é que o homem conheça o seu Deus."
+
+---
+
 ### Oseias 3:5 — Temer o Senhor e a sua bondade
 
 *[O Perigo de Ser Muito Abençoado - Oséias 3:5 | Charles Spurgeon | Sermão nº 888](https://www.youtube.com/watch?v=NSU0-pn9X3Y) · 52:15 · Sermão nº 888 (número dado pelo canal; confira)*
@@ -4038,6 +4949,39 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 **Frase:** "Aqueles que têm dois alvos para tirar não acertarão nenhum."
 
 *No fim do vídeo há uma narração do canal sobre "Nunca te deixarei", que não faz parte do sermão.*
+
+---
+
+### Oseias 10:2 — A doença do coração dividido
+
+*[Satanás manipula Mente e Coração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=JVEHwYZxIoI) · 13:34 · o vídeo traz só a primeira parte do sermão, a descrição da doença*
+
+**Ideia central:** O coração dividido entre Deus e Mamom é uma doença temível, que só a graça onipotente pode curar, porque atinge o centro da vida e ainda engana quem a tem.
+
+**Esboço homilético**
+- **Título:** Dois reis numa só ilha
+- **Proposição:** Quem tenta servir a Deus e ao pecado ao mesmo tempo está mortalmente enfermo, embora se julgue saudável.
+
+1. **Uma doença numa parte vital** — o coração, de onde procedem as fontes da vida.
+   - Satanás entrega a mão, o olho e o pé, contanto que fique com o coração.
+   - Como em Bunyan, Diábolo aceita deixar a cidade se puder morar no coração.
+2. **Uma doença mortal** — não é coração fraco, mas partido em dois.
+   - Um coração de pedra pode virar carne; enquanto dividido, tudo está doente.
+3. **Uma doença repugnante** — Satanás e o pecado reinam ali sob máscara de piedade.
+   - A hipocrisia é o que mais fede às narinas de um homem honesto.
+   - "Seja quem você é": a igreja nunca foi feita para ser disfarce.
+4. **Uma doença crônica, difícil de curar** — está no próprio sangue; nenhum bisturi a alcança.
+   - Só a graça onipotente une um coração dividido entre Deus e Mamom.
+5. **Uma doença lisonjeira** — o coração embeleza os pecados.
+   - O avarento chama de prudência; o esbanjador, de generosidade.
+   - "Bebo um pouco, mas dou à caridade": tenta apagar o mal com um ato bom.
+
+**Aplicações**
+- **Para a vida pessoal:** Fazer como o verdadeiro crente, que examina as próprias contas diante de Deus, em vez de se consolar comparando boas obras com pecados mantidos.
+- **Para a igreja:** Desconfiar da religiosidade de vitrine e chamar à sinceridade; a membresia não pode ser máscara.
+- **Apelo:** Escolha um senhor: se vai servir a Deus, sirva-o de todo o coração, porque Ele é zeloso e sonda os corações.
+
+**Frase:** "Se você entregar o seu coração, ele retém todo o resto, pois do coração procedem as fontes da vida."
 
 ---
 

@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*79 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*86 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -11,6 +11,7 @@
 - Josué 1:5 — Não te deixarei nem te desampararei
 - Josué 1:5 — Não te deixarei nem te desampararei
 - Josué 1:5 — A promessa que não deixa lugar para a ansiedade
+- Josué 1:5 — "Não te deixarei nem te desampararei"
 - Josué 1:7 — A essência da verdadeira obediência
 - Josué 1:7 — Coragem para obedecer
 - Josué 1:7 — Nem para a direita nem para a esquerda
@@ -25,12 +26,14 @@
 - Juízes 15:18 — A sede de Sansão depois da vitória
 - Juízes 16:20-21 — Sansão e o Senhor que se retirou
 - Juízes 16:20-21 — A força do homem consagrado
+- Juízes 16:20-21 — A força do homem consagrado
 - Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
 - Rute 1:16 — O teu Deus é o meu Deus
 - 1 Samuel 1:15 — Ana, mulher atribulada de espírito
 - 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
+- 1 Samuel 12:23 — Longe de mim deixar de orar por vós
 - 1 Samuel 15:22 — Obedecer é melhor do que sacrificar
 - 1 Samuel 17:36-37 — Vencendo os raciocínios carnais
 - 1 Samuel 17:36-37 — Como pensa uma mente consagrada
@@ -62,6 +65,7 @@
 - 2 Reis 4:26 — A salvação das crianças
 - 2 Reis 5:12 — O senhor Questionamento Maligno
 - 2 Reis 5:13 — Lava-te e ficarás limpo
+- 2 Reis 5:21 — Está tudo bem?
 - 2 Reis 6:17 — Senhor, abre-lhe os olhos
 - 2 Reis 6:17 — Senhor, abre os olhos do jovem
 - 2 Reis 7:2 — Cuidado com a incredulidade
@@ -83,6 +87,9 @@
 - Neemias 1:11 — Os servos que desejam temer o nome de Deus
 - Neemias 2:4 — "Então orei ao Deus do céu": a oração relâmpago
 - Neemias 3:8 — O muro largo
+- Neemias 3:8 — O muro largo
+- Neemias 3:8 — O muro largo da segurança
+- Neemias 4:9 — Oramos e pusemos guarda
 - Neemias 9:17 — Um Deus pronto para perdoar
 - Ester 9:1 — A providência de Deus em Ester
 
@@ -247,6 +254,39 @@
 - **Apelo:** Faça o que é certo a qualquer custo e deixe as consequências com Deus, que será fiel à sua palavra.
 
 **Frase:** "Na presença de Deus os gigantes tornam-se anões."
+
+---
+
+### Josué 1:5 — "Não te deixarei nem te desampararei"
+
+*[Sem espaço para a Ansiedade em tua Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=krijhkZDWkw) · 26:45*
+
+**Ideia central:** A promessa feita a Josué cobria todas as suas necessidades, e vale para o crente que está no caminho de Deus, fazendo a obra dele e andando em obediência.
+
+**Esboço homilético**
+- **Título:** Nenhum espaço para a ansiedade
+- **Proposição:** Quem serve a Deus, conta com ele e obedece à sua Palavra pode tomar para si a promessa: "Não te deixarei nem te desampararei".
+
+1. **O consolo que a promessa deu a Josué** — nova tarefa, nova revelação do amor de Deus.
+   - Diante da própria fraqueza: ele não era Moisés, mas Deus estaria com ele.
+   - Diante dos inimigos gigantes e das cidades muradas: "na presença de Deus os anaquins tornam-se anões".
+   - Diante das necessidades e da solidão: o povo falharia, mas Deus não.
+2. **Quando a promessa é nossa: ao fazer a obra de Deus** — Josué não escolheu seu trabalho; Deus o chamou.
+   - Também o trabalho comum, feito para a glória de Deus, é serviço a ele: no balcão, no lar, na criação dos filhos.
+   - Quem vive para si mesmo ou num negócio errado não pode esperar a ajuda de Deus no pecado.
+3. **Quando colocamos Deus em nossos planos** — o capitão perguntou: "E comigo, quantos vocês contam?".
+   - Muitos planejam contando só suas forças e esquecem a promessa e o Espírito Santo.
+4. **Quando andamos nos caminhos do Senhor** (v. 7) — é preciso coragem para obedecer.
+   - Apegar-se à antiga verdade exige mais força do que correr atrás de novidades.
+   - Fazer o que é certo a todo custo e deixar as consequências com Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Antes de decidir, perguntar não só "sou capaz?", mas contar com Deus e pedir a direção do Espírito.
+- **Para a família:** Cuidar da casa e ensinar os filhos no temor do Senhor é servir a Deus como um general na batalha.
+- **Para a igreja:** Pregar o evangelho simples e deixar a Palavra falar, sem escurecê-la com especulações.
+- **Apelo:** Ande pela fé, obedeça sem se desviar, e a promessa de Josué será sua também.
+
+**Frase:** "Na presença de Deus os anaquins tornam-se anões."
 
 ---
 
@@ -706,6 +746,39 @@
 
 ---
 
+### Juízes 16:20-21 — A força do homem consagrado
+
+*[Você precisa de uma Mente Consagrada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=K_pNOQ8KM4c) · 24:13*
+
+**Ideia central:** A força de Sansão estava na sua consagração, não nos músculos; quando a perdeu, caiu no moinho. Todo filho de Deus é um consagrado, e o consagrado é forte.
+
+**Esboço homilético**
+- **Título:** A força está na consagração
+- **Proposição:** O crente inteiramente entregue a Deus faz maravilhas; a pequenez dos cristãos vem da pequenez da sua consagração.
+
+1. **Sansão, o consagrado forte** — Nazireu desde antes de nascer, com força sobrenatural.
+   - Despedaçou o leão, matou mil com a queixada de um jumento, levou os portões de Gaza.
+   - O cabelo não dava força: era o sinal da consagração e do favor de Deus.
+2. **Sansão, o consagrado caído** (v. 20-21) — Tinha força no corpo, pouca sabedoria e menos graça.
+   - Brincou com a tentação, revelou o segredo a Dalila e "não sabia que o Senhor se retirara dele".
+   - Cego, acorrentado, girando o moinho como um asno e virando diversão dos inimigos de Deus.
+3. **O poder de uma vida consagrada** — Até os romanos, consagrados a Roma, eram gigantes.
+   - Os mártires cantavam salmos na fogueira; os missionários levaram o evangelho a povos ferozes.
+   - O consagrado diz a Satanás "para trás" e a calúnia não o move (At 20:24).
+4. **A consagração é para todos** — Não só para ministros.
+   - O negócio, o dinheiro e a família podem ser "santidade ao Senhor"; o sapateiro pode servir a Deus na oficina.
+   - Os puritanos foram grandes pregadores porque foram grandes consagrados.
+
+**Aplicações**
+- **Para a vida pessoal:** Não brincar com a tentação, como Sansão no colo de Dalila; a força some sem que se perceba.
+- **Para a família:** Sustentar a casa com dignidade, mas sem acumular só para si; o que se ganha também é do Senhor.
+- **Para a igreja:** Não cantar "tudo o que sou e tenho é teu" sem querer dizer isso de verdade.
+- **Apelo:** Entregar a Deus todo o tempo, os talentos e os bens, da cabeça aos pés.
+
+**Frase:** "Os consagrados devem ser fortes; são sempre fortes."
+
+---
+
 ### Rute 1:16 — O teu povo é o meu povo, o teu Deus é o meu Deus
 
 *[Quando Deus Chama Eficazmente | Charles Spurgeon](https://www.youtube.com/watch?v=Sx3Yf9Cv1J8) · 45:17 · o vídeo abre com uma meditação do canal sobre o mesmo texto antes do sermão*
@@ -898,6 +971,38 @@
 - **Apelo:** renovar hoje a aliança, pôr as mãos nas mãos de Cristo e cantar juntos: até aqui nos ajudou o Senhor.
 
 **Frase:** "A penitência e o louvor devem sempre cantar juntos."
+
+---
+
+### 1 Samuel 12:23 — Longe de mim deixar de orar por vós
+
+*[Como ser Poderoso em Oração| C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=uyD0Pp6GiRA) · 21:10*
+
+**Ideia central:** Orar pelos outros é privilégio, comunhão com Cristo e dever; Samuel, nascido, criado e treinado na oração, mostra que deixar de interceder é pecado contra o Senhor.
+
+**Esboço homilético**
+- **Título:** Samuel, o homem que invocava o nome do Senhor
+- **Proposição:** A intercessão constante é marca da graça, canal de bênção para os outros e de paz para quem ora.
+
+1. **A excelência da intercessão** — só quem foi aceito por Deus pode pedir pelos outros.
+   - É comunhão com Cristo, nosso Sacerdote que intercede.
+   - Muitos devem a conversão às orações de pais, professores e doentes anônimos (Malaquias 3:16).
+   - Faz bem a quem ora: Deus mudou a sorte de Jó quando orou pelos amigos.
+2. **O hábito de Samuel** (v. 23) — ele se espanta só com a ideia de parar: "Longe de mim".
+   - Nascido de oração ("por este menino orava eu"), chamado "pedido a Deus", criado na casa de oração (1 Samuel 1:20, 27; 3:9).
+   - Lembrado ao lado de Moisés como intercessor (Salmos 99:6; Jeremias 15:1).
+3. **O êxito das orações de Samuel** — em Mispá, ele clamou e o Senhor trovejou contra os filisteus (1 Samuel 7:5-13).
+   - A oração move a mão que move o mundo.
+4. **Samuel orou quando foi rejeitado** — diante do pedido de um rei, não brigou: "Samuel orou ao Senhor" (1 Samuel 8:6, 21).
+   - Continuou orando pelo povo e chorou até por Saul.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando falarem mal de você, em vez de espalhar a ofensa, leve-a em segredo aos ouvidos do Senhor; e ore até por quem o maltrata.
+- **Para a família:** Pais não cumprem o dever com os filhos sem levantar o nome deles em oração.
+- **Para a igreja:** Professores não fizeram nada pela turma até orarem por ela; pastores que não oram têm sangue nas mãos. Quem nunca subir ao púlpito pode se curvar diante do trono e ser grande bênção.
+- **Apelo:** Que a intercessão se torne um hábito do qual você não pare, mesmo provocado ao máximo.
+
+**Frase:** "Há tanto poder na oração que ela move a mão que move o mundo."
 
 ---
 
@@ -1893,6 +1998,36 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 
 ---
 
+### 2 Reis 5:21 — Está tudo bem?
+
+*[A imagem de Satanás no coração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=yzRXej8tLfA) · 11:34*
+
+**Ideia central:** A pergunta de Naamã a Geazi serve para cada alma: em relação à eternidade não há meio-termo; ou está tudo bem ou está tudo errado com o coração, a mente e a vida.
+
+**Esboço homilético**
+- **Título:** Três perguntas para a alma
+- **Proposição:** Só está tudo bem com quem teve o coração mudado pelo Espírito, a mente governada pela Palavra e a vida dando bons frutos.
+
+1. **Está tudo bem com o seu coração?** — por natureza ele é enganoso e desesperadamente perverso.
+   - Só o Espírito Santo o muda, apagando a imagem de Satanás e pondo a de Cristo.
+   - O coração certo ama a Deus, crê em Cristo, valoriza a Bíblia e chora as próprias faltas.
+2. **Está tudo bem com a sua mente?** — muitos vivem confusos: obras ou graça, Cristo ou Cristo mais outra coisa.
+   - A razão caída não pode julgar a revelação; deve curvar-se a ela.
+   - A mente certa recebe tudo o que Deus revelou e dá toda a glória da salvação à graça.
+3. **Está tudo bem com a sua vida?** — a vida é a exposição do coração.
+   - A figueira não dá azeitonas; a máscara cai cedo ou tarde.
+   - O alvo não é riqueza nem honra, mas honrar a Deus e trazer pecadores a Cristo.
+   - "Pelos seus frutos os conhecereis" (Mt 7:16-20).
+
+**Aplicações**
+- **Para a vida pessoal:** Fazer as três perguntas diante de Deus, como se estivesse no leito de morte, e comparar as próprias opiniões sobre pecado, salvação, céu e inferno com a Bíblia.
+- **Para a igreja:** Ser epístolas vivas de Cristo, cuja conduta confirme a excelência do credo.
+- **Apelo:** Se está errado, ainda pode ser corrigido pela graça; não adie o exame, para não gritar um dia "estava totalmente errado".
+
+**Frase:** "A vida é apenas a exposição do coração."
+
+---
+
 ### 2 Reis 6:17 — Senhor, abre-lhe os olhos
 
 *[Uma Oração por Você - 2 Reis 6:17 | Charles Spurgeon | Sermão nº 2215](https://www.youtube.com/watch?v=QAjbGK4vIFk) · 48:21 · Sermão nº 2215 (número dado pelo canal; confira)*
@@ -2589,6 +2724,102 @@ Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou 
 - **Apelo:** O portão ainda está aberto; entrar agora, confiando em Jesus, antes que se feche.
 
 **Frase:** "Dê ao pecado um centímetro e ele tomará um quilômetro."
+
+---
+
+### Neemias 3:8 — O muro largo
+
+*[Por que não venço esse pecado? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=lt5SQ2QoM4g) · 22:20 · Spurgeon anuncia três ideias (separação, segurança e deleite); o vídeo desenvolve só a primeira*
+
+**Ideia central:** Como o muro largo cercava Jerusalém, uma separação moral e espiritual larga deve cercar o povo de Deus em relação ao mundo.
+
+**Esboço homilético**
+- **Título:** Um muro largo entre a igreja e o mundo
+- **Proposição:** O cristão está no mundo, mas não é do mundo, e deve mostrar isso numa vida claramente diferente.
+
+1. **Uma separação feita por Deus** — no propósito eterno, na aliança, na graça e, no fim, no juízo (Mateus 25:32).
+   - Não é roupa nem jeito de falar diferente; isso gera hipocrisia. A separação nasce no coração.
+2. **Onde o muro aparece** — nos negócios, nos prazeres, na casa e no espírito.
+   - "O costume não aprova o errado"; a palavra do cristão é a sua garantia.
+   - Os prazeres e os companheiros mostram onde está o coração.
+   - Quem visita a sua casa deve perceber que o Senhor mora ali (2 Reis 20:15).
+3. **Por que o muro deve ser largo** — a diferença é a da vida e da morte, da luz e das trevas.
+   - Cristo foi "separado dos pecadores" (Hebreus 7:26): chegou perto deles, nunca dos seus pecados.
+4. **O muro largo faz bem a você e ao mundo** — o peixe fora d'água não lucra nada.
+   - Dê ao pecado um centímetro e ele tomará um quilômetro; vigie os pequenos pecados.
+   - O mundo zomba do crente firme, mas o respeita em segredo.
+
+**Aplicações**
+- **Para a vida pessoal:** no trabalho, não ria de piadas que deveriam fazer corar; afaste-se do duvidoso, e não só do pecaminoso; seja honesto mesmo quando o costume do comércio aprova a mentira.
+- **Para a família:** marido e filhos não respeitarão mais você porque abriu mão dos seus princípios para acompanhá-los no que é errado.
+- **Para a igreja:** nada pior pode acontecer a uma igreja do que se conformar com o mundo; sobre ela se escreve "Icabode" (1 Samuel 4:21).
+- **Apelo:** Se você é cristão, seja cristão: saia do acampamento com Cristo e mantenha o muro largo.
+
+**Frase:** "Uma mentira aceita não é, por isso, verdadeira."
+
+---
+
+### Neemias 3:8 — O muro largo da segurança
+
+*[Deus os escolheu; acaso irá Perdê-los? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=qXjnwTpEQNY) · 17:19 · continuação do sermão "muro largo": segunda e terceira ideias (segurança e deleite)*
+
+**Ideia central:** O povo de Deus está cercado por muros largos de poder, amor, justiça, eleição, redenção e graça, sobre os quais pode descansar, ter comunhão e olhar para a glória.
+
+**Esboço homilético**
+- **Título:** Seguros dentro do muro largo
+- **Proposição:** Quem entrou pela porta, que é Cristo, está seguro para sempre e pode desfrutar da salvação.
+
+1. **Quem está dentro do muro** — não se entra pela pia, pelo nascimento nem pela moral, mas pela fé em Cristo, a porta.
+2. **Os muros que guardam a igreja** — Satanás conta as torres e foge.
+   - O poder de Deus (Romanos 8:31) e o seu amor: Balaão não pôde amaldiçoar quem Deus abençoou.
+   - A justiça: se Cristo pagou a dívida, Deus não a cobrará de novo; e Deus não muda (Malaquias 3:6).
+   - A eleição, a redenção e o Espírito: Deus os escolheu, acaso irá perdê-los? (Filipenses 1:6).
+   - A honra de Cristo como fiador: "dos que me deste nenhum perdi" (João 18:9).
+3. **Os muros largos servem para deleite** — como nos muros de Nínive, Babilônia e York.
+   - Descanso: "nenhuma condenação há" (Romanos 8:1).
+   - Comunhão com os irmãos e com Cristo.
+   - Mirante: dali se vê o rei na sua formosura e a terra distante.
+4. **Os que estão fora do muro** — o portão está aberto hoje, mas se fechará na noite da morte (Mateus 25:11).
+   - A justiça própria é parede encurvada, prestes a cair (Salmos 62:3).
+
+**Aplicações**
+- **Para a vida pessoal:** caminhe sobre as doutrinas da graça como sobre um muro ao pôr do sol: descanse, ore, medite e cante, em vez de viver com medo de se perder.
+- **Para a igreja:** o conhecimento das doutrinas do evangelho dá a mais doce comunhão com toda a igreja de Deus.
+- **Apelo:** Corra agora para o portão aberto e ponha a sua confiança em Jesus; amanhã pode ser tarde demais.
+
+**Frase:** "Cada joia estará na coroa de Jesus, cada ovelha estará no rebanho de Jesus."
+
+---
+
+### Neemias 4:9 — Oramos e pusemos guarda
+
+*[Como lutar com Satanás em Oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=G7sRfV6fyzg) · 18:01 · o vídeo trata só da primeira guarda, a oração*
+
+**Ideia central:** Como Neemias, construímos para Cristo enquanto o inimigo ameaça, e a primeira e mais poderosa guarda é a oração com objetivo, perseverante, sincera e cheia de fé.
+
+**Esboço homilético**
+- **Título:** Porém nós oramos ao nosso Deus
+- **Proposição:** Quem trabalha na obra de Deus precisa de duas guardas, oração e vigilância, e a oração vem primeiro.
+
+1. **Construir e vigiar** — Sambalate queria parar a obra; Satanás também quer nos peneirar (Lc 22:31).
+   - Fomos avisados, e temos um líder melhor que Neemias: Cristo e o seu Espírito.
+2. **Uma oração com objetivo** — Eles pediram proteção, sabendo o que queriam.
+   - Há orações bonitas, cheias de doutrina, em que nada é pedido.
+   - Como no banco: apresentar o cheque da promessa, receber e voltar ao trabalho.
+3. **Uma oração que vence as dificuldades** — "Porém": zombaram, e eles oraram ainda mais.
+   - Fazer das pedras de tropeço pedras de apoio.
+4. **Uma oração feita primeiro e sem parar** — Primeiro orar, depois o médico, o remédio, a conversa.
+   - Não ir a lugar onde não se pode ir depois de orar; orar enquanto se vigia.
+5. **Uma oração feita em casa, dirigida a Deus e cheia de fé** — Do coração, não pronta como roupa feita.
+   - Para Deus, não para a congregação ouvir; ao "nosso Deus", com quem há relação de promessa.
+
+**Aplicações**
+- **Para a vida pessoal:** Antes de qualquer decisão ou passo, orar primeiro; se não dá para pedir a bênção de Deus, não vá.
+- **Para a vida pessoal:** Quando zombarem da sua fé, orar mais, e não menos.
+- **Para a igreja:** Nas reuniões de oração, pedir coisas claras, falando a Deus e não aos ouvidos dos irmãos.
+- **Apelo:** Construir a igreja de Deus protegido pela oração confiante, como Neemias e seus companheiros.
+
+**Frase:** "Existem orações que quebram as costas das palavras."
 
 ---
 
