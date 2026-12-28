@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*125 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*147 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -8,8 +8,14 @@
 
 - Jó 1:8 — Observaste o meu servo Jó?
 - Jó 1:8 — Satanás considera os santos
+- Jó 1:8 — Observaste o meu servo Jó?
+- Jó 1:20-22 — A tristeza santificada
+- Jó 1:21 — O Senhor deu, o Senhor tirou
 - Jó 1:21 — O Senhor deu, o Senhor tirou
 - Jó 1:22 — Em tudo isso Jó não pecou
+- Jó 1:22 — Em tudo isso Jó não pecou
+- Jó 1:22 — Em tudo isso Jó não pecou
+- Jó 1:22 — Não acusar a Deus tolamente
 - Jó 1:22 — Em tudo isso Jó não pecou
 - Jó 3:23 — A pergunta da mente abatida
 - Jó 7:1 — O tempo determinado
@@ -25,15 +31,25 @@
 - Jó 13:23 — Faz-me conhecer a minha transgressão
 - Jó 13:23 — Convicção do Espírito ou desespero do diabo?
 - Jó 13:23 — Senhor, faze-me conhecer o meu pecado
+- Jó 13:23 — A obra do Espírito e a obra do diabo
+- Jó 13:23 — Como Deus mostra o pecado ao pecador
+- Jó 13:23 — O desejo de sentir mais já é sinal da graça
+- Jó 13:25 — Queres quebrar uma folha levada pelo vento?
 - Jó 14:1 — Poucos dias e cheio de inquietações
 - Jó 14:4 — Quem tirará o puro do imundo?
 - Jó 14:4 — Quem pode tirar o puro do imundo?
 - Jó 14:4 — Nada do eu, tudo da graça
 - Jó 14:14 — Esperarei até que chegue a minha mudança
 - Jó 14:14 — Todos os dias da minha guerra
+- Jó 14:14 — Até que chegue a minha mudança
+- Jó 14:14 — Esperar todos os dias do tempo designado
+- Jó 14:14 — Os dias da minha guerra
 - Jó 15:4 — Refreias a oração diante de Deus
 - Jó 15:11 — São pequenas para ti as consolações de Deus?
 - Jó 15:11 — As consolações de Deus são pequenas para ti?
+- Jó 15:11 — As consolações de Deus te são pequenas?
+- Jó 15:11 — As consolações de Deus não são pequenas
+- Jó 15:11 — Quando as consolações parecem pequenas em nós
 - Jó 17:9 — O justo seguirá o seu caminho
 - Jó 17:9 — O justo seguirá o seu caminho firmemente
 - Jó 17:9 — O justo seguirá o seu caminho
@@ -79,12 +95,16 @@
 - Jó 42:5 — De ouvir falar a ver com os olhos
 - Jó 42:5-6 — "Agora os meus olhos te veem"
 - Jó 42:5 — Os olhos da fé
+- Jó 42:5-6 — Agora os meus olhos te veem
+- Jó 42:5-6 — Quem vê a Deus se abomina
 - Jó 42:6 — Arrependimento no pó e na cinza
+- Jó 42:6 — As marcas do verdadeiro arrependimento
 - Jó 42:10 — Deus mudou o cativeiro de Jó
 - Jó 42:10 — Quando Jó orou pelos amigos
 - Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
 - Jó 42:10 — Quando o Senhor muda o cativeiro
 - Jó 42:10 — A escravidão da mente e o Deus que a desfaz
+- Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
 - Provérbios 4:13 — Agarra-te à instrução
 - Provérbios 4:23 — Guarda o teu coração
 - Provérbios 4:23 — Guarda o teu coração
@@ -104,6 +124,7 @@
 - Provérbios 17:17 — O amigo que ama em todo tempo
 - Provérbios 18:10 — O nome do Senhor, torre forte
 - Provérbios 18:10 — O nome do Senhor é torre forte
+- Provérbios 18:10 — O nome do Senhor, torre forte
 - Provérbios 18:12 — O orgulho, primogênito do inferno
 - Provérbios 18:24 — Há um amigo mais chegado que um irmão
 - Provérbios 18:24 — Um amigo mais chegado que um irmão
@@ -114,6 +135,7 @@
 - Provérbios 28:14 — Feliz o homem que teme continuamente
 - Eclesiastes 3:8 — Tempo de amar
 - Eclesiastes 8:12 — Cinco medos
+- Eclesiastes 11:4 — Quem observa o vento não semeará
 - Cantares 1:4 — A lembrança do amor de Cristo guarda a mente
 - Cantares 1:4 — A mente que Satanás não penetra
 - Cantares 1:4 — Como guardar viva a lembrança do amor de Cristo
@@ -199,6 +221,71 @@
 
 ---
 
+### Jó 1:8 — Observaste o meu servo Jó?
+
+*[Satanás e tuas fraquezas peculiares | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=0e8R2GNmM3U) · 26:00*
+
+**Ideia central:** Satanás observa com cuidado as nossas fraquezas para nos tentar, mas Deus observa mais alto, limita o inimigo, sustenta o seu servo e transforma a tentação em bênção.
+
+**Esboço homilético**
+- **Título:** Duas observações sobre o servo de Deus
+- **Proposição:** O diabo estuda o crente para derrubá-lo, mas Deus o estuda para guardá-lo e santificá-lo.
+
+1. **O que Satanás observa** (v. 8) — como o negociante que examina o cavalo.
+   - Nossas fraquezas peculiares: luxúria, ira, orgulho, preguiça
+   - Nossos estados de espírito: uns caem no desânimo, outros na euforia
+   - Nossa posição e condição: sozinho ou acompanhado, rico ou pobre, ocioso
+   - Nossos afetos: os bens, os filhos e até a esposa de Jó
+2. **O que Deus observa** — a contramina que explode a mina do inimigo.
+   - Até onde deixar o diabo ir: primeiro os bens, só depois o corpo
+   - Como sustentar o servo: se Satanás tira muito, Deus dá mais
+3. **Como Deus usa a prova** — Satanás vira ferramenta do Senhor.
+   - Santifica Jó, cortando a semente do orgulho e da justiça própria
+   - Prepara recompensa maior e fama pelos séculos
+   - A paciência de Jó consola a igreja e envergonha o diabo
+
+**Aplicações**
+- **Para a vida pessoal:** conhecer o próprio ponto fraco e vigiá-lo; manter-se ocupado com trabalho e bons livros, porque o ocioso tenta o diabo.
+- **Para a família:** vigiar até as relações mais queridas, pois o inimigo usa os afetos como aljava para as suas flechas.
+- **Apelo:** entreguemo-nos ao cuidado de Deus; venha pobreza, doença ou morte, pelo sangue de Jesus seremos mais que vencedores.
+
+**Frase:** "Você nunca será tentado sem a licença expressa do trono onde Jesus intercede."
+
+---
+
+### Jó 1:20-22 — A tristeza santificada
+
+*[Tua Tristeza deve ser santificada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=CztHG0S6prQ) · 18:29*
+
+**Ideia central:** A graça não transforma o coração em pedra: o crente pode sentir e mostrar a dor, mas deve santificá-la com adoração e com a meditação nas verdades de Deus.
+
+**Esboço homilético**
+- **Título:** Chorar e adorar
+- **Proposição:** O luto não é pecado quando é levado à presença de Deus e consolado pela verdade.
+
+1. **Sentir a dor não é pecado** (v. 20, 22) — Jó, o grande enlutado da Bíblia.
+   - A graça tira o coração de pedra, mas não faz do coração uma pedra
+   - Os sinais de luto são permitidos; não julgar o modo de luto dos irmãos
+2. **O luto deve ser santificado com adoração** — Jó caiu em terra e adorou.
+   - Derramar o coração diante dele: virar o vaso e deixar escorrer cada gota
+   - Render a vontade: "ainda que ele me mate, nele confiarei"
+3. **O luto deve ser consolado pela meditação** — pregar a verdade a si mesmo.
+   - Como Davi: "Por que estás abatida, ó minha alma?"
+   - Quem não sabe catequizar o próprio coração não sabe ensinar outros
+4. **A primeira verdade de Jó: "nu saí, nu voltarei"** (v. 21) — a vida é curta.
+   - "Você estava lá e de repente não estava": isso é a vida
+   - Os bens são dinheiro de viagem; quanto mais camelos, mais cuidados
+   - As perdas nos soltam da terra, como lama tirada das botas, e nos fazem desejar o céu
+
+**Aplicações**
+- **Para a vida pessoal:** na tristeza, não fingir força nem pedir para ser insensível; levar a dor a Deus e buscar uma grande verdade como âncora.
+- **Para a igreja:** tratar com ternura os que choram, como Jesus, sem impor um padrão de luto; o consolado aprende a consolar.
+- **Apelo:** quando o Pai chamar, responder com alegria: "aqui estamos", à espera da ressurreição.
+
+**Frase:** "A graça de Deus tira o coração de pedra, mas não transforma seu coração em uma pedra."
+
+---
+
 ### Jó 1:21 — O Senhor deu, o Senhor tirou
 
 *[Quando Deus Dá e quando Deus Tira | Sermão 3025 | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=ZNITIHGTWcY) · 43:36 · Sermão nº 3025 (número dado pelo canal; confira)*
@@ -229,6 +316,43 @@
 - **Apelo:** quem ainda não tem Deus por Pai venha confessando o pecado pelo sangue de Jesus, para também poder bendizê-lo em tudo.
 
 **Frase:** "Há tanto amor em seu tirar quanto em seu dar."
+
+---
+
+### Jó 1:21 — O Senhor deu, o Senhor tirou
+
+*[Deus deu, Deus tirou | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=AOTSU9ytbcs) · 27:47*
+
+**Ideia central:** Ver a mão de Deus no que ele dá e no que ele tira nos faz gratos, honestos, generosos e humildes, e nos guarda de reclamar quando ele recolhe o que sempre foi dele.
+
+**Esboço homilético**
+- **Título:** A mão que dá e a mão que tira
+- **Proposição:** Tudo o que temos é presente de Deus e empréstimo dele; por isso, em tudo, bendito seja o seu nome.
+
+1. **A mão de Deus que dá** (v. 21) — Jó não atribuiu nada à própria indústria.
+   - Tudo é dom imerecido: além do inferno, tudo é misericórdia
+   - Dado com bondade, muitas vezes antes da necessidade
+2. **O que isso nos ensina** — lições para o uso dos bens.
+   - Receber o pão como símbolo do amor do Pai
+   - Não ganhar um centavo sobre o qual não se possa pedir a bênção de Deus
+   - Não se orgulhar de ter mais nem desprezar o pobre
+   - Dar com alegria à obra de Deus, mais que o dízimo da lei
+   - Adorar o doador, não os dons: os ídolos viram varas
+3. **A mão de Deus que tira** — ver a primeira causa, não só a febre.
+   - O cão morde a vara, em vez de olhar para quem bate
+   - Se Deus fez, está certo, mesmo sem explicação
+4. **Por que não reclamar** — nunca foi nosso.
+   - O mordomo e o banqueiro devolvem o que é do dono
+   - A babá devolve o bebê à mãe
+   - O jardineiro se alegra: o mestre colheu a sua melhor rosa
+
+**Aplicações**
+- **Para a vida pessoal:** contentar-se com o que Deus der, pouco ou muito, e não deixar entrar em casa nada que não possa entrar pela porta da frente, à luz do dia.
+- **Para a família:** amar o cônjuge e os filhos como presentes de Deus, sem pô-los no trono do coração; no luto, lembrar que a criança foi confiada para ser cuidada.
+- **Para a igreja:** que a causa de Deus nunca precise mendigar; dar como Israel deu para o tabernáculo.
+- **Apelo:** entregar a Deus o que mais valorizamos e dizer: "seja feita a tua vontade".
+
+**Frase:** "Algumas das pérolas mais raras foram encontradas nas águas mais profundas."
 
 ---
 
@@ -297,6 +421,104 @@
 - **Apelo:** Os pecados de impaciência, rebeldia e incredulidade não se lavam com lágrimas: corra para a fonte do sangue do Cordeiro.
 
 **Frase:** "No escuro é o lugar para a confiança, não para o desespero."
+
+---
+
+### Jó 1:22 — Em tudo isso Jó não pecou
+
+*[Como fazer o Diabo se lamentar | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=549Oa7VemYI) · 16:44*
+
+**Ideia central:** O grande objetivo do crente na aflição não é escapar da calúnia nem da dor, mas não pecar; quando a graça o guarda do pecado, Satanás é derrotado e Deus é glorificado.
+
+**Esboço homilético**
+- **Título:** A única coisa que importa na provação
+- **Proposição:** Mais vale uma tonelada de problemas do que um grama de pecado.
+
+1. **"Em tudo isso"** (v. 22) — o tamanho da provação de Jó.
+   - De rico a indigente, de pai feliz a enlutado de dez filhos
+   - Chorou, rasgou o manto, raspou a cabeça, mas não pecou
+2. **O que não devemos pedir** — passar pela vida sem críticas, sem sofrimento ou sem tristeza.
+   - Quem nunca teve inimigo não tem amigo; Cristo foi caluniado
+   - O figo de sicômoro só amadurece golpeado; a videira precisa da poda
+   - Precisamos de coração sensível para sentir a mão de Deus
+3. **O que devemos pedir: não pecar** — sete vezes por dia.
+   - Satanás não se importa com o sofrimento, só quer o pecado
+   - Se não pecamos, ele foge confuso
+4. **Por que isso é tão importante** — Deus é honrado e nós não perdemos.
+   - O farol que caiu e o que resistiu: Deus nos prova porque sabe que sua graça sustenta
+   - Só o pecado nos prejudica; o resto é poda e fogo que refina
+
+**Aplicações**
+- **Para a vida pessoal:** em vez de orar só pelo fim do problema, orar primeiro para que nenhuma iniquidade tenha domínio sobre você nele.
+- **Para a igreja:** não estranhar a calúnia contra quem serve a Deus com zelo; carregar cada um a sua cruz.
+- **Apelo:** "livra-nos do mal": busque primeiro a obediência, e a libertação será acrescentada.
+
+**Frase:** "O Senhor pode nos enviar uma tonelada de problemas, mas isso será melhor do que um grama de pecado."
+
+---
+
+### Jó 1:22 — Não acusar a Deus tolamente
+
+*[Não ouse julgar a Deus | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=hRPgEckGJEo) · 20:09*
+
+**Ideia central:** É possível chorar sem pecar, mas é pecado chamar Deus ao nosso tribunal; atravessar a provação sem pecar é a honra dos santos.
+
+**Esboço homilético**
+- **Título:** Chorar sem acusar
+- **Proposição:** No luto podemos chorar e adorar, mas nunca julgar a Deus.
+
+1. **No luto não precisamos pecar** (v. 22) — Jó chorou com moderação e fé.
+   - Lágrimas de mãe e de esposo podem ser sagradas; Jesus chorou
+   - Jó raspou a cabeça, não arrancou o cabelo; caiu em terra e adorou
+2. **Não acusar a Deus tolamente** — é crime julgar o Juiz de toda a terra.
+   - Exigir explicação é incredulidade
+   - Contra a sua justiça: pela justiça estrita estaríamos no inferno
+   - Contra o seu amor: "eu repreendo e disciplino a quantos amo"
+   - Contra o seu poder e a sua sabedoria: a coruja não calcula a luz do sol
+3. **Passar pela provação sem pecar é honra** — a glória da graça no crente.
+   - Ninguém conheceria Jó sem a aflição
+   - O soldado sem cicatriz não tem história
+4. **Um olhar com lágrimas** — nós pecamos em tão pouco.
+   - Lavar na fonte de sangue a impaciência, a rebelião e a descrença
+   - O ímpio pecou "em tudo isso": no meio de todos os confortos
+
+**Aplicações**
+- **Para a vida pessoal:** diante da provação que se aproxima, preocupar-se mais em não pecar do que em não sofrer, e pedir: "guarda-me como um filho querido".
+- **Para a família:** no luto, chorar e adorar juntos, sem seguir o costume do mundo de quem sofre sem esperança.
+- **Para a igreja:** não se trancar no quarto na tristeza; continuar servindo e falando em nome do Senhor.
+- **Apelo:** venha à fonte e clame: "Lava-me, Salvador, ou eu morro".
+
+**Frase:** "A exigência de explicação é incredulidade."
+
+---
+
+### Jó 1:22 — Em tudo isso Jó não pecou
+
+*[Amadurecidos pelo sofrimento | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=DA8zUsaW3O0) · 21:33*
+
+**Ideia central:** Na provação, o principal não é escapar da crítica, da dor ou da tristeza, mas não pecar, pois a hora das trevas é hora de perigo.
+
+**Esboço homilético**
+- **Título:** Uma tonelada de problemas, nem um grama de pecado
+- **Proposição:** Como Jó, devemos buscar acima de tudo não pecar no sofrimento, vigiando os pecados próprios desse tempo.
+
+1. **O principal é não pecar** (v. 22) — Jó perdeu bens e filhos, rasgou o manto, mas não pecou.
+   - Não espere passar sem críticas: quem nunca teve inimigo também não tem amigo.
+   - Nem sem sofrimento: o figo de sicômoro só amadurece golpeado; a árvore precisa da poda.
+   - Nem sem tristeza: precisamos de um coração terno, não como o cavalo ou a mula.
+2. **Por que isso importa** — se não pecamos, Satanás é derrotado.
+   - Deus é glorificado: o farol de Winstanley caiu, o de Eddystone resistiu.
+   - E nada perdemos de verdade: o fogo só leva a escória.
+3. **Os pecados próprios da hora escura** — impaciência e murmuração ("os pés da misericórdia calçados de chumbo").
+   - Rebeldia contra Deus: o pai que brigou com o Senhor pela filha doente.
+   - Desespero e palavras de incredulidade que beiram o ateísmo.
+
+**Aplicações**
+- **Para a vida pessoal:** orar sete vezes ao dia "livra-me de todo pecado" antes de pedir o fim da dor; no escuro, confiar no nome do Senhor (Is 50:10).
+- **Para a família:** diante da doença ou da morte de um filho, não falar contra Deus, mas dizer como Jó: "o Senhor deu, o Senhor tirou".
+- **Apelo:** que o Senhor nos guarde de pecar com o coração, as mãos ou os lábios no tempo da prova.
+
+**Frase:** "O Senhor pode nos enviar uma tonelada de problemas, mas isso será melhor do que um grama de pecado."
 
 ---
 
@@ -759,6 +981,132 @@
 
 ---
 
+### Jó 13:23 — A obra do Espírito e a obra do diabo
+
+*[Distinguido entre a obra do Espírito e a do Diabo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=zi56TqF2bEI) · 27:41*
+
+**Ideia central:** O Espírito mostra o pecado para levar a Cristo; o diabo usa o mesmo sentimento para afastar de Cristo, e por isso o pecador deve vir a Jesus agora, assim como está.
+
+**Esboço homilético**
+- **Título:** Venha como você está
+- **Proposição:** Nenhuma preparação, sentimento ou grau de tristeza é exigido do pecador: Cristo veio salvar pecadores como pecadores.
+
+1. **Distinguir as duas vozes** (v. 23) — Satanás falsifica a obra do Espírito, como os magos do Egito.
+   - O Espírito diz: "você não pode se salvar"; o diabo acrescenta: "e Cristo também não pode".
+   - O desespero e o pensamento de se destruir vêm do diabo, que é assassino desde o princípio.
+2. **Não querer conhecer todos os pecados** — ver o pecado inteiro como ele é seria parte do inferno.
+   - Peça a Deus só o bastante para levar você a Cristo.
+3. **Não transformar sentimentos em justiça própria** — "preciso sentir mais antes de ir" é orgulho disfarçado.
+   - O doente está pronto para o médico; o sujo, para ser lavado.
+   - "Quando eu vir o sangue, passarei por cima de vós" (Êx 12:13): o sangue, não os sentimentos.
+4. **Razões para vir já** — tudo o que afasta de Cristo é pecado.
+   - O coração duro também foi pago na cruz.
+   - Só Cristo dá o arrependimento e o coração que você busca (At 5:31).
+5. **O evangelho é simples: olhar para Cristo** (Is 45:22) — Ele é o Alfa e o Ômega.
+   - É tão simples que o coração orgulhoso não quer crer.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando vier a voz que diz "você é pecador demais", reconhecer que ela não é do Espírito e correr para a cruz.
+- **Para a igreja:** O pregador deve oferecer Cristo a pecadores como eles são, sem exigir qualificações antes.
+- **Apelo:** Não adiar mais sete anos esperando sentir o bastante; olhe para Cristo hoje e seja salvo.
+
+**Frase:** "Você nunca se sentirá como deveria até que não sinta o que deveria."
+
+---
+
+### Jó 13:23 — Como Deus mostra o pecado ao pecador
+
+*[Noites de miséria e dias de dor | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=TXNVf-VbEno) · 18:39 · da mesma série de "Distinguido entre a obra do Espírito e a do Diabo", sobre o mesmo versículo*
+
+**Ideia central:** Deus responde de vários modos a quem pede para conhecer seus pecados, e o caminho mais seguro para senti-los é olhar para a lei e, sobretudo, para a cruz de Cristo.
+
+**Esboço homilético**
+- **Título:** Faze-me conhecer a minha transgressão
+- **Proposição:** Quem deseja sentir a necessidade do Salvador deve pedir só o bastante para ir a Cristo e buscar essa convicção nos meios que Deus deu.
+
+1. **Como Deus responde a essa oração** (v. 23) — de mais de uma maneira.
+   - Às vezes deixa cair num pecado que revela a vileza do coração, como o irmão que mentiu.
+   - Às vezes leva até a beira do precipício: a alma é um barril de pólvora.
+   - Ou abre os olhos pelo Espírito: o raio de sol mostra a poeira do quarto.
+2. **Cuidado com o pedido** — pedir conhecimento do pecado que leve a Cristo, não ao desespero.
+   - Spurgeon passou cinco anos de convicção terrível, como Bunyan.
+3. **Conselhos para sentir a necessidade do Salvador** — ser concreto e ouvir com honestidade.
+   - Dar nome aos pecados, um por um, não dizer só "sou pecador" como o monge hipócrita.
+   - Ouvir uma pregação que fale a você pessoalmente e não se ofender com a flecha.
+   - Estudar a lei (Êx 20) com o comentário de Cristo (Mt 5:28) e pensar no fim do impenitente.
+4. **Olhar para as agonias de Cristo** — nada mostra tanto o pecado quanto a cruz.
+   - Getsêmani, Pilatos, Herodes, Calvário: o pecado custou a vida do Salvador.
+
+**Aplicações**
+- **Para a vida pessoal:** Fazer o exame de consciência pelos mandamentos, com nomes concretos, e terminar sempre aos pés da cruz.
+- **Para a igreja:** Pregadores devem falar a cada ouvinte e não acalmar mentes carnais com palavras bonitas.
+- **Apelo:** Não ser só ouvinte, mas praticante: pôr em prática estes conselhos hoje.
+
+**Frase:** "A culpa do seu pecado nunca é tão claramente vista como no fato de que matou o Salvador."
+
+---
+
+### Jó 13:23 — O desejo de sentir mais já é sinal da graça
+
+*[Cura para uma mente culpada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=w6abOEOKsos) · 16:47 · da mesma série sobre Jó 13:23*
+
+**Ideia central:** Exigir de si uma convicção profunda antes de confiar em Cristo é justiça própria disfarçada; quem lamenta não sentir o bastante já tem o começo do que pede.
+
+**Esboço homilético**
+- **Título:** Nenhuma barreira entre o pecador e Cristo
+- **Proposição:** O pecador deve vir a Cristo como está, medindo-se pela palavra de Cristo, não pela experiência dos outros.
+
+1. **O velho mal com roupa nova** (v. 23) — no tempo de Lutero, as obras; hoje, os sentimentos.
+   - Satanás, vestido de anjo de luz: "espere até se arrepender o bastante".
+2. **O erro de medir pela experiência alheia** — alguns descreviam como condição o que o crente só sente depois de ir a Cristo.
+   - "Venha se for pecador sensível" afasta os que acham que não se qualificam.
+   - A medida é a palavra de Deus, não o que outro pecador sentiu.
+3. **Primeiro consolo: os santos fazem esta oração** — "sonda-me, ó Deus" (Sl 139:23-24).
+   - Os maus não querem conhecer a sua maldade.
+4. **Segundo consolo: Deus já mudou você** — antes você não suportava ouvir do seu pecado.
+5. **Terceiro consolo: você já tem o que pede** — quem chora por não chorar já chora.
+   - O grão de mostarda do arrependimento cresce com a oração.
+   - Quem deseja ter sede já tem sede; é exatamente o convidado.
+
+**Aplicações**
+- **Para a vida pessoal:** Responder ao diabo: "na medida em que desejo sentir a minha necessidade, eu sinto", e descansar em Cristo agora.
+- **Para a igreja:** Pregar o convite de Cristo sem acrescentar qualificações que Ele não pôs.
+- **Apelo:** Ser consolado o bastante para correr para Jesus agora, afundando ou nadando, agarrado à rocha da salvação.
+
+**Frase:** "Não é um coração duro o que diz: Senhor, eu tenho um coração duro."
+
+---
+
+### Jó 13:25 — Queres quebrar uma folha levada pelo vento?
+
+*[Quando a escuridão envolve nossa mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=4lFqVoVJM9U) · 31:24*
+
+**Ideia central:** A própria fraqueza, confessada a Deus, é um argumento poderoso: ele não quebra a folha seca que o vento leva, mas a recolhe e lhe dá vida.
+
+**Esboço homilético**
+- **Título:** O apelo da folha seca
+- **Proposição:** Quem se reconhece fraco e culpado pode apelar à compaixão do Deus trino, e esse apelo sempre é atendido.
+
+1. **Um apelo para muitas dores** — o doente que deseja a morte, o pobre sem pão, a viúva que perde os filhos.
+   - E sobretudo a angústia da mente: "quando o ferro entra na alma, a ferrugem é veneno".
+2. **Um apelo que nasce da consciência** — o Espírito nos mostra que somos folhas secas, separados da árvore das boas obras.
+   - Esvaziar o pecador de si mesmo é obra que só o Espírito faz.
+   - Reconhece que Deus pode nos quebrar com justiça.
+3. **Um apelo cheio de força** — a fraqueza move à compaixão: o soldado que poupou a criança ("eu sou tão pequeno").
+   - Mais ainda o pai diante do filho que sofre (Sl 103:13).
+4. **Um apelo bem dirigido** — ao Pai que se deleita na misericórdia (Is 1:18), ao Filho, sumo sacerdote que se compadece, e ao Espírito, a pomba consoladora.
+5. **Um apelo sempre atendido** — Ana, Manassés, a mulher adúltera, a mulher que tocou as vestes.
+   - Ele não quebra o caniço nem apaga o pavio: cura e reacende (Is 42:3).
+
+**Aplicações**
+- **Para a vida pessoal:** na depressão ou no medo de não ser perdoado, levar a fraqueza a Deus em vez de desmaiar; levar a fé pequena, a esperança nublada e a utilidade diminuída a Cristo.
+- **Para a família:** a mãe e o pai que perdem filhos podem clamar: "não me deixes ser levada pelo redemoinho".
+- **Apelo:** venha, culpado e machucado; Cristo fica mais feliz em salvar do que você em ser salvo.
+
+**Frase:** "Se o mendigo lhe pede um centavo, ele dá ouro."
+
+---
+
 ### Jó 14:1 — Poucos dias e cheio de inquietações
 
 *[Como o Espírito Santo Santifica nossas Aflições? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=kB6f5vAnEp8) · 29:48*
@@ -959,6 +1307,101 @@
 
 ---
 
+### Jó 14:14 — Até que chegue a minha mudança
+
+*[Morte Súbita | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=-qvLZ50zlvU) · 15:15*
+
+**Ideia central:** Para o crente, a morte e a ressurreição são uma mudança para melhor em tudo, a última mudança, e por isso ele pode esperá-la em paz, mesmo que venha de repente.
+
+**Esboço homilético**
+- **Título:** A mudança que o crente espera
+- **Proposição:** O cristão aguarda o tempo designado sabendo que a morte só o muda para melhor e para sempre.
+
+1. **O que não muda** (v. 14) — a morte não destrói a identidade do crente.
+   - O mesmo corpo ressuscita, como a flor vem da semente (1Co 15).
+   - A mesma vida de Cristo, o mesmo objetivo de servir a Deus, os mesmos companheiros.
+   - Céu e terra são a mesma casa: o andar de baixo e o andar de cima.
+2. **O que muda** — lugar, vizinhança e circunstâncias.
+   - Sai de um mundo marcado pelo pecado para o paraíso de Deus, entre anjos e justos.
+   - Sem suor, lágrimas, túmulos, pobreza ou perseguição.
+   - Por dentro: sem corpo de morte, sem pecado, sem Satanás.
+3. **Uma mudança especial para alguns** — para os doentes, os pobres e os perseguidos.
+   - Do leito do hospital para o trono; dos mártires, da estaca para a coroa.
+4. **A mudança repentina e a última** — a morte súbita não é de temer para quem está em Cristo.
+   - Quem crê está completo nele e preparado em todo tempo.
+   - Depois dessa, nenhuma outra mudança: "para sempre com o Senhor".
+
+**Aplicações**
+- **Para a vida pessoal:** Viver de modo que, se a morte vier de repente, encontre o coração descansando em Cristo.
+- **Para a igreja:** Consolar-se pelos irmãos que partem: hoje no banco, amanhã no céu.
+- **Apelo:** Para quem não tem esperança em Jesus, a morte apaga a vela; construa a casa sobre a rocha.
+
+**Frase:** "Céu e terra para o cristão são a mesma casa: um é o andar de baixo, o outro, o de cima."
+
+---
+
+### Jó 14:14 — Esperar todos os dias do tempo designado
+
+*[Como estar preparado para grandes perdas | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Ub2fu5Lcv5Y) · 17:51 · continuação de "Morte Súbita", sobre o mesmo versículo*
+
+**Ideia central:** A vida cristã é uma espera: desapegada da terra, pronta para partir, paciente no sofrimento, ocupada no serviço e com saudade de casa.
+
+**Esboço homilético**
+- **Título:** Os vários sentidos de esperar
+- **Proposição:** O crente espera a sua mudança vivendo como peregrino, servo e soldado até o último dia.
+
+1. **Esperar é viver desapegado** (v. 14) — o cristão é viajante, "pássaro de passagem".
+   - Não se espanta quando filhos, amigos ou bens se vão: eram empréstimos.
+   - Cuidado com o ninho confortável demais; desejar a pátria celestial.
+2. **Esperar é estar pronto para partir** — a qualquer hora, doente ou com saúde.
+   - Como o passageiro com a passagem na mão, esperando o trem.
+   - Ter a casa em ordem, até o testamento; os puritanos pensavam na morte e eram felizes.
+3. **Esperar é perseverar com paciência** — suportar perda após perda sem murmurar.
+4. **Esperar é servir** (Lc 17:7-10) — fazer o que o Senhor manda, todos os dias.
+   - O missionário que, já sem poder pregar, ensinava uma criança a ler.
+5. **Esperar é desejar ir para casa** — sem largar o campo antes da vitória.
+   - O alimento celestial na terra dá mais fome do céu.
+
+**Aplicações**
+- **Para a vida pessoal:** Tratar as alegrias terrenas como emprestadas, para que as perdas não nos esmaguem.
+- **Para a família:** Pôr a casa e os negócios em ordem, como quem pode partir hoje.
+- **Para a igreja:** Consolar-se pelos irmãos que morrem em Cristo; o choro deve ser só por ainda não estarmos lá.
+- **Apelo:** Unir o anseio de estar com Cristo à paciência de esperar a vontade de Deus, para o louvor da sua graça.
+
+**Frase:** "A comida celestial na terra é uma coisa que causa mais fome."
+
+---
+
+### Jó 14:14 — Os dias da minha guerra
+
+*[Como suportar terríveis aflições | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=VMGjI_12UqE) · 19:56 · continuação da série sobre Jó 14:14*
+
+**Ideia central:** A vida é um tempo determinado por Deus, curto, vivido um dia de cada vez e travado como uma guerra que só acontece uma vez.
+
+**Esboço homilético**
+- **Título:** Firmes até que chegue a mudança
+- **Proposição:** Quem sabe que a vida é breve, marcada por Deus e uma guerra única, suporta a aflição com constância.
+
+1. **A vida é um tempo limitado** (v. 14) — não é a eternidade; toda dor tem fim.
+   - A noite cede à manhã, o inverno à primavera, a maré volta.
+   - Pesar os problemas na balança da eternidade (Rm 8:18).
+2. **A vida é um tempo determinado por Deus** — nem Satanás nem o acaso marcam os nossos dias.
+   - Não se vive um segundo a menos nem a mais do que o Pai mediu com amor.
+3. **A vida se vive em dias** — "basta a cada dia o seu mal".
+   - A empregada que levou todo o carvão, um pouco de cada vez.
+   - Como os trezentos nas Termópilas: vencer as provações uma por uma.
+4. **A vida é uma guerra** — o hebraico diz "os dias da minha guerra".
+   - Sem licença nem tratado de paz com o mundo; vestir toda a armadura de Deus.
+   - É uma vez só: lutar com honra, como os valentes de Davi.
+
+**Aplicações**
+- **Para a vida pessoal:** Não tentar carregar o ano inteiro hoje; pedir só o pão de cada dia e enfrentar cada onda quando vier; não fugir do chamado como Jonas quando ele fica pesado.
+- **Apelo:** Glorificar a Deus agora, enquanto há batalha para lutar, pois no céu não haverá vitórias a ganhar.
+
+**Frase:** "A vida mais longa e dolorosa é apenas um breve momento."
+
+---
+
 ### Jó 15:4 — Refreias a oração diante de Deus
 
 *[O Perigo de Orar Sem Orar - Jó 15:4 | Charles Spurgeon](https://www.youtube.com/watch?v=Sed95I5C0W8) · 43:52 · Sermão nº 2943 (número dito na narração; confira)*
@@ -1057,6 +1500,105 @@
 - **Apelo:** começar já a canção do céu "àquele que nos amou e nos lavou em seu sangue", e perguntar de novo: as consolações de Deus são pequenas para ti?
 
 **Frase:** "A graça é o alvorecer da glória."
+
+---
+
+### Jó 15:11 — As consolações de Deus te são pequenas?
+
+*[Há vazamentos em tua alegria? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=hiYUu22QE0o) · 25:17*
+
+**Ideia central:** Fora de Deus não há consolo verdadeiro; se as consolações dele parecem pequenas para nós, a causa está em nós: pecado, dever omitido, ídolos, pouca comunhão, orgulho ou incredulidade.
+
+**Esboço homilético**
+- **Título:** Vazamentos na alegria
+- **Proposição:** Quem não acha consolo em Deus deve procurar o vazamento no próprio coração, pois não há nada melhor para pôr no lugar dele.
+
+1. **Você tem algo melhor?** (v. 11) — "alguma coisa se oculta em ti?"
+   - As ideias novas: pão ainda cru e com o arsênico da dúvida; fico com o maná antigo
+   - O sucesso do mundo: os ricos são muitas vezes os mais infelizes
+   - A força própria e o "aguentar calado": como a criança emburrada
+2. **Por que as consolações parecem pequenas** — os vazamentos.
+   - Um pecado não percebido: tirar o anátema, como no caso de Acã
+   - Um dever omitido: a pedrinha no sapato
+   - Um ídolo no coração: cônjuge, filho, riqueza, posição
+   - Pouca comunhão com Deus: o peixe fora d'água
+   - Orgulho: o gado gordo que empurra o fraco (Ezequiel 34)
+   - Incredulidade: "segundo a vossa fé vos seja feito"
+3. **O remédio** — vir a Cristo.
+   - "Olhai para mim e sereis salvos"; "Vinde a mim... e eu vos aliviarei"
+
+**Aplicações**
+- **Para a vida pessoal:** examinar a vida à luz da Escritura, obedecer à consciência hoje, sem adiar, e arrancar do trono o ídolo mais querido.
+- **Para a família:** amar o cônjuge e os filhos sem pô-los acima de Deus, para não transformar o consolo em tormento.
+- **Para a igreja:** não desprezar os fracos e os que estão no castelo da dúvida; tomar o lugar mais baixo.
+- **Apelo:** com lágrimas nos olhos, volte-os para Cristo crucificado e confie nele de forma simples, imediata e total.
+
+**Frase:** "O mundo está tão sem alegria quanto o Saara está sem água."
+
+---
+
+### Jó 15:11 — As consolações de Deus não são pequenas
+
+*[Tua aflição já perdeu a sua amargura? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=5DmyyYY_ack) · 19:28 · primeira parte de uma série sobre o mesmo versículo (continua em "Não deixe Satanás te consolar")*
+
+**Ideia central:** As consolações de Deus são grandes porque vêm do próprio Deus, tratam do pecado na raiz e fazem a aflição perder a sua amargura.
+
+**Esboço homilético**
+- **Título:** São pequenas para ti as consolações de Deus?
+- **Proposição:** Quem conhece de perto as consolações de Deus descobre que elas são maiores do que qualquer dor.
+
+1. **O evangelho não torna ninguém infeliz** (v. 11) — a ideia de que piedade é tristeza mórbida é mentira do inimigo.
+   - Muitos largaram os prazeres do pecado pela alegria maior de Cristo.
+   - Crentes pobres, doentes e moribundos mostraram paz e até cantaram na morte.
+2. **De quem vêm essas consolações** — do Deus todo-suficiente.
+   - O Espírito Santo tomou o nome de Consolador.
+   - Cristo é "a Consolação de Israel"; não dá para ter Cristo e ficar sem alegria.
+3. **O que essas consolações fazem** — vão à fonte da tristeza, que é o pecado.
+   - Perdão total: a culpa foi levada na cruz.
+   - Novo coração, que vence aos poucos o poder do pecado.
+4. **Consolos para quem continua sofrendo** — razão, companhia e recompensa.
+   - Todas as coisas cooperam para o bem; o fogo só consome a impureza.
+   - Cristo sofre conosco; as perdas são compensadas na aliança; estamos voltando para casa.
+
+**Aplicações**
+- **Para a vida pessoal:** Examinar se a nossa tristeza nasce de esquecer o perdão e a presença de Cristo; levar a dor a Ele em vez de concluir que a fé é pouca coisa.
+- **Para a igreja:** Que pregador e membros não confirmem, com a vida, a mentira de que o evangelho deixa as pessoas infelizes.
+- **Apelo:** Quem acha pequenas as alegrias do evangelho deve corrigir o erro e provar a abundante alegria que há na mão direita de Deus.
+
+**Frase:** "A fé traz o céu até nós, enquanto o amor nos leva até o céu."
+
+---
+
+### Jó 15:11 — Quando as consolações parecem pequenas em nós
+
+*[Não deixe Satanás te consolar | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WHn975057Ek) · 17:08 · continuação de "Tua aflição já perdeu a sua amargura?", sobre o mesmo versículo*
+
+**Ideia central:** As consolações de Deus nunca diminuem; quando parecem pequenas, o problema está em nós, e o perigo é buscar consolo onde Satanás oferece.
+
+**Esboço homilético**
+- **Título:** A culpa não está na fonte
+- **Proposição:** Se a alegria em Deus diminuiu, o crente deve examinar o próprio coração e não procurar consolo fora de Deus.
+
+1. **Alegria pequena por ignorância e indiferença** (v. 11) — há crentes que só molham os tornozelos no rio da graça.
+   - Como quem anda sobre pepitas de ouro sem saber: a Bíblia está cheia de riquezas.
+   - O lavrador que morava perto do Niágara e nunca foi ver as cataratas.
+2. **Alegria perdida por excesso de ocupação** — mais negócios, menos reuniões de oração.
+   - O sol é o mesmo; talvez as janelas estejam sujas ou as persianas fechadas.
+   - Os meios da graça não mudaram: "você fecha a porta por dentro".
+3. **Alegria instável por viver de sentimento** — sobe e desce, embora as promessas sejam as mesmas.
+   - Se o banquete não satisfaz, há doença: correr ao grande Médico (Sl 139:23-24).
+4. **Alegria roubada pela impaciência e pelo medo do futuro** — lutar contra os aguilhões tira a paz.
+   - Dizer "não seja como eu quero, mas como tu queres".
+   - Basta a cada dia o seu mal; o pão é de cada dia.
+5. **O perigo do falso consolo** — Satanás oferece o vinho, a dívida, o dinheiro alheio, a mentira.
+   - Ficar na fornalha até Deus mandar sair, como Sadraque, Mesaque e Abede-Nego.
+
+**Aplicações**
+- **Para a vida pessoal:** Não buscar alívio em nada que não se possa apresentar a Deus em oração com gratidão; jogar essa víbora no fogo.
+- **Para a igreja:** Não abandonar as reuniões de oração e os cultos da semana por causa dos negócios.
+- **Apelo:** Pedir ao Espírito que reavive a graça na alma; então o fardo fica mais leve ou as costas ficam mais fortes.
+
+**Frase:** "Você fecha a porta por dentro; ele não a fechou por fora."
 
 ---
 
@@ -2488,6 +3030,67 @@
 
 ---
 
+### Jó 42:5-6 — Agora os meus olhos te veem
+
+*[Antes eu te conhecia de ouvir falar | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=2SzK9J7SDp4) · 22:29*
+
+**Ideia central:** Pela aflição e pela revelação do próprio Deus, Jó passou de ouvir falar de Deus a vê-lo, e essa visão o levou à humilhação e ao arrependimento.
+
+**Esboço homilético**
+- **Título:** Do ouvir ao ver
+- **Proposição:** Quem realmente vê a Deus se abomina, se arrepende e, mesmo prostrado, se aproxima dele.
+
+1. **A confissão de Jó diante do Deus que falou** (Jó 42:2-3) — Jó reconhece o poder ilimitado de Deus e a própria loucura.
+   - Repete as palavras de Deus contra si mesmo: "Eu sou aquele que obscureceu o conselho".
+   - Humilhado, não foge como Adão: aceita o convite de Deus e se aproxima.
+2. **"Eu te conhecia de ouvir falar"** (v. 5) — Jó já tinha ouvido a voz de Deus, e isso já era muito.
+   - Quem ouve Deus no segredo da alma está vivo espiritualmente.
+3. **"Agora os meus olhos te veem"** (v. 5) — uma visão muito mais clara de Deus.
+   - A aflição: a prosperidade é janela pintada; a adversidade tira a cor e deixa passar a luz.
+   - O abandono dos amigos: eles bloqueavam a visão do melhor Amigo.
+   - Sobretudo, a revelação especial de Deus no redemoinho (Jó 38-40).
+4. **"Por isso me abomino e me arrependo"** (v. 6) — Deus não dá explicação; mostra quem Ele é.
+   - Diante do Criador e Juiz, Jó põe a mão na boca e se rende sem reservas.
+
+**Aplicações**
+- **Para a vida pessoal:** Agradecer até pelo processo doloroso, se ele nos der uma visão mais clara de Deus; deixar que a humilhação nos leve para perto dele, não para longe; não depender dos amigos como apoio último; esperar somente em Deus (Sl 62:5).
+- **Apelo:** Aproximar-se do Senhor como criança, mesmo quando Ele parece franzir a testa: "embora ele me mate, ainda assim confiarei nele".
+
+**Frase:** "A prosperidade é uma janela pintada que exclui grande parte da luz clara de Deus."
+
+---
+
+### Jó 42:5-6 — Quem vê a Deus se abomina
+
+*[Ou nos humilhamos ou seremos humilhados | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=cqzZC9Eyh2U) · 13:14 · continuação de "Antes eu te conhecia de ouvir falar", sobre o mesmo texto*
+
+**Ideia central:** Uma visão verdadeira de Deus derruba o orgulho, mostra o pecado como ofensa contra Ele e enche o coração de aversão a si mesmo.
+
+**Esboço homilético**
+- **Título:** Ver a Deus e ver a si mesmo
+- **Proposição:** Quanto mais alto Deus sobe aos nossos olhos, mais baixo nós descemos na nossa própria estima.
+
+1. **Deus é a medida da retidão** (v. 5) — o orgulho nasce de esquecer a Deus.
+   - Faraó perguntou "quem é o Senhor?" até as pragas o dobrarem.
+   - Comparar-se com os outros é régua falsa; a medida é a santidade de Deus, vista em Cristo.
+2. **Deus é o objeto de toda transgressão** — todo pecado é contra Ele e diante dele (Sl 51:4).
+   - A devassidão do pecado: ofender um Deus totalmente santo e amoroso.
+   - A ousadia do pecado: desobedecer na presença dele; roubamos a sua glória, até nas coisas sagradas.
+3. **Quem admira a Deus se abomina** (v. 6) — "estou com nojo de mim mesmo".
+   - A visão de Deus nos faz ver os outros com compaixão, como náufragos no mesmo navio.
+   - E nos manda para o lugar mais baixo.
+4. **Uma palavra aos orgulhosos** — aos altivos e aos que se julgam sábios demais para o evangelho.
+   - Uma hora na pele de Jó os faria suportáveis.
+
+**Aplicações**
+- **Para a vida pessoal:** Parar de se medir pelos outros; colocar a vida diante da santidade de Deus e do caráter de Jesus.
+- **Para a igreja:** Que a visão de Deus nos faça tratar os outros pecadores como irmãos no mesmo perigo, sem desprezo.
+- **Apelo:** Que Deus, por misericórdia, conceda a cada um uma visão de quem Ele é, para que se conheça a si mesmo.
+
+**Frase:** "Quanto mais você aprecia a Deus, mais se deprecia."
+
+---
+
 ### Jó 42:6 — Arrependimento no pó e na cinza
 
 *[Falta profundidade ao teu arrependimento | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Kg4Rv_bVk_M) · 11:12 · o texto lido é Jó 42:2-6*
@@ -2515,6 +3118,36 @@
 - **Apelo:** Se você se sente angustiado por um senso mais fundo de pecado, está aprendendo a lição de Jó: descanse em Cristo.
 
 **Frase:** "Para ninguém o sangue de Jesus parece tão precioso como para os que foram levados a se abominar pelo pecado."
+
+---
+
+### Jó 42:6 — As marcas do verdadeiro arrependimento
+
+*[As marcas do verdadeiro arrependimento | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=h8deRAfWaWc) · 18:22 · continuação da série sobre Jó 42:5-6*
+
+**Ideia central:** O verdadeiro arrependimento, como o de Jó, rejeita tudo o que é nosso, põe o homem no pó, vem com tristeza pelo pecado e abre a porta para a alegria e a justiça de Cristo.
+
+**Esboço homilético**
+- **Título:** No pó e na cinza
+- **Proposição:** Arrepender-se não é só mudar de opinião, mas abominar o próprio pecado e descer ao lugar mais baixo, de onde Deus levanta.
+
+1. **Do que Jó se arrependeu** (v. 6) — de tudo o que saiu dele mesmo.
+   - De amaldiçoar o dia do nascimento (Jó 3) e de pedir a morte (Jó 6); viveu ainda 140 anos.
+   - Das queixas contra Deus (Jó 7), do desespero e dos desafios precipitados (Jó 9).
+   - De ter obscurecido o conselho com palavras sem conhecimento.
+2. **O arrependimento põe o homem embaixo** — o monturo é o lugar certo para a natureza humana.
+   - Contra a "dignidade da natureza humana": nossa melhor justiça serve para o lixo.
+3. **O arrependimento vem com tristeza e aversão a si mesmo** — não é mudança leve de opinião.
+   - Quem olha para o pecado sem tristeza nunca olhou para Cristo.
+4. **O arrependimento traz consolo** — a mesma palavra hebraica é usada para "ser consolado" (Gn 24:67).
+   - O ponto decisivo de Jó foi o pó: depois Deus o justificou e o abençoou mais no fim.
+   - Quem desceu ao máximo, a próxima curva é para cima.
+
+**Aplicações**
+- **Para a vida pessoal:** Engolir as palavras ditas na amargura da dor; a aflição não é desculpa para impaciência; tirar as penas do orgulho e as roupas da justiça própria.
+- **Apelo:** Ninguém pode comparecer diante de Deus com a própria justiça; só vestido da justiça de Deus, que é pela fé em Jesus Cristo.
+
+**Frase:** "A porta do arrependimento se abre para os corredores da alegria."
 
 ---
 
@@ -2674,6 +3307,38 @@
 - **Apelo:** não se desespere: nenhuma corrente é tão apertada que Deus não possa desatar.
 
 **Frase:** "Ele fez o mundo em seis dias, mas o iluminou num instante com uma única palavra."
+
+---
+
+### Jó 42:10 — O Senhor mudou a sorte de Jó quando ele orou pelos amigos
+
+*[Aprenda como orar na escuridão | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=e9uBpdRuxTY) · 24:24 · trecho do mesmo sermão de "Você quer ser Poderoso em Oração?" (Sermão 404); confira*
+
+**Ideia central:** Nossas tristezas acabam quando Deus alcança o seu propósito nelas, e a restauração de Jó veio quando ele intercedeu pelos amigos que o feriram.
+
+**Esboço homilético**
+- **Título:** Orar pelos outros na escuridão
+- **Proposição:** A intercessão é marca do crente verdadeiro e costuma anunciar o fim do cativeiro.
+
+1. **As tristezas têm fim** — quando o propósito de Deus se cumpre.
+   - Satanás foi derrotado, a fé de Jó foi provada, Deus foi glorificado e Jó foi santificado.
+   - Deus não deixa o ouro na fornalha um momento além do necessário.
+2. **A intercessão nos santos** — todos os grandes servos oraram pelos outros.
+   - Abraão por Sodoma, Moisés pelo povo, Samuel, Salomão, Ezequias, Elias, Jeremias, Estêvão, Paulo.
+3. **A intercessão no ensino e no exemplo de Cristo** — "Pai nosso", no plural.
+   - Tiago: "orai uns pelos outros"; Cristo orou na cruz e intercede hoje diante do trono.
+4. **Por que interceder** — o espírito do evangelho não é egoísta.
+   - Alarga a alma e tira o homem do centro do mundo.
+   - Une os irmãos: o homem que veio queixar-se do pastor e, depois de orar, não tinha mais nada a dizer.
+   - Quem tem acesso ao Rei deve levar as petições dos que estão do lado de fora do portão.
+
+**Aplicações**
+- **Para a vida pessoal:** em meio à sua própria dor, ore pelo nome de quem o feriu.
+- **Para a família:** leve diante de Deus os filhos e os de casa.
+- **Para a igreja:** antes de tratar qualquer queixa entre irmãos, orem juntos; orem pelos pastores, para que preguem com ousadia.
+- **Apelo:** se você tem graça, use-a pelos outros; quem só ora por si tem graça do tamanho de um grão de mostarda murcho.
+
+**Frase:** "O céu de Cristo é o céu dos altruístas."
 
 ---
 
@@ -3223,6 +3888,36 @@ Não é sermão de Spurgeon: a narração é a quarta parte de uma série sobre 
 
 ---
 
+### Provérbios 18:10 — O nome do Senhor, torre forte
+
+*[Refutando a Carne, o Mundo e Satanás | C. H. Spurgeon ( 1834 - -1892 )](https://www.youtube.com/watch?v=CcdXGwzDG5M) · 25:43*
+
+**Ideia central:** O caráter de Deus, o seu nome, é a torre onde o justo se esconde nas provações, nos pecados e nas tentações, e é a base de toda a sua segurança.
+
+**Esboço homilético**
+- **Título:** Corra para a torre
+- **Proposição:** O justo está seguro não pelo que ele é, mas pelo que o seu Deus é.
+
+1. **A figura da torre** — Como os camponeses de mil anos atrás que fugiam dos saqueadores para o castelo no alto do monte.
+2. **A torre em contraste com outros refúgios** (v. 11) — A riqueza do rico, o próprio bom nome, as cerimônias e as obras.
+   - Na morte e diante da lei, a justiça própria é muro de papelão.
+3. **O caráter de Deus é a base de tudo** — A aliança, o sangue de Cristo, as promessas e o juramento só valem porque Deus não pode mentir.
+   - Sabedoria, verdade, misericórdia, justiça, poder, eternidade e imutabilidade: os sete pilares da salvação.
+4. **A torre na experiência** — Na pobreza, na doença, nas perdas, na família e diante da calúnia.
+   - Contra a culpa e o poder do pecado: ele é fiel e justo para perdoar.
+   - Contra Satanás: para cada mentira, um atributo de Deus, como James Smith, "cimentado na rocha".
+   - Até na disciplina: apelar a Deus contra a vara de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando o diabo disser "Deus vai deixar você", responda com o atributo que o desmente: ele é fiel.
+- **Para a família:** Nas brigas e guerras de casa, corra para o Senhor que é a nossa paz.
+- **Para a igreja:** Não confiamos na nossa santidade nem nas nossas orações, mas na obra consumada de Cristo.
+- **Apelo:** Corra, pecador: o portão do castelo está aberto para todos os que buscam abrigo.
+
+**Frase:** "Por trás de uma providência carrancuda ele esconde um rosto sorridente."
+
+---
+
 ### Provérbios 18:12 — O orgulho, primogênito do inferno
 
 *[O Primogênito do Inferno | Provérbios 18:12 | C. H. Spurgeon | Sermão 97](https://www.youtube.com/watch?v=gNZoiMk9VGQ) · 44:02 · Sermão nº 97 (17/08/1856; número dado pelo canal; confira)*
@@ -3548,6 +4243,38 @@ Não é sermão de Spurgeon: a narração é a quarta parte de uma série sobre 
 - **Apelo:** ao pecador abatido: confesse a culpa, peça misericórdia em Cristo, "saia por aquela porta e cante todo o caminho para casa".
 
 **Frase:** "o medo nunca matará ninguém"
+
+---
+
+### Eclesiastes 11:4 — Quem observa o vento não semeará
+
+*[Uma mudança na Mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=DTGQkNXNpTI) · 17:40*
+
+**Ideia central:** Quem fica olhando demais para as dificuldades nunca faz nada; no trabalho, na generosidade, na obra de Deus e na própria salvação, é preciso semear olhando para Deus, não para os ventos e as nuvens.
+
+**Esboço homilético**
+- **Título:** Semeie, sejam quais forem as nuvens
+- **Proposição:** Considerar demais as dificuldades paralisa o servo de Deus; a fé semeia e colhe confiando na palavra do Senhor.
+
+1. **No trabalho de cada dia** (v. 4) — toda vocação tem riscos.
+   - O lavrador, o marinheiro e o comerciante nunca trabalhariam se só olhassem os problemas.
+   - Salomão não despreza a prudência, mas condena a prudência que vira preguiça.
+2. **Na generosidade** — "lança o teu pão sobre as águas".
+   - Quem exige garantias de cada pessoa ou obra nunca dá nada; nenhuma obra está livre de críticas.
+3. **Na obra de servir a Deus** — olhar só para a depravação do homem impediria toda pregação.
+   - Não esperamos que Lázaro sinta algo: o Mestre manda chamá-lo para fora, e Deus faz ouvir.
+   - Não desistir dos piores, nem dos que vivem em ambiente corrompido: semear junto a todas as águas.
+4. **Na própria vida eterna** — olhar só para os próprios pecados e sentimentos impede de crer.
+   - Nossa esperança está na obra consumada de Cristo, não no próprio coração.
+   - Cristo é o mesmo no vale e no monte, na tempestade e ao meio-dia.
+
+**Aplicações**
+- **Para a vida pessoal:** não meça a sua segurança pelo seu conforto, mas pela palavra de Deus; se não tem vontade de orar, é a hora de orar mais.
+- **Para a família:** não desistir dos filhos travessos ou amargos: continuar semeando neles.
+- **Para a igreja:** apoiar missões e obras com generosidade, sem exigir administração perfeita antes de ajudar.
+- **Apelo:** pare de observar ventos e nuvens: as dificuldades nunca desculparão a omissão diante de Deus.
+
+**Frase:** "Cristo não é mais Cristo no topo da montanha do que no fundo do vale."
 
 ---
 

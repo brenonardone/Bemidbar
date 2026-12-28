@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*91 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*98 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -20,6 +20,7 @@
 - Josué 23:10 — Alargamos as portas e o mundo entrou
 - Juízes 1:12-15 — Acsa, modelo de quem pede ao Pai
 - Juízes 4:22 — Vem, e mostrar-te-ei o homem que buscas
+- Juízes 5:11 — Livres do barulho dos arqueiros junto aos poços
 - Juízes 7:13-14 — O pão de cevada que derrubou a tenda
 - Juízes 8:4 — Cansados, mas ainda perseguindo
 - Juízes 8:4 — Cansados, mas ainda perseguindo
@@ -58,8 +59,10 @@
 - 2 Samuel 7:27 — A oração achada no coração
 - 2 Samuel 7:27 — Ore para orar
 - 2 Samuel 7:28 — Prometeste este bem ao teu servo
+- 2 Samuel 14:29-31 — Por que puseste fogo no meu campo?
 - 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
 - 2 Samuel 23:5 — Quando o lar não é o que devia ser
+- 1 Reis 5:12 — Deus cumpre o que promete
 - 1 Reis 8:56 — Nem uma só palavra falhou
 - 1 Reis 9:2-3 — Os pontos essenciais da oração
 - 1 Reis 17:8-9 — A viúva de Sarepta: quando você usa sua última carta
@@ -68,6 +71,7 @@
 - 1 Reis 22:14 — O que o Senhor me disser, isso falarei
 - 2 Reis 4:3 — Vasos vazios, e não poucos
 - 2 Reis 4:26 — A salvação das crianças
+- 2 Reis 4:35 — O menino espirrou sete vezes
 - 2 Reis 5:12 — O senhor Questionamento Maligno
 - 2 Reis 5:13 — Lava-te e ficarás limpo
 - 2 Reis 5:21 — Está tudo bem?
@@ -95,6 +99,9 @@
 - Neemias 3:8 — O muro largo
 - Neemias 3:8 — O muro largo da segurança
 - Neemias 4:9 — Oramos e pusemos guarda
+- Neemias 4:9 — Oramos e pusemos guarda
+- Neemias 4:9 — "Porém nós oramos ao nosso Deus"
+- Neemias 4:9 — "E pusemos guarda contra eles de dia e de noite"
 - Neemias 9:17 — Um Deus pronto para perdoar
 - Ester 9:1 — A providência de Deus em Ester
 
@@ -530,6 +537,37 @@ Não parece um sermão de Spurgeon: é um texto moderno contra a igreja que busc
 - **Apelo:** você não pode matar seus pecados; entregue-se hoje inteiramente a Cristo e veja-os pregados na cruz.
 
 **Frase:** "A lança que perfurou o coração do Salvador perfurou o coração da sua maldade."
+
+---
+
+### Juízes 5:11 — Livres do barulho dos arqueiros junto aos poços
+
+*[Livres do Medo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=vZhFXQsUJ30) · 28:40 · texto lido: Juízes 5:11-12 (o cântico de Débora), aplicado de forma espiritual*
+
+**Ideia central:** Como Israel, depois da vitória de Baraque, voltou a tirar água sem medo dos arqueiros, o crente, liberto por Cristo, bebe em paz das fontes da graça e deve cantar.
+
+**Esboço homilético**
+- **Título:** Água em paz e um cântico de gratidão
+- **Proposição:** Cristo venceu os nossos inimigos e nos deu poços que ninguém pode fechar nem tirar; cabe-nos beber deles e louvar.
+
+1. **Os poços** — no deserto deste mundo, Deus dá fontes de salvação.
+   - O grande poço é Cristo; dele correm a Palavra lida e pregada, o batismo e a ceia, a oração em família e a oração secreta, a comunhão com ele.
+   - Nem o inferno os entope, nem nenhum Abimeleque os toma: são nossos pela aliança.
+2. **Os arqueiros** — inimigos que atiram em quem vai tirar água, como em José.
+   - Primeiro os pecados: "Deus não ouve pecadores como você".
+   - Depois as dúvidas e os medos, as preocupações da casa e dos negócios, e até o excesso de serviço, como Marta.
+   - As brigas na igreja e a perseguição política, das quais estamos livres.
+3. **O cântico** (v. 11-12) — "desperta, Débora, entoa um cântico".
+   - A gratidão deve ser maior que a de Débora, porque a vitória é maior.
+   - O perigo da paz: dormir no banco em vez de puxar os remos.
+
+**Aplicações**
+- **Para a vida pessoal:** não deixe passar um dia sem ir aos poços; "quem é poderoso de joelhos é poderoso em todo lugar".
+- **Para a família:** leve à oração em família cada filho e cada dificuldade do dia seguinte.
+- **Para a igreja:** guardar a paz e fazer da casa de Deus lugar de descanso, não de feridas; Spurgeon defende a ceia em todo dia do Senhor.
+- **Apelo:** lançar os cuidados sobre o Pai e servir a Deus com todas as forças, em gratidão pela liberdade.
+
+**Frase:** "Aquele que ora na face de Deus todas as manhãs nunca temerá a face do homem."
 
 ---
 
@@ -1742,6 +1780,41 @@ Não parece um sermão de Spurgeon: é um texto moderno contra a igreja que busc
 
 ---
 
+### 2 Samuel 14:29-31 — Por que puseste fogo no meu campo?
+
+*[O pecado que assedia nossa mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=yiZKmtOHVEU) · 38:20*
+
+**Ideia central:** Como Absalão queimou a cevada de Joabe para obrigá-lo a vir, Deus, com propósito santo, permite a aflição para trazer perto de si os filhos que não atendem ao seu chamado manso.
+
+**Esboço homilético**
+- **Título:** O campo de cevada em chamas
+- **Proposição:** As provações do crente não trazem maldição, são medidas pelo amor e servem para levá-lo a Deus.
+
+1. **A história e a figura** (v. 29-31) — Joabe recusou duas vezes; o fogo o fez vir.
+   - Absalão agiu com maldade; Deus age com direito e para o nosso bem.
+2. **Os confortos do crente na aflição** — todo filho verdadeiro passa pela vara.
+   - Não há maldição na sua cruz: Cristo foi punido no seu lugar; é vara de Pai, não de juiz.
+   - Toda provação é medida pela sabedoria e pelo amor: o termômetro de Deus controla a fornalha.
+   - Há consolos que só se provam na dor: "não há como ouvir o rouxinol sem a noite".
+   - As provações aproximam de Deus.
+3. **Os chamados que recusamos** — Deus chama e nós não vamos.
+   - A uma fé mais simples, a uma comunhão mais íntima, a uma oração mais fervorosa.
+   - A uma piedade mais alta: damos centavos a quem merece libras.
+4. **As formas do fogo** — o problema vem para nos fazer obedecer.
+   - Doença, perdas nos negócios, luto, filhos que trazem dor.
+   - Depressão de espírito e o rosto de Deus escondido, como a mãe que se esconde do filho que se afasta.
+5. **O que fazer** — ir a Deus e perguntar por que Ele contende conosco (Sl 139:23-24).
+   - Examinar o coração e expulsar o pecado que assedia; agradecer pela aflição passada (Sl 119:67, 71).
+
+**Aplicações**
+- **Para a vida pessoal:** Na provação, perguntar a Deus o que Ele quer ensinar; sem provação, examinar-se antes, pois prevenir é melhor que remediar.
+- **Para a família:** Não fazer dos filhos ídolos; levar a Deus a dor dos filhos rebeldes e o luto como convites para buscá-lo.
+- **Apelo:** Deus queimou o seu campo: vá a Ele, aproxime-se e apegue-se a Ele.
+
+**Frase:** "Se você não vier correndo, ele o fará vir mancando."
+
+---
+
 ### 2 Samuel 23:5 — A aliança eterna nas últimas palavras de Davi
 
 *[Um cântico para o teu dia mais escuro](https://www.youtube.com/watch?v=vhtl0t0rVy8) · 56:18 · Sermão nº 19 (número dado pelo canal; confira)*
@@ -1802,6 +1875,39 @@ Não parece um sermão de Spurgeon: é um texto moderno contra a igreja que busc
 - **Apelo:** "pare, minha alma": o próprio Deus estende a mão e faz aliança com o pecador que crê.
 
 **Frase:** "Ainda que minha casa não seja assim com Deus agora, ainda pode ser; portanto ainda esperarei."
+
+---
+
+### 1 Reis 5:12 — Deus cumpre o que promete
+
+*[Sabedoria na mente ou letra morta? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=fHe21KnO6As) · 15:21*
+
+**Ideia central:** Assim como deu sabedoria a Salomão conforme prometera, Deus cumpre toda promessa ao pé da letra, e costuma dar ainda mais.
+
+**Esboço homilético**
+- **Título:** A promessa que não fica letra morta
+- **Proposição:** Tudo o que Deus prometeu ele certamente fará, por mais difícil que pareça o caminho.
+
+1. **O milagre da sabedoria de Salomão** (v. 12) — tudo parecia contra ele, mas Deus o fez sábio.
+   - Filho mimado, rei jovem, homem de paixões fortes, rico e sem provações
+   - Ninguém dá sabedoria a outro; só Deus a deu, porque tinha prometido
+2. **A regra de Deus ao dar: ele considera o que prometeu** — a história confirma.
+   - A semente da mulher, Noé na arca, Isaque a Abraão, Jacó no Jaboque
+   - A saída do Egito, o mar dividido e a terra dada como herança
+3. **Deus cumpre a promessa a cada pessoa** — o testemunho do pregador.
+   - Confessou o pecado e encontrou perdão (1 João 1:9)
+   - "Olhai para mim e sereis salvos": olhou para Jesus e teve paz
+   - Pão, roupa, filhos, doenças, calúnias: Deus nunca falhou
+4. **Deus dá além da letra** — a promessa é um recipiente que ele enche até transbordar.
+   - A Salomão acrescentou riquezas (Mateus 6:33)
+   - "Se somos infiéis, ele permanece fiel" (2 Timóteo 2:13)
+
+**Aplicações**
+- **Para a vida pessoal:** tomar posse de uma promessa e dizer a Deus "faze como disseste", inclusive nas pequenas coisas do dia.
+- **Para a família:** levar a Deus as necessidades comuns da casa (pão, roupa, filhos), certos de que ele cuida até dos cabelos da cabeça.
+- **Apelo:** creia na promessa e prove que você é herdeiro dela, pelo amor de Jesus.
+
+**Frase:** "Se o Senhor fez a promessa, ele não permitirá que ela se torne letra morta."
 
 ---
 
@@ -2067,6 +2173,39 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 - **Apelo:** Antes de sair, ore: "Deus, tem misericórdia de mim, pecador".
 
 **Frase:** "É mais fácil carregar uma cruz morta do que uma cruz viva."
+
+---
+
+### 2 Reis 4:35 — O menino espirrou sete vezes
+
+*[Há sinais de vida em você? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=AmGWf4lNg-E) · 18:15*
+
+**Ideia central:** Como Eliseu se alegrou com um simples espirro, quem cuida de almas deve reconhecer e acolher os primeiros sinais de vida espiritual, sem exigir demais, mas também sem se contentar com menos que vida verdadeira.
+
+**Esboço homilético**
+- **Título:** Sinais de vida
+- **Proposição:** Os primeiros sinais da nova vida são simples, às vezes dolorosos e repetitivos, mas devem ser seguros.
+
+1. **Eliseu e o menino morto** — fé, oração e contato com quem queremos salvar.
+   - Deitou-se sobre a criança, boca com boca, olhos com olhos
+   - Para ressuscitar mortos, é preciso entregar-se a eles
+2. **O sinal era simples** (v. 35) — um espirro, sem estudo nem talento.
+   - Eliseu não pediu um salmo nem uma caminhada
+   - O primeiro suspiro de aflição e a primeira lágrima de arrependimento já são vida
+   - "Toma o teu filho": a igreja deve acolher o fraco na fé
+3. **O sinal era desagradável e monótono** — espirro não é música.
+   - A vida nova vem com dor e angústia pelo pecado
+   - O recém-despertado repete as mesmas dúvidas, e devemos ouvir de novo
+4. **O sinal era seguro** — não bastam aparências.
+   - Roupa limpa e coroa de flores não provam vida
+   - Queremos novas criaturas, não só reforma de costumes
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar a si mesmo se há em você os sinais simples de vida: arrependimento, confiança em Jesus, oração com lágrimas, prazer na Palavra.
+- **Para a igreja:** ter olhos atentos nos cultos para os que estão sob convicção, ser paciente com eles e receber o novo convertido como um cordeiro no colo.
+- **Apelo:** levar os perdidos a ouvir o evangelho, cobri-los de oração e perseverar até ver sinais de vida.
+
+**Frase:** "É preferível que nosso serviço seja monótono do que uma alma pereça."
 
 ---
 
@@ -2959,6 +3098,100 @@ Introdução: Neemias levou Jerusalém no coração por quatro meses, perguntou 
 - **Apelo:** Construir a igreja de Deus protegido pela oração confiante, como Neemias e seus companheiros.
 
 **Frase:** "Existem orações que quebram as costas das palavras."
+
+---
+
+### Neemias 4:9 — Oramos e pusemos guarda
+
+*[Orai e Vigiai | Sermão 2254 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Dh6oFjcp6Ys) · 36:58 · Sermão nº 2254 (número dado pelo canal; confira)*
+
+**Ideia central:** Como os construtores do muro, quem trabalha para Cristo precisa de duas guardas ao mesmo tempo: orar ao seu Deus e vigiar contra o inimigo.
+
+**Esboço homilético**
+- **Título:** As duas guardas do muro
+- **Proposição:** Para edificar a obra de Deus e não ser destruído, é preciso orar e vigiar, e nunca uma coisa sem a outra.
+
+1. **A primeira guarda: a oração** — com objetivo claro, como quem apresenta um cheque ao banqueiro.
+   - Que vence dificuldades ("porém nós oramos"), que vem antes de tudo e que continua dia e noite.
+   - Feita em casa, do coração; dirigida a Deus e não à plateia de Boston; cheia de fé: "ao nosso Deus".
+2. **A segunda guarda: a vigilância** — definida, com hora e posto, como a troca da guarda no quartel.
+   - Posta onde o inimigo pode vir: o mau gênio, a crítica, o orgulho, a incredulidade; dia e noite, até na velhice.
+   - Contra os inimigos da fé, contra os de casa (o marido que bebe, os pais incrédulos) e contra os de dentro.
+   - Fugir das ocasiões, vigiar o começo do pecado e o ponto onde já caímos.
+3. **As duas juntas** — orar sem vigiar é presunção e hipocrisia: a menina que orou, mas não estudou a lição.
+   - Vigiar sem orar é autoconfiança que adormece; uma alimenta a outra (Mt 26:41).
+
+**Aplicações**
+- **Para a vida pessoal:** pedir coisas definidas a Deus e pôr guarda no ponto fraco; quem perde o controle com um copo, não beba o primeiro.
+- **Para a família:** a esposa crente e o filho convertido vigiem a língua e o gênio em casa, para ganhar os seus.
+- **Para a igreja:** guardar a fé entregue aos santos e, ao ver um irmão cair, não espalhar, mas vigiar a si mesmo.
+- **Apelo:** quem não ora nem vigia precisa nascer de novo; busque o Senhor enquanto se pode achar (Is 55:6).
+
+**Frase:** "Melhor ir para o céu como solitário do que ir para o inferno com a multidão."
+
+---
+
+### Neemias 4:9 — "Porém nós oramos ao nosso Deus"
+
+*[Ore com propósito | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Hu8NO460jJY) · 18:39 · primeira parte do sermão (a oração); a vigilância está em "A oração que nos preserva"*
+
+**Ideia central:** Como Neemias, que construía o muro sob ameaça, o crente edifica o reino de Cristo cercado de inimigos, e a sua primeira guarda é uma oração com objetivo, perseverante e cheia de fé.
+
+**Esboço homilético**
+- **Título:** Oração que acerta a cabeça do prego
+- **Proposição:** A oração de Neemias é modelo para quem trabalha para Deus em meio aos ataques do inimigo.
+
+1. **A situação** — construir e vigiar ao mesmo tempo.
+   - Satanás pediu para nos peneirar (Lucas 22:31); não ignoramos os seus ardis; temos líder melhor que Neemias.
+2. **Uma oração com objetivo** — pediram proteção, clara e diretamente.
+   - Como quem apresenta o cheque ao banco e recebe o dinheiro; não discursos de doutrina sem pedido nenhum.
+3. **Uma oração que vence dificuldades e vem antes de tudo**
+   - "Porém": quanto mais zombaria e violência, mais oração.
+   - A oração é o cavalo da frente: vá ao médico, mas primeiro ore; não vá aonde não pode ir depois de orar.
+4. **Uma oração contínua e "feita em casa"**
+   - Não como menino que toca a campainha e corre; enquanto vivermos, oramos.
+   - Nascida no coração pelo Espírito, ainda que de frases quebradas, não pronta como roupa de loja.
+5. **Uma oração dirigida a Deus e cheia de fé** — não para a plateia de Boston, mas "ao nosso Deus": duas dobradiças de ouro.
+
+**Aplicações**
+- **Para a vida pessoal:** saiba o que vai pedir, peça pela promessa, receba e volte ao trabalho.
+- **Para a vida pessoal:** antes de falar com quem o caluniou, ou de qualquer decisão, ore primeiro.
+- **Para a igreja:** nas reuniões de oração, pedir com clareza, esquecendo quem está ouvindo.
+- **Apelo:** pôr a oração confiante como a primeira e poderosa guarda contra o inimigo.
+
+**Frase:** "Enquanto viverem, os cristãos devem orar, pois somente enquanto oram é que eles podem viver."
+
+---
+
+### Neemias 4:9 — "E pusemos guarda contra eles de dia e de noite"
+
+*[A oração que nos preserva | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=qrXxvyVPdxE) · 20:07 · segunda parte do sermão (a vigilância); a primeira está em "Ore com propósito"*
+
+**Ideia central:** Depois de orar, Neemias pôs guarda; o crente precisa das duas guardas juntas, porque orar sem vigiar é presunção e vigiar sem orar é confiança em si mesmo.
+
+**Esboço homilético**
+- **Título:** Orai e vigiai
+- **Proposição:** A vigilância cristã é definida, cuidadosa e contínua, e só se sustenta unida à oração.
+
+1. **Como se põe a guarda**
+   - Definida: hora e lugar certos, como a troca da guarda no quartel; ao deitar, ao trabalhar, à mesa.
+   - Cuidadosa: onde o inimigo pode vir (temperamento, crítica, orgulho, incredulidade).
+   - Contínua: o diabo não avisa a hora; até os cabelos brancos, porque a Bíblia mostra mais velhos que caíram.
+2. **Contra quem**
+   - Contra os inimigos da fé: pastores que negam as doutrinas exigem um vigia noturno.
+   - Contra os de casa: a esposa do marido bêbado e o filho convertido, que ganham os seus com paciência e obediência.
+   - Contra os de dentro: o ponto em que já caiu, onde se sente forte, as ocasiões e os começos do pecado.
+3. **As duas guardas juntas**
+   - Orar sem vigiar é presunção ou hipocrisia, como a aluna que orou e não estudou a lição.
+   - Vigiar sem orar leva ao sono e ao cansaço; a oração alimenta a vigília, e a vigília vira oração.
+
+**Aplicações**
+- **Para a vida pessoal:** se um copo ou uma companhia o leva ao pecado, não tome o copo e deixe a companhia: "melhor ir para o céu sozinho do que para o inferno com a multidão".
+- **Para a família:** não se deixe influenciar por quem é contra a fé em casa; seja gentil e cuidadoso, porque eles aumentam cada erro.
+- **Para a igreja:** quando um irmão cair, não espalhe; vigie a si mesmo.
+- **Apelo:** quem não ora nem vigia precisa nascer de novo: "Buscai o Senhor enquanto se pode achar" (Isaías 55:6).
+
+**Frase:** "Satanás nunca começa no lugar em que ele quer terminar."
 
 ---
 

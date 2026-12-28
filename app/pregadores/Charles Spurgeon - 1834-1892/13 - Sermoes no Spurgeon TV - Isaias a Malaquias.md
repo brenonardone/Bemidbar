@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Isaías a Malaquias
 
-*194 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*203 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -20,8 +20,10 @@
 - Isaías 26:3 — Paz, paz perfeita
 - Isaías 26:9 — Com minha alma te desejei de noite
 - Isaías 26:9 — Os maiores santos têm as suas noites
+- Isaías 28:20 — A cama é curta demais
 - Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
 - Isaías 31:4-5 — O Leão e as aves que protegem Sião
+- Isaías 31:4 — O Senhor, como leão, defende o seu povo
 - Isaías 33:20-23 — A tenda que não será removida
 - Isaías 35:3 — Fortalecei as mãos fracas
 - Isaías 35:3 — Fortalecei as mãos fracas
@@ -81,6 +83,7 @@
 - Isaías 57:18 — Um Deus que vê tudo e ainda assim cura
 - Isaías 57:18 — Eu vi os seus caminhos e o sararei
 - Isaías 57:18 — Vi os seus caminhos e o sararei
+- Isaías 57:18 — Vi os seus caminhos, e o sararei
 - Isaías 59:9 — Esperamos pela luz, mas vieram trevas
 - Isaías 61:1 — Enviado para curar os quebrantados de coração
 - Isaías 61:3 — Beleza em vez de cinzas
@@ -126,10 +129,14 @@
 - Lamentações 3:21 — A memória que traz esperança
 - Lamentações 3:21 — Lembranças que dão esperança ao crente que duvida
 - Lamentações 3:21 — A lembrança que traz esperança
+- Lamentações 3:27-29 — Solidão, silêncio e submissão
+- Lamentações 3:27-29 — Sentar-se a sós diante de Deus
 - Lamentações 3:28 — Assente-se solitário e fique em silêncio
 - Lamentações 3:28-29 — Assente-se solitário e fique em silêncio
 - Lamentações 3:28-29 — Assentar-se a sós diante de Deus
+- Lamentações 3:28-29 — Ponha a boca no pó
 - Lamentações 3:29 — Ponha a boca no pó
+- Lamentações 3:56 — Não escondas o teu ouvido ao meu suspiro
 - Lamentações 3:56 — Não escondas o teu ouvido ao meu suspiro
 - Lamentações 3:58 — Tu defendeste a causa da minha alma
 - Ezequiel 9:8 — Ficando eu de resto
@@ -143,6 +150,7 @@
 - Ezequiel 35:10 — O Senhor estava ali
 - Ezequiel 36:26 — O coração de carne
 - Ezequiel 36:26 — Um coração novo, não um coração remendado
+- Ezequiel 36:26 — O coração de pedra e os seus perigos
 - Ezequiel 36:27 — "Porei dentro de vós o meu Espírito"
 - Ezequiel 36:31 — Ter nojo de si mesmo
 - Ezequiel 36:32 — Não é por amor de vós que eu faço isto
@@ -192,6 +200,7 @@
 - Habacuque 1:3 — Por que me mostras a iniquidade?
 - Sofonias 3:2 — Quatro acusações e quatro consolos escondidos
 - Sofonias 3:17 — O Senhor teu Deus está no meio de ti
+- Sofonias 3:17 — O Senhor teu Deus, o Poderoso, está no meio de ti
 - Zacarias 4:10 — Não despreze o dia dos pequenos começos
 - Zacarias 7:5-6 — Foi para mim que jejuastes?
 - Zacarias 12:10 — Olharão para aquele a quem traspassaram
@@ -645,6 +654,36 @@
 
 ---
 
+### Isaías 28:20 — A cama é curta demais
+
+*[Vou dizer porque teu coração não descansa | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=XmSqiOFUTgE) · 16:33*
+
+**Ideia central:** Riqueza, fama e prazer são camas curtas demais para a alma humana; só o crente, satisfeito em Deus, encontra descanso.
+
+**Esboço homilético**
+- **Título:** Camas curtas, cobertores estreitos
+- **Proposição:** A alma é maior que toda a criação, e nada além de Deus pode dar-lhe repouso.
+
+1. **A cama da riqueza** — de ouro, prata e plumas, como a do rico de Lucas 12:19.
+   - Quando a cama cresce, o homem cresce junto: o conquistador chorou por não haver outros mundos.
+   - O amor ao mundo é como sanguessuga: "dá, dá", por toda a eternidade.
+2. **A cama da fama** — macia de aplausos, mas a cabeça que usa coroa não descansa.
+   - O famoso precisa sempre se superar e acaba desejando voltar à sua cabana.
+   - Nada satisfaz a não ser a aprovação do céu.
+3. **A cama do prazer** — a "Madame Devassidão", velha pintada de moça.
+   - Byron provou todos os prazeres e confessou não achar descanso.
+   - Como o comedor de ópio, o prazer pede sempre mais e desce até o túmulo.
+4. **O descanso do verdadeiro cristão** — ainda que pobre, está satisfeito.
+   - Tem a presença de Deus, a comunhão com Cristo e uma coroa de vida reservada.
+
+**Aplicações**
+- **Para a vida pessoal:** se você não está satisfeito com o que tem, também não estaria com o dobro; examinar se o alvo da vida é o ouro, o nome ou o prazer, e buscar em Deus o descanso do coração.
+- **Apelo:** deixe as camas curtas do mundo e busque a satisfação do crente que, tendo Deus, pode dizer: "minha alma descansa".
+
+**Frase:** "A alma é mais ampla que a criação."
+
+---
+
 ### Isaías 30:19 — Ele será muito misericordioso à voz do teu clamor
 
 *[Comendo o Pão da Ansiedade | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=FUXIam2Ut7I) · 29:06*
@@ -707,6 +746,36 @@
 - **Apelo:** Se Deus é por nós, quem será contra nós? Por que você ainda está com tanto medo?
 
 **Frase:** "Tocar um santo é tocar Deus em seu lugar mais sensível."
+
+---
+
+### Isaías 31:4 — O Senhor, como leão, defende o seu povo
+
+*[Onde tua mente busca descanso? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=w_jupMeCMso) · 25:35 · texto lido: Isaías 31:4-5; o vídeo desenvolve só a imagem do leão (v. 4)*
+
+**Ideia central:** Todo o poder de Deus, sempre jovem e sem medo dos inimigos, está empenhado em guardar os que confiam nele; por isso a mente encontra descanso só nele.
+
+**Esboço homilético**
+- **Título:** O Leão de Sião
+- **Proposição:** Em vez de buscar ajuda no "Egito", o povo de Deus descansa no Senhor, que defende os seus como o leão defende a presa.
+
+1. **O leão: a força de Deus** (v. 4) — o rei dos animais é nada diante do Todo-poderoso.
+   - Não há um grão da força de Deus que não esteja comprometido com a defesa dos seus santos.
+   - Duvidar é desconfiar da onipotência.
+2. **O leão jovem: força que não envelhece** — Deus não mudou desde os patriarcas e Davi.
+   - Se a fé faz menos maravilhas hoje, a fraqueza está na fé, não em Deus.
+3. **O leão sobre a presa: a intensidade do propósito** — tocar num santo é tocar a menina dos olhos de Deus.
+   - Todos os atributos de Deus se levantam para salvar o seu povo; ele deu o Filho e o Espírito para isso.
+4. **O leão diante dos pastores: a calma de Deus** — ele não se assusta com a gritaria.
+   - As nações se enfurecem e o que está nos céus se ri (Salmo 2); assim foi nos dias de Lutero.
+   - Deus não muda os seus planos por causa do poder do inimigo.
+
+**Aplicações**
+- **Para a vida pessoal:** meça a sua fé pelos recursos de Deus, que não têm limite, e não ande de cabeça baixa diante dos adversários.
+- **Para a igreja:** quando disserem que a ciência ou os grandes da terra abalaram a fé, lembre que "no sossego e na confiança está a vossa força".
+- **Apelo:** deixar o "Egito" das alianças humanas e pôr toda a confiança no Senhor dos Exércitos.
+
+**Frase:** "Se houvesse um limite para o poder do Senhor, poderia haver um limite para nossa fé."
 
 ---
 
@@ -2597,6 +2666,36 @@
 
 ---
 
+### Isaías 57:18 — Vi os seus caminhos, e o sararei
+
+*[Eu sou indigno, mas amado | C. H. Spurgeon ( 1834 -- 1892 )](https://www.youtube.com/watch?v=VwEfi8NFwgQ) · 25:05*
+
+**Ideia central:** Deus viu tudo o que o pecador fez, julgou o seu pecado e o disciplinou em vão, e mesmo assim diz: "eu o sararei".
+
+**Esboço homilético**
+- **Título:** A graça que surpreende
+- **Proposição:** O pecador plenamente conhecido e julgado por Deus ainda é objeto da sua misericórdia soberana.
+
+1. **Deus viu os seus caminhos pela onisciência** — Nem um pardal "ímpar" é esquecido; ele vê os atos e os motivos.
+   - Viu a zombaria, a idolatria e a depravação, e mesmo assim diz "sararei".
+   - Viu homens que se rebaixaram até o inferno (v. 9): bêbados e maridos cruéis.
+2. **Deus viu os seus caminhos pelo juízo** (v. 17) — Ele não é indiferente: a sua ira arde contra o mal.
+   - Mas odeia o pecado do pródigo e ama o filho.
+3. **Deus provou o pecador com a disciplina** — Fome, peste e inimigos não o converteram: "prosseguiu rebelde no caminho do seu coração".
+   - A aflição, sem a graça, só endurece.
+4. **Mesmo assim, ele cura** — A graça é mais forte que o pecado: Newton, Bunyan e o próprio pregador.
+   - "Deus me salvou; a minha parte foi resistir."
+
+**Aplicações**
+- **Para a vida pessoal:** Não diga que não há esperança para você; Deus conhece o pior e ainda oferece cura.
+- **Para a família:** O marido cruel e o filho ingrato também são alcançados por esta graça; ore por eles.
+- **Para a igreja:** Pregue a graça soberana sem diminuir a santidade de Deus.
+- **Apelo:** Renda-se à graça conquistadora: "eu apenas me perdi; foi tudo o que eu fiz, e Deus me salvou".
+
+**Frase:** "A graça de Deus, como as grandes montanhas, não pode ser medida."
+
+---
+
 ### Isaías 59:9 — Esperamos pela luz, mas vieram trevas
 
 *[Eu esperava pela Luz, mas veio Trevas | Charles Spurgeon | Sermão 884](https://www.youtube.com/watch?v=amz_S5_hwjA) · 47:47 · Sermão nº 884 (número dado pelo canal; confira)*
@@ -4044,6 +4143,74 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Lamentações 3:27-29 — Solidão, silêncio e submissão
+
+*[Solidão, Silêncio, Submissão | Sermão 2468 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=A0xKq6nCWjA) · 46:00 · Sermão nº 2468 (número dado pelo canal; confira)*
+
+**Ideia central:** Na angústia do pecado ou da dor, o caminho para a paz é ficar a sós com Deus, calar diante dele e pôr a boca no pó; então "talvez ainda haja esperança".
+
+**Esboço homilético**
+- **Título:** Assente-se solitário e fique em silêncio
+- **Proposição:** O coração aflito encontra esperança quando se recolhe, se cala e se humilha diante de Deus.
+
+1. **A santa solidão** (v. 28) — "assente-se solitário".
+   - Para examinar o próprio caso à luz de Deus: medir longitude e latitude da alma
+   - Para estudar as Escrituras com diligência
+   - Para falar com Deus, como o filho pródigo
+   - Para guardar a primeira faísca: voltar sozinho do culto
+2. **O silêncio submisso** — "e fique em silêncio".
+   - Calar a conversa fútil e as desculpas: o pecado que nos assedia é o nosso pecado
+   - Calar as queixas contra Deus e as reivindicações de mérito
+   - Até a fé às vezes fica muda, como Spurgeon ao buscar o Senhor
+3. **A humilhação profunda** (v. 29) — "ponha a boca no pó".
+   - Confessar a Deus, a sós, todos os pecados, como o publicano
+   - Parar de se comparar e de criticar os outros
+   - Reconhecer a própria nulidade: "és justo quando julgas"
+4. **O caminho de Lamentações 3** — da tristeza à esperança.
+   - As flechas e as trevas da convicção (v. 1-18)
+   - "As misericórdias do Senhor são a causa de não sermos consumidos" (v. 22-24)
+   - O Senhor não rejeita para sempre; ele pleiteia a causa e redime (v. 31-33, 55-58)
+
+**Aplicações**
+- **Para a vida pessoal:** separar um tempo diário a sós para examinar a alma, ler a Bíblia e orar com toda a verdade: "sonda-me, ó Deus".
+- **Para a igreja:** depois de um sermão que tocou o coração, não apagar a faísca com conversa frívola na saída.
+- **Apelo:** curve-se, confesse e invoque o nome do Senhor desde a masmorra: ele ouve até o gemido.
+
+**Frase:** "A porta do céu, embora seja tão larga que o maior pecador possa entrar, é tão baixa que o orgulho nunca pode passar por ela."
+
+---
+
+### Lamentações 3:27-29 — Sentar-se a sós diante de Deus
+
+*[A Mente profundamente angustiada | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=MyW6fZrrdfI) · 18:43 · esta parte trata só da solidão santa (o silêncio e o pó estão no vídeo "Ponha tua boca no pó")*
+
+**Ideia central:** Na angústia do pecado ou da dor, a alma deve se retirar a sós com Deus para examinar o seu caso, estudar a Palavra, falar com ele e guardar a primeira centelha da graça.
+
+**Esboço homilético**
+- **Título:** Assente-se solitário
+- **Proposição:** A solidão santa é o caminho de quem busca a salvação e de quem precisa ser restaurado.
+
+1. **Para examinar o próprio caso** — com os olhos de Deus.
+   - Quem cuida dos negócios deve cuidar mais da alma; só quem se sabe perdido busca salvação.
+   - Tirar a "latitude e longitude" da alma antes de bater nas rochas.
+2. **Para estudar as Escrituras** — o mapa do caminho para a glória.
+   - Muitos frequentam a igreja há anos e nunca leram o Novo Testamento com atenção.
+3. **Para falar com Deus** — ele está na sala com você.
+   - Cinco minutos sinceros podem decidir a vida, como "levantar-me-ei e irei ter com meu pai".
+   - Diga tudo: a culpa, a frieza, a incredulidade; "sonda-me, ó Deus".
+4. **Para não apagar a impressão** — voltar sozinho do culto.
+   - Como a faísca da pederneira, a primeira centelha precisa ser soprada com cuidado, não abafada por conversa frívola.
+
+**Aplicações**
+- **Para a vida pessoal:** separe um tempo diário a sós com a Bíblia aberta para examinar o coração e orar.
+- **Para a família:** ao voltar do culto, evite conversas que roubem dos outros o bem recebido.
+- **Para a igreja:** numa cidade agitada, que andamos "em bandos", ensinar a vida devocional pessoal.
+- **Apelo:** você que tem uma alma a salvar ou a alegria a recuperar, afaste-se da multidão e busque o Senhor hoje.
+
+**Frase:** "Não deixe seu navio ir a todo vapor em meio à névoa."
+
+---
+
 ### Lamentações 3:28 — Assente-se solitário e fique em silêncio
 
 *[Pratique o Silêncio Submisso | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=9Jr6fM0M0hU) · 31:32 · texto lido: Lamentações 3:27-29 (o mesmo do vídeo "Tão orgulhoso quanto Lúcifer"; aqui, outra parte do sermão)*
@@ -4141,6 +4308,38 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 
 ---
 
+### Lamentações 3:28-29 — Ponha a boca no pó
+
+*[Ponha tua boca no pó | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=oPgxcGo2AeE) · 29:25 · continuação de "A Mente profundamente angustiada"*
+
+**Ideia central:** A alma pesada pelo pecado deve calar diante de Deus e humilhar-se até o pó, porque a porta do céu é larga para o pior pecador, mas baixa demais para o orgulho.
+
+**Esboço homilético**
+- **Título:** Talvez ainda haja esperança
+- **Proposição:** O silêncio submisso e a humilhação profunda são o caminho da paz.
+
+1. **O silêncio submisso** (v. 28) — calar diante de Deus.
+   - Calar a conversa fiada e as desculpas: o "pecado que assedia" não justifica quem anda até os ladrões.
+   - Calar as queixas contra Deus e as reivindicações de mérito: o réu não ganha misericórdia criticando o juiz.
+   - Às vezes, o silêncio que é o gelo da boca é o degelo da alma.
+2. **A humilhação profunda** (v. 29) — a boca no pó.
+   - Confissão verdadeira, completa e só a Deus, como o publicano.
+   - Deixar de se comparar e criticar: "eu nunca fui tão mau quanto fulano" é orgulho de Lúcifer.
+   - Reconhecer-se pó, sem força e sem justiça: "tu és justo quando julgas".
+3. **O caminho de Lamentações 3** — da escuridão à esperança.
+   - Vv. 1-18: a convicção do pecado quebra os ossos e faz de cada sermão uma flecha.
+   - Vv. 21-33: "as misericórdias do Senhor são a causa de não sermos consumidos"; ele não rejeita para sempre.
+   - Vv. 55-58: ele ouve o gemido, diz "não temas", pleiteia a causa e redime a vida.
+
+**Aplicações**
+- **Para a vida pessoal:** entre no quarto, feche a porta e confesse a Deus, pelo nome, o que fez e o que deixou de fazer.
+- **Para a igreja:** quem sabe calar e não se compara ajuda mais os feridos do que quem fala com ousadia vazia.
+- **Apelo:** se você buscou e não achou paz, abaixe-se mais; Cristo é advogado e redentor do que se prostra.
+
+**Frase:** "A porta do céu é tão larga que o maior pecador pode entrar, mas tão baixa que o orgulho nunca pode passar."
+
+---
+
 ### Lamentações 3:29 — Ponha a boca no pó
 
 *[Tão orgulhoso quanto Lúcifer | C. H. Spurgeon ( 1834 -1892 ) @JosemarBessa](https://www.youtube.com/watch?v=L-JKmc6xuDo) · 22:41 · texto lido: Lamentações 3:27-29; no fim, um resumo de Lamentações 3:1-33 e 55-58*
@@ -4199,6 +4398,40 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Para a vida pessoal:** Fechar a porta aos "vizinhos bisbilhoteiros", tudo o que distrai e zomba da fé, no momento de orar.
 - **Para a igreja:** Consolar os fracos que acham que não oram bem: "Consolai, consolai o meu povo" (Is 40:1).
 - **Apelo:** Se não pode falar, chore; se não pode chorar, gema; se não pode gemer, suspire, e Deus aceitará.
+
+**Frase:** "Quando você não consegue orar como deve, cuide para orar como você pode."
+
+---
+
+### Lamentações 3:56 — Não escondas o teu ouvido ao meu suspiro
+
+*[Os Gemidos do teu Coração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=F7sKLnTatzM) · 21:22*
+
+**Ideia central:** Deus ouve até o suspiro mais fraco do seu servo; quando não conseguimos orar como devemos, devemos orar como podemos.
+
+**Esboço homilético**
+- **Título:** Deus ouve o suspiro
+- **Proposição:** Nenhuma fraqueza dispensa o crente de orar, porque Deus aceita até a oração que é apenas um suspiro.
+
+1. **Os graus da oração** (v. 56) — voz, clamor, gemido, lágrima e, por fim, um simples suspiro.
+   - O clamor move Deus como o choro do bebê move a mãe.
+   - Mesmo o fôlego que ninguém ouve chega ao ouvido de Deus.
+2. **Quando não puder orar como deve, ore como puder**
+   - Na fraqueza do corpo, ore da cama: "o coração pode estar de joelhos".
+   - Na angústia da mente, redobre a súplica, como Jesus no Getsêmani.
+   - No coração frio, ore até poder orar: deixar de orar é como recusar o remédio por estar doente.
+3. **Nenhuma circunstância dispensa a oração**
+   - Abraão espantava as aves do sacrifício; a viúva fechou a porta para encher as vasilhas.
+   - Sob zombaria e perseguição, ore como Daniel; Satanás treme quando o santo mais fraco ora.
+4. **Os melhores homens acham falhas nas próprias orações**
+   - Desejos pequenos, pouca fé, motivos impuros e distância de Deus.
+   - Latimer e Knox clamavam pelo evangelho na sua terra; nossas orações são suspiros sem força.
+
+**Aplicações**
+- **Para a vida pessoal:** não espere sentir vontade para orar; se não pode falar, chore; se não pode chorar, gema; se não pode gemer, suspire a Deus.
+- **Para a família:** o altar da família também esfria; reanimá-lo com fé e seriedade.
+- **Para a igreja:** pedir avivamento com motivos limpos, sem querer o crédito para a própria igreja.
+- **Apelo:** não se compare aos crentes maduros; volte ao trono da graça e ore como puder.
 
 **Frase:** "Quando você não consegue orar como deve, cuide para orar como você pode."
 
@@ -4577,6 +4810,35 @@ Introdução: não é só saber que Deus existe, mas que ele é o Senhor da Bíb
 - **Apelo:** a velha natureza nunca será melhorada; repudie-a e busque a nova criação pelo Espírito, sem a qual ninguém verá o rosto de Deus com favor.
 
 **Frase:** "Ele não quer reformas, mas renovação; não um coração um pouco melhorado, mas um novo coração."
+
+---
+
+### Ezequiel 36:26 — O coração de pedra e os seus perigos
+
+*[O Salva-vidas do Diabo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=FWBYfeEbIfM) · 24:58 · o sermão anuncia duas partes, mas o vídeo traz só a primeira (o coração de pedra)*
+
+**Ideia central:** O coração humano é uma pedra fria, dura e morta para as coisas de Deus, e só o próprio Deus pode tirá-lo e dar um coração de carne.
+
+**Esboço homilético**
+- **Título:** Um coração novo
+- **Proposição:** A queda foi total: o homem não precisa de reforma, mas de um coração novo que só Deus pode dar.
+
+1. **A necessidade de um coração novo** — A casa velha precisa ser demolida; remendo novo em roupa velha só piora.
+   - Deus se alegra em fazer o impossível para glorificar o seu nome.
+2. **Por que o coração é como pedra** — Frio, duro, morto, impossível de amolecer e de receber marca.
+   - Aquece no sermão e esfria logo depois; o martelo da lei não o faz ceder.
+   - Nem o fogo do inferno o derrete; só Deus pode quebrá-lo.
+3. **Os perigos do coração de pedra** — Ele corre risco de nunca se arrepender.
+   - Fica cada vez mais duro, como o cão do ferreiro que dorme sobre a bigorna.
+   - É o trono de Satanás, a couraça e o salva-vidas do diabo: com ele, o homem lê até a Bíblia sem se ferir.
+
+**Aplicações**
+- **Para a vida pessoal:** Pergunte com sinceridade: com os anos, estou amadurecendo ou apodrecendo?
+- **Para a família:** Como o pai que chora ao ouvir os filhos orarem, lembre-se de quando você aprendeu a orar no colo da mãe.
+- **Para a igreja:** O calor do crente não passa para o coração do próximo por esforço humano; ore pela obra do Espírito.
+- **Apelo:** Se seu coração está duro, clame: "Senhor, derrete o meu coração", porque só o sangue de Cristo tira a pedra.
+
+**Frase:** "Ou crescemos maduros ou apodrecemos, um dos dois, com o passar dos anos."
 
 ---
 
@@ -6133,6 +6395,37 @@ Não parece um sermão de Spurgeon: é um texto moderno sobre o temor e a admira
 - **Para a vida pessoal:** quando Deus parecer calado diante da sua oração, entenda que é o silêncio do amor, não da ira.
 - **Para a igreja:** em tempos de oposição, redobrem as orações, as ofertas e o trabalho; preocupem-se mais com conversões do que com organizações.
 - **Apelo:** quem está fora de Cristo, venha a Jesus, confie nele e viva para ele nesta geração.
+
+**Frase:** "Qualquer pardal pode cantar à luz do dia; só o rouxinol pode cantar na escuridão."
+
+---
+
+### Sofonias 3:17 — O Senhor teu Deus, o Poderoso, está no meio de ti
+
+*[Espere grandes coisas de Deus | Sermão 1990 | C. H. Spurgeon](https://www.youtube.com/watch?v=1vANLwOadVg) · 49:33 · Sermão nº 1990 (número dado pelo canal; confira) · texto lido: Sofonias 3:16-18*
+
+**Ideia central:** Num tempo em que a igreja está fria e o evangelho é obscurecido, o consolo do povo fiel é que Deus está no meio dele, é poderoso para salvar, se alegra nele, descansa em seu amor e canta sobre ele; por isso, não temer nem afrouxar as mãos.
+
+**Esboço homilético**
+- **Título:** Espere grandes coisas de Deus
+- **Proposição:** O Deus que se alegra em seu povo nos chama à alegria, à coragem e ao trabalho redobrado.
+
+1. **Um dia de provação** (v. 18) — o opróbrio sobre a assembleia solene.
+   - Evangelho obscurecido pelo erro, igreja morna como Laodiceia, mistura com o mundo.
+   - Para o remanescente fiel isso é um fardo; os fracos mancam e muitos se desviam (v. 19).
+2. **Um glorioso fundamento de consolo** (v. 17) — quem é o nosso Deus.
+   - O Senhor, o Deus da aliança, e está no meio de nós: Emanuel, o Espírito presente.
+   - Poderoso para salvar: oremos por reavivamento e por almas convertidas.
+   - Alegra-se em nós, descansa (cala-se) em seu amor e se regozija com cânticos, como noivo.
+3. **Uma conduta corajosa** (v. 16) — o que fazer.
+   - Cantar na escuridão, como o rouxinol; Atanásio contra o mundo.
+   - Não temer: o Capitão do navio está ao leme.
+   - Não afrouxar as mãos: planejar grandes coisas para Deus e esperar grandes coisas dele.
+
+**Aplicações**
+- **Para a vida pessoal:** quando Deus parecer calado, lembre que é o silêncio do amor, não da ira; as recusas dele também são amor.
+- **Para a igreja:** em tempos de erro, responder com mais oração, mais oferta, mais obediência e mais evangelização, não com medo.
+- **Apelo:** venha a Jesus, confie nele e viva para ele no meio desta geração; sede firmes e abundantes na obra do Senhor.
 
 **Frase:** "Qualquer pardal pode cantar à luz do dia; só o rouxinol pode cantar na escuridão."
 

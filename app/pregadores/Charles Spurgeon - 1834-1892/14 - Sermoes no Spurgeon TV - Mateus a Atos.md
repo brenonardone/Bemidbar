@@ -1,12 +1,13 @@
 # Sermões no Spurgeon TV: Mateus a Atos
 
-*286 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*322 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
 **Índice**
 
 - Mateus 3:16-17 — As três vozes do céu sobre o Filho
+- Mateus 4:4 — A Palavra que basta
 - Mateus 4:5-7 — A tentação no pináculo do templo
 - Mateus 5:3 — Bem-aventurados os pobres de espírito
 - Mateus 5:3 — Bem-aventurados os pobres de espírito
@@ -17,6 +18,8 @@
 - Mateus 6:13 — "Não nos deixes cair em tentação"
 - Mateus 6:13 — Não nos induzas à tentação
 - Mateus 6:13 — "Não nos deixes cair em tentação"
+- Mateus 6:13 — Não nos deixes cair em tentação
+- Mateus 6:13 — Deus nos conduz à tentação?
 - Mateus 6:33 — Não andeis ansiosos; buscai primeiro o reino de Deus
 - Mateus 7:21 — Os que dizem "Senhor, Senhor"
 - Mateus 7:24-27 — Os dois construtores
@@ -24,6 +27,8 @@
 - Mateus 7:24-27 — A casa na rocha e a casa na areia
 - Mateus 7:24-27 — Os dois construtores
 - Mateus 7:24-27 — Construir devagar, construir na rocha
+- Mateus 7:24-27 — Os dois construtores
+- Mateus 7:24-27 — A prova das duas casas
 - Mateus 8:8 — "Senhor, não sou digno"
 - Mateus 8:8 — Quando o "não sou digno" vira incredulidade
 - Mateus 8:8 — O valor de saber-se indigno
@@ -59,8 +64,10 @@
 - Mateus 14:31 — "Pequena fé": a mistura de fé e incredulidade
 - Mateus 14:31 — Homem de pouca fé, por que duvidaste?
 - Mateus 14:31 — Por que duvidaste?
+- Mateus 14:31 — Homem de pouca fé, por que duvidaste?
 - Mateus 15:19 — Do coração procedem os maus pensamentos
 - Mateus 15:23 — Mas ele não lhe respondeu palavra
+- Mateus 15:23 — "Ele não lhe respondeu palavra"
 - Mateus 15:24-25 — A palavra dura e a mulher que não desistiu
 - Mateus 15:25 — "Senhor, ajuda-me"
 - Mateus 15:27 — "É verdade, Senhor": a fé da mulher cananeia
@@ -77,9 +84,12 @@
 - Mateus 24:12 — O amor de muitos se esfriará
 - Mateus 24:39 — Três regras sem exceção
 - Mateus 24:39 — O dilúvio veio e os levou a todos
+- Mateus 25:22-23 — O servo dos dois talentos
+- Mateus 25:22-23 — Prestar contas dos poucos talentos
 - Mateus 25:23 — O servo dos dois talentos
 - Mateus 25:30 — Servo inútil: três veredictos
 - Mateus 25:30 — O veredicto da justiça sobre o servo inútil
+- Mateus 25:30 — O servo inútil
 - Mateus 26:38 — Pecado, pecado! O que você fez?
 - Mateus 27:19 — O sonho da mulher de Pilatos
 - Mateus 27:22-23 — "Seja crucificado": o retrato do coração humano
@@ -93,6 +103,8 @@
 - Marcos 4:38 — A indiferença de Cristo é só aparente
 - Marcos 4:38 — Mestre, não te importas que pereçamos?
 - Marcos 4:40 — Por que sois assim tímidos?
+- Marcos 4:40 — Por que sois tão tímidos?
+- Marcos 4:40 — A piedade de Jesus pelos medrosos
 - Marcos 5:25-28 — A mulher que tocou a orla do manto
 - Marcos 5:33 — Contou-lhe toda a verdade
 - Marcos 6:6 — Jesus se maravilhou da incredulidade
@@ -112,10 +124,14 @@
 - Marcos 14:6 — Ela praticou uma boa ação para comigo
 - Marcos 14:6 — Quando os irmãos censuram o seu amor
 - Marcos 14:64 — Jesus julgado pelo Sinédrio
+- Marcos 14:64 — Todos o julgaram réu de morte
 - Marcos 15:21 — Há uma cruz para cada eleito
 - Marcos 15:43 — José de Arimateia sai do esconderijo
 - Lucas 1:46 — A minha alma engrandece o Senhor
 - Lucas 2:7 — Não havia lugar para eles na estalagem
+- Lucas 2:7 — Não havia lugar para ele
+- Lucas 2:7 — Por que Cristo foi posto numa manjedoura
+- Lucas 2:7 — Os lugares onde Cristo não tem lugar
 - Lucas 2:14 — O cântico dos anjos
 - Lucas 2:17-20 — Quatro maneiras de celebrar o nascimento de Cristo
 - Lucas 2:29-30 — Prontos para partir em paz
@@ -129,6 +145,7 @@
 - Lucas 5:5 — Sobre a tua palavra
 - Lucas 5:8 — A oração de Pedro
 - Lucas 6:12 — Por que Jesus orava tanto?
+- Lucas 6:12 — A noite inteira em oração
 - Lucas 6:15 — Simão, o Zelote
 - Lucas 7:14 — "Moço, a ti te digo: levanta-te"
 - Lucas 7:37-38 — A pecadora aos pés de Jesus: graça e amor
@@ -139,13 +156,18 @@
 - Lucas 7:42-43 — Qual deles o amará mais?
 - Lucas 7:50 — "A tua fé te salvou"
 - Lucas 7:50 — "A tua fé te salvou; vai-te em paz"
+- Lucas 7:50 — A tua fé te salvou
 - Lucas 8:4-8 — Os quatro ouvintes da parábola do semeador
 - Lucas 8:12 — O diabo que arrebata a semente
+- Lucas 8:12 — O diabo tira a palavra do coração
 - Lucas 9:11 — "Curou os que precisavam de cura"
 - Lucas 9:42 — O diabo o derrubou enquanto ele vinha
 - Lucas 9:61 — "Senhor, eu te seguirei, mas..."
 - Lucas 10:38-42 — O espírito de Marta e o espírito de Maria
 - Lucas 11:9-10 — Pedi, buscai, batei
+- Lucas 11:9-10 — Peçam, busquem, batam
+- Lucas 11:9-10 — "Por isso eu vos digo": a autoridade de Cristo sobre a oração
+- Lucas 11:10 — Todo o que pede recebe
 - Lucas 11:13 — Quanto mais o Pai dará o Espírito Santo
 - Lucas 11:21 — A paz do diabo e a paz de Deus
 - Lucas 11:21-26 — O valente, a casa varrida e o mais valente
@@ -155,18 +177,24 @@
 - Lucas 12:49 — Vim lançar fogo sobre a terra
 - Lucas 13:24 — Esforçai-vos por entrar pela porta estreita
 - Lucas 14:18 — Todos começaram a dar desculpas
+- Lucas 14:18 — As desculpas para não vir à ceia
+- Lucas 14:18 — As desculpas mais comuns, respondidas
 - Lucas 14:28 — Calcular o custo
 - Lucas 14:28 — Calcular o custo
 - Lucas 15:18 — "Pequei": sete confissões de pecado
 - Lucas 15:18 — "Eu pequei": o arrependimento duvidoso, o desesperado e o verdadeiro
 - Lucas 15:20 — E o beijou muito
+- Lucas 16:26 — O grande abismo
 - Lucas 17:10 — Servos inúteis, mas "muito bem"
+- Lucas 17:12-14 — Os dez leprosos: crer antes de ver
 - Lucas 18:1-8 — A viúva insistente: orar sempre e não desfalecer
 - Lucas 18:1 — Orar sempre e nunca desfalecer
 - Lucas 18:1 — O dever de orar sempre e nunca desfalecer
+- Lucas 18:1-8 — Orar sempre e nunca desfalecer
 - Lucas 18:8 — Achará fé na terra?
 - Lucas 18:13 — Sê propício a mim, o pecador
 - Lucas 22:32 — Satanás pediu para peneirar, mas Cristo rogou
+- Lucas 22:44 — A agonia de Cristo no Getsêmani
 - Lucas 22:47-48 — A traição com um beijo
 - Lucas 22:60-62 — O olhar que restaurou Pedro
 - Lucas 23:8-9 — Jesus diante de Herodes
@@ -183,14 +211,19 @@
 - Lucas 24:36 — Paz seja com vocês
 - Lucas 24:41 — Incrédulos por causa da alegria
 - João 2:10 — Guardaste o bom vinho até agora
+- João 2:10 — O banquete do diabo: a mesa do devasso
+- João 2:10 — O banquete do diabo: a mesa do fariseu
 - João 3:7 — O novo nascimento é uma mudança completa
 - João 3:7 — Tudo se fez novo em você?
 - João 3:7 — "Necessário vos é nascer de novo"
+- João 3:7 — É necessário nascer de novo
 - João 3:8 — O vento do Espírito
 - João 3:8 — O mistério do Espírito Santo
 - João 4:14 — Uma fonte de água jorrando para a vida eterna
+- João 4:46-53 — A fé do oficial do rei
 - João 4:48 — Os três estágios da fé
 - João 4:48 — Se não virdes sinais e milagres
+- João 5:6 — Queres ficar são?
 - João 5:6 — Queres ficar são?
 - João 6:11 — Cinco pães nas mãos de Jesus
 - João 6:37 — Todo o que o Pai me dá virá a mim
@@ -236,6 +269,7 @@
 - João 15:2 — O ramo cortado e o ramo podado
 - João 15:4 — Permanecer em Cristo
 - João 15:5 — Sem Cristo, nada podemos fazer
+- João 15:5 — Sem mim nada podeis fazer
 - João 15:16 — Não fostes vós que me escolhestes
 - João 16:13 — O Espírito nos guia em toda a verdade
 - João 16:14 — O Espírito torna Cristo precioso
@@ -261,6 +295,7 @@
 - João 19:30 — Está consumado
 - João 19:30 — O que o "Está consumado" garantiu
 - João 19:30 — O que Jesus quis dizer com "Está consumado"
+- João 19:30 — Está consumado
 - João 20:28 — Senhor meu e Deus meu
 - João 21:15-17 — "Tu me amas?": a pergunta que examina o coração
 - João 21:15-17 — Simão, filho de Jonas, tu me amas?
@@ -281,6 +316,7 @@
 - Atos 9:5 — Duro é recalcitrar contra os aguilhões
 - Atos 9:11 — "Eis que ele ora"
 - Atos 9:11 — Eis que ele ora
+- Atos 9:11 — Eis que ele está orando
 - Atos 9:11 — Eis que ele está orando
 - Atos 9:18 — As escamas que caíram dos olhos de Saulo
 - Atos 11:18 — Arrependimento para a vida
@@ -323,6 +359,37 @@
 - **Apelo:** pecador, é o Filho de Deus quem fala contigo: crê, sê batizado e confia nele com plena confiança.
 
 **Frase:** "Deus nunca põe o seu selo em um espaço em branco."
+
+---
+
+### Mateus 4:4 — A Palavra que basta
+
+*[Você tem Fome de Quê? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Onm5tC7u76E) · 22:44 · citação de Deuteronômio 8:3*
+
+**Ideia central:** A Palavra de Deus é suficiente e já foi provada; não precisamos de outro evangelho nem de outra força, só de "toda palavra que procede da boca de Deus".
+
+**Esboço homilético**
+- **Título:** Está escrito
+- **Proposição:** A Escritura basta para a fé e para a pregação, e a experiência confirma isso.
+
+1. **A Escritura é o único campo do tesouro** — Os "espíritos errantes" gostam mais de pescar que do peixe e vivem recomeçando.
+   - Nós descansamos: "encontrei, encontrei".
+2. **Nada precisa ser acrescentado** — Remendo em veste real, pedrinhas junto a diamantes.
+   - As novas forças motrizes são o cavalo de balanço do menino diante da locomotiva.
+   - Nada deve ser tirado: toda palavra deve ser pregada a seu tempo (Pv 30:5).
+3. **A Palavra já foi provada** — A espada não tem fenda depois de tantos combates.
+   - Converte: nenhuma regeneração verdadeira veio de outra doutrina.
+   - Consola: só pela janela da Palavra entra luz no porão da dúvida.
+   - Santifica: as doutrinas da graça produzem vidas santas; é a raiz da ética.
+   - Sustenta na morte: o presbítero moribundo sem nenhuma dúvida.
+4. **Nós mesmos somos prova** — A Palavra quebrou nosso coração e nos levanta no desânimo.
+
+**Aplicações**
+- **Para a vida pessoal:** No desânimo e na tentação, busque um texto da Escritura antes de qualquer outro remédio.
+- **Para a igreja:** Pregadores, não procurem assunto fora do Livro nem escondam doutrinas; não troquem a velha espada por novidades.
+- **Apelo:** Fiquemos com a palavra que nos salvou, para viver e para morrer de acordo com ela.
+
+**Frase:** "Vá a tal lugar para ouvir falar de boas obras, mas vá a outro lugar para vê-las."
 
 ---
 
@@ -655,6 +722,71 @@
 
 ---
 
+### Mateus 6:13 — Não nos deixes cair em tentação
+
+*[Tua fraqueza e o poder e sutileza da tentação | C. H. Spurgeon](https://www.youtube.com/watch?v=GRXr_nWlSDQ) · 37:57*
+
+**Ideia central:** Conscientes da própria fraqueza, pedimos a Deus que, em sua providência, não nos leve aonde seremos tentados; e, se for preciso passar pela prova, que nos livre do mal que há nela.
+
+**Esboço homilético**
+- **Título:** A oração do crente que conhece sua fraqueza
+- **Proposição:** Quem sabe o quanto é fraco ora todos os dias para ser guardado da tentação ou livrado do seu mal.
+
+1. **O sentido da oração** — a oração da manhã.
+   - Ontem caímos; hoje continuamos fracos como a água, mas odiamos o pecado.
+   - Não pedimos fuga da dor, mas que Deus não nos conduza à tentação; e, se conduzir, que nos guarde.
+2. **Caminhos pelos quais Deus permite a tentação** — um catálogo.
+   - Pobreza: a moça costureira tentada a se vender; o comerciante tentado a ser desonesto.
+   - Perseguição e zombaria em casa ou no trabalho; adversidade e luto, como Jó.
+   - Prosperidade e posição de destaque, inclusive no púlpito: o equilibrista na corda alta.
+   - O próprio dever (Jonas fugindo para Társis) e os sacrifícios pedidos (Abraão e Isaque).
+3. **"Nos", não "me"** — orar por toda a igreja, sobretudo pelos jovens.
+4. **Razões para orar assim** — com fervor.
+   - O coração é como pólvora; a corda arrebenta no ponto mais fraco.
+   - Muitos caíram; Davi não dançou mais depois do pecado; a queda de um envergonha a igreja.
+
+**Aplicações**
+- **Para a vida pessoal:** conheça seu ponto fraco (temperamento, cobiça, medo dos homens) e ore todas as manhãs por ele, sem entrar de propósito onde a tentação espera.
+- **Para a família:** a esposa crente de marido incrédulo e o jovem zombado em casa precisam das orações dos irmãos.
+- **Para a igreja:** tratar com mansidão quem caiu, lembrando que no lugar dele poderíamos ter feito pior.
+- **Apelo:** quem vive no pecado ore primeiro "perdoa as nossas dívidas", confiando no sangue de Jesus.
+
+**Frase:** "A resistência de um navio deve ser estimada não pela sua parte mais forte, mas pela mais fraca."
+
+---
+
+### Mateus 6:13 — Deus nos conduz à tentação?
+
+*[Deus nos conduz a tentação? | C. H. Spurgeon](https://www.youtube.com/watch?v=RNv9EdftwKI) · 15:43*
+
+**Ideia central:** Deus nunca tenta ninguém para o pecado (Tg 1:13), mas em sua providência pode nos conduzir a lugares de provação; por isso o crente perdoado ora para ser poupado do combate ou livrado do mal que há nele.
+
+**Esboço homilético**
+- **Título:** Não nos deixes cair em tentação
+- **Proposição:** O Deus que não tenta para o mal conduz seus filhos à prova para o bem deles, e eles pedem humildemente proteção.
+
+1. **Uma oração de degraus** — o caminho da oração do Senhor.
+   - Começa na adoção ("Pai nosso"), sobe à adoração e ao espírito missionário.
+   - Depois vêm a dependência (o pão), o perdão (justificação) e a perseverança (santificação).
+   - Por isso é pedido de quem já foi perdoado.
+2. **A objeção de Tiago 1:13** — como conciliar.
+   - Não se deve mudar o texto para "provação": o grego diz mesmo "não nos conduzas à tentação".
+   - O texto não diz "não nos tentes", mas "não nos conduzas"; tentar é induzir ao pecado, e Deus não faz isso.
+3. **Por que Deus nos conduz à prova** — sempre para o nosso bem.
+   - O diabo tenta para arruinar; Deus prova para aprovar, como o vento que arranca só os galhos podres.
+   - As tentações vencidas nos humilham, nos prendem a Cristo e nos preparam para socorrer os outros.
+4. **Por que pedir para ser poupado** — a tentação é perigosa em si mesma.
+   - É humilde desconfiança de si, como "se possível, passe de mim este cálice".
+
+**Aplicações**
+- **Para a vida pessoal:** não culpe Deus pela tentação; peça a cada manhã que ele o poupe do combate ou o livre do mal nele.
+- **Para a igreja:** respeitar o texto bíblico e mudar nossas teorias, nunca a Palavra; quem venceu tentações deve fortalecer os fracos.
+- **Apelo:** comece pela adoção e pelo perdão; só o filho perdoado pode orar "livra-nos do mal".
+
+**Frase:** "Deus tenta os homens para aprovação, mas nunca para perdição."
+
+---
+
 ### Mateus 6:33 — Não andeis ansiosos; buscai primeiro o reino de Deus
 
 *[Comendo o Pão da Ansiedade | Charles Spurgeon | Sermão 2973](https://www.youtube.com/watch?v=Z1aLNw7USQ4) · 50:32 · Sermão nº 2973 (número dado pelo canal; confira) · texto lido: Mateus 6:31-33*
@@ -876,6 +1008,70 @@
 - **Apelo:** Tornem cada vez mais firme o seu chamado e eleição (2 Pe 1:10); construam com sinceridade e amor a Cristo.
 
 **Frase:** "É mais difícil sustentar a mentira que apagar a verdade."
+
+---
+
+### Mateus 7:24-27 — Os dois construtores
+
+*[Nunca vos conheci | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=dgZ52zoM8yU) · 16:29 · o título vem de Mateus 7:23; o texto pregado é Mateus 7:24-27*
+
+**Ideia central:** O prudente e o insensato se parecem em quase tudo; a diferença está no fundamento escondido: pôr em prática as palavras de Cristo, com uma obra real da graça no coração.
+
+**Esboço homilético**
+- **Título:** Casa na rocha ou na areia?
+- **Proposição:** Ouvir não basta: só quem entra pela porta e pratica a palavra de Cristo resiste à tempestade.
+
+1. **As duas palavras do fim do sermão** — "entrai" e "guardai-vos".
+   - Entrai pela porta estreita (v. 13), sem só estudá-la ou alargá-la
+   - Guardai-vos dos falsos profetas e das falsas profissões de fé (v. 15)
+   - "Nunca vos conheci" (v. 23), mesmo a quem fez milagres
+2. **As semelhanças entre os dois** — até certo ponto são iguais.
+   - Ambos sentiam a necessidade da casa: de um refúgio contra a ira futura
+   - Ambos estavam decididos e sabiam construir: conhecimento igual do plano de salvação
+   - Ambos terminaram a obra; muitos dizem "paz, paz" a vida toda (Jeremias 8:11)
+3. **A diferença fundamental** — superficial ou verdadeiro.
+   - Não é o conhecedor, mas o praticante da palavra que é abençoado
+   - O prudente fez bem feito até onde ninguém via
+   - A tempestade revela: uma casa fica, a outra cai
+
+**Aplicações**
+- **Para a vida pessoal:** não se contentar com conhecimento, desejo ou esforço; buscar o novo nascimento e a união viva com Cristo.
+- **Para a igreja:** não julgar pelas aparências dos que buscam; nem tudo o que reluz é ouro, e o joio cresce com o trigo.
+- **Apelo:** ouça estas palavras e ponha-as em prática, antes que venham a chuva, as torrentes e os ventos.
+
+**Frase:** "Não é o conhecedor, mas sim o praticante da palavra que é abençoado."
+
+---
+
+### Mateus 7:24-27 — A prova das duas casas
+
+*[Fogo Consumidor | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=DJl9szJPRCc) · 19:45*
+
+**Ideia central:** Toda profissão de fé, verdadeira ou falsa, será provada pela chuva, pelas torrentes e pelos ventos; só a casa sobre a rocha, Cristo, fica de pé na vida, na morte e no juízo.
+
+**Esboço homilético**
+- **Título:** Quando a tempestade chegar
+- **Proposição:** As provações são comuns às duas casas, mas o fim é oposto, conforme o fundamento.
+
+1. **As provações são comuns a todos** (v. 25, 27) — o juízo começa pela casa de Deus.
+   - A chuva: aflições vindas do céu, perdas em casa, filhos e amigos que morrem
+   - As torrentes: perseguição e zombaria de uma cultura que despreza a verdade
+   - Os ventos: tentações misteriosas, dúvidas e sugestões do maligno
+2. **O efeito das provações nesta vida** — revelam quem tem fundamento.
+   - O Volúvel e o Cristão no Pântano do Desânimo
+   - O crente firme é como pedra no poço: molha, mas não absorve; o falso é esponja
+   - Quem caiu e tem coração em Deus volta, como Davi
+3. **O resultado final** — segurança de um lado, ruína do outro.
+   - O prudente canta sob a tempestade, na morte e no último juízo
+   - O insensato descobre o engano na morte ou no juízo, quando já não há arrependimento
+   - A casa que caiu não se levanta: "perdido para sempre"
+
+**Aplicações**
+- **Para a vida pessoal:** orar: "Senhor, mostra-me o pior de mim; se minha fé for engano, ajuda-me a construir só sobre Jesus".
+- **Para a igreja:** buscar a reconciliação rápida entre irmãos, como os dois que assumiram cada um a culpa da briga.
+- **Apelo:** não brinque com a sua alma; busque o verdadeiro Salvador e seja lavado no sangue de Cristo.
+
+**Frase:** "Como pode ser mentira algo que faz meu coração sorrir?"
 
 ---
 
@@ -1986,6 +2182,36 @@ Não é um sermão de Spurgeon: é uma meditação moderna (fala de humanismo se
 
 ---
 
+### Mateus 14:31 — Homem de pouca fé, por que duvidaste?
+
+*[Acima das Montanhas do Pecado | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=vIv-lEHSgqE) · 20:30 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto, mas repete a pergunta a Pedro*
+
+**Ideia central:** As dúvidas do crente nascem quando ele olha para as "causas secundárias", seu pecado, seus sentimentos e suas forças, em vez de olhar somente para Cristo.
+
+**Esboço homilético**
+- **Título:** Por que duvidaste?
+- **Proposição:** Toda dúvida do filho de Deus se desfaz quando ele tira os olhos de si e olha para Jesus.
+
+1. **Dúvidas sobre a aceitação atual**
+   - "Meu pecado é enorme": o amor de Cristo é como o dilúvio, que cobre as montanhas do pecado.
+   - "Meu coração está duro": "maior é Deus do que o nosso coração" (1Jo 3:20).
+   - "Perdi a comunhão": não é a comunhão que salva, é a morte de Cristo; Jonas perdeu a planta, não o seu Deus.
+2. **Dúvidas sobre a perseverança final**
+   - "Meu coração é como pólvora": se dependesse de nós, cairíamos em minutos.
+   - A graça que nos guardou até aqui pode nos guardar para sempre.
+   - Se um filho perecesse, Satanás zombaria de Cristo por uma joia perdida da sua coroa.
+3. **Dúvidas sobre ser filho de Deus**
+   - Não olhe para si, mas para Cristo; venha como está, sem trazer obras nem sentimentos.
+   - O velho crente disse estar "tão certo do Paraíso como se já estivesse lá".
+
+**Aplicações**
+- **Para a vida pessoal:** quando a dúvida vier, trocar o exame de si mesmo pela contemplação de Cristo crucificado, ressurreto e intercessor, como Pedro devia olhar para Jesus e não para as ondas; e lembrar que quem nos chamou também justificou e glorificará.
+- **Apelo:** lance-se aos pés da cruz e diga: "Jesus, não tenho outro refúgio; nunca me afastarei de ti".
+
+**Frase:** "Os pecados podem ser como montanhas, mas o amor de Cristo é como o dilúvio."
+
+---
+
 ### Mateus 15:19 — Do coração procedem os maus pensamentos
 
 *[O Coração — Um Covil de Maldade | C. H. Spurgeon | Sermão 732](https://www.youtube.com/watch?v=wz7ZUhQixy8) · 49:29 · Sermão nº 732 (número dado pelo canal; confira)*
@@ -2050,6 +2276,40 @@ Não é um sermão de Spurgeon: é uma meditação moderna (fala de humanismo se
 - **Apelo:** quem se reconhece de fato pecador, como o publicano, saiba que Cristo morreu em seu lugar: vá em paz.
 
 **Frase:** "Se ele não paga suas orações em prata, ele as pagará em ouro."
+
+---
+
+### Mateus 15:23 — "Ele não lhe respondeu palavra"
+
+*[Orando quase até o desespero | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=r0Xf-qlx6-o) · 25:16*
+
+**Ideia central:** Deus ouve a oração, mas às vezes Cristo parece calar; como a mulher cananeia, quem ora deve recusar os pensamentos duros sobre Ele, olhar para a sua face e para a cruz, e continuar até a resposta.
+
+**Esboço homilético**
+- **Título:** Quando o céu parece de bronze
+- **Proposição:** O silêncio de Cristo não é recusa; quem continua a clamar e crê nele encontrará misericórdia.
+
+1. **Deus ouve a oração** — para o crente experiente, isso é um fato tão certo quanto respirar.
+   - Os atrasos de Deus não são negações; se não paga em prata, paga em ouro.
+2. **O caso de quem ora sem resposta** (v. 23) — Spurgeon viveu cinco anos assim, como Bunyan.
+   - A cananeia não recebeu promessa, mas recusa (v. 24); você não está sozinho.
+   - Não viver de sentimentos: "todo o que pede recebe" (Mt 7:8).
+3. **O perigo: pensar mal de si ou de Cristo** — ela foi chamada de "cachorrinho" e não se ofendeu.
+   - A oração dela era certa: "Filho de Davi, tem misericórdia de mim", e ainda assim Ele calou.
+4. **Os fundamentos do consolo** — o que sustentou a mulher, e algo mais.
+   - A face de Cristo, que mostrava ternura por trás das palavras duras.
+   - As boas obras que Ele já tinha feito por outros.
+   - O que ela não tinha: Cristo morto na cruz pelos pecadores.
+5. **O que fazer** — crer e perseverar.
+   - O caminho não é "ore e seja salvo", mas "creia e seja salvo"; vir a Ele como está.
+   - Jericó caiu no sétimo dia; Elias orou sete vezes.
+
+**Aplicações**
+- **Para a vida pessoal:** Quando a oração parecer voltar vazia, não concluir que Deus fechou o coração; continuar a bater, apoiado na promessa e não no sentimento.
+- **Para a igreja:** Os que já foram ouvidos devem testemunhar aos que buscam: "este pobre clamou, e o Senhor o ouviu".
+- **Apelo:** Pelas feridas e pelo suor de sangue de Cristo, confie nele agora e continue a suplicar: você encontrará misericórdia.
+
+**Frase:** "Os atrasos de Deus não são negações."
 
 ---
 
@@ -2565,6 +2825,68 @@ Não é um sermão de Spurgeon: é uma meditação moderna (fala de humanismo se
 
 ---
 
+### Mateus 25:22-23 — O servo dos dois talentos
+
+*[Não desperdice tua vida | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=NGUTGgx4JOs) · 21:42*
+
+**Ideia central:** Tudo o que temos vem de Deus, e Ele, por soberania e sabedoria, dá a alguns poucos talentos; o que importa não é quantos recebemos, mas se os usamos para a sua glória.
+
+**Esboço homilético**
+- **Título:** Fiel no pouco
+- **Proposição:** O homem de poucos talentos pode ouvir "muito bem, servo bom e fiel" se usar fielmente o que Deus lhe deu.
+
+1. **Todo talento vem de Deus** (Tg 1:17) — somos só inquilinos nas propriedades do Rei.
+   - Até o servo mau reconheceu: "aqui tens o que é teu" (Mt 25:25).
+2. **Deus dá a alguns poucos talentos** (Mt 25:15) — há diferenças reais entre as pessoas.
+   - Não criticar o pregador simples que faz o melhor com o pouco que tem.
+3. **Por que Deus faz assim** — várias razões.
+   - Por soberania: pode fazer o que quer com o que é seu (Rm 9; Mt 20).
+   - Porque ama a diversidade: estrelas, plantas, animais, anjos e rostos diferentes.
+   - Porque há lugares pequenos que precisam de ocupantes do tamanho certo: o peixinho na gruta, o passarinho no galho fraco.
+   - Para mostrar a grandeza da sua graça: Ele escolhe as coisas fracas e desprezadas (1Co 1:28).
+4. **A grandeza de Deus no pequeno** — como o artesão que faz uma obra perfeita em um centímetro.
+   - Deus é tão glorioso no camponês com a Palavra no coração quanto no firmamento.
+
+**Aplicações**
+- **Para a vida pessoal:** Agradecer pelo talento que se tem, sem invejar o irmão de dez talentos nem reclamar da soberania de Deus.
+- **Para a família:** A mãe que ensina os próprios filhos em casa ocupa o lugar que Deus lhe preparou.
+- **Para a igreja:** Não desprezar o obreiro simples e sincero por quem Deus converte muitos.
+- **Apelo:** Não desperdiçar a vida: usar todos os talentos, poucos ou muitos, para a glória de Deus.
+
+**Frase:** "O homem pode ser honrado em sua pequenez como em sua grandeza."
+
+---
+
+### Mateus 25:22-23 — Prestar contas dos poucos talentos
+
+*[Somos fiéis no pouco? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=YxeTniWJ144) · 27:11 · continuação de "Não desperdice tua vida", sobre o mesmo texto*
+
+**Ideia central:** Quem tem poucos talentos também prestará contas, e quem os usa fielmente receberá do Senhor o mesmo "muito bem" dado aos grandes servos.
+
+**Esboço homilético**
+- **Título:** Muito bem, servo bom e fiel
+- **Proposição:** Deus não recompensa pelo tamanho dos talentos, mas pela fidelidade com que os usamos.
+
+1. **O de poucos talentos também prestará contas** (v. 22) — não só os Napoleões.
+   - Ter pouco não desculpa: quanto menor o aluguel, mais indesculpável deixar de pagar.
+2. **Como será a prestação de contas** — séria e sem atalhos.
+   - Pessoal: Deus não perguntará o que a igreja fez, mas o que você fez.
+   - Minuciosa: cada palavra fútil (Mt 12:36), cada hora e cada pequena coisa.
+   - Imparcial: príncipe e aldeão lado a lado; sem o sangue de Cristo, ninguém resiste.
+3. **O servo de dois talentos vem com a mesma confiança** (v. 22) — vestido da justiça de Cristo.
+   - O pastor de uma pequena localidade, o missionário sem honra que sofre de porta em porta.
+4. **A aprovação e a recompensa são iguais** (v. 23) — Whitefield e a costureira tuberculosa.
+   - Ela levou a colega a Cristo, lia a Bíblia e dava folhetos no hospital, e ouviu o mesmo "muito bem".
+
+**Aplicações**
+- **Para a vida pessoal:** Rever as pequenas coisas do dia (a hora livre, a voz, a pena) e entregá-las ao Senhor.
+- **Para a igreja:** Não se esconder atrás do trabalho da igreja; e sustentar com generosidade os pastores e missionários pobres, para que não passem necessidade.
+- **Apelo:** Firmar-se no sangue de Cristo, o único Advogado que livra no tribunal, e servir com fidelidade no pouco.
+
+**Frase:** "Aquele que for fiel no mínimo será tão recompensado como aquele que for no muito."
+
+---
+
 ### Mateus 25:23 — O servo dos dois talentos
 
 *[Se não sou fiel no pouco, não seria no muito | Sermão nº 175 | C. H. Spurgeon](https://www.youtube.com/watch?v=Wdi5-HYCo1o) · 48:27 · Sermão nº 175 (número dado pelo canal; confira) · pregado em 31 de janeiro de 1858, no Music Hall dos Royal Surrey Gardens · texto lido: Mateus 25:22-23*
@@ -2659,6 +2981,38 @@ Não é um sermão de Spurgeon: é uma meditação moderna (fala de humanismo se
 - **Apelo:** Que Deus não permita que esse seja o fim de nenhum dos que ouvem.
 
 **Frase:** "Aquele que nada faz é um servo mau e preguiçoso."
+
+---
+
+### Mateus 25:30 — O servo inútil
+
+*[Somos vítimas ou culpados? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=4X07LUqqvCc) · 24:41 · a narração anuncia "Mateus 25:31", mas o versículo citado é Mateus 25:30*
+
+**Ideia central:** Não fazer nada para o Senhor já é maldade: o servo inútil pensava mal do seu senhor, se via como vítima e foi lançado nas trevas.
+
+**Esboço homilético**
+- **Título:** Servo, mas inútil
+- **Proposição:** É possível professar ser servo de Cristo e, por falta de amor e de serviço, acabar lançado fora.
+
+1. **O caminho estreito** — entre a indiferença e o desânimo que paralisa.
+   - Nem orgulho pelo sucesso, nem fuga para a vida de eremita.
+2. **Ele era servo** (v. 30) — recebeu o talento e prestou contas; o juízo começa pela casa de Deus.
+   - Há crentes que acham que a fé só tem privilégios, sem mandamentos.
+3. **Ele pensava mal do seu senhor** (v. 24) — "homem duro"; o serviço era fardo.
+   - Como o irmão mais velho do pródigo, sentado do lado da sombra (Lc 15:29-31).
+   - Ninguém faz bom trabalho com algo que detesta.
+4. **Ele se via como vítima, não como culpado** (v. 25) — culpou o senhor, sem contrição.
+   - Muitos culpam a providência, as circunstâncias e a igreja.
+   - Não roubou nem esbanjou: só guardou; viver para si e manter o que tem não é fidelidade.
+5. **"Servo mau e preguiçoso"** (v. 26) — o castigo é continuar sendo o que era.
+   - Meroz foi amaldiçoada por não ajudar (Jz 5:23); "o injusto faça injustiça ainda" (Ap 22:11).
+   - Fora da casa, nas trevas, rangendo os dentes contra Deus para sempre.
+
+**Aplicações**
+- **Para a vida pessoal:** Perguntar se usamos dinheiro, palavra e capacidade só para nós e nossa família ou também para Cristo; tirar a alegria do Senhor, não de fora da igreja: "tudo o que é meu é teu".
+- **Apelo:** Que Deus não permita que esse seja o destino de nenhum dos que ouviram a sua palavra.
+
+**Frase:** "Não fazer o certo é ser mau."
 
 ---
 
@@ -3083,6 +3437,69 @@ Não é um sermão de Spurgeon: é uma meditação moderna (fala de humanismo se
 - **Apelo:** venha a Jesus como pecador, como Brownlow North, e tome o Amigo dos pecadores como seu Salvador.
 
 **Frase:** "Nossos sofrimentos são, na maioria, de fabricação caseira, forjados na fundição da nossa falta de fé."
+
+---
+
+### Marcos 4:40 — Por que sois tão tímidos?
+
+*[Por que você está sendo esmagado pelo medo? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=0KgPiLYRL1Q) · 30:52*
+
+**Ideia central:** O medo dos discípulos na tempestade era irracional, porque Jesus estava no barco; descobrir a causa do medo é o caminho para vencê-lo pela fé.
+
+**Esboço homilético**
+- **Título:** Jesus está a bordo
+- **Proposição:** A pergunta de Jesus é uma repreensão de amor e um convite a examinar e remover as causas da falta de fé.
+
+1. **Uma repreensão de amor** — A dúvida fere o coração de quem deu a vida por nós.
+   - É irracional: contraria o que eles criam, o que tinham vivido e o próprio bom senso.
+   - Vem de uma ideia pequena de quem é Jesus.
+   - A tempestade de hoje é escola para as tempestades maiores de amanhã.
+2. **Uma investigação sábia: por que tão pouca fé?** — Achar a causa ajuda a tirá-la.
+   - Falta de conhecimento: leia e estude a Bíblia, ouça o evangelho puro.
+   - Falta de pensar: não seja só ancinho que raspa a superfície; medite e ore.
+   - Surpresa com a prova, confiança em si mesmo e olhos fixos só no vento e nas ondas.
+3. **Uma pergunta aos que não creem** — Você também vai morrer; por que ainda não tem fé?
+   - Pense em quem Cristo é, no que fez na cruz e no que faz agora intercedendo.
+   - Aceite-o como se aceita uma mão estendida; nenhum pecado é grande demais.
+
+**Aplicações**
+- **Para a vida pessoal:** Na aflição, ponha à frente de tudo o pensamento: "Jesus está no barco".
+- **Para a família:** O pescador teme pela esposa e pelos filhos; leve essa preocupação ao Senhor que está a bordo.
+- **Para a igreja:** O barco é a igreja nas perseguições; os líderes precisam aprender coragem nas pequenas tempestades.
+- **Apelo:** Como o pregador que leu em público a carta com os seus pecados, venha a Jesus justamente por ser impuro.
+
+**Frase:** "Nunca somos tão fracos como quando nos sentimos os mais fortes."
+
+---
+
+### Marcos 4:40 — A piedade de Jesus pelos medrosos
+
+*[Dúvidas, angústias e desconfianças | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=cxyk7TDg4f4) · 21:45*
+
+**Ideia central:** A tempestade mostrou quão pequena era a fé dos discípulos, e Jesus os repreendeu com piedade, porque o medo os deixava diferentes dele, de si mesmos, infelizes e rudes.
+
+**Esboço homilético**
+- **Título:** Por que sois assim tímidos?
+- **Proposição:** A prova peneira a nossa fé, e o Senhor tem compaixão de nós quando o medo nos domina.
+
+1. **Uma prova especial** — A fé do tempo bom não é fé.
+   - A tempestade foi mais forte que o comum e veio quando obedeciam a ordem do Mestre.
+   - Veio com Jesus no barco: provas não são sinal de ira, mas de amor (Hb 12:6).
+   - Havia outros barcos: temiam que os ouvintes se afastassem.
+2. **Como os discípulos saíram da prova** — Como o pássaro colorido que a chuva deixa encharcado e escondido.
+3. **A piedade de Jesus** — "Por que sois assim tímidos?"
+   - O medo os deixava diferentes dele, que estava sereno.
+   - Diferentes de si mesmos: pescadores valentes viraram crianças assustadas.
+   - Infelizes: o medo da morte dói mais que a própria morte.
+   - Rudes: "Mestre, não te importa que pereçamos?"
+
+**Aplicações**
+- **Para a vida pessoal:** Quebre os ovos do medo ainda no ninho da descrença; a maior parte do sofrimento é feita em casa.
+- **Para a família:** Palavras ásperas costumam sair de um coração aflito; trate-as como sintoma, com paciência.
+- **Para a igreja:** Como o velho pastor galês que levou laranjas ao diácono grosseiro, cure a grosseria com amor em dobro.
+- **Apelo:** Ouça a repreensão terna de Jesus e troque o medo pela fé que descansa nele.
+
+**Frase:** "Quando um homem sofre de temperamento muito ruim, uma laranja é uma coisa muito boa para lhe dar."
 
 ---
 
@@ -3631,6 +4048,36 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Marcos 14:64 — Todos o julgaram réu de morte
+
+*[Como ficarmos fortes, decididos e consagrados | Sermão 1643 | C. H. Spurgeon ( 1834 - 18892 )](https://www.youtube.com/watch?v=fCp24hiNFNE) · 49:47 · Sermão nº 1643 (número dado pelo canal; confira) · o texto é o ponto de partida; o sermão segue todo o julgamento diante do sumo sacerdote*
+
+**Ideia central:** Contemplar Jesus julgado e humilhado na casa de Caifás tira o aguilhão das nossas dores, nos ensina mansidão e nos assegura que a sua condenação é a nossa absolvição.
+
+**Esboço homilético**
+- **Título:** O Justo no banco dos réus
+- **Proposição:** Pregar a própria cruz, e não só as doutrinas dela: nas cenas do julgamento vemos o nosso Substituto.
+
+1. **O interrogatório preliminar** — Jesus não acusa os discípulos; sobre a doutrina, diz: "pergunta aos que me ouviram".
+   - Recebe a primeira bofetada e responde com mansidão: "se falei mal, dá testemunho do mal".
+2. **A busca de testemunhas** — as mentiras não concordam; a pior mentira é a feita de um pedaço de verdade.
+   - Jesus se cala; e a acusação lhe lembra a ressurreição: "em três dias o levantarei".
+3. **O interrogatório pessoal** — "És tu o Cristo?" "Eu sou": mansidão que fala com coragem.
+   - Foi condenado por afirmar ser Deus: ou é Deus, ou é blasfemo.
+4. **A condenação** — injusta, sem examinar a prova; o sumo sacerdote rasga as vestes, sinal do fim do sacerdócio de Arão.
+   - Unânimes no mal; a sentença que nós merecíamos caiu sobre ele.
+5. **Os ultrajes** — cuspiram, cobriram o rosto e esbofetearam: é o que o pecado ainda faz a Cristo.
+   - Os inimigos pisam as uvas que dão o vinho da nossa redenção.
+
+**Aplicações**
+- **Para a vida pessoal:** ser manso quando acusado e saber calar; esperar ter as palavras distorcidas; não reclamar de ser zombado por Cristo.
+- **Para a igreja:** o mundo é unido contra Cristo e nós vivemos divididos; pedir ao Rei da harmonia que nos una.
+- **Apelo:** seja tão criativo em honrar a Cristo quanto os algozes foram em envergonhá-lo, e descanse nele, pois a saliva no rosto dele significa um rosto limpo para você.
+
+**Frase:** "O pior tipo de mentira é aquela produzida a partir de uma verdade."
+
+---
+
 ### Marcos 15:21 — Há uma cruz para cada eleito
 
 *[Há uma Cruz para cada Eleito | Marcos 15:21 | C. H. Spurgeon | Sermão 1853](https://www.youtube.com/watch?v=P88Cf4jkm7k) · 48:14 · Sermão nº 1853 (número dado pelo canal; confira)*
@@ -3762,6 +4209,107 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** hoje é o dia da salvação; diga "entra, Senhor", como Simeão que o tomou nos braços.
 
 **Frase:** "Seu vazio, seu nada, sua falta de graça: tudo isso será apenas espaço para ele."
+
+---
+
+### Lucas 2:7 — Não havia lugar para ele
+
+*[A Tolerância Intolerante | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=MRaKp__RAIA) · 20:45*
+
+**Ideia central:** O mundo, que tolera tudo, ainda não tem lugar para Cristo; a pergunta é se você tem lugar para ele, sabendo que quem o recebe também não terá lugar no mundo.
+
+**Esboço homilético**
+- **Título:** Tolerância para tudo, menos para Cristo
+- **Proposição:** Ainda hoje a "estalagem" do mundo fecha a porta a Jesus, mas o coração humilde pode recebê-lo.
+
+1. **Não há lugar para Cristo no mundo de hoje** (v. 7) — a estalagem moderna.
+   - Na opinião pública: o cristão fiel à Palavra é zombado com apelidos
+   - Na conversa geral, até entre cristãos, fala-se de tudo menos de Cristo
+   - No trabalho e nos lugares de diversão e bebida
+2. **Você tem lugar para ele?** — a pergunta é de espaço, não de dignidade.
+   - A manjedoura também era suja, desprezível e imprópria, e ele foi posto ali
+   - Seu vazio e sua falta de bondade são o espaço que ele ocupa
+   - "Hoje, se ouvirdes a sua voz"; ele limpa o coração e reina nele
+3. **Quem tem lugar para Cristo não terá lugar no mundo** — "não havia lugar para eles".
+   - Nem descanso, nem tesouro aqui, nem confiança no homem
+   - Nem a boa opinião do mundo: sair após Cristo levando a sua vergonha
+   - Somos peregrinos, concidadãos dos santos
+
+**Aplicações**
+- **Para a vida pessoal:** crer e obedecer à Palavra até nos detalhes, aceitando ser desprezado por isso.
+- **Para a família:** nas conversas de domingo em casa, trocar as anedotas sobre ministros por falar de Cristo.
+- **Para a igreja:** ser zeloso em propagar a fé, e não silenciar o testemunho para ser aceito.
+- **Apelo:** diga a Jesus: "Venha e more em minha alma", e receba-o como Simeão.
+
+**Frase:** "Tudo é aceito, menos a verdade de Deus."
+
+---
+
+### Lucas 2:7 — Por que Cristo foi posto numa manjedoura
+
+*[Parentesco com Anjos ou Demônios? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=MOmn-k8qgHM) · 20:55*
+
+**Ideia central:** A providência levou Jesus a nascer em Belém, e a manjedoura revela quem ele é: o humilhado, o rei dos pobres, o Salvador acessível e livre para todos, até para os mais caídos.
+
+**Esboço homilético**
+- **Título:** O Salvador na manjedoura
+- **Proposição:** A manjedoura é um convite: ninguém precisa temer chegar a esse Cristo.
+
+1. **A providência governa os reis** — o recenseamento de Augusto leva Maria a Belém.
+   - Cumpre-se Miqueias e a linhagem de Davi é reconhecida oficialmente
+   - Os césares são servos forçados do Rei dos reis
+2. **A manjedoura mostra a sua humilhação** (v. 7) — combina com a cruz.
+   - Desprezado, sem onde reclinar a cabeça
+3. **Mostra que ele é o rei dos pobres e acessível** — os pastores o reconheceram.
+   - Treme-se diante de um trono, mas não diante de uma manjedoura
+   - Sacerdote que sofreu como os irmãos, amigo de pecadores
+4. **Mostra que ele é livre para todos** — o estábulo da estalagem era gratuito.
+   - Sem exclusão de classe: venha como você é
+   - Só se exclui quem se exclui
+5. **Mostra que salva até os mais embrutecidos** — onde os animais comiam.
+   - Ninguém está tão degradado que Cristo não possa erguer
+   - Tirado Cristo, a manjedoura volta a ser dos animais: sem ele, voltaríamos ao pecado
+
+**Aplicações**
+- **Para a vida pessoal:** não escrever contra si mesmo coisas amargas; se Deus não o exclui, não se exclua, e confie na promessa de que ele salva perfeitamente.
+- **Para a igreja:** acolher os cansados, desprezados e os chamados "incorrigíveis", pois o braço de Cristo alcança todos.
+- **Apelo:** dobre os joelhos, beije o Filho e aceite-o agora como seu Salvador.
+
+**Frase:** "O trono de Salomão pode fazer você temer, mas a manjedoura do filho de Davi deve convidá-lo."
+
+---
+
+### Lucas 2:7 — Os lugares onde Cristo não tem lugar
+
+*[O Humanismo secular não pode recebê-Lo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=R2YJhG6h4Uw) · 15:04*
+
+**Ideia central:** Não foi só a estalagem: palácios, parlamentos, a "boa sociedade", o comércio, as escolas e até a religião oficial fecham a porta a Cristo, que só encontra abrigo nos humildes e contritos.
+
+**Esboço homilético**
+- **Título:** Nenhum lugar na estalagem, nem fora dela
+- **Proposição:** O mundo grande rejeita o Rei manso, mas ele habita no coração quebrantado que a graça prepara.
+
+1. **Não há lugar nos palácios** (v. 7) — os reis amam a guerra e a pompa; ele é paz e mansidão.
+   - "Não muitos poderosos, nem muitos nobres"
+   - Ele frequenta cabanas mais do que palácios
+2. **Não há lugar nos parlamentos nem na boa sociedade** — aceitam só um Cristo domesticado.
+   - Um leão sem dentes nem garras
+   - Na sociedade elegante, o nome de Cristo é tabu
+3. **Não há lugar nos negócios** — o comerciante acha a consciência inconveniente.
+   - Mentiras indiretas, ostentação, fraudes nas lojas e bancos
+4. **Não há lugar nas escolas** — a falsa filosofia forja os pregos da cruz.
+   - Alguns sábios se curvaram ao menino; muitos disseram "quem é Cristo?"
+5. **Não há lugar no templo** — os sacerdotes foram seus maiores inimigos.
+   - Os seus não o receberam; a religião casada com o mundo persegue os santos
+   - Bunyan na prisão, os puritanos expulsos dos púlpitos
+   - Ele habita com os humildes e contritos
+
+**Aplicações**
+- **Para a vida pessoal:** no trabalho e nos negócios, não quebrar a consciência para ganhar dinheiro; dar lugar a Cristo também no bolso.
+- **Para a igreja:** cuidar para que a igreja, ao ganhar prestígio na cultura, não perca o lugar de Cristo nem abandone a Escritura.
+- **Apelo:** ser um coração humilde e contrito, o único lugar onde o Príncipe da paz é recebido e honrado.
+
+**Frase:** "Muitas vezes o aprendizado é a forja onde os pregos são feitos para a crucificação de Cristo."
 
 ---
 
@@ -4183,6 +4731,39 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Lucas 6:12 — A noite inteira em oração
+
+*[Segredos da Oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=UDjD4PQcedA) · 26:10*
+
+**Ideia central:** Se Jesus, que não tinha pecado a confessar nem corrupção a vencer, orava tanto, nós precisamos muito mais; e o seu monte ensina como buscar tempos extraordinários de oração.
+
+**Esboço homilético**
+- **Título:** Com Jesus no monte da oração
+- **Proposição:** O exemplo de Cristo nos chama a uma oração regular e, às vezes, extraordinária: a sós, sem pressa e realmente com Deus.
+
+1. **O Senhor sem pecado foi o maior homem de oração**
+   - Não precisava confessar pecados nem se examinar, e ainda assim orava mais que todos.
+   - Os discípulos pediram: "ensina-nos a orar", e não "ensina-nos a pregar".
+2. **O lugar: o monte** (v. 12) — longe de interrupções e de olhares.
+   - Satanás sabe que o retiro engorda a alma e manda alguém bater à porta.
+   - Lugar para orar em voz alta, com clamor e lágrimas, sem ostentação.
+3. **O tempo: a noite** — as horas tranquilas, sem roubar o tempo dos outros deveres.
+   - Seguir o espírito e não a letra: escolher a hora que for sua, não do patrão nem da família.
+4. **A duração: a noite toda** — a oração não se mede por minutos, mas em tempos especiais vale prolongá-la.
+   - Uma noite de oração fez de Jacó, o suplantador, um príncipe.
+5. **A forma: oração a Deus e com Deus** — consciente de estar falando com ele.
+   - Ecoar a vontade de Deus; ser como o artilheiro que mira o alvo.
+   - Pede mais orações intensas e menos reuniões frias "como sepulcro caiado".
+
+**Aplicações**
+- **Para a vida pessoal:** manter a oração diária e, de vez em quando, separar um tempo longo e a sós com Deus, sem anunciar a ninguém.
+- **Para a igreja:** pedir reuniões de oração com coração inteiro, mais simples e sinceras, e não apenas educadas.
+- **Apelo:** "Levanta, coração preguiçoso, Jesus te chama": se demos noites ao pecado, demos uma à comunhão com ele.
+
+**Frase:** "Uma noite sozinho em oração pode nos tornar novos homens."
+
+---
+
 ### Lucas 6:15 — Simão, o Zelote
 
 *[Fanatismo | Lucas 6:15 | C. H. Spurgeon | Sermão 639](https://www.youtube.com/watch?v=QxQzFi4pXMQ) · 48:53 · Sermão nº 639 (número dado pelo canal; confira)*
@@ -4507,6 +5088,36 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Lucas 7:50 — A tua fé te salvou
+
+*[Tua fé te salvou | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=J9N6rfiX4MM) · 17:55 · o sermão toma também Lucas 18:42, onde a frase se repete*
+
+**Ideia central:** É Cristo quem salva, mas ele mesmo põe a coroa sobre a fé, porque a fé é o meio que Deus escolheu e ela nunca toma a glória para si.
+
+**Esboço homilético**
+- **Título:** Por que Jesus diz: "A tua fé te salvou"
+- **Proposição:** Deus escolheu a fé como o grande instrumento da salvação, para guardar a sua graça e transformar o coração.
+
+1. **O que salvou a mulher e o cego** (Lc 7:50; 18:42) — não o amor, as lágrimas, a humildade, as orações nem o conhecimento.
+   - O amor é a maçã de ouro de uma árvore cuja raiz é a fé.
+   - O cego clamou com insistência e chamou Jesus de Filho de Davi, mas foi salvo pela fé.
+2. **Deus tem o direito de escolher o caminho** — quem crer será salvo; quem não crer, já está condenado.
+   - Não há exceção à regra; peçamos que Deus crie e aumente a nossa fé.
+3. **A fé guarda a graça do orgulho** — é pela fé para que seja pela graça (Ef 2:8-10).
+   - Se fossem obras ou sentimentos, o homem buscaria a glória; a fé devolve a coroa aos pés de Cristo.
+4. **A fé move a natureza inteira** — quem crê que foi perdoado fica grato, ama o que agrada ao Salvador e se torna nova criatura.
+5. **Como a fé salva** — como a boca que recebe o alimento e o olhar para a serpente de bronze.
+   - Todo o poder está em Cristo; a fé é a mão da alma que se apropria dele.
+
+**Aplicações**
+- **Para a vida pessoal:** não confiar nas próprias lágrimas, orações ou entendimento, mas só em Cristo, recebido pela fé; e devolver a ele toda a glória.
+- **Para a igreja:** pregar a frase como Jesus a disse, sem contradizê-la, deixando claro que quem salva é Cristo.
+- **Apelo:** crê no Senhor Jesus Cristo e serás salvo; sem crer, a salvação é impossível.
+
+**Frase:** "A fé é a boca da alma, por meio da qual se sacia a fome do coração."
+
+---
+
 ### Lucas 8:4-8 — Os quatro ouvintes da parábola do semeador
 
 *[A Tragédia de Uma Fé Sem Raízes - Lucas 8:4–8 | Charles Spurgeon](https://www.youtube.com/watch?v=lrTVSoDPqOg) · 51:20 · Sermão nº 308 (número dito na narração; confira)*
@@ -4567,6 +5178,35 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** orar para que o Senhor espante as aves, quebre o solo da alma e faça a verdade crescer em nós.
 
 **Frase:** "O poder do maligno provém grandemente de nosso próprio mal."
+
+---
+
+### Lucas 8:12 — O diabo tira a palavra do coração
+
+*[Satanás atacando a mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=cl3W86DVJkw) · 18:38*
+
+**Ideia central:** Quando a palavra é semeada, o diabo vem logo, com astúcia e poder, para arrancá-la do coração endurecido e impedir que os homens creiam e sejam salvos.
+
+**Esboço homilético**
+- **Título:** As aves que roubam a semente
+- **Proposição:** Satanás trabalha durante a pregação; por isso devemos guardar a palavra e semear sem cessar.
+
+1. **A pontualidade do diabo** — "logo vem".
+   - Como abutres sobre o camelo morto, ele corre para impedir que o ouvinte pense e se arrependa.
+   - Usa pensamentos diretos e coisas pequenas: um jeito do pregador, um guarda-chuva perdido, uma risada na saída.
+2. **O poder do diabo** — "e tira".
+   - Mira o coração, não só a memória; é antigo, astuto e conhece nossos pontos fracos.
+   - O coração endurecido, como o caminho pisado, faz grande parte do trabalho dele.
+3. **O propósito do diabo** — "para que não creiam e sejam salvos".
+   - Ele é bom teólogo: sabe que a salvação é pela fé e por isso a odeia.
+   - Como a fé vem pelo ouvir, ele tenta destruir o que foi ouvido.
+
+**Aplicações**
+- **Para a vida pessoal:** ao sair do culto, guarde e medite na palavra antes que algo trivial a leve embora.
+- **Para a igreja:** sejamos ao menos metade tão rápidos para abençoar almas quanto o diabo é para roubar a semente; semear de novo e de novo, como o lavrador que planta "uma para o bicho, uma para o corvo e uma para crescer".
+- **Apelo:** você que ouviu tantas vezes em vão, tem tido mais comunhão com Satanás do que imagina; peça que o Espírito faça do seu coração boa terra.
+
+**Frase:** "Na proporção que Satanás odeia o evangelho, nós devemos valorizar o evangelho."
 
 ---
 
@@ -4730,6 +5370,100 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** Se duvida, experimente; se já experimentou, tente de novo: peça, busque, bata.
 
 **Frase:** "Se não houver resposta à oração, a oração é uma monstruosa absurdidade."
+
+---
+
+### Lucas 11:9-10 — Peçam, busquem, batam
+
+*[A fé pede, a esperança busca e o amor bate | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=fmQGiVD5gpI) · 11:52*
+
+**Ideia central:** Cristo prometeu resposta a toda forma de oração sincera, e essas formas sobem em intensidade: pedir, buscar e bater.
+
+**Esboço homilético**
+- **Título:** A fé pede, a esperança busca, o amor bate
+- **Proposição:** Seja qual for a forma da oração verdadeira, feita por meio de Jesus, ela tem uma promessa própria de resposta.
+
+1. **Toda oração verdadeira é ouvida** (v. 9) — a promessa cobre os vários tipos de oração.
+   - A oração falada, a oração ativa no uso dos meios e até um simples desejo ou uma lágrima.
+2. **Uma escada que sobe** — pedir, buscar e bater.
+   - Pedir é declarar a necessidade; buscar é apresentar razões e lutar com Deus; bater é a insistência ardente.
+   - A cada degrau uma promessa: receber, encontrar, ter a porta aberta e compreender a bênção.
+   - Os antigos diziam: a fé pede, a esperança busca, o amor bate.
+3. **Promessas separadas para situações diferentes** (v. 10) — não é preciso juntar as três.
+   - O mendigo pede; o que se desviou busca; o que se sente excluído como o leproso bate.
+4. **Oração ao alcance de todos** — não exige instrução, talento nem destreza.
+   - A criança pede antes de falar; a mulher acendeu a candeia e buscou a moeda.
+   - Deus não quer orações enfeitadas: o mendigo de discurso pomposo não recebeu nada.
+
+**Aplicações**
+- **Para a vida pessoal:** ore de modo simples e claro, dizendo de fato o que você quer; se a fé estiver fraca, busque; se estiver longe, bata.
+- **Para a igreja:** nas reuniões de oração, guardar as figuras e metáforas para o ensino e falar com Deus com humildade.
+- **Apelo:** quem nunca orou, comece hoje: Deus o ajudará.
+
+**Frase:** "Nossas melhores orações serão as mais simples."
+
+---
+
+### Lucas 11:9-10 — "Por isso eu vos digo": a autoridade de Cristo sobre a oração
+
+*[Peçam, e lhes será dado | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=THLYEMDNbgQ) · 23:21*
+
+**Ideia central:** Diante de todas as objeções à oração, a palavra de Jesus, "eu vos digo", encerra a discussão: quem é Criador, conhece os decretos, é Deus e homem e orou como ninguém garante que quem pede recebe.
+
+**Esboço homilético**
+- **Título:** Eu vos digo: peçam
+- **Proposição:** A certeza da resposta à oração descansa na autoridade pessoal de Jesus Cristo.
+
+1. **A oração é um instinto e uma ordem de Deus** — até o ateu, na tempestade, cai de joelhos.
+   - Deus cria a sede porque existe água: o impulso de orar tem uma bênção correspondente.
+   - Deus não mandaria fazer algo inútil.
+2. **Cristo responde à objeção das leis da natureza** (v. 9) — ele as criou e as sustenta.
+   - Deus pode dar resultados iguais a milagres sem suspender nenhuma lei.
+3. **Cristo responde à objeção dos decretos** — nossas orações também estão no plano de Deus.
+   - Ninguém deixa de comer por causa dos decretos; ele conhece o coração do Pai.
+4. **Cristo responde ao medo da nossa pequenez e do pecado** — ele é Deus e homem.
+   - Ele orou noites inteiras, foi ouvido no Getsêmani e na cruz disse "Está consumado".
+5. **Cristo fala agora do trono** — orar em seu nome reveste a oração da sua autoridade.
+   - Se a oração em seu nome fosse recusada, Cristo seria desonrado.
+
+**Aplicações**
+- **Para a vida pessoal:** quando dúvidas sobre a oração aparecerem, responda com a palavra de Jesus; se confia nele para a salvação, confie nele quanto às orações.
+- **Para a vida pessoal:** não tema ser pequeno demais nem pecador demais: o Salvador que carregou o peso do pecado foi ouvido até o fim.
+- **Apelo:** creia que as orações feitas no nome de Jesus serão respondidas, do modo mais sábio, além do que pedimos ou pensamos.
+
+**Frase:** "A declaração do nosso Mestre é todo o argumento de que necessitamos."
+
+---
+
+### Lucas 11:10 — Todo o que pede recebe
+
+*[Tua oração não será em vão | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=N8Q0CAAyRSk) · 17:32*
+
+**Ideia central:** Jesus, que conhece toda oração já feita, garante como fato constante que quem pede de verdade recebe; por isso nenhuma oração sincera é em vão.
+
+**Esboço homilético**
+- **Título:** A oração não é em vão
+- **Proposição:** A oração é atendida, e quem busca a salvação deve, antes de tudo, crer em Cristo.
+
+1. **Um fato atestado por Cristo** (v. 10) — ele fala com conhecimento de causa.
+   - Os limites do bom senso e da Escritura: pedir mal, ou o que não é para o nosso bem.
+2. **Deus ouviu até os indignos** — sua bondade alcança o clamor dos ingratos.
+   - Acabe se humilhou; Jeoacaz orou; Nínive jejuou; Deus ouve os filhotes do corvo.
+3. **Nenhum pedido espiritual verdadeiro ficou sem resposta**
+   - O publicano, Manassés no cárcere, Jonas no ventre do peixe.
+   - A mulher siro-fenícia pediu; a mulher que tocou a orla da veste buscou.
+4. **Antes da oração vem a fé** — o evangelho é "quem crer será salvo".
+   - Quem crê em Jesus já está salvo: não duvide do testemunho de Deus por causa dos sentimentos.
+   - A fé é dom de Deus, mas o ato de crer é seu.
+5. **Orar pelos outros com esperança** — algumas respostas vêm depois da nossa morte.
+   - O pai que morreu na escuridão e cujos filhos se converteram no dia do enterro.
+
+**Aplicações**
+- **Para a vida pessoal:** se você pede salvação há muito tempo, pare de esperar sinais: creia em Jesus agora e passe a vir a Deus também com louvores.
+- **Para a família:** continue orando pelos filhos e parentes não convertidos; Deus ouve, ainda que a resposta venha tarde.
+- **Apelo:** enquanto Deus viver e for fiel à sua palavra, as súplicas não serão em vão: peça, busque, bata.
+
+**Frase:** "Enquanto Deus viver, as orações serão ouvidas."
 
 ---
 
@@ -5031,6 +5765,77 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Lucas 14:18 — As desculpas para não vir à ceia
+
+*[Tua Consciência é uma companhia desagradável? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=oF61-KyvXfY) · 20:20*
+
+**Ideia central:** O evangelho é uma grande ceia gratuita, e ainda assim todos começam a dar desculpas, que escondem a inimizade do coração contra Deus.
+
+**Esboço homilético**
+- **Título:** Todos começaram a se desculpar
+- **Proposição:** As desculpas não salvam ninguém; só quem confessa a culpa recebe o perdão.
+
+1. **A grande ceia do evangelho** — grande na provisão e no convite.
+   - Cristo é o pão e o vinho da alma (Isaías 25:6)
+   - O convite chega a toda criatura (Marcos 16:15), sem preço
+2. **A recusa unânime** (v. 18) — retrato da depravação de todos.
+   - "Todos a uma": ninguém, por natureza, quer vir
+   - Até os de fora precisam ser compelidos
+3. **Por que se dão desculpas** — o que está por trás delas.
+   - No fundo, não há vontade: o coração é inimigo de Cristo
+   - Para calar a consciência, "companhia desagradável" para quem vive no pecado
+   - Para não ferir os pais crentes e os amigos
+   - Para fugir da culpa, como Félix: "Por ora, vai-te" (Atos 24:25)
+4. **Quem ajuda nas desculpas** — Satanás e o orgulho natural.
+   - O diabo fornece as balas e o falso curativo
+   - O fariseu em nós se absolve sempre
+
+**Aplicações**
+- **Para a vida pessoal:** lembrar as lágrimas depois do culto, as promessas feitas na doença, e não adiar mais.
+- **Para a família:** não usar a fé dos pais como cortina; ser sincero com eles e com Deus.
+- **Para a igreja:** pregar a ceia a todos, sabendo que só a graça faz alguém vir.
+- **Apelo:** deixe as desculpas e diga: "Deus, sê propício a mim, pecador", antes que elas o levem ao poço do inferno.
+
+**Frase:** "Quando o homem consegue se declarar culpado, Deus logo proclama a absolvição."
+
+---
+
+### Lucas 14:18 — As desculpas mais comuns, respondidas
+
+*[Eu não sei se sou predestinado a crer | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=yyrKkFqMpHI) · 29:07*
+
+**Ideia central:** Nenhuma desculpa para não vir a Cristo resiste ao evangelho: nem falta de tempo, nem bondade ou maldade demais, nem idade, nem a eleição, nem o "não consigo".
+
+**Esboço homilético**
+- **Título:** Sem mais desculpas
+- **Proposição:** Cristo está disponível agora a todo pecador, e toda desculpa cai diante da sua promessa.
+
+1. **"Não tenho tempo"** (v. 18) — ninguém morre de fome por falta de tempo para comer.
+   - O problema é como você gasta o tempo que Deus confia a você
+   - A salvação vem num olhar para o crucificado
+2. **"Sou bom demais" ou "sou mau demais"** — as duas desculpas caem.
+   - Os "bons": um vaso com uma rachadura está estragado (Gálatas 3:10)
+   - Os maus: "começando por Jerusalém" (Lucas 24:47); o médico atende primeiro os casos graves
+3. **"Não estou preparado" e "é bom demais para ser verdade"** — não há pré-requisito.
+   - Lázaro morto não tinha requisito: "vem para fora"
+   - Não meça Deus por você: ele perdoa toda a massa de pecado num instante
+4. **"É cedo demais" ou "é tarde demais"** — o diabo atrasa e adianta o relógio.
+   - Nenhum crente se arrependeu de se converter cedo
+   - Enquanto há vida, não é tarde, nem aos oitenta anos
+5. **"Não sei se sou eleito", "vou cair" e "não consigo crer"** — véus para a desobediência.
+   - O doente que não toma o remédio está destinado a morrer
+   - É Cristo que segura a ovelha (João 10:28)
+   - "Não consigo" quer dizer "não quero"; há a balsa do Espírito Santo (Mateus 7:11)
+
+**Aplicações**
+- **Para a vida pessoal:** acordar mais cedo, gastar menos tempo à mesa, e dar tempo para orar, como Lutero.
+- **Para a igreja:** pregar o evangelho também aos "respeitáveis", pois eles precisam tanto quanto os ladrões.
+- **Apelo:** em vez de dizer "não consigo crer", diga: "não consigo fazer de Deus um mentiroso, devo crer em seu Filho".
+
+**Frase:** "Quanto mais faminto, tanto mais bem-vindo à mesa farta."
+
+---
+
 ### Lucas 14:28 — Calcular o custo
 
 *[Duro é este Sermão | Sermão nº 1159 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=ITFWm4wmaN8) · 56:42 · Sermão nº 1159 (número dado pelo canal; confira) · pregado em 22/02/1874, no Tabernáculo Metropolitano · texto lido: Lucas 14:28-30*
@@ -5192,6 +5997,36 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Lucas 16:26 — O grande abismo
+
+*[O Abismo | Sermão 518 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=FUgyV80Hjks) · 46:52 · Sermão nº 518 (número dado pelo canal; confira)*
+
+**Ideia central:** Depois da morte há um abismo que ninguém atravessa; por isso hoje é o tempo de buscar a Cristo e de trabalhar pelas almas.
+
+**Esboço homilético**
+- **Título:** Agora ou nunca
+- **Proposição:** O abismo entre o céu e o inferno é fixo para sempre, e só nesta vida há passagem para Deus por Cristo.
+
+1. **Ninguém passa do céu ao inferno** (v. 26) — Os salvos não podem levar alívio nem pregar aos perdidos.
+   - Pregadores, mães e amigos só podem suplicar agora; depois a voz deles se cala.
+   - Por isso, trabalhemos "enquanto se chama hoje", como a vela que se gasta.
+2. **Ninguém passa do inferno ao céu** — A morte não muda o caráter, ela o fixa (Ap 22:11).
+   - A santidade e a verdade de Deus estão contra o impenitente.
+   - Não haverá outro sacrifício nem novo chamado do Espírito.
+3. **Nada do inferno chega ao céu** — Nenhuma tentação, pecado, dor ou ira alcança os santos: coragem para a luta.
+4. **Nada do céu chega ao inferno** — Nem uma gota d'água, nem alegria, nem comunhão com Deus; só a eternidade é igual nos dois.
+5. **Apelo aos não convertidos** — Se você crê nisso, como fica tranquilo? Orgulho e pecado não valem a alma.
+
+**Aplicações**
+- **Para a vida pessoal:** Não venda a alma por "mais um rodopio" no mundo; hoje pode ser a última vez que você ouve o evangelho.
+- **Para a família:** Pais e mães, supliquem agora pelos filhos; filhos, ouçam hoje a voz que suplica.
+- **Para a igreja:** Pregue a lei e o juízo junto com a graça: a agulha da lei abre caminho para o fio do evangelho.
+- **Apelo:** Olhe para o Cristo que sangra na cruz; venha, pecador, e seja bem-vindo.
+
+**Frase:** "A morte não muda nada, mas perpetua o caráter e o petrifica."
+
+---
+
 ### Lucas 17:10 — Servos inúteis, mas "muito bem"
 
 *[Deus nunca deve nada a ninguém | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=8YVnDnwHG2k) · 22:57 · o sermão junta Lucas 17:10 e, no fim, Mateus 25:21; parece ser a continuação de um sermão maior*
@@ -5221,6 +6056,38 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** Servir com toda a força até o fim e depois depositar tudo aos pés de Cristo, dizendo "sou servo inútil".
 
 **Frase:** "Melhor ser fiel em um vilarejo de duas ou três pessoas que infiel em uma grande cidade."
+
+---
+
+### Lucas 17:12-14 — Os dez leprosos: crer antes de ver
+
+*[Você fez do teu desespero um deus? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=jtVtGGnUqiA) · 29:04*
+
+**Ideia central:** Os leprosos foram aos sacerdotes antes de sentir qualquer cura; assim o pecador deve confiar em Cristo como está, sem esperar sinais dentro de si.
+
+**Esboço homilético**
+- **Título:** Enquanto iam, ficaram limpos
+- **Proposição:** A fé vem primeiro; a cura, a alegria e a mudança vêm depois, como fruto.
+
+1. **A ordem de Jesus aos leprosos** (v. 14) — ir como se já estivessem curados.
+   - Ainda eram só leprosos; o pecador ainda é só pecador, e é ordenado a crer assim.
+2. **Não esperar desespero** — "se eu me sentisse mais quebrantado".
+   - É querer ver melhor numa noite mais escura; é fazer do desespero um deus e dos horrores um cristo.
+3. **Não esperar alegria nem um texto marcado** — o fruto não vem antes da planta.
+   - A alegria vem depois da fé; um versículo "fixado" na mente não é garantia de salvação.
+   - Ler a Bíblia sem ir a Cristo não salva (Jo 5:39-40).
+4. **Não esperar estar convertido ou sentir algo estranho** — vá ao médico como está.
+   - Arrependimento, coração quebrantado e desejo são obra de Cristo; o Bom Samaritano vai até o ferido.
+   - Sentir-se "leve" ou emocionado não salva; o entusiasmo pode ser só físico.
+5. **Lançar a âncora para fora** — a esperança deve estar em Jesus, não em nós.
+   - Uma âncora guardada dentro do navio só aumenta o peso.
+
+**Aplicações**
+- **Para a vida pessoal:** pare de examinar seus sentimentos para saber se pode crer; olhe para Cristo crucificado e confie.
+- **Para a igreja:** ao aconselhar quem busca, não exija experiências; aponte: "Crê no Senhor Jesus e serás salvo".
+- **Apelo:** venha a Jesus agora, com o coração duro como está, e confie nele de uma vez por todas.
+
+**Frase:** "Você quer fazer do seu desespero um Deus e dos seus horrores um Cristo."
 
 ---
 
@@ -5324,6 +6191,40 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### Lucas 18:1-8 — Orar sempre e nunca desfalecer
+
+*[Orar e não se cansar | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=tPuFnyj6smw) · 29:29*
+
+**Ideia central:** Se uma viúva pobre, sem defensor e sem promessa, venceu um juiz injusto só pela insistência, quanto mais os filhos de Deus serão atendidos pelo Pai que os ama.
+
+**Esboço homilético**
+- **Título:** A viúva que não desistiu
+- **Proposição:** Tudo na parábola, o juiz, a viúva e o modo como ela venceu, nos chama a perseverar na oração.
+
+1. **O juiz: quanto mais o nosso Pai** (v. 2-5) — duro, sem temor de Deus, sem compaixão, só pensando no próprio sossego.
+   - Ela o "moía" com sua insistência; Deus, ao contrário, se alegra quando voltamos a ele.
+   - O Pai não poupou o próprio Filho: como não nos ouvirá?
+2. **A viúva: quanto mais a igreja** — ela era estranha; a igreja é a noiva amada.
+   - Ela não tinha advogado; nós temos Cristo intercedendo por nós.
+   - Ela não tinha promessa nem livre acesso; nós temos a palavra de Deus e a ordem de orar sem cessar.
+   - O pedido dela não interessava ao juiz; a salvação das almas interessa a Deus mais que a nós.
+3. **O que venceu: não a eloquência nem o mérito, mas a persistência**
+   - Seis palavras simples: "Faze-me justiça contra o meu adversário".
+   - A oração precisa ser águia, não pavão; o indigno ainda pode bater à porta da misericórdia.
+   - A viúva seguiu o juiz no tribunal, na rua e na casa até ser atendida.
+4. **Nunca desistir** (v. 7-8) — "depressa lhes fará justiça".
+   - O pai que morreu em trevas e cujos filhos se converteram depois do enterro.
+
+**Aplicações**
+- **Para a vida pessoal:** orar de manhã, ao meio-dia e à noite, apresentando o sangue de Jesus como argumento, sem desanimar pela própria indignidade.
+- **Para a família:** continuar pedindo pela conversão dos filhos e parentes; a resposta pode vir até depois da nossa morte.
+- **Para a igreja:** perseverar unida em oração pelo avivamento e pela salvação das almas.
+- **Apelo:** enquanto houver fôlego, continue a rogar: Deus atenderá, ainda que pareça demorar.
+
+**Frase:** "Não é preciso ser como o pavão, mas deve ser como a águia, para que voe bem alto."
+
+---
+
 ### Lucas 18:8 — Achará fé na terra?
 
 *[Tua fé é fato ou ficção? | Charles Spurgeon | Sermão 1963](https://www.youtube.com/watch?v=S2v6w_flAvA) · 47:51 · Sermão nº 1963 (número dado pelo canal; confira) · a narração diz "18:18", mas o texto lido é 18:8*
@@ -5421,6 +6322,38 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** Apegue-se à sua fé; o desviado volte e busque perdão, e o idoso cansado diga: "Ainda que Ele me mate, nEle confiarei".
 
 **Frase:** "Pode ser encharcado, mas nunca serás afogado."
+
+---
+
+### Lucas 22:44 — A agonia de Cristo no Getsêmani
+
+*[Aprendendo a lutar sozinho na tentação | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=bHKJbtlhKhc) · 31:41*
+
+**Ideia central:** No Getsêmani, Cristo lutou sozinho contra a tristeza, o peso do pecado e as tentações de Satanás até suar sangue; por isso pode socorrer os tentados, e nos ensina a orar para não entrar em tentação.
+
+**Esboço homilético**
+- **Título:** Sozinho no lagar: a agonia do Getsêmani
+- **Proposição:** O Salvador que venceu a tentação mais terrível é o Sumo Sacerdote que se compadece de nós.
+
+1. **Os círculos do Getsêmani** — poucos entram nesse mistério.
+   - Onze entraram no jardim, oito ficaram à distância, três se aproximaram; ninguém passou do "tiro de pedra".
+   - Os evangelhos usam palavras fortes: perturbado, angustiado, triste até a morte, em agonia.
+2. **As causas da agonia** — o que a Escritura revela.
+   - A visão do pecado em toda a sua escuridão; ele foi feito pecado por nós (2Co 5:21; Is 53:6).
+   - A antecipação da cruz e o começo do afastamento do Pai.
+3. **As tentações de Satanás** — "esta é a vossa hora e o poder das trevas".
+   - Largar a obra: por que morrer por gente tão miserável?
+   - O medo da própria fraqueza e o sentimento de total abandono; três vezes ele foi ver os discípulos.
+   - O escárnio: "não conseguirás salvar os teus"; mas ele venceu, como Jacó na luta.
+4. **A lição** — Hb 4:15-16 e "orai para que não entreis em tentação".
+   - Ele correu com cavaleiros; nós, só com homens a pé (Jr 12:5).
+
+**Aplicações**
+- **Para a vida pessoal:** não brinque com lugares escorregadios nem peça provações por vaidade; ore todos os dias "não nos deixes cair em tentação".
+- **Para a igreja:** os irmãos maduros, que já passaram por muitas águas, são chamados a vigiar e fortalecer os mais fracos.
+- **Apelo:** chegue com confiança ao trono da graça, porque nenhum sofrimento seu é desconhecido para Cristo.
+
+**Frase:** "Uma visão do pecado deve ser de longe mais aterrorizante do que uma visão do inferno."
 
 ---
 
@@ -5960,6 +6893,66 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 
 ---
 
+### João 2:10 — O banquete do diabo: a mesa do devasso
+
+*[O Banquete do Diabo - A Mesa do Devasso | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=B7xw3pBicm4) · 13:27 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto, mas segue a lei "primeiro o bom vinho, depois o pior"*
+
+**Ideia central:** No salão de festas de Satanás, o prazer do pecado vem primeiro e o pior vem depois: saciedade, ruína e, por fim, a condenação.
+
+**Esboço homilético**
+- **Título:** Primeiro o vinho bom, depois o pior
+- **Proposição:** O pecado da luxúria começa doce, mas leva por etapas certas à miséria e ao inferno.
+
+1. **O cálice do prazer** — o governador da festa sorri e oferece a taça brilhante.
+   - Começa com um gole cauteloso: "estou no controle".
+   - Depois vem a embriaguez e o homem vira defensor do pecado.
+2. **O cálice da saciedade** — o prazer perde o gosto.
+   - O devasso pede algo novo e roda como cavalo cego no moinho.
+3. **O cálice da miséria** — quem bebe o primeiro deve beber o segundo e o terceiro.
+   - Doença, pobreza e remorso são fruto do próprio pecado: quem semeia colhe.
+   - A câmara dos fundos esconde o horror que a sala da frente enfeita.
+4. **O último cálice** — a morte e a condenação eterna.
+   - "Quem dentre nós habitará com o fogo devorador?" (Is 33:14).
+
+**Aplicações**
+- **Para a vida pessoal:** não brincar com o "primeiro gole" do pecado; o fim da tentação é amargo como o absinto (Pv 5:1-5).
+- **Para a família:** os jovens guardados por pais cuidadosos devem fugir do salão do pecado e guardar no coração a palavra do sábio.
+- **Apelo:** devasso, pense na última etapa enquanto há tempo, porque a morte está à porta.
+
+**Frase:** "O pecado carrega a semente da miséria em seu ventre."
+
+---
+
+### João 2:10 — O banquete do diabo: a mesa do fariseu
+
+*[O Banquete do Diabo - A Mesa do Fariseu | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=w_lBc52yVOk) · 10:26 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto, mas segue a mesma lei do banquete: primeiro o vinho bom, depois o pior*
+
+**Ideia central:** No salão de Satanás há uma mesa limpa e respeitável para os hipócritas; ela começa com o vinho da autossatisfação e termina no cálice da ira de Deus.
+
+**Esboço homilético**
+- **Título:** A mesa limpa do inferno
+- **Proposição:** Quem confia na própria justiça bebe, por etapas, do mesmo fim dos devassos.
+
+1. **O cálice da autossatisfação** — dourado, parecido com o da Ceia.
+   - Suas bolhas são de orgulho: "Graças te dou porque não sou como os demais homens" (Lc 18:11).
+   - "Sou tão bom quanto os meus vizinhos": não preciso da justiça de Cristo.
+2. **O cálice do descontentamento** — a inquietação quando a pessoa fica a sós com Deus.
+   - Anos de igreja e batismo, mas sem confiança firme e sem alegria em Cristo.
+3. **O cálice da consternação** — na morte, a descoberta de estar perdido.
+   - Como o exército em fuga que grita: "A ponte está quebrada!"
+   - Batismo, confirmação e Ceia não são ponte de salvação.
+4. **O último cálice** — a ira de Deus, a mesma porção dos ímpios.
+   - Quem rejeitou a graça por orgulho perece por negligenciar tão grande salvação.
+
+**Aplicações**
+- **Para a vida pessoal:** examinar se a esperança está nas boas obras e na frequência aos cultos ou somente em Cristo.
+- **Para a igreja:** cuidado com a religiosidade admirada pelos outros que não conhece o Senhor com sinceridade.
+- **Apelo:** humilhe-se sob a mão de Deus e creia somente em Cristo, na sua justiça e no seu sacrifício, olhando para o autor e consumador da fé.
+
+**Frase:** "A ponte está quebrada! A ponte está quebrada!"
+
+---
+
 ### João 3:7 — O novo nascimento é uma mudança completa
 
 *[O Segredo de uma Mudança completa | C. H. Spurgeon | João 3:7](https://www.youtube.com/watch?v=ZjRlsW2g9pc) · 18:39 · trecho inicial do sermão nº 1455, "Tudo se fez novo em você?" (confira)*
@@ -6055,6 +7048,41 @@ Não é um sermão de Spurgeon: é um texto devocional moderno (cita os versícu
 - **Apelo:** buscar a obra radical e divina do Espírito, sem a qual não se pode entrar no reino de Deus.
 
 **Frase:** "Nascer de novo não é nenhum jogo de crianças."
+
+---
+
+### João 3:7 — É necessário nascer de novo
+
+*[Nova fé, nova esperança, nova alegria | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=dE-Sn_I4xf4) · 23:33*
+
+**Ideia central:** O novo nascimento não é melhoria, mudança de opinião nem cerimônia, mas uma criação nova e sobrenatural do Espírito Santo, que nos faz filhos de Deus.
+
+**Esboço homilético**
+- **Título:** Necessário vos é nascer de novo
+- **Proposição:** Sem uma vida nova dada por Deus ninguém entra no seu reino.
+
+1. **Uma mudança completa** — mais que reforma.
+   - Não diz "ser lavados" ou "melhorados", mas "nascer".
+   - Não é trocar de opinião religiosa, nem receber água batismal; batizados incrédulos também precisam nascer de novo.
+2. **O que é nascer de novo** — uma vida que não existia.
+   - Uma nova natureza, uma nova experiência: tudo é novo, como para o recém-nascido.
+   - Um mundo novo: o que amávamos vira lixo, e o desprezado vira tesouro.
+   - Uma nova força: cada alma nascida de Deus fortalece o mundo espiritual.
+3. **Uma obra misteriosa** — "o vento sopra onde quer".
+   - O Espírito usa a Palavra; o como pertence a Deus, e basta-nos adorar.
+4. **Uma obra sobrenatural** — o poder que ressuscitou Cristo.
+   - Educação e moral não bastam; o que nasce da carne é carne.
+5. **Uma obra grandiosa pela relação que cria** — filhos de Deus.
+   - Clamamos "Aba, Pai"; somos irmãos e coerdeiros de Cristo.
+   - Maior que um mendigo feito rei: de escravo de Satanás a filho de Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** não descanse numa emoção de sermão nem numa profissão de fé antiga; pergunte se há em você vida nova do Espírito.
+- **Para a família:** ter sido criado no colo da piedade não substitui o novo nascimento de cada filho.
+- **Para a igreja:** não se gloriar em quem só mudou de denominação; buscar convertidos que vêm do mundo para Cristo.
+- **Apelo:** sem exceção, você precisa conhecer essa grande mudança, ou estará perdido.
+
+**Frase:** "Nosso primeiro nascimento nos faz filhos de Adão; nosso segundo nascimento nos faz filhos de Deus."
 
 ---
 
@@ -6158,6 +7186,38 @@ Introdução: a Escritura equilibra as verdades; João 3 une a fé em Cristo e o
 
 ---
 
+### João 4:46-53 — A fé do oficial do rei
+
+*[Quando a aflição é um anjo disfarçado | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=BG0oCcrgqdk) · 26:25 · a narração termina antes de chegar ao fim do esboço anunciado*
+
+**Ideia central:** A aflição levou o oficial a Jesus, e ali nasceu uma fé pequena e limitada, mas verdadeira, que Cristo não despreza e faz crescer.
+
+**Esboço homilético**
+- **Título:** Da fagulha à chama
+- **Proposição:** Deus usa a dor para acender a fé, e até a fé mais fraca deve ser levada a Jesus.
+
+1. **A aflição como anjo disfarçado** — o filho à morte o levou a Cristo.
+   - Muitos só se voltam a Deus quando são feridos; a doença dos filhos arranca as primeiras orações.
+   - "Um menino pequeno os guiará."
+2. **A fagulha da fé** — pequena, mas real.
+   - Começou pelo relato de outros, como os samaritanos pela mulher do poço.
+   - Era limitada: só pedia a cura do corpo e achava que Jesus precisava estar presente.
+   - Trate essa fé como uma criança: alimente-a, ajude-a a andar; ele não apaga o pavio que fumega.
+3. **O que essa fé já produzia** — ação e súplica.
+   - Fez um homem importante viajar pessoalmente para rogar a Jesus.
+   - Ensinou-o a orar certo: apresentou a gravidade do caso, não os seus méritos, como Davi: "perdoa a minha iniquidade, pois é grande".
+4. **O caminho anunciado** — a fumaça, a chama e o incêndio da fé.
+   - Até crer na palavra e "creu ele e toda a sua casa" (v. 53).
+
+**Aplicações**
+- **Para a vida pessoal:** use a fé que você tem, mesmo que seja só para levar a Jesus um problema desta semana.
+- **Para a família:** a dor de um filho pode ser o caminho de Deus para trazer a casa inteira a Cristo.
+- **Apelo:** venha agora, sem esperar pela espora; não seja como o cavalo e a mula, apresente a sua necessidade e clame por misericórdia.
+
+**Frase:** "Que a aflição possa ser o cavalo sobre o qual a misericórdia cavalga até a sua porta."
+
+---
+
 ### João 4:48 — Os três estágios da fé
 
 *[Sem vida de oração tua fé é uma ilusão | João 4.48 | C. H. Spurgeon | Sermão 317](https://www.youtube.com/watch?v=Fo4vi2ENfyo) · 55:46 · Sermão nº 317 (número dado pelo canal; confira), pregado em 27 de maio de 1860*
@@ -6251,6 +7311,38 @@ Introdução: a Escritura equilibra as verdades; João 3 une a fé em Cristo e o
 - **Para a vida pessoal:** Pergunte-se com honestidade se você quer ser santo ou só quer ir para o céu; examine os negócios, a língua, os rancores e o bolso diante do olhar de Deus.
 - **Para a igreja:** Desmascarar o cristianismo nominal, que quer o antídoto, mas não larga o veneno; e ensinar a dar com alegria à obra do Senhor.
 - **Apelo:** Não deixe para depois: quem pensa em tomar café com o diabo e jantar com Cristo ainda não quer ficar são.
+
+**Frase:** "O veneno é doce demais para ser abandonado, mas não desprezamos também o antídoto."
+
+---
+
+### João 5:6 — Queres ficar são?
+
+*[Quando nossa mente foi entorpecida | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=V_RjqozjaCY) · 28:04*
+
+**Ideia central:** A pergunta de Jesus ao paralítico sonda se queremos de fato ser transformados, e não apenas escapar do inferno e ir para o céu.
+
+**Esboço homilético**
+- **Título:** Você quer mesmo ser curado?
+- **Proposição:** Ser salvo é desejar a saúde da alma: santidade, verdade e semelhança com Cristo.
+
+1. **Uma pergunta necessária** — a longa espera paralisou a vontade do enfermo.
+   - Muitos ouvintes antigos perderam o desejo ou só vêm por hábito.
+   - Não é "quer fugir do inferno?", mas "quer se tornar honesto, justo e santo?"
+2. **Os dois homens sãos** — o primeiro e o segundo Adão.
+   - Adão antes da queda: vontade submissa, alegria em Deus.
+   - Jesus: santo, inocente, imaculado, separado dos pecadores; ser como ele pode trazer zombaria e cruz.
+3. **O que a saúde exige** — abandonar males que amamos.
+   - Honestidade nos negócios, sem desculpa de que "todos fazem".
+   - Sobriedade, verdade na fala, perdão setenta vezes sete, generosidade no lugar da avareza.
+4. **A saúde do espírito** — renunciar à justiça própria.
+   - O fariseu se julgava são; o publicano clamou por misericórdia.
+   - Paulo considerou tudo esterco para ganhar Cristo; o homem são ora, agradece e vive para Deus.
+
+**Aplicações**
+- **Para a vida pessoal:** examine o pecado que você chama de virtude e peça a Deus que o tire.
+- **Para a igreja:** não basta ocupar o banco há anos; a pergunta precisa ser feita a cada congregação.
+- **Apelo:** não queira "tomar café com o diabo e jantar com Cristo"; deseje ficar são hoje.
 
 **Frase:** "O veneno é doce demais para ser abandonado, mas não desprezamos também o antídoto."
 
@@ -7692,6 +8784,39 @@ Introdução: Jesus não quer seus servos tristes; na véspera da própria agoni
 
 ---
 
+### João 15:5 — Sem mim nada podeis fazer
+
+*[Mate tua autossuficiência | Sermão 345 | C. H. Spurgeon](https://www.youtube.com/watch?v=dJgX94LO6wE) · 50:26 · Sermão nº 345 (número dado pelo canal; confira)*
+
+**Ideia central:** A verdade que rebaixa o homem e exalta Deus vale para o santo, para o pecador e para a obra de evangelização: sem Cristo não podemos fazer nada, nem começar, nem continuar, nem terminar.
+
+**Esboço homilético**
+- **Título:** Mate tua autossuficiência
+- **Proposição:** Reconhecer a total incapacidade sem Cristo é o caminho para a humildade, a dependência e o verdadeiro poder.
+
+1. **Verdade para o santo** — o sentido do texto.
+   - Não diz "dificilmente", mas "nada"; nem grandes nem pequenas coisas (Pedro diante da criada).
+   - Nem começar nem continuar: sem o Espírito, o novo coração não duraria uma hora.
+   - Prova: a confissão das igrejas (até Armínio e Richard Watson), as promessas, o louvor dos santos e a obra do Espírito.
+   - Lições: humildade ("quem te fez diferente?") e dependência diária.
+2. **Verdade para o pecador** — ainda mais manifesta.
+   - Morto em delitos e pecados, ele é incapaz de todo ato espiritual, e essa incapacidade é pecado, não desculpa.
+   - O dever continua: amar a Deus, arrepender-se e crer em Cristo.
+   - Sentir (não só dizer) "não posso" é o começo da obra do Espírito; conversão sem isso precisa ser convertida.
+3. **Verdade para a obra cristã** — os santos não convertem ninguém.
+   - Avivamentos não se marcam em agenda; comecemos com reuniões de oração.
+   - O pai que só pode orar pelo filho; o pregador que lia sermões e, cego, pregou com poder.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de qualquer tarefa, até as pequenas, dobre os joelhos e peça a força de Cristo.
+- **Para a família:** quem já fez tudo pelo filho desviado, leve-o a Deus de joelhos: só ele salva.
+- **Para a igreja:** professores, pregadores e líderes usam os meios, mas dependem do Espírito; menos confiança na eloquência, mais oração.
+- **Apelo:** pecador, se você vê o fundo vazio do próprio cofre, logo verá a plenitude de Cristo, que salva o principal dos pecadores.
+
+**Frase:** "Se começássemos sentindo que não poderíamos fazer nada, faríamos tudo."
+
+---
+
 ### João 15:16 — Não fostes vós que me escolhestes
 
 *[Isso não é o mesmo que desejar Cristo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=kUc8AePfbJY) · 10:22*
@@ -8448,6 +9573,34 @@ Introdução: o texto une autoridade universal e propósito especial; os sete po
 
 ---
 
+### João 19:30 — Está consumado
+
+*[O Pecado, Satanás e a Morte | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=QppYMOuoMhQ) · 23:27 · o texto não é anunciado; o sermão inteiro explica o grito "Está consumado"*
+
+**Ideia central:** No grito da cruz, Cristo declara cumpridas as Escrituras, encerrados os sacrifícios, completa a justiça, paga a dívida e vencidos o pecado, Satanás e a morte.
+
+**Esboço homilético**
+- **Título:** O grito de triunfo da cruz
+- **Proposição:** "Está consumado" significa que nada falta na obra de Cristo pelo seu povo.
+
+1. **As figuras, promessas e profecias se cumpriram nele** (v. 28, 30) — da primeira promessa no Éden à última de Malaquias.
+   - Nenhum sábio inventaria um personagem que juntasse Moisés, Arão, Davi, o cordeiro, o altar e o propiciatório.
+   - Só a cruz decifra esses "hieróglifos"; até uma criança entende.
+2. **Os sacrifícios terminaram** — os santos perguntavam: "até quando o sangue?"; Cristo, sacerdote e vítima, encerra a linhagem de Arão.
+3. **A justiça perfeita foi completada** — obedeceu à lei na vida e na morte; a última flecha de Satanás não achou nada nele.
+4. **A justiça de Deus foi satisfeita** — ele bebeu o cálice até o fim; não resta açoite para nenhum dos seus.
+   - O inferno nunca pode dizer "está consumado"; Cristo pagou o que a eternidade não pagaria.
+5. **O pecado, Satanás e a morte foram vencidos** — o pecado cravado com ele; o Davi que fere Golias; a morte perde o aguilhão e as chaves.
+
+**Aplicações**
+- **Para a vida pessoal:** descansar na obra acabada: não há condenação para os que estão em Cristo; nada falta a acrescentar.
+- **Para a igreja:** pregar Cristo como a chave de todo o Antigo Testamento e cantar ao Rei da Glória que levou cativo o cativeiro.
+- **Apelo:** ouça o grito que ainda ressoa com a mesma força e regozije-se: a dívida foi paga até o último centavo.
+
+**Frase:** "O pecado destruiu a Cristo, e mediante essa destruição Cristo destruiu o pecado."
+
+---
+
 ### João 20:28 — Senhor meu e Deus meu
 
 *[A Mente que Duvida e a Mente Iluminada ( Lucas 3:16 ) - C. H. Spurgeon - Sermão 1775](https://www.youtube.com/watch?v=xoQc9TvcrqE) · 48:50 · Sermão nº 1775 (número dado pelo canal; confira) · o texto pregado é João 20:28, não Lucas 3:16*
@@ -9123,6 +10276,37 @@ Introdução: o texto une autoridade universal e propósito especial; os sete po
 - **Apelo:** voltai-vos e vivei; vamos a Ele, que é cheio de compaixão e perdoa por amor do Filho.
 
 **Frase:** "Orar vai fazer você parar de pecar, ou pecar vai fazer você parar de orar."
+
+---
+
+### Atos 9:11 — Eis que ele está orando
+
+*[A Marca da Conversão genuína | C. H. Spurgeon ( 1834 18892 )](https://www.youtube.com/watch?v=iTQ8FNXCapQ) · 27:05*
+
+**Ideia central:** A oração verdadeira é a marca da conversão, e o Senhor disse de Saulo, o fariseu que orava horas por dia, que só agora ele começava a orar.
+
+**Esboço homilético**
+- **Título:** A primeira oração de Saulo
+- **Proposição:** Muitos repetem orações a vida inteira sem nunca orar; a oração verdadeira nasce da vida nova e chega a Deus pelo nome de Jesus.
+
+1. **A oração como marca da conversão** — é o respirar da vida espiritual.
+   - Mostra o senso de necessidade, a volta para Deus e a fé; é "o autógrafo do Espírito Santo" no coração.
+2. **Uma surpresa: Saulo nunca havia orado** — fariseu devoto, de orações longas e em público.
+   - Deus não conta como oração a casca sem a alma, como a do fariseu de Lucas 18.
+   - A oração se mede pelo coração, não pelas palavras: Ana orou sem som.
+3. **Por que as orações de Saulo não contavam**
+   - Não conhecia Jesus, o único caminho; não usava o seu nome (Atos 4:12), como petição sem o selo do rei.
+   - A sua vida contradizia a oração: era perseguidor, cheio de ódio; o amor é a matéria da oração.
+   - Faltava humildade: orava cheio de justiça própria.
+4. **Um chamado ao exame** — que hoje, pela primeira vez, alguém criado na religião ore de verdade.
+
+**Aplicações**
+- **Para a vida pessoal:** examine as suas orações de manhã e de noite: saem do coração para o coração de Deus, ou são forma repetida desde a infância?
+- **Para a família:** a oração ensinada pela mãe e o culto em família só valem se o coração fala com Deus.
+- **Para a igreja:** não lutar as batalhas de Deus com ódio; seja quem for o outro, devemos ser justos com todos, e a arma do cristão é o amor.
+- **Apelo:** descobrir agora, e não na morte, que o "trigo" da religião exterior é palha, e clamar: "Ó Deus, tem misericórdia de mim, pecador".
+
+**Frase:** "Uma única frase de um verdadeiro coração suplicante vale mais do que grandes trabalhos dos lábios."
 
 ---
 

@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*106 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*119 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -14,6 +14,7 @@
 - Gênesis 1:3-4 — Haja luz: a nova criação na alma
 - Gênesis 1:3 — Haja luz: Cristo, a luz
 - Gênesis 1:3 — "Haja luz" na nova criação
+- Gênesis 1:3 — Haja luz
 - Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 - Gênesis 1:4 — A separação entre a luz e as trevas
 - Gênesis 1:4-5 — A luz boa, a separação e os nomes certos
@@ -22,6 +23,7 @@
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:1 — A astúcia de Satanás
 - Gênesis 3:8-9 — Deus vem ao homem na viração do dia
+- Gênesis 3:9 — Onde estás?
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 3:15 — O primeiro sermão do evangelho
 - Gênesis 5:24 — Enoque andou com Deus
@@ -36,8 +38,10 @@
 - Gênesis 15:1 — Eu sou o teu grandíssimo galardão
 - Gênesis 15:11 — Enxotando as aves do sacrifício
 - Gênesis 17:1-2 — Anda diante de mim e sê perfeito
+- Gênesis 17:21 — Isaque, o filho da promessa, e a mente em paz
 - Gênesis 19:15 — Os anjos apressaram Ló
 - Gênesis 19:20 — "Não é pequena?": a mentira do pecado pequeno
+- Gênesis 19:20 — "Não é apenas um pequeno?"
 - Gênesis 19:27-28 — A fumaça de Sodoma vista do lugar da oração
 - Gênesis 21:19 — Quando Deus abre os olhos
 - Gênesis 21:19 — Visão espiritual: "Deus lhe abriu os olhos"
@@ -51,6 +55,9 @@
 - Gênesis 32:10 — Os argumentos da humildade na oração
 - Gênesis 32:10 — A humildade, postura da oração
 - Gênesis 32:10 — O que humilha também fortalece a oração
+- Gênesis 32:10 — Não sou digno da menor de todas as tuas misericórdias
+- Gênesis 32:10 — "Sou indigno da menor de todas as tuas misericórdias"
+- Gênesis 32:10 — Com o meu cajado passei este Jordão
 - Gênesis 32:11-12 — Jacó entre o medo e o "Tu disseste"
 - Gênesis 32:28 — Poder com Deus
 - Gênesis 32:28 — Poder com Deus
@@ -74,6 +81,7 @@
 - Êxodo 11:7 — O Senhor faz diferença entre o Egito e Israel
 - Êxodo 11:7 — Separando o precioso do vil
 - Êxodo 12:8 — Com ervas amargas o comerão
+- Êxodo 12:13 — Vendo eu o sangue, passarei por cima de vós
 - Êxodo 14:15 — Por que clamas a mim?
 - Êxodo 15:23-25 — As águas amargas de Mara
 - Êxodo 15:23-25 — As águas amargas de Mara
@@ -94,6 +102,7 @@
 - Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 7:19 — A conquista da Canaã interior
+- Deuteronômio 7:20 — O Senhor mandará vespões
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
 - Deuteronômio 8:3 — Não só de pão viverá o homem
@@ -103,6 +112,8 @@
 - Deuteronômio 8:3 — Viver da Palavra, não só olhar para ela
 - Deuteronômio 8:3 — Nem só de pão viverá o homem
 - Deuteronômio 8:3 — Viver de toda palavra que sai da boca de Deus
+- Deuteronômio 8:3 — Não só de pão viverá o homem
+- Deuteronômio 8:3 — Viver de toda a palavra de Deus
 - Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
 - Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
@@ -111,6 +122,8 @@
 - Deuteronômio 33:25 — Como os teus dias, assim a tua força
 - Deuteronômio 33:25 — Força na medida de cada dia
 - Deuteronômio 33:25 — A bênção das nossas fraquezas
+- Deuteronômio 33:25 — Conhecer a própria fraqueza
+- Deuteronômio 33:25 — Como os teus dias, assim a tua força
 - Deuteronômio 33:27 — Por baixo estão os braços eternos
 
 ---
@@ -381,6 +394,35 @@
 
 ---
 
+### Gênesis 1:3 — Haja luz
+
+*[Minha escuridão | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=PL8Ly2MZkYQ) · 23:31 · texto lido: Gênesis 1:1-5, aplicado à nova criação*
+
+**Ideia central:** Assim como no primeiro dia, a salvação começa quando Deus, por sua palavra, diz ao coração em trevas "haja luz", e a luz vem de uma vez.
+
+**Esboço homilético**
+- **Título:** O primeiro dia da nova criação
+- **Proposição:** A luz espiritual é obra necessária, inicial, divina, feita pela palavra, sem ajuda das trevas e instantânea.
+
+1. **O coração antes da graça** (v. 2) — sem forma, vazio e em trevas, até no moralista que ouve o evangelho.
+   - O Espírito se move sobre as águas como a ave que choca o ninho: a inquietação é sinal de esperança.
+2. **Uma obra necessária e inicial** (v. 3) — sem luz não vemos o nosso estado, o pecado nem o Salvador.
+   - É obra do primeiro dia: ver-se perdido e ver Cristo como o substituto.
+3. **Uma obra divina, feita pela palavra** — minhas lágrimas e orações não dão um raio de luz; só Deus diz "haja luz".
+   - Por isso pregar a palavra, e Cristo crucificado: "quando eu for levantado, atrairei todos a mim".
+4. **Sem ajuda nem pedido das trevas** — não se extrai luz da carne, nem se dá vida a um cadáver lavando-o.
+   - Até o desejo de ser salvo veio de Deus (Rm 3:11; Ez 16:6).
+5. **Uma obra instantânea e irresistível** — "haja luz, e houve luz": Saulo vira Paulo num momento.
+
+**Aplicações**
+- **Para a vida pessoal:** se há descontentamento com o estado perdido, é o Espírito agindo; olhe para Cristo, pois basta luz para olhar e ser salvo.
+- **Para a igreja:** não depender do homem, da cultura nem de ritos; pregar a Bíblia e Cristo, orando para que Deus faça o que só ele pode fazer.
+- **Apelo:** que o Senhor diga hoje "haja luz" ao bêbado, ao adúltero e ao fariseu, e glorifiquem o Deus grande da graça soberana.
+
+**Frase:** "Melhor pregar um sermão cheio de Cristo do que mil em que ele é deixado de fora."
+
+---
+
 ### Gênesis 1:4-5 — A luz é boa: separação e nomes certos
 
 *[A nova natureza nunca peca | C. H. Spurgeon (1834 -1892)@JosemarBessa](https://www.youtube.com/watch?v=xECvwSd5XTQ) · 29:33 · texto lido: Gênesis 1:1-5 (continuação do sermão sobre "haja luz")*
@@ -638,6 +680,39 @@
 - **Apelo:** Prepare-se para a entrevista com Deus; ela pode estar marcada para esta noite. Entregue-se a Ele e não lute contra Ele.
 
 **Frase:** "Estou escondido no seu Filho; eu sou aceito no Amado."
+
+---
+
+### Gênesis 3:9 — Onde estás?
+
+*[Tua mente está entorpecida? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=p_TProazLX0) · 19:34*
+
+**Ideia central:** O pecado afasta e entorpece o homem, mas Deus vem buscá-lo com a pergunta "onde estás?", que revela a perdição e, ao mesmo tempo, a misericórdia.
+
+**Esboço homilético**
+- **Título:** A primeira pergunta da graça
+- **Proposição:** O pecador não busca a Deus; é Deus quem o procura e o desperta para ver onde está.
+
+1. **O que o pecado fez** — alienação e loucura.
+   - Adão fugiu de Deus, em vez de clamar por misericórdia
+   - Esconder-se do Onisciente entre as árvores: o pecado faz o homem tolo
+2. **Como Deus veio** — andando, no frescor do dia.
+   - Sem pressa de ferir: longânimo e lento para irar-se
+3. **O que a pergunta revela** — perdição e misericórdia.
+   - Só se procura o que se perdeu: o homem está perdido
+   - Só se procura o que se valoriza: Deus quer salvá-lo
+4. **"Onde estás?" para o pecador de hoje** — a pergunta para despertar.
+   - Condenado pela própria consciência, e Deus é maior que o coração
+   - Estranho a Deus, com uma fé só de nome
+   - Sob a ira, como a espada suspensa por um fio
+   - Com a vida mais frágil que o fio da aranha
+
+**Aplicações**
+- **Para a vida pessoal:** parar de esconder o pecado e de temer mais o olhar dos homens que o de Deus; responder com sinceridade onde está a sua alma.
+- **Para a igreja:** saber que, sem a graça, ninguém busca a Deus; pregar para despertar os que dormem, como quem morre congelado.
+- **Apelo:** dorminhoco, levante-se, invoque o seu Deus e desperte antes de acordar em tormentos.
+
+**Frase:** "Os homens morrem pelo pecado como morrem congelados nos Alpes: eles morrem dormindo."
 
 ---
 
@@ -1101,6 +1176,36 @@
 
 ---
 
+### Gênesis 17:21 — Isaque, o filho da promessa, e a mente em paz
+
+*[Uma Mente em Paz | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=3juzdjFX1Tg) · 11:08 · texto lido: Gênesis 17:20-21*
+
+**Ideia central:** A esperança posta na promessa de Deus molda toda a vida, como em Isaque, e dá ao crente uma mente tranquila, acima das coisas que se veem.
+
+**Esboço homilético**
+- **Título:** Vivendo da promessa
+- **Proposição:** Quem espera na promessa de Deus vive em paz, mesmo sem nada nas mãos.
+
+1. **Duas esperanças diferentes** — Ismael e Isaque.
+   - Ismael buscou grandes coisas na terra e as recebeu; teve aqui as suas melhores coisas, como "Paixão" no livro de Bunyan.
+   - Isaque, como "Paciência", esperou a cidade que tem fundamentos e viu o dia de Cristo.
+2. **O que a promessa fez em Isaque** — um espírito tranquilo.
+   - Entregou a Deus o presente e esperou nele o futuro; ficou com Abraão, afastado do mundo.
+   - Não era menos ativo, mas sem a autossuficiência de Ismael; Deus era o seu escudo, sem arco nem lança.
+3. **A esperança revela o coração** — mais que os atos religiosos.
+   - Herança de um parente, comércio, especulação: esperanças que param no túmulo.
+4. **A nossa esperança em Cristo** — começou na cruz e será completa na sua vinda.
+   - Somos peregrinos; Deus prepara a mesa diante dos inimigos e depois a terra onde o sol não se põe.
+
+**Aplicações**
+- **Para a vida pessoal:** pergunte com sinceridade em que você está esperando; ponha a esperança na promessa e entregue o resto a Deus.
+- **Para a família:** como Isaque perto de Abraão, prefira ficar onde está a promessa a buscar o "Egito" do mundo.
+- **Apelo:** a nossa esperança está na promessa de um Deus que não pode mentir.
+
+**Frase:** "Esperanças sem perspectivas além do túmulo são janelas opacas para uma alma olhar através delas."
+
+---
+
 ### Gênesis 19:15 — Os anjos apressaram Ló
 
 *[Apressando Ló - Gênesis 19:15 | Charles Spurgeon | Sermão nº 2944](https://www.youtube.com/watch?v=x_8bzW7T03E) · 45:36 · Sermão nº 2944 (número dado pelo canal; confira)*
@@ -1165,6 +1270,35 @@
 - **Apelo:** busquem a graça de Deus e o Espírito Santo para manter longe os pequenos pecados assim que Satanás os apresentar.
 
 **Frase:** "A centelha é a mãe do inferno, embora seja tão pequena."
+
+---
+
+### Gênesis 19:20 — "Não é apenas um pequeno?"
+
+*[Pequenos Pecados | Sermão 248 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=dNS8JTwsG_g) · 46:50 · Sermão nº 248 (número dado pelo canal; confira) · Spurgeon usa a frase de Ló como lema, fora do contexto*
+
+**Ideia central:** Satanás engana dizendo que o pecado "é só um pequeno"; mas o pequeno pecado leva ao grande, se multiplica, quebra a lei de Deus e afasta de Cristo.
+
+**Esboço homilético**
+- **Título:** Não existe pecado pequeno
+- **Proposição:** Devemos responder à tentação do "é só um pequeno" com a Palavra e com a cruz.
+
+1. **Os melhores homens temeram os pequenos pecados** — Daniel com a janela aberta, os três jovens, Marcos de Aretusa que não deu meio centavo ao templo pagão.
+2. **O pequeno leva ao grande** — A linha fina que vira ponte, a faísca que queima a pradaria, Acã que olhou, cobiçou e escondeu.
+   - Pensamento, desejo, olhar, toque, ato, hábito.
+3. **Os pequenos pecados se multiplicam** — Como gafanhotos que devastam o vale ou as sementes de cardo levadas à Austrália.
+4. **O pequeno pecado é grande** — Quebra o princípio da obediência; pecar quase sem tentação é pecar como o diabo.
+   - Adão vendeu Deus por uma fruta.
+5. **Aos crentes e aos não convertidos** — No crente, as "raposinhas" estragam a comunhão com Cristo.
+   - No não convertido, um pecado acalentado impede a salvação e mostra quem domina o coração.
+
+**Aplicações**
+- **Para a vida pessoal:** Se você ora há meses sem paz, pergunte se não há um "pequeno" pecado escondido; despeça-o como Abraão despediu Ismael.
+- **Para a família:** Como o avô que fazia o menino reler sobre o poço sem fundo, ensine os filhos a temer o pecado desde cedo.
+- **Para a igreja:** Não há pequena heresia; uma pequena brecha abre a porta para o exército inteiro.
+- **Apelo:** Fuja da ira que há de vir e corra para a cruz: não há inferno pequeno.
+
+**Frase:** "A centelha é a mãe do inferno."
 
 ---
 
@@ -1594,6 +1728,102 @@
 - **Apelo:** Diante de um Salvador tão grande e de um céu tão grande, sente-se diante do Senhor e pergunte: "Por que eu?"
 
 **Frase:** "Se nós nos fizemos, temos um criador muito ruim."
+
+---
+
+### Gênesis 32:10 — Não sou digno da menor de todas as tuas misericórdias
+
+*[Humildade - A amiga da Oração | Sermão 1787 | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=FJO_0lkZl7I) · 50:41 · Sermão nº 1787 (número dado pelo canal; confira)*
+
+**Ideia central:** A humildade é a postura certa da oração, e as mesmas coisas que nos humilham diante de Deus nos dão argumentos fortes para pedir.
+
+**Esboço homilético**
+- **Título:** Com o meu cajado passei este Jordão
+- **Proposição:** Quem ora de rosto em terra, sem mérito próprio, encontra na própria indignidade e na bondade de Deus a força para prevalecer.
+
+1. **A oração de Jacó como modelo** (v. 9-12) — apela à promessa feita aos pais e a ele, confessa a indignidade, nomeia o perigo e diz: "e tu disseste".
+2. **A humildade é a postura da oração** — diante de Labão, Jacó se defende com verdade; diante de Deus, diz "não sou digno".
+   - Quem alega mérito não ora, cobra uma dívida; o fariseu não ora.
+   - Deus ouve "das profundezas" (Sl 130:1); a graça nunca nos torna dignos.
+3. **O que gera humildade dá força à oração** — ver a mão de Deus na prosperidade: não somos "homens que se fizeram".
+   - A misericórdia nos derruba, como Pedro no barco cheio (Lc 5:8); o amor que morreu por nós.
+   - Lembrar o passado: o cajado diante dos dois bandos, sem vergonha da origem pobre.
+4. **A humildade fornece argumentos** — "sou indigno como sempre fui, tu és bom como sempre foste": continua.
+   - O centurião indigno teve a maior fé (Mt 8:8-10); "todas as tuas misericórdias e toda a tua verdade".
+   - "Teu servo": quem está no caminho do dever pode pedir proteção; mais bênçãos trazem mais responsabilidade.
+
+**Aplicações**
+- **Para a vida pessoal:** antes de orar, esquecer elogios e méritos e usar cada bênção como estímulo para servir mais.
+- **Para a família:** como Jacó, levar a Deus a esposa e os filhos em perigo.
+- **Para a igreja:** reconhecer que não somos dignos das bênçãos recebidas e orar mais, dar mais e trabalhar mais pelo nome de Jesus.
+- **Apelo:** prostre-se mais à medida que Deus o levanta, e lute com ele usando a misericórdia e a verdade dele.
+
+**Frase:** "As migalhas de Deus são maiores que os pães dos homens."
+
+---
+
+### Gênesis 32:10 — "Sou indigno da menor de todas as tuas misericórdias"
+
+*[Um padrão para a oração que vence | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=gGG1WF6NSQM) · 21:34 · primeira parte do sermão; a segunda está em "Onde encontrar força para tua oração?"*
+
+**Ideia central:** A oração de Jacó, diante de Esaú, é modelo de súplica vitoriosa, e a sua base é a humildade: quem se prostra diante de Deus é forte para pedir.
+
+**Esboço homilético**
+- **Título:** De joelhos para vencer
+- **Proposição:** A humildade é a atitude própria da oração, e quanto mais humilde o homem, mais argumentos ele tem diante de Deus.
+
+1. **Jacó, príncipe na oração** — imperfeito, mas grande; quem prevalece com Deus prevalece com os homens.
+2. **Um modelo de oração** (v. 9-12) — a primeira oração completa de um homem por si mesmo na Bíblia.
+   - Apela à promessa feita aos pais e à promessa pessoal ("torna à tua terra").
+   - Confessa a indignidade, nomeia o perigo (Esaú, as mães e os filhos) e termina: "e tu disseste".
+3. **A humildade, atitude própria da oração** — "não sou digno".
+   - Diante de Labão, Jacó defende o seu trabalho; diante de Deus, nada reclama: humildade é avaliar-se com verdade.
+   - Quem alega mérito não ora, cobra dívida; o fariseu de Lucas 18 não orou.
+   - Das profundezas a oração sobe mais depressa (Salmo 130:1).
+4. **"Não sou", e não "não era"** — a graça nunca nos torna dignos; "não a nós, Senhor" (Salmo 115:1), como Jó no pó e na cinza.
+
+**Aplicações**
+- **Para a vida pessoal:** se você acabou de ouvir elogios ou de defender a sua honestidade, deixe tudo isso à porta antes de orar: "tire os sapatos" em solo santo.
+- **Para a vida pessoal:** em grande aflição, use as palavras mais humildes; os famintos imploram, não se exibem.
+- **Para a família:** como Jacó, apresente a Deus pelo nome os filhos e os perigos que eles correm.
+- **Apelo:** prostrar-se diante do trono, porque "na humildade está nossa força para suplicar".
+
+**Frase:** "O homem que reivindica o próprio mérito não ora, mas exige sua dívida."
+
+---
+
+### Gênesis 32:10 — Com o meu cajado passei este Jordão
+
+*[Onde encontrar força para tua oração? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=_OZOEFGEb3g) · 30:51 · segunda parte do sermão iniciado em "Um padrão para a oração que vence"*
+
+**Ideia central:** As mesmas verdades que humilham Jacó dão força à sua oração: tudo o que tem é misericórdia de Deus, e o Deus que o levou do cajado aos dois bandos não o abandonará agora.
+
+**Esboço homilético**
+- **Título:** O que nos humilha nos fortalece
+- **Proposição:** A humildade verdadeira fornece argumentos poderosos para a oração.
+
+1. **Toda a prosperidade é obra de Deus** — Jacó chama os rebanhos de "misericórdias".
+   - Quem se faz sozinho tem um mau criador; Deus humilhou Nabucodonosor.
+   - "Tu fizeste tudo isto; continua comigo."
+2. **A grandeza das misericórdias humilha**
+   - Como Pedro no barco cheio de peixes: "Senhor, retira-te de mim".
+   - O amor que morreu por nós e o céu preparado nos deixam como Davi: "quem sou eu?".
+   - Como a mulher cananeia, pedimos migalhas; as migalhas de Deus são maiores que os pães dos homens.
+3. **O contraste entre o passado e o presente** — sozinho com um cajado, agora dois bandos.
+   - Não se envergonhar da origem pobre; o Deus que fez tanto pode guardar agora.
+4. **Os argumentos da oração humilde**
+   - "Não sou digno": a graça foi sempre favor imerecido, e Deus não mudou (o centurião).
+   - "Todas as tuas misericórdias e toda a tua verdade": duas chaves dos tesouros de Deus.
+   - "Teu servo": quem está no caminho do dever conta com a proteção do Senhor.
+   - Mais bênçãos trazem mais responsabilidade e pedem mais graça.
+
+**Aplicações**
+- **Para a vida pessoal:** se Deus lhe deu saúde, juízo e sucesso, agradeça; se está "fora do hospício", bendiga ao Senhor.
+- **Para a família:** quanto mais pessoas dependem de você, mais você precisa clamar pela mão de Deus sobre todas elas.
+- **Para a igreja:** as bênçãos recebidas pedem mais oração, mais trabalho e mais coragem, não orgulho nem preguiça.
+- **Apelo:** viver por Jesus, afundados num oceano de amor que, na verdade, nos levanta.
+
+**Frase:** "As migalhas de Deus são maiores que os pães dos homens."
 
 ---
 
@@ -2343,6 +2573,39 @@
 
 ---
 
+### Êxodo 12:13 — Vendo eu o sangue, passarei por cima de vós
+
+*[Como ter firmeza de Coração | C. H. Spurgeon ( 1834 1892 )](https://www.youtube.com/watch?v=HhmZQzMsvtM) · 44:27 · o sermão lê Êxodo 12:12-13*
+
+**Ideia central:** O povo de Deus está sempre seguro, e seguro somente pelo sangue; Deus olha para o sangue de Cristo, não para os nossos sentimentos, obras ou experiências.
+
+**Esboço homilético**
+- **Título:** Debaixo do sangue
+- **Proposição:** O sangue de Cristo, e só ele, salva o pecador de modo completo e seguro, porque é o sangue que Deus vê.
+
+1. **O sangue** — a "velha história", como a que Judson contou depois de trinta anos na Birmânia.
+   - De uma vítima nomeada por Deus, sem pecado e divina.
+   - Derramado uma vez por todas: "Está consumado".
+   - Aceito por Deus: a ressurreição é o selo do resgate.
+2. **A eficácia do sangue** (v. 13)
+   - Só ele salva: nem obras, nem lágrimas, nem sacramentos.
+   - Salva sozinho: nada de arrependimento, fé, experiência ou graças como "cossalvadores".
+   - É suficiente para todo pecado, salva com certeza e por completo: "nenhuma condenação".
+3. **A única condição: "vendo eu o sangue"** — Deus vê, ainda que nossos olhos estejam fracos.
+   - O israelita dentro de casa não via o sangue na porta, mas Deus via.
+4. **A lição para o crente e para o pecador**
+   - O crente não deve pôr nem a alegria nem a obra do Espírito no lugar de Cristo.
+   - O pecador deve confiar só no sangue, "afundar ou nadar" em Cristo.
+
+**Aplicações**
+- **Para a vida pessoal:** firmar o coração na cruz, tanto na alegria quanto no medo; quando as "joias" da fé e do amor tomam o lugar do Noivo, ele as retira para voltarmos a ele.
+- **Para a igreja:** guardar as ordenanças no seu lugar, sem fazer delas base da salvação.
+- **Apelo:** "Nada em minha mão eu trago; simplesmente à tua cruz me agarro": confie hoje somente em Jesus.
+
+**Frase:** "Não é você tomando Cristo que te salva; é Cristo tomando você."
+
+---
+
 ### Êxodo 14:15 — Por que clamas a mim?
 
 *[Pare com esta Oração | Êxodo 14:15 | C. H. Spurgeon | Sermão 2851](https://www.youtube.com/watch?v=b4KZVgEJyK4) · 39:43 · Sermão nº 2851 (confira)*
@@ -2984,6 +3247,39 @@
 
 ---
 
+### Deuteronômio 7:20 — O Senhor mandará vespões
+
+*[Você sabe como Deus lida com teu pecado remanescente? | C. H. Spurgeon (1834-1892)](https://www.youtube.com/watch?v=dYCHHGs9FdI) · 21:16 · texto lido: Deuteronômio 7:19-20*
+
+**Ideia central:** Como Deus mandou vespões para tirar os cananeus escondidos nas cavernas, ele manda aos seus filhos os pequenos problemas de cada dia para expor e expulsar o pecado que ainda resta neles.
+
+**Esboço homilético**
+- **Título:** Os vespões de Deus
+- **Proposição:** As aflições diárias, enviadas pela mão do Pai, são meios simples e eficazes para destruir o pecado remanescente.
+
+1. **Os vespões de Canaã** (v. 20) — um meio simples e natural.
+   - Não foi trombeta nem milagre brilhante, mas insetos que tiraram o inimigo dos esconderijos.
+2. **Os vespões de cada crente** — cada um tem o seu.
+   - Na família (o filho vivo que peca é cruz mais pesada que o filho sepultado), no quarto, nos negócios, no corpo.
+   - "O coração conhece a sua própria amargura": não há cristão sem vespão.
+3. **Para que servem** — o propósito de Deus.
+   - Levam à oração e às promessas, que ficam mais doces.
+   - Trazem à tona o pecado escondido: o orgulho de manhã e a irritação à mesa à noite.
+   - Tornam o crente humilde e compassivo; os mais amáveis são os que mais sofreram.
+4. **Vêm de Deus e apontam o pecado** — "o Senhor teu Deus mandará".
+   - Muitas vezes o castigo tem o rosto do pecado: filho desobediente, servo preguiçoso, língua que fere.
+   - Deus jurou não deixar os seus e os fará perfeitos.
+
+**Aplicações**
+- **Para a vida pessoal:** diante do problema que pica hoje, ore como Jó: "faze-me saber por que contendes comigo", e procure o pecado parecido com ele.
+- **Para a família:** a cruz viva dentro de casa deve levar aos pés do Pai, não à amargura.
+- **Para a igreja:** quem foi caluniado ou desprezado no serviço examine se também não falou mal ou pensou mal dos irmãos.
+- **Apelo:** quem não é salvo será só atormentado pelas vespas; peça que a graça mude seu coração para que as provações o levem a Deus.
+
+**Frase:** "Todos os problemas do mundo não colocam o pecado no cristão, mas o trazem à tona."
+
+---
+
 ### Deuteronômio 8:3 — Nem só de pão (sermão 418)
 
 *[Nem só de Pão Viverá o Homem - Deuteronômio 8:3 | Charles Spurgeon | Sermão 418](https://www.youtube.com/watch?v=91RBAFscSkY) · 51:38 · Sermão nº 418 (número dado pelo canal; confira)*
@@ -3273,6 +3569,65 @@
 
 ---
 
+### Deuteronômio 8:3 — Não só de pão viverá o homem
+
+*[Tua mente tem fome de que? | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=HFlKAJcIK18) · 23:55 · o sermão anuncia três pontos (a palavra, o uso dela, cada palavra), mas o vídeo desenvolve sobretudo o primeiro*
+
+**Ideia central:** A vida, do corpo e da alma, depende de Deus e da sua palavra, e não do pão em si; por isso devemos viver de toda palavra que sai da boca dele.
+
+**Esboço homilético**
+- **Título:** A espada que venceu no deserto
+- **Proposição:** Quem sustenta a vida é Deus, pela sua palavra; e a alma só se alimenta da palavra que sai da boca dele.
+
+1. **A tentação de Cristo** (Mt 4:3-4) — o diabo sugere que Deus o abandonou e que ele se ajude sozinho.
+   - Jesus tira o texto como espada da bainha; não há outra igual (1Sm 21:9).
+2. **O sustento da vida depende de Deus** — o pão nutrir corpo e alma é um milagre contínuo.
+   - Usar os meios (comer, tomar remédio) sem pensar que o poder está neles.
+   - Os corvos, a viúva de Sarepta, o maná, a água da rocha, o juiz cuja esposa alimentava o condenado.
+3. **O que é a palavra de Deus** — sua vontade em ação ("haja luz"), a expressão da sua verdade e fidelidade.
+   - A revelação de si mesmo: Cristo é o Verbo, Deus falando (Jo 1:1, 14).
+4. **Palavra que sai da boca de Deus** — recebê-la sempre fresca, como o maná de cada manhã.
+   - Inspirada até o til no original; quem disputa com ela não se alimenta dela.
+
+**Aplicações**
+- **Para a vida pessoal:** na falta, não estender a mão para o pecado; confiar em Deus pelos meios que ele dá, e ler cada texto como se o Pai falasse agora ao coração.
+- **Para a igreja:** usar contra o tentador a mesma arma de Cristo: a palavra de Deus, crida por inteiro, de Gênesis a Apocalipse.
+- **Apelo:** a alma que habita com Deus não se satisfaz com outra coisa senão a palavra dele; alimente-se dela.
+
+**Frase:** "Seria melhor para nós morrer do que viver pecando."
+
+---
+
+### Deuteronômio 8:3 — Viver de toda a palavra de Deus
+
+*[Como tua mente fica limpa | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=kzKGmVfvrEs) · 24:47 · continuação do vídeo "Tua mente tem fome de que?": o uso da palavra e a sua adaptação à alma*
+
+**Ideia central:** A palavra de Deus não foi dada para enfeitar, brigar ou especular, mas para viver dela inteira: doutrina, preceito, promessa, história, profecia e repreensão.
+
+**Esboço homilético**
+- **Título:** Como o esquilo na faia
+- **Proposição:** Devemos viver de toda palavra que sai da boca de Deus, porque cada parte dela alimenta a alma.
+
+1. **O uso da palavra: viver dela** — como o esquilo vive da faia: casa, alimento e tudo.
+   - Não só entreter-se com ela, nem usá-la como o tapete que o cachorro agita para brigar.
+   - Não fazer dela telescópio para especulações proféticas que dão em nada.
+2. **Pela palavra vivemos do começo ao fim** — por ela fomos criados, nascemos de novo e somos santificados (Jo 17:17).
+   - A cura da mornidão é cear com Cristo (Ap 3:20); não voltar das promessas para as obras (Gl 4).
+3. **Toda a palavra: uma dieta completa** — a doutrina é pó de diamante; até a eleição converte pecadores.
+   - Os preceitos: mais desejáveis do que o ouro (Sl 19:10).
+   - As promessas: um talão de cheques no banco da graça.
+4. **Histórias, profecias e advertências** — as histórias são quadros em ação; Müller lia também o que não entendia.
+   - O sermão que aflige pode servir mais do que o que agrada; às vezes basta molhar a vara no mel, como Jônatas.
+
+**Aplicações**
+- **Para a vida pessoal:** ler a Bíblia para comer, não para discutir; buscar as promessas certas para cada aflição e meditar num texto até achar o mel.
+- **Para a igreja:** pregar e crer em tudo o que está na palavra, doutrina e dever, sem medo de ser chamado de legalista.
+- **Apelo:** procure a vida na palavra; olhe para Cristo, para onde Deus olha: "vendo eu o sangue, passarei por cima de vós" (Êx 12:13).
+
+**Frase:** "O pior instrumento com que podem derrubar um homem é a Bíblia."
+
+---
+
 ### Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
 
 *[Eleição, Santidade e Libertinagem | Deuteronômio 10:14-16 | C. H. Spurgeon | Sermão 303](https://www.youtube.com/watch?v=SiNOJOffkOM) · 50:04 · Sermão nº 303 (número dado pelo canal; confira)*
@@ -3525,6 +3880,65 @@
 - **Apelo:** quem pensa estar de pé, cuide para não cair; confie na força do Altíssimo.
 
 **Frase:** "Quanto mais velhos os cristãos ficam, menos eles se tornam em sua própria estimativa."
+
+---
+
+### Deuteronômio 33:25 — Conhecer a própria fraqueza
+
+*[Você precisa conhecer tua grande fraqueza | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=hSxW5Cyl4SU) · 20:43*
+
+**Ideia central:** Só quem desce ao fundo da própria fraqueza enxerga o brilho da promessa "como os teus dias, assim será a tua força".
+
+**Esboço homilético**
+- **Título:** A estrela que só se vê à noite
+- **Proposição:** Nossa fraqueza abre espaço para Deus mostrar a sua força, e por isso precisamos conhecê-la.
+
+1. **A noite e o inverno revelam belezas** — Sem a noite não veríamos as estrelas; sem o inverno, a neve.
+   - Nossos pecados abrem espaço para um Salvador; nossa fraqueza, para uma promessa.
+   - O autossuficiente não entende esta promessa; ela se vê do fundo do poço.
+2. **Fraqueza no dever** — Ao cumprir a ordem de Deus sentimos as mãos pesadas.
+   - O próprio pregador a sente ao preparar e ao pregar: "sem mim nada podeis fazer".
+3. **Fraqueza no sofrimento** — Uma coisa é olhar a fornalha, outra é estar nela.
+4. **Fraqueza no progresso** — Ao querer mais fé e amor, Deus nos faz crescer para baixo.
+5. **Fraqueza na tentação** — A árvore firme caiu numa noite de vento.
+   - Todos temos um calcanhar de Aquiles e uma passagem secreta que Satanás conhece, como Dalila com Sansão.
+
+**Aplicações**
+- **Para a vida pessoal:** Descubra o seu ponto fraco e vista toda a armadura de Deus, sem deixar nenhuma junta exposta.
+- **Para a igreja:** Pregadores e obreiros confessem que dependem de Deus em cada tarefa, até ao dar um copo d'água.
+- **Apelo:** Quanto mais velho o cristão, menor ele se vê; confie inteiramente na força de Deus.
+
+**Frase:** "Não amamos as noites, mas amamos as estrelas."
+
+---
+
+### Deuteronômio 33:25 — Como os teus dias, assim a tua força
+
+*[Como ter o poder que você precisa | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=OZqEarmzY3Y) · 26:07*
+
+**Ideia central:** Deus garante ao seu povo força na medida exata de cada dia, nem mais nem menos, até a morte, a ressurreição e a visão de sua face.
+
+**Esboço homilético**
+- **Título:** Força para cada dia
+- **Proposição:** A promessa de Deuteronômio 33:25 é garantida, limitada, ampla, variável e duradoura.
+
+1. **Uma promessa garantida** — No banco do céu há ouro de sobra para pagar cada promessa.
+   - O Deus que fez as estrelas, dividiu o mar e venceu Faraó não falhará por falta de força.
+2. **Uma promessa limitada** — Força como os nossos dias, não como os desejos nem os medos.
+   - Deus não dá força para se exibir nem para os problemas que fabricamos.
+   - A graça de segunda-feira vem na segunda de manhã, não no sábado.
+3. **Uma promessa ampla** — Em dias grandes, como o de Jó, a graça cresce junto com a dor.
+   - Lutero entrou em Worms sem tremer; Deus pode fazer o mesmo por você.
+4. **Uma promessa que se adapta e dura** — Para o sol, a tempestade, os ladrões, os rios e o fogo.
+   - Vale no Jordão, na ressurreição, no juízo e diante da face de Deus.
+5. **O outro lado** — Para quem está sem Deus, a força diminui enquanto os dias pesam mais.
+
+**Aplicações**
+- **Para a vida pessoal:** Não peça a graça de amanhã hoje; viva um dia de cada vez com a força que Deus dá.
+- **Para a igreja:** O pregador doente que recebeu força para pregar mostra que o dever vem acompanhado de força.
+- **Apelo:** Ao jovem tímido, avance sem medo; ao que está sem Deus: o que você fará nas águas do Jordão?
+
+**Frase:** "O leito da graça nunca é mais curto do que um homem pode se esticar sobre ele."
 
 ---
 
