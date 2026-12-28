@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Pentateuco
 
-*119 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*123 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -39,6 +39,7 @@
 - Gênesis 15:11 — Enxotando as aves do sacrifício
 - Gênesis 17:1-2 — Anda diante de mim e sê perfeito
 - Gênesis 17:21 — Isaque, o filho da promessa, e a mente em paz
+- Gênesis 19:1 — Anjos em Sodoma
 - Gênesis 19:15 — Os anjos apressaram Ló
 - Gênesis 19:20 — "Não é pequena?": a mentira do pecado pequeno
 - Gênesis 19:20 — "Não é apenas um pequeno?"
@@ -102,7 +103,9 @@
 - Números 32:23 — O pecado de não fazer nada
 - Deuteronômio 7:19-20 — Os vespões que Deus envia
 - Deuteronômio 7:19 — A conquista da Canaã interior
+- Deuteronômio 7:19-20 — Nenhum pecado deve ser poupado
 - Deuteronômio 7:20 — O Senhor mandará vespões
+- Deuteronômio 7:20 — Os pecados que se escondem
 - Deuteronômio 8:3 — Nem só de pão (sermão 418)
 - Deuteronômio 8:3 — Vivendo de toda palavra de Deus (sermão 2577)
 - Deuteronômio 8:3 — Não só de pão viverá o homem
@@ -115,6 +118,7 @@
 - Deuteronômio 8:3 — Não só de pão viverá o homem
 - Deuteronômio 8:3 — Viver de toda a palavra de Deus
 - Deuteronômio 10:14-16 — Eleição, santidade e libertinagem
+- Deuteronômio 26:4 — A oferta das primícias
 - Deuteronômio 32:2 — Como a chuva miúda sobre a erva tenra
 - Deuteronômio 32:5 — A marca dos filhos de Deus
 - Deuteronômio 32:9 — A porção do Senhor é o seu povo
@@ -1203,6 +1207,37 @@
 - **Apelo:** a nossa esperança está na promessa de um Deus que não pode mentir.
 
 **Frase:** "Esperanças sem perspectivas além do túmulo são janelas opacas para uma alma olhar através delas."
+
+---
+
+### Gênesis 19:1 — Anjos em Sodoma
+
+*[Anjos em Sodoma | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=Q31o_i9Lpsk) · 17:27 · a narração cita "Gênesis 19:11", mas o versículo é o 19:1 (confira)*
+
+**Ideia central:** Como os anjos foram a Sodoma buscar Ló, todo crente é enviado aos lugares mais perdidos para avisar e persuadir os pecadores a fugir da ira.
+
+**Esboço homilético**
+- **Título:** Anjos de misericórdia em Sodoma
+- **Proposição:** Quem foi salvo deve ir aos perdidos, dizer a verdade sobre o perigo, insistir e até tomá-los pela mão.
+
+1. **Vá aonde Deus mandar** — os anjos não hesitaram em descer da pureza do céu à imundície de Sodoma.
+   - "Assim como o Pai me enviou, eu também vos envio" (Jo 20:21).
+   - Nenhum pecador é baixo demais para a nossa compaixão.
+2. **Diga com franqueza o perigo** — "o Senhor vai destruir esta cidade".
+   - Não ser mais "gentil" que Cristo, que falou do verme que não morre.
+   - "Conhecendo o temor do Senhor, persuadimos os homens" (2Co 5:11).
+3. **Insista e exorte** (v. 15-17) — os anjos sabiam que Ló seria salvo e ainda assim exortaram com urgência.
+   - A eleição não é grilhão para a evangelização; somos instrumentos para chamar os eleitos.
+4. **Tome pela mão** (v. 16) — a conversa pessoal, o livro, a carta, a oração e as lágrimas.
+   - O soldado convertido pelas lágrimas de quem distribuía folhetos.
+5. **Sejamos mensageiros da misericórdia** — os pés da misericórdia têm asas.
+
+**Aplicações**
+- **Para a vida pessoal:** escolha uma pessoa afastada de Deus e converse com ela a sós, com seriedade e amor.
+- **Para a igreja:** não deixe que a doutrina da graça vire desculpa para não persuadir; ore e trabalhe pelos perdidos.
+- **Apelo:** remir o tempo e semear junto a todas as águas, para ouvir "muito bem, servo bom e fiel" (Mt 25:21).
+
+**Frase:** "Os pés da misericórdia são alados."
 
 ---
 
@@ -3247,6 +3282,39 @@
 
 ---
 
+### Deuteronômio 7:19-20 — Nenhum pecado deve ser poupado
+
+*[Não ouse poupar este pecado | C. H. Spurgeon](https://www.youtube.com/watch?v=QzjpUh9BmW4) · 21:07*
+
+**Ideia central:** Como Israel devia expulsar todos os povos de Canaã, o crente deve guerrear, pela graça, contra todo pecado, sem trégua e sem desânimo.
+
+**Esboço homilético**
+- **Título:** A conquista de Canaã dentro de nós
+- **Proposição:** Cristo comprou o homem inteiro, e o pecado, que não tem direito sobre nós, deve ser expulso pouco a pouco pelo poder de Deus.
+
+1. **Cristo tem direito; o pecado tem a posse** — corpo, alma e espírito foram dados a Cristo.
+   - O pecado ainda habita em nós, com "carruagens de ferro" e cidades muradas.
+   - A nova natureza é um bebê lutando contra um velho; só vence porque o Espírito a sustenta.
+2. **Nenhuma trégua com pecado algum** — não há "jebuseus" a poupar.
+   - O mau humor e o orgulho não são "temperamento": são pecado (Nabucodonosor).
+   - "Destrua-os, ou eles o destruirão."
+3. **Não desanimar: a vitória é pela fé** — o mais fraco pecado é forte demais para nós, mas não para o sangue do Cordeiro.
+   - "Esta é a vitória que vence o mundo: a nossa fé."
+4. **Lembrar o que Deus já fez (v. 19)** — quem tirou Israel do Egito acabará a obra.
+   - A obra maior, a cruz, já foi feita; Deus não começa para não terminar.
+5. **Uma guerra para toda a vida (v. 20)** — a santificação não é instantânea.
+   - Quando o pecado é perdoado, ele vira inimigo; quem não sente luta talvez esteja morto.
+   - Até Knox lutou no fim contra a justiça própria; quanto mais santo, mais se vê o pecado.
+
+**Aplicações**
+- **Para a vida pessoal:** dar nome de pecado ao "meu jeito" (gênio forte, orgulho) e combatê-lo todos os dias, sem negociar.
+- **Para a igreja:** ensinar que a luta contra a carne é sinal de vida, e não de fracasso, encorajando os desanimados.
+- **Apelo:** seja forte e corajoso; vá ao Forte em busca de força, e Ele expulsará seus pecados até a sepultura.
+
+**Frase:** "Ele nunca começa sem a intenção de terminar."
+
+---
+
 ### Deuteronômio 7:20 — O Senhor mandará vespões
 
 *[Você sabe como Deus lida com teu pecado remanescente? | C. H. Spurgeon (1834-1892)](https://www.youtube.com/watch?v=dYCHHGs9FdI) · 21:16 · texto lido: Deuteronômio 7:19-20*
@@ -3277,6 +3345,39 @@
 - **Apelo:** quem não é salvo será só atormentado pelas vespas; peça que a graça mude seu coração para que as provações o levem a Deus.
 
 **Frase:** "Todos os problemas do mundo não colocam o pecado no cristão, mas o trazem à tona."
+
+---
+
+### Deuteronômio 7:20 — Os pecados que se escondem
+
+*[Como o pecado se esconde em você | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=WfI_nq1Ymfc) · 18:09 · o texto lido é Dt 7:19-20; o sermão se concentra no v. 20*
+
+**Ideia central:** Mesmo no crente antigo restam "cananeus" escondidos nas cavernas do coração, e é preciso vigiar e orar para descobri-los e matá-los.
+
+**Esboço homilético**
+- **Título:** Os cananeus escondidos
+- **Proposição:** Depois de longa conquista, ainda há pecados ocultos em nós, e Deus nos chama a examinar o coração com sinceridade.
+
+1. **Há pecados que ficaram escondidos (v. 20)** — como na cidade da Alma Humana de Bunyan, eles mudam de nome e se disfarçam.
+   - A cobiça se chama "prudência"; a libertinagem, "alegria".
+   - Talvez o que confessamos não seja um décimo do que cometemos.
+2. **Cinco pecados que espreitam** — mesmo nos crentes experientes.
+   - A incredulidade, que volta com uma pequena tristeza; o orgulho, que veste até trapos de mendigo.
+   - A raiva, pólvora quieta só porque não houve faísca; o descontentamento, que surgiria se Deus tomasse o que deu; a idolatria do filho, dos bens ou de si mesmo.
+3. **Por que não os vemos** — enxergamos o cisco no olho do irmão.
+   - A parcialidade por nós mesmos e a preguiça de examinar o coração.
+   - A sutileza do pecado: ao fugir de um vício, caímos no oposto.
+   - O hábito de nos comparar com os outros, como o fariseu.
+4. **O remédio: olhar para Cristo** — à luz da perfeição dele, nossas falhas aparecem.
+   - Vigiar, orar e, pela graça, mortificar o que for achado.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar "e se Deus tirasse o que me deu?" para descobrir ídolos e descontentamentos escondidos.
+- **Para a família:** a paciência só é provada quando a esposa, os filhos ou os negócios não vão bem; não confiar no bom humor de dias tranquilos.
+- **Para a igreja:** parar de se medir pelos irmãos (até o pregador cai nisso) e medir-se por Cristo.
+- **Apelo:** vigie e ore, para achar os cananeus escondidos e, pela graça de Deus, destruí-los.
+
+**Frase:** "É muito fácil ser bem-humorado quando você faz tudo do seu jeito."
 
 ---
 
@@ -3654,6 +3755,37 @@
 - **Apelo:** a eleição não é desculpa para o incrédulo; quem confiar em Cristo será salvo; beije o Filho e receba hoje a sua misericórdia.
 
 **Frase:** "Se há diferença, quem faz a diferença é o Senhor."
+
+---
+
+### Deuteronômio 26:4 — A oferta das primícias
+
+*[Vidas Vulgares | C. H. Spurgeon](https://www.youtube.com/watch?v=7BX9cyx5qE0) · 11:15 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto (segue a oferta das primícias de Dt 26 e apela com Rm 12:1); narração curta, em forma resumida*
+
+**Ideia central:** O crente não deve viver uma vida vulgar, mas entregar-se a Deus como as primícias, de boa vontade, pelas mãos de Cristo, o Sacerdote.
+
+**Esboço homilético**
+- **Título:** Sacrifício vivo, como as primícias
+- **Proposição:** Quem foi alcançado pela graça se apresenta inteiro a Deus por meio de Cristo, lembrando o que recebeu, e assim é abençoado e abençoa.
+
+1. **A oferta voluntária** (Rm 12:1) — corpo, alma e espírito pertencem a Cristo.
+   - Não basta frequentar a igreja; obras sem sinceridade serão queimadas como palha.
+   - Até comer e beber pode ser feito para a glória de Deus.
+2. **A oferta pelas mãos do sacerdote** (v. 4) — não nos oferecemos a Deus diretamente.
+   - Cristo cobre o que fazemos com seu mérito; somos aceitos no Amado.
+3. **A oferta com confissão** (v. 5) — o adorador lembrava que seu pai era um arameu errante.
+   - "Tudo vem de ti" (1 Cr 29:14): lembrar pecados perdoados, orações respondidas, livramentos.
+4. **A oferta que traz alegria e bênção** (v. 11) — dadas as primícias, toda a colheita era abençoada.
+   - O povo de Deus se torna bênção para as nações (Sl 67:1-2; Os 14:5).
+   - O avivamento começa em casa: capinar primeiro o próprio jardim.
+
+**Aplicações**
+- **Para a vida pessoal:** perguntar-se se está usando todos os dons que Deus deu e fazer o trabalho de cada dia com diligência, no temor de Deus.
+- **Para a família:** se quer a graça passando aos seus, cuide de que ela esteja primeiro em sua própria vida.
+- **Para a igreja:** pregadores e obreiros sirvam com sinceridade, não para mostrar habilidade.
+- **Apelo:** quem não é filho de Deus não tem o que oferecer, mas pode receber: creia em Cristo e viva para aquele que morreu por você.
+
+**Frase:** "Você não pode ser um doador, porém pode ser um receptor."
 
 ---
 

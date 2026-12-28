@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Jó, Provérbios, Eclesiastes e Cantares
 
-*147 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*152 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -25,6 +25,8 @@
 - Jó 9:20 — A justiça própria se condena
 - Jó 10:2 — Faze-me saber por que contendes comigo
 - Jó 10:2 — Por que Deus contende comigo?
+- Jó 10:2 — Por que Deus contende comigo?
+- Jó 10:2 — Por que o pecador que busca ainda não tem paz
 - Jó 11:16 — Esquecerás a tua miséria
 - Jó 13:22 — A santa conversa entre Deus e a alma
 - Jó 13:22 — Chama tu, e eu responderei
@@ -83,6 +85,8 @@
 - Jó 35:10 — Canções durante a noite
 - Jó 35:10 — O valor e a utilidade das canções na noite
 - Jó 35:10 — Deus, o autor das canções na noite
+- Jó 35:10 — Canções na noite
+- Jó 35:10 — Só Deus dá canções na noite
 - Jó 36:5 — Deus é grande e não despreza ninguém
 - Jó 40:3-4 — Eis que sou vil: as duas naturezas do crente
 - Jó 40:3-4 — Eis que sou vil
@@ -143,6 +147,7 @@
 - Cantares 1:4 — Um amor melhor do que o vinho
 - Cantares 1:6 — A vinha esquecida do obreiro
 - Cantares 1:12 — O nardo exala perfume quando o Rei está à mesa
+- Cantares 2:7 — Não perturbeis o Amado
 - Cantares 4:4 — A Escritura, o arsenal do crente
 - Cantares 5:6 — Quando o Amado se retira
 - Cantares 5:8 — Doente de amor por Cristo
@@ -783,6 +788,70 @@
 - **Apelo:** Procure o motivo: ele não está longe de quem busca.
 
 **Frase:** "Minha xícara doce costuma deixar amargo no paladar, e minha xícara amarga sempre deixa um sabor doce."
+
+---
+
+### Jó 10:2 — Por que Deus contende comigo?
+
+*[Como ficar firme contra toda astúcia de Satanás | C. H. Spurgeon (1834 1892)](https://www.youtube.com/watch?v=5xwAAX99EH8) · 27:47 · o vídeo traz só a primeira parte (ao santo provado); a parte anunciada ao pecador que busca não aparece*
+
+**Ideia central:** Quando Deus contende com o seu filho, não é contenda de ira, mas de amor: uma misericórdia disfarçada, com propósitos santos.
+
+**Esboço homilético**
+- **Título:** Mostra-me por que contendes comigo
+- **Proposição:** As provações do crente têm razões de amor, e procurá-las com humildade traz consolo e proveito.
+
+1. **Para mostrar o seu poder em sustentá-lo** — Deus se gloria nos filhos provados.
+   - Um verme diante do dragão, e ainda assim vence Satanás.
+   - Como em Jaboque, Deus fortalece a fé até ela prevalecer.
+2. **Para desenvolver as suas graças** — a prova revela e faz crescer.
+   - A esperança é estrela que só se vê na noite.
+   - A plantinha cresce quando o carvalho é cortado; soldados se fazem na batalha.
+3. **Por causa de um pecado escondido** — como Moisés com o filho incircunciso (Êx 4:24).
+   - O fogo faz os ratos ocultos saírem da casa.
+   - Ou para evitar um pecado futuro: o navio desviado do banco de areia.
+4. **Para nos tornar parecidos com Cristo** — comunhão com os seus sofrimentos.
+   - Não se pode ser como o Homem de dores sem dores.
+5. **Para nos humilhar** — o orgulho corre nas veias.
+   - Na tristeza vivemos mais perto de Deus; ela nos leva de volta ao Pai.
+
+**Aplicações**
+- **Para a vida pessoal:** Em vez de bisbilhotar os segredos de Deus por curiosidade, examinar o coração e escolher, com a luz do Espírito, a resposta que serve ao seu caso; procurar e abandonar o pecado escondido.
+- **Apelo:** Procure o motivo, que não está longe, e descanse no amor de quem o prova.
+
+**Frase:** "Minha xícara amarga sempre deixa um sabor doce na boca."
+
+---
+
+### Jó 10:2 — Por que o pecador que busca ainda não tem paz
+
+*[Como lutar e agonizar em oração | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=GM8tefB8gTg) · 15:35 · continuação do sermão sobre Jó 10:2: a parte dirigida ao pecador que busca*
+
+**Ideia central:** Quando quem busca a Cristo ainda não encontra paz, Deus contende com ele por amor, para levá-lo inteiro à cruz.
+
+**Esboço homilético**
+- **Título:** Quando a porta parece fechada
+- **Proposição:** A demora da paz tem razões, e todas apontam para o Cristo crucificado.
+
+1. **Você ainda não está totalmente desperto** — o Médico abre a ferida antes de curá-la.
+   - Ele mostra a pobreza antes de enriquecer.
+   - Arranca a justiça própria antes de vestir com a sua justiça.
+2. **Deus testa a sua seriedade** — muitos voltam no primeiro trecho de lama.
+   - "Ainda que ele me mate, nele confiarei."
+   - Lutar e agonizar em oração, decidido a ter Cristo ou perecer buscando.
+3. **Você está abrigando algum pecado** — a alma e o pecado precisam se separar.
+   - Companhias, frivolidades, ídolos queridos.
+   - Como a carga jogada ao mar, o pecado abandonado alivia o navio.
+4. **Você não entendeu o plano da salvação** — a salvação vem inteira de Jesus.
+   - Olhar para o Getsêmani, o pretório e a cruz.
+   - A fé não vem do esforço de acreditar, mas de contemplar Cristo; Spurgeon conta como creu olhando para ele.
+
+**Aplicações**
+- **Para a vida pessoal:** Ir para o quarto, imaginar Cristo morrendo na cruz e deixar que o olhar dele derreta o coração; abandonar o pecado que se tolera.
+- **Para a igreja:** Os pregadores não devem pôr nada na frente do Calvário, nem o senso de necessidade do pecador como cerca ao redor da cruz.
+- **Apelo:** Venha e veja: o Filho do Homem veio buscar e salvar o perdido; confie nele.
+
+**Frase:** "Sua alma nunca será uma só até que você e seus pecados sejam dois."
 
 ---
 
@@ -2650,6 +2719,70 @@
 
 ---
 
+### Jó 35:10 — Canções na noite
+
+*[Cantando na noite da alma | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=CRlO5u4ARbg) · 40:55*
+
+**Ideia central:** Deus, o nosso Criador, dá canções na noite da alma, e cantar no escuro é a prova mais forte da fé e do evangelho.
+
+**Esboço homilético**
+- **Título:** O Deus que dá canções na noite
+- **Proposição:** Na noite da aflição, o crente tem do que cantar, e o seu canto honra a Deus e anima os outros.
+
+1. **O assunto das canções da noite** — passado, presente e futuro.
+   - O dia que passou: o amor eletivo, a aliança, a hora da conversão, os marcos da misericórdia; ou o que Deus fez por outros (Jó, Jonas).
+   - A própria noite: não fomos consumidos; ela poderia ser mais escura; sempre há uma estrela.
+   - O amanhã: a vinda do Senhor e o céu prometido.
+2. **As excelências dessas canções** — por que valem mais.
+   - São dadas só por Deus e duram até a morte e além.
+   - Provam fé, coragem e amor verdadeiro a Cristo.
+3. **A utilidade de cantar na noite** — para quem canta e para quem ouve.
+   - Anima o coração; o diabo não suporta o nosso cântico.
+   - Agrada a Deus e consola companheiros, como o peregrino que ouviu o Salmo 23 no vale.
+   - É a melhor prova do evangelho diante do mundo.
+4. **A noite sem canção** — o lamento eterno de quem não está em Cristo.
+   - Crê no Senhor Jesus e serás salvo.
+
+**Aplicações**
+- **Para a vida pessoal:** Abrir o "diário" da memória e contar as misericórdias; agradecer por uma estrela, e Deus mostrará duas.
+- **Para a família:** Descer do quarto com o rosto alegre, depois de olhar para Deus; na doença, mostrar ao vizinho a paz de quem aceita a vontade do Pai.
+- **Para a igreja:** Mais do que discutir, provar o evangelho com uma vida que canta na prova.
+- **Apelo:** Olhe para Cristo na cruz; ninguém que veio a ele foi mandado embora vazio.
+
+**Frase:** "Lembre-se de que não há noite que não tenha amanhã."
+
+---
+
+### Jó 35:10 — Só Deus dá canções na noite
+
+*[Como cantar na aflição, angústia e ansiedade | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=kijUrUheqJ4) · 16:53 · primeira parte do sermão sobre Jó 35:10 (a fonte das canções); o assunto, a excelência e o uso estão no vídeo "Cantando na noite da alma"*
+
+**Ideia central:** A grande causa da angústia do crente é olhar para todos os lados e esquecer de perguntar: "Onde está Deus, meu Criador, que dá canções na noite?"
+
+**Esboço homilético**
+- **Título:** Onde está Deus, que dá canções na noite?
+- **Proposição:** Toda pessoa tem as suas noites, mas só Deus pode pôr um cântico no coração do crente no escuro.
+
+1. **A pergunta esquecida** — o diagnóstico de Eliú.
+   - Na aflição olhamos para a direita e a esquerda, e não para os montes de onde vem o socorro.
+2. **O homem tem as suas noites** — como o mundo tem a sua.
+   - A noite é bênção de descanso, mas também tempo de medo.
+   - Noites de tristeza, perseguição, dúvida, ansiedade e ignorância.
+3. **A fonte das canções da noite: Deus** — ninguém canta no escuro por si.
+   - Qualquer um canta de dia; Habacuque cantou quando a figueira não floresceu.
+   - Cantar depois do Mar Vermelho é fácil; difícil é cantar antes.
+4. **Por que só Deus as dá** — duas razões.
+   - Na noite, Deus é o único assunto: secam as cisternas e bebemos só da fonte.
+   - Só ele inspira: os consoladores não arrancam uma canção, mas uma palavra dele faz o coração cantar.
+
+**Aplicações**
+- **Para a vida pessoal:** Não tentar forçar o coração a ficar alegre; ir ao Criador e pedir que ele derrame alegria, como se põe água na bomba seca; viver de uma só promessa, martelada em folha de ouro.
+- **Apelo:** Venha a Cristo, cansado e aflito, e ele dará descanso e paz.
+
+**Frase:** "Uma palavra de Deus é como uma moeda de ouro, e o cristão é o batedor de ouro."
+
+---
+
 ### Jó 36:5 — Deus é grande e não despreza ninguém
 
 *[Os Esquecidos Que Deus Escolheu - Jó 36:5 | Charles Spurgeon | Sermão nº 1379](https://www.youtube.com/watch?v=gv1FlEkx4s4) · 48:03 · Sermão nº 1379 (número dado pelo canal; confira)*
@@ -4496,6 +4629,39 @@ Não é sermão de Spurgeon: a narração é a quarta parte de uma série sobre 
 - **Apelo:** quem nunca teve comunhão com Cristo, prove e veja que o Senhor é bom; confie nele e viva.
 
 **Frase:** "Se Jesus vier a vocês, imediatamente estarão tão cheios de vida quanto os serafins."
+
+---
+
+### Cantares 2:7 — Não perturbeis o Amado
+
+*[Você desfruta Jesus? | C. H. Spurgeon](https://www.youtube.com/watch?v=b5GuPftY558) · 18:40*
+
+**Ideia central:** A comunhão com Jesus é tão bela, inocente, amorosa e delicada que o crente deve guardá-la com zelo, para que nada afaste o Amado.
+
+**Esboço homilético**
+- **Título:** Pelas gazelas e cervas do campo
+- **Proposição:** A esposa conjura as amigas pelas gazelas porque a comunhão com Cristo é preciosa demais para ser interrompida por coisa alguma.
+
+1. **A beleza da comunhão** — nada na natureza é mais belo que uma alma em comunhão com Deus.
+   - João reclinado no peito de Jesus; Maria a seus pés.
+   - Nem preocupações, nem pecado, nem ninharias devem perturbar esse repouso.
+2. **A inocência do Amado** — como as gazelas, ele é inofensivo e manso.
+   - Ofereceu as costas aos que o feriam e orou pelos inimigos.
+   - Quem comunga com ele não ofende ninguém; até o mundo deveria respeitar.
+3. **O amor** — as gazelas eram símbolo do amor (Pv 5:19).
+   - O amor de Cristo supera o de mulher; muitas águas não o apagam.
+   - Não invadir com conversas vazias o lugar onde uma alma se deleita no Senhor.
+4. **A sensibilidade delicada** — a gazela foge ao menor ruído.
+   - O Senhor é zeloso e se retira quando o pecado o entristece.
+   - Quanto mais amado, mais vigilante: "a quem muito é dado, muito será pedido".
+
+**Aplicações**
+- **Para a vida pessoal:** vigiar pensamentos, palavras e atos que esfriam a comunhão; desejar andar com Deus como Enoque, a vida inteira.
+- **Para a família:** não tolerar em casa nem nas amizades o que leve ao erro e entristeça o Senhor.
+- **Para a igreja:** tratar com respeito, sem crítica dura nem riso vulgar, quem está em comunhão sincera com Cristo.
+- **Apelo:** quem não conhece este segredo precisa primeiro receber Jesus como Salvador; a fé confia antes que o amor abrace.
+
+**Frase:** "A fé deve confiar nele antes que o amor possa abraçá-lo."
 
 ---
 

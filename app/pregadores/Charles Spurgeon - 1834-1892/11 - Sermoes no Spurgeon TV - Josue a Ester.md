@@ -1,6 +1,6 @@
 # Sermões no Spurgeon TV: Josué a Ester
 
-*98 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
+*104 sermões de C. H. Spurgeon, narrados em português pelo canal [Spurgeon TV](https://www.youtube.com/@Spurgeontv). Cada um traz a ideia central, o **esboço homilético** na divisão que o próprio Spurgeon usou e as **aplicações**. Feitos a partir das legendas automáticas: as frases são da narração em português do canal (uma tradução/adaptação), não a redação original de Spurgeon; confira no vídeo antes de citar. Os números dos sermões vêm do canal ou da narração: confira. A transcrição completa fica só no painel privado.*
 
 *Em ordem de livro, capítulo e versículo.*
 
@@ -15,6 +15,7 @@
 - Josué 1:7 — A essência da verdadeira obediência
 - Josué 1:7 — Coragem para obedecer
 - Josué 1:7 — Nem para a direita nem para a esquerda
+- Josué 1:7 — Não racionalize o seu medo
 - Josué 1:8 — Por que conheço tanto e não mudo
 - Josué 17:18 — Expulsarás os cananeus, ainda que tenham carros de ferro
 - Josué 23:10 — Alargamos as portas e o mundo entrou
@@ -34,6 +35,7 @@
 - Rute 1:16 — O teu Deus é o meu Deus
 - 1 Samuel 1:15 — Ana, mulher atribulada de espírito
 - 1 Samuel 3:9 — Fala, Senhor, pois o teu servo ouve
+- 1 Samuel 3:9 — Fala, Senhor, porque o teu servo ouve
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 7:12 — Ebenézer: até aqui nos ajudou o Senhor
 - 1 Samuel 12:23 — Longe de mim deixar de orar por vós
@@ -69,10 +71,13 @@
 - 1 Reis 17:16 — A farinha que não se acabou: o amor soberano de Deus
 - 1 Reis 19:12-13 — A voz mansa e suave
 - 1 Reis 22:14 — O que o Senhor me disser, isso falarei
+- 1 Reis 22:14 — Mutiladores do evangelho
 - 2 Reis 4:3 — Vasos vazios, e não poucos
 - 2 Reis 4:26 — A salvação das crianças
 - 2 Reis 4:35 — O menino espirrou sete vezes
 - 2 Reis 5:12 — O senhor Questionamento Maligno
+- 2 Reis 5:12 — O senhor Questionamento Maligno
+- 2 Reis 5:12 — A família, a escola e o caráter do Questionamento Maligno
 - 2 Reis 5:13 — Lava-te e ficarás limpo
 - 2 Reis 5:21 — Está tudo bem?
 - 2 Reis 6:17 — Senhor, abre-lhe os olhos
@@ -86,6 +91,7 @@
 - 2 Reis 17:41 — Temiam ao Senhor, mas serviam aos seus ídolos
 - 2 Reis 18:4-5 — Neustã: quebrando a serpente de bronze
 - 2 Reis 20:12-13 — O pecado de Ezequias diante dos babilônios
+- 1 Crônicas 4:10 — Se me abençoares muitíssimo
 - 1 Crônicas 13:8 — O fracasso, o temor e a alegria de Davi
 - 1 Crônicas 15:13 — A rotura por não buscar a Deus segundo a sua ordem
 - 2 Crônicas 6:28-30 — A oração e a nossa dor secreta
@@ -401,6 +407,38 @@
 - **Apelo:** corramos todos os riscos por Cristo, com a consciência em paz.
 
 **Frase:** "Não é cristão aquele que não pode perder sua vida por Cristo."
+
+---
+
+### Josué 1:7 — Não racionalize o seu medo
+
+*[Não racionalize teu medo | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=myNp88U79lE) · 16:50*
+
+**Ideia central:** As promessas de Deus não são sofá para a preguiça, mas cinto para a obediência corajosa e minuciosa.
+
+**Esboço homilético**
+- **Título:** Esforça-te e tem bom ânimo para obedecer
+- **Proposição:** A maior proeza da vida cristã é obedecer a Cristo em tudo, e isso exige coragem.
+
+1. **A promessa não dispensa o esforço** — Deus prometeu a terra, mas Josué tinha de lutar.
+   - Usar os decretos de Deus como desculpa para não servir é coisa de farsante.
+2. **Obedecer exige coragem** — o mundo chama a rebeldia de liberdade.
+   - A sentinela que barrou o próprio imperador foi honrada como herói.
+   - Perseverar na obediência a vida inteira pode exigir mais coragem que o martírio.
+3. **A coragem de Josué foi provada**
+   - Pelas dificuldades: cidades muradas e carros de ferro.
+   - Pelos inimigos que a obediência levantou.
+   - Pela duração: uma batalha atrás da outra, a vida toda, como a vida do cristão.
+4. **A obediência está nos detalhes** — "cuidando de fazer conforme toda a lei".
+   - Adam Clarke recusou esticar o tecido para enganar o freguês.
+   - O puritano: "Minha consciência pertence a Deus."
+
+**Aplicações**
+- **Para a vida pessoal:** no trabalho e nos negócios, diga "não posso fazer isso" ao que é desonesto, mesmo perdendo o emprego ou o amigo.
+- **Para a família:** o marido cristão precisa de coragem diante da esposa e dos filhos ainda não salvos; a criança, na escola.
+- **Apelo:** seja corajoso para fazer tudo o que Jesus mandar, ainda que os homens o chamem de tolo.
+
+**Frase:** "Faça o que é certo, mesmo que o céu despenque sobre a sua cabeça."
 
 ---
 
@@ -993,6 +1031,40 @@ Não parece um sermão de Spurgeon: é um texto moderno contra a igreja que busc
 - **Apelo:** ninguém além de Jesus: olhe para fora de si, das cerimônias e dos homens, para as feridas do Mestre, e confie só nele.
 
 **Frase:** "Uma onça de obediência vale mais que uma tonelada de aprendizado."
+
+---
+
+### 1 Samuel 3:9 — Fala, Senhor, porque o teu servo ouve
+
+*[A Oração que transforma nossa família | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=JhcYjBC-M-k) · 16:48*
+
+**Ideia central:** A primeira oração de Samuel ensina os pais a criar filhos que ouçam a voz de Deus e lhe obedeçam, com verdade e sem fingimento.
+
+**Esboço homilético**
+- **Título:** A oração de uma criança
+- **Proposição:** Deus pode chamar as crianças cedo, e os pais devem prepará-las para ouvir e responder com sinceridade.
+
+1. **O contraste de Eli** — cuidou do filho de Ana e perdeu os próprios.
+   - Hofni e Fineias desonraram o tabernáculo.
+   - Guardar as vinhas dos outros e não a própria é um alerta para quem cuida de almas.
+2. **A mãe de Samuel** — Ana orou, recebeu e consagrou o filho ao Senhor.
+   - Os pais piedosos dedicam os filhos a Deus desde cedo.
+   - Vale reunir os amigos em casa para orar quando nasce uma criança.
+3. **A criança obediente** — Samuel correu três vezes a Eli.
+   - Ainda não sabia que era Deus, mas já tinha o hábito de obedecer.
+   - Um grama de obediência vale mais que uma tonelada de conhecimento.
+4. **A primeira oração** — curta, mas completa.
+   - Melhor explicar o que é orar e deixar a criança pedir com suas palavras do que decorar fórmulas.
+   - Nunca pôr na boca da criança algo que não seja verdade nem levá-la à ceia sem sinal da graça.
+   - Ore com cada filho separadamente, como a mãe de John Angell James, e creia na conversão das crianças.
+
+**Aplicações**
+- **Para a vida pessoal:** quando a Palavra for pregada, diga com Samuel: "Fala, Senhor".
+- **Para a família:** junte os filhos ao redor dos joelhos, explique a oração, ouça as palavras deles e cobre a verdade até nas pequenas histórias do dia.
+- **Para a igreja:** espere e receba os "Samuéis" que professam a fé aos 12, 13 ou 14 anos; a pregação é também para os pequenos.
+- **Apelo:** meninos e meninas, o Senhor os chama; confiem em Jesus cedo, porque a graça precoce muitas vezes se torna graça eminente.
+
+**Frase:** "Um grama de obediência é melhor do que uma tonelada de aprendizado."
 
 ---
 
@@ -2107,6 +2179,39 @@ Introdução: Elias abatido; Deus o restaura primeiro com sono e comida, depois 
 
 ---
 
+### 1 Reis 22:14 — Mutiladores do evangelho
+
+*[Mutiladores do Evangelho | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=QY6-kSidsS4) · 28:38 · versículo-chave escolhido pela ficha; o sermão não anuncia o texto (cita Micaías como o espírito do pregador)*
+
+**Ideia central:** Há verdade e há mentira; o pregador não fabrica a mensagem, repete o que Deus disse, com decisão, na vida e no púlpito.
+
+**Esboço homilético**
+- **Título:** O que o Senhor me disser, isso falarei
+- **Proposição:** Numa época de dúvida, o servo de Deus deve ser decidido pela verdade revelada.
+
+1. **Sobre o que devemos ser decididos** — algumas coisas são verdadeiras, e o contrário delas é falso.
+   - Deus, a Bíblia inspirada e infalível, a Trindade e a expiação pelo sangue.
+   - O Espírito, o novo nascimento (Jo 3:7), o mal do pecado e o castigo eterno (Mt 25:46).
+   - A salvação pela graça e a justificação pela fé.
+2. **Somos mensageiros, não autores** — o servo repete a mensagem do senhor palavra por palavra.
+3. **Como mostrar a decisão**
+   - No tom: como Lutero, a fé saindo pelos lábios.
+   - Na vida diária e nos sacrifícios: comprar a verdade a qualquer preço e não vendê-la por preço nenhum.
+   - No zelo constante, sem repetir quatro doutrinas como realejo.
+4. **Como fortalecer a decisão** — pela experiência da verdade na própria alma.
+   - "Creio na eleição porque, se Deus não me tivesse escolhido, eu nunca o teria escolhido."
+   - Quem provou o mel não se abala quando dizem que ele não é doce.
+5. **Por que ser decidido hoje** — porque esta é uma era de dúvida.
+
+**Aplicações**
+- **Para a vida pessoal:** que a sua vida confirme o que você crê; a multidão aceita a prática e rejeita a pregação que a contradiz.
+- **Para a igreja:** pregadores e professores devem ensinar os pontos essenciais sem gaguejar e sem pedir desculpas.
+- **Apelo:** volte à raiz da verdade e permaneça firme no que Deus revelou, olhando para a cabeça coroada de espinhos.
+
+**Frase:** "Estamos determinados a comprar a verdade a qualquer preço e não vendê-la por preço nenhum."
+
+---
+
 ### 2 Reis 4:3 — Vasos vazios, e não poucos
 
 *[Vasos Vazios | 2 Reis 4:3 | C. H. Spurgeon | Sermão 2063](https://www.youtube.com/watch?v=lmcT7CYWwe8) · 49:39 · Sermão nº 2063 (número dado pelo canal; confira)*
@@ -2240,6 +2345,68 @@ Introdução (v. 1-7): bons homens morrem pobres; leve o problema primeiro a Jes
 - **Apelo:** acabe com suas perguntas na cruz de Cristo; um olhar para ele salva agora e para sempre.
 
 **Frase:** "Cabia a ele obedecer, não questionar."
+
+---
+
+### 2 Reis 5:12 — O senhor Questionamento Maligno
+
+*[O Sr. Questionamento maligno e tua mente | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=pxLDCz7aSJk) · 21:31 · a narração diz "5:22", mas o texto lido é o v. 12*
+
+**Ideia central:** O orgulho e o questionamento incrédulo afastam as almas da salvação; diante da ordem de Deus, o dever é obedecer, não discutir.
+
+**Esboço homilético**
+- **Título:** Abana e Farpar, ou o Jordão?
+- **Proposição:** Como Naamã, muitos perdem a cura porque fazem perguntas que só servem de travesseiro para continuar no pecado.
+
+1. **Dois aliados de Satanás** — o senhor Orgulhoso ("eu pensava que o profeta viria a mim") e o senhor Questionamento Maligno.
+   - Os dez mandamentos são canhões contra o orgulho e a justiça própria.
+   - Naamã discute a virtude da água e os rios de Damasco, quando só precisava obedecer.
+2. **Como reconhecê-lo** — ele se apresenta como "Investigação Honesta"; conhece-se pelas palavras.
+   - Ouvindo o calvinista: "se sou eleito, serei salvo; não preciso fazer nada".
+   - Ouvindo o arminiano: "Deus é tão misericordioso; deixo para o leito de morte".
+3. **Suas outras desculpas** — "os cristãos estão divididos", "não são melhores que os outros", "são tristes demais".
+   - Ataca a raiz: chama a expiação de ridícula e transforma cada doutrina em pretexto.
+   - Enquanto se discute, o tempo passa e a morte se aproxima.
+4. **Ele entra até na casa marcada com sangue** — também questiona as promessas no coração do crente e do pregador.
+   - Resposta: quem é o finito para perguntar ao Infinito onde está o seu poder?
+
+**Aplicações**
+- **Para a vida pessoal:** quando uma pergunta só serve para adiar a obediência, chamá-la pelo nome e levá-la a Deus em oração.
+- **Para a igreja:** pregar a doutrina para produzir convicção e obediência, não debates sobre ortodoxia.
+- **Apelo:** pare de questionar à beira da sepultura; lave-se no Jordão que Deus indicou, o sangue de Cristo, e fique limpo.
+
+**Frase:** "Era seu dever obedecer, não questionar."
+
+---
+
+### 2 Reis 5:12 — A família, a escola e o caráter do Questionamento Maligno
+
+*[O Sr. Questionamento maligno e o humanismo secular | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=VP32yaJQu3Y) · 20:30 · a narração diz "5:22", mas o texto lido é o v. 12; continuação do vídeo anterior sobre o mesmo texto*
+
+**Ideia central:** As dúvidas que afastam de Cristo não nascem da razão honesta, mas da razão caída casada com o amor ao pecado.
+
+**Esboço homilético**
+- **Título:** Quem é o senhor Questionamento Maligno
+- **Proposição:** Desmascarando a origem, a formação e o modo de falar do questionamento incrédulo, o pecador fica sem desculpas para não obedecer a Deus.
+
+1. **Sua linhagem** — filho da Razão Humana depois da queda, casada com o Pecado.
+   - A razão caída chama trevas de luz; só iluminada pelo Espírito julga com retidão.
+   - É o amor ao pecado que procura dúvidas para ganhar tempo.
+2. **Sua escola** — educado pela Sabedoria do Mundo no livro dos "princípios humanos".
+   - Vai de mal a pior, até questionar Deus, a alma, a Bíblia e a divindade de Cristo.
+3. **Seu caráter, pelas palavras** — usa nas coisas espirituais uma lógica que nunca usaria nos negócios.
+   - Não deixa de semear nem de procurar o médico por causa do decreto de Deus.
+   - Mede o Deus infinito com régua de homem e trata as promessas como papel de velhaco.
+4. **Seus argumentos** — tira regras das exceções: um hipócrita, logo nenhum cristão é verdadeiro.
+   - Nota falsa só circula porque existe a verdadeira.
+   - Tira conclusões dos próprios desejos: quando a conclusão agrada à carne, desconfie da conta.
+
+**Aplicações**
+- **Para a vida pessoal:** julgar a si mesmo com a venda nos olhos da justiça, sem pomada pronta para as próprias feridas.
+- **Para a igreja:** mesmo que todos fossem hipócritas, cada um deve ser honesto e servir a Deus de todo o coração.
+- **Apelo:** refaça a conta sem o número falso: o homem não convertido está pobre e miserável, e precisa de Cristo.
+
+**Frase:** "A investigação honesta se contenta com o 'está escrito'."
 
 ---
 
@@ -2674,6 +2841,40 @@ Introdução: o rei ímpio chora no leito de Eliseu: "carros de Israel e seus ca
 - **Apelo:** Peça "guarda-me em todo lugar" e, se ainda não confiou em Cristo, entre pela única porta aberta: confie em Jesus e viva.
 
 **Frase:** "Melhor estar na masmorra de Deus do que se banquetear no palácio do diabo."
+
+---
+
+### 1 Crônicas 4:10 — Se me abençoares muitíssimo
+
+*[A Oração eficaz em qualquer situação | C. H. Spurgeon ( 1834 - 1892 )](https://www.youtube.com/watch?v=U2pdxMul0uQ) · 21:53 · o vídeo termina no ponto em que o sermão anuncia "outro ângulo" do assunto*
+
+**Ideia central:** A oração de Jabes serve para toda a vida: só a bênção de Deus é bênção de verdade, e ela transforma ou substitui todas as outras.
+
+**Esboço homilético**
+- **Título:** A bênção que vale de verdade
+- **Proposição:** A força da oração está na palavra "muitíssimo": a bênção de Deus é eficaz, verdadeira e eterna, ao contrário das bênçãos dos homens e das coisas passageiras.
+
+1. **A bênção de Deus e a bênção dos homens** — a dos pais, dos mestres e dos pobres é preciosa, mas limitada.
+   - Os homens desejam o bem; Deus o realiza com uma palavra.
+   - O elogio dos homens vale tão pouco quanto a opinião da plateia num tribunal; só conta a sentença do Juiz.
+   - Cuidado com os bajuladores: eles têm mel na língua e veneno por baixo.
+2. **A bênção de Deus e as riquezas** — elas parecem mais do que são.
+   - O avarento passa fome no próprio celeiro.
+   - Com ou sem dinheiro, peça: "Enriquece-me com o teu amor."
+3. **A bênção de Deus e a fama** — um nome em mil bocas de nada vale se não estiver no livro da vida.
+4. **A bênção de Deus e a saúde** — grande bem, mas frágil.
+   - Peça saúde da alma e força para usar o corpo no serviço de Deus.
+   - Muitos crescem mais na graça na cama de doente: a tesoura de podar faz bem.
+5. **A bênção de Deus e o lar** — pai, mãe, cônjuge e irmãos são dons, mas passam.
+   - Que Deus seja o Pai, o consolo, o Noivo e o lar da alma.
+
+**Aplicações**
+- **Para a vida pessoal:** Use a oração de Jabes no começo do dia e da vida cristã; agradeça pelos bens, mas não faça deles ídolos.
+- **Para a família:** Agradeça pelo lar e pela bênção dos pais, sabendo que só a casa do Pai é para sempre.
+- **Para a vida pessoal:** Viúvas e órfãos: o Criador é o marido e o Pai que não abandona.
+- **Apelo:** Não deixe que as bênçãos deste mundo distraiam o coração do bem eterno.
+
+**Frase:** "No teu favor está a vida."
 
 ---
 
