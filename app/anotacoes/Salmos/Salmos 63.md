@@ -158,3 +158,97 @@ Então Davi usa no verso:
 Sua alma se farta! Essa expressão é de suficiência, satisfação.
 
 Deleite na presença como um grande banquete.
+
+---
+
+*Continuação, 31/12/2026*
+
+"Voltando"
+
+## Verso 2
+
+- **Para ver →** A
+- **Tua força e glória →** B
+- **Como te vi →** C
+- **No santuário →** D
+
+Percebe-se que só pode ver a força e a glória de Deus no culto se antes tiver sede, busca, desejo.
+
+Se o crente não anseia pelo Espírito no dia a dia, dificilmente verá a força e a glória de Deus no culto; antes há uma semeadura. Se não alimentar o espírito no dia a dia, nos dias da congregação não estará fervoroso, com sede, buscando.
+
+Davi está no deserto, mas tem sede, ele busca, ele deseja.
+
+É só questão de tempo para ver a força e a glória de Deus.
+
+**A. Força:** Deus é:
+- onipotente
+- onipresente
+- onisciente
+
+Não há nada, e nunca houve nem haverá, algo ou alguém mais forte ou melhor do que Deus.
+
+**Ele é:**
+- forte
+- imutável
+- santo
+- justo
+
+Como purificará o jovem o seu caminho? Observando a Palavra!
+
+**A busca para ver envolve:**
+- Ler / meditar / ouvir a Palavra.
+- Orar / para ter seus olhos desvendados. Sl 119:18.
+- Obedecer / Dt 28.
+
+Ver envolve olhar pela janela do coração. Bartimeu era cego fisicamente, mas enxergava a força e a glória de Jesus.
+
+Davi já tinha visto a manifestação do Espírito. Ele atribui força e glória; Davi se refere a um culto ao Senhor!
+
+Santuário, templo, igreja, tabernáculo são lugares que ligamos à presença!
+
+**Por que ver a força de Deus:**
+- confiança
+- esplendor
+- deleite
+
+**Por que ver a glória de Deus:**
+- fascínio
+- reconhecimento
+- temor
+
+Podemos ver em cada detalhe do nosso dia a dia a força e a glória de Deus.
+
+**As leis que sustentam o universo:**
+- matemática
+- física
+- química
+
+**As leis que sustentam a natureza:**
+- biologia
+- gravidade
+- tempo
+- espaço
+- fauna
+- flora
+
+Tudo sincronizado e sustentado pelo eterno Criador.
+
+Tudo no seu devido lugar, cheio de formas, cores, cheiros, gostos, formatos, peculiaridades. Grande simplicidade e complexidade ao mesmo tempo.
+
+Coisas grandes e pequenas.
+
+Universo, planetas, estrelas. Átomos, bactérias, micróbios.
+
+Vida nos céus e na terra, vida no mar!
+
+Elementos naturais, elementos químicos.
+
+Sociedade, psicologia, humanidade.
+
+Leis espirituais.
+
+Natural e sobrenatural, terreno e divino.
+
+Tudo criado, controlado e sustentado por Deus.
+
+Quão grandioso poder ver a força e a glória de…
