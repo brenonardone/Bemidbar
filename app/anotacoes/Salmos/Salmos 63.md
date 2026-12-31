@@ -1,6 +1,10 @@
 # Salmos 63
 
-*Anotação de 03/12/2026*
+*Anotações de 03/12/2026, 09/12/2026 e 31/12/2026, organizadas pela ordem do salmo.*
+
+## Introdução
+
+*03/12/2026*
 
 **Título:** Sede do Deus vivo.
 **Escrito por:** Davi.
@@ -49,7 +53,17 @@ Davi tinha sede da presença no deserto, não da fartura do palácio, mas do cul
 
 Percebe-se que o salmo fala de culto!
 
+*09/12/2026*
+
+**Davi →** salmista, rei, pastor, guerreiro, músico, adorador.
+
+**Deserto de Judá →** refúgio, esconderijo, prova, fuga.
+
+**Sede →** necessidade fisiológica de água, hidratação; sentido espiritual, sede do Espírito.
+
 ## Verso 1: "Ó Deus, tu és o meu Deus"
+
+*03/12/2026*
 
 Aqui é uma exclamação e afirmação. Davi tinha uma intimidade com o Senhor. A forma como chegamos a Deus e nos expressamos é algo de extrema importância. Cada ser tem sua particularidade: os serafins cantam "Santo, santo" sem cessar, os pássaros cantam, o salmista diz: "Tudo o que tem fôlego de vida louve a Deus."
 
@@ -62,7 +76,7 @@ Moisés clamou pela presença. Davi clamou para que não se retirasse o Espírit
 
 As nações pagãs adoravam a lua, o sol e tantos outros deuses; Davi escreve: "Tu és o meu Deus."
 
-## "De madrugada te buscarei"
+### "De madrugada te buscarei"
 
 - Nos momentos mais improváveis.
 - De maior silêncio, enquanto dormem!
@@ -74,11 +88,9 @@ Jesus disse: "Pedi → dar; buscai e encontrareis!"
 
 **Quem busca, encontra!**
 
----
+### "A minha alma tem sede de ti"
 
-*Continuação, 09/12/2026*
-
-**A minha alma tem sede de ti.**
+*09/12/2026*
 
 - Anseio
 - Espera
@@ -136,36 +148,11 @@ A sede deve existir porque Deus é inesgotável.
 
 Malaquias diz que Deus é imutável!
 
-**Davi →** salmista, rei, pastor, guerreiro, músico, adorador.
+## Verso 2
 
-**Deserto de Judá →** refúgio, esconderijo, prova, fuga.
-
-**Sede →** necessidade fisiológica de água, hidratação; sentido espiritual, sede do Espírito.
-
-## "Como de tutano e de gordura farta-se a minha alma!"
-
-Este verso, um dos mais lindos da Bíblia, mostra o ápice da adoração. Davi conhecia a lei, devia ter meditado no Pentateuco e sabia da importância da gordura nos sacrifícios; também era a parte mais saborosa da comida, tanto que Hofni e Fineias espetavam a gordura dos sacrifícios para seu consumo pessoal.
-
-Tutano é nutriente para os ossos e o corpo; no deserto, uma dieta calórica e nutritiva era um fator de sobrevivência.
-
-Então Davi usa no verso:
-
-- **Tutano →** nutrientes.
-- **Gordura →** sabor.
-
-É isso que a presença significa para ele: nutrientes, vitaminas, sabor e deleite.
-
-Sua alma se farta! Essa expressão é de suficiência, satisfação.
-
-Deleite na presença como um grande banquete.
-
----
-
-*Continuação, 31/12/2026*
+*31/12/2026*
 
 "Voltando"
-
-## Verso 2
 
 - **Para ver →** A
 - **Tua força e glória →** B
@@ -252,3 +239,22 @@ Natural e sobrenatural, terreno e divino.
 Tudo criado, controlado e sustentado por Deus.
 
 Quão grandioso poder ver a força e a glória de…
+
+## Verso 5: "Como de tutano e de gordura farta-se a minha alma!"
+
+*09/12/2026*
+
+Este verso, um dos mais lindos da Bíblia, mostra o ápice da adoração. Davi conhecia a lei, devia ter meditado no Pentateuco e sabia da importância da gordura nos sacrifícios; também era a parte mais saborosa da comida, tanto que Hofni e Fineias espetavam a gordura dos sacrifícios para seu consumo pessoal.
+
+Tutano é nutriente para os ossos e o corpo; no deserto, uma dieta calórica e nutritiva era um fator de sobrevivência.
+
+Então Davi usa no verso:
+
+- **Tutano →** nutrientes.
+- **Gordura →** sabor.
+
+É isso que a presença significa para ele: nutrientes, vitaminas, sabor e deleite.
+
+Sua alma se farta! Essa expressão é de suficiência, satisfação.
+
+Deleite na presença como um grande banquete.
