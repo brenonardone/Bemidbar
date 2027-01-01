@@ -17,7 +17,7 @@
 | **Esboços e glossário** | Saem sozinhos dos estudos: cada estudo gera o seu esboço homilético e as suas palavras-chave no hebraico e no grego |
 | **Sermões** | *O Comum Extraordinário*: sermões pregados no canal, com a versão reescrita e a análise |
 | **Livros do autor** | *A Majestade de Cristo* e *Enchei-vos do Espírito* |
-| **Estudos de livros** | Fichamentos e estudos de leituras: Tozer (*Em Busca de Deus*), Andrew Murray (*Humildade*), Spurgeon (*Lições aos Meus Alunos*) |
+| **Estudos de livros** | Fichamentos e estudos de leituras: Tozer (*Em Busca de Deus*), Andrew Murray (*Humildade*), Spurgeon (*Lições aos Meus Alunos*), Irmão Lawrence (*Praticando a Presença de Deus*) |
 | **Pregadores** | Tozer, Spurgeon, Wesley, Dick Woodward e Thomas Manton: vida, teologia, como pregavam e lições para o nosso púlpito; em Spurgeon, fichamentos de 33 sermões narrados em português pelo canal Spurgeon TV e mais sermões por livro da Bíblia (Salmos: 348; Pentateuco: 123; Josué a Ester: 104; Jó a Cantares: 152; Isaías a Malaquias: 227; Mateus a Atos: 369; Romanos a Apocalipse: 484) com esboço homilético e aplicações (sem as transcrições); em Thomas Manton, fichamentos de 265 leituras de sermões no YouTube (Antigo Testamento: 62; Evangelhos: 67; Romanos: 75; Cartas: 61) e 104 do comentário de Tiago, também com esboço homilético e aplicações |
 | **Encontro com a Palavra** | Fichamentos, minuto a minuto, do curso do Dr. Dick Woodward (Mini Bible College) |
 | **Cenários em 3D** | Maquetes no Blender da Arca de Noé e do Tabernáculo, com as medidas do texto bíblico |
